@@ -1,0 +1,637 @@
+{
+ "subjectId": "english",
+ "year": 2015,
+ "title": "CBSE Class 10 English Language & Literature (Outside Delhi) Term-II 2015 Solved Paper",
+ "questions": [
+  {
+   "id": "english-2015-q1",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Unseen passage on Kausani",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 8,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Read the passage and answer the following questions:\n\n(i) Where is Kausani situated?\n(ii) What is the most striking aspect of Kausani?\n(iii) Which is the most famous peak on view from Kausani?\n(iv) How did Kausani influence Sumitranandan Pant?\n(v) When does the view of peaks become so memorable?\n(vi) How did Gandhiji show that he was greatly charmed by the natural beauty of Kausani?\n(vii) What makes Kausani a calm and quiet place?\n(viii) Why, do you think, is Kausani known as ‘God’s own backyard’?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Kausani is situated at a height of $6,075$ feet in the central Himalayas, in Uttarakhand’s Kumaon region.\n\n(ii) The most striking aspect of Kausani is the $300$-km-wide breathtaking view of the Himalayas.\n\n(iii) The most famous peak on view from Kausani is Nanda Devi.\n\n(iv) Kausani influenced Sumitranandan Pant through its natural surroundings, which inspired many of his poems.\n\n(v) The view of the peaks becomes most memorable at sunrise and sunset, when the sky turns golden orange.\n\n(vi) Gandhiji was so charmed that he extended his two-day stay to fourteen days and named the place the ‘Switzerland of India’.\n\n(vii) Kausani is calm and quiet because there is no traffic and people are never in a hurry.\n\n(viii) Kausani is called ‘God’s own backyard’ because of its serene, divine and peaceful natural beauty, as if it is a place specially blessed by God.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct location of Kausani in the central Himalayas/Uttarakhand-Kumaon region.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies the $300$-km-wide Himalayan view as the striking feature.",
+      "marks": 1
+     },
+     {
+      "text": "Names Nanda Devi as the most famous peak.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that the scenery inspired Sumitranandan Pant’s poems.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions sunrise/sunset and the golden-orange sky.",
+      "marks": 1
+     },
+     {
+      "text": "States Gandhiji extended his stay/ named it Switzerland of India.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions absence of traffic and rush.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a reason based on serene, divine beauty.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only ‘Himalayas’ without the specific region or height.",
+    "Missing the idea of sunrise/sunset for the memorable view.",
+    "Quoting the wrong peak name or confusing Nanda Devi with other peaks."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2015-q2",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Extract from 'A Tiger in the Zoo'",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 12,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the extract and answer the following questions:\n\n1. The tiger rests at the door of Anand Bhawan and speaks in thought about being harmless because he has eaten and will attack only when hungry.\n2. Children rejoice because schools are hurriedly closed and they run around shouting ‘Tiger, tiger!’.\n3. The tiger follows them into the school, sees the headmaster flee into the attic, and lies down on the cool floor.\n4. The tiger is half asleep, aware of cautious steps and hushed voices around him.\n\nAnswer the following:\n(i) How did the diners at Anand Bhawan react on seeing the tiger?\n(ii) When do tigers attack? In this context, how are human beings different from tigers?\n(iii) Why were children happy and even enjoying being scared?\n(iv) What did the headmaster do on seeing the tiger? What did the tiger like to do in the headmaster’s office?\n(v) Identify the word which means the same as ‘hugging’. (para 1)\n(vi) Identify the word which means the same as ‘delight’. (para 2)\n(vii) Identify the word which means the same as ‘dignified’. (para 3)\n(viii) Identify the meaning of the word ‘bounded’. (para 2)",
+   "options": [
+    "",
+    ""
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The diners at Anand Bhawan sat still at their tables and uttered low moans on seeing the tiger.\n\n(ii) Tigers attack only when they feel hungry. Human beings, unlike tigers, slaughter one another without purpose or hunger.\n\n(iii) The children were happy because schools were being hurriedly closed; they enjoyed the excitement and the fear.\n\n(iv) On seeing the tiger, the headmaster jumped on the table and climbed into the attic. The tiger liked to fling himself on the cool floor in the office.\n\n(v) ‘Hugging’ means holding tightly in the arms.\n\n(vi) ‘Delight’ means pleasure.\n\n(vii) ‘Dignified’ means honourable.\n\n(viii) ‘Bounded’ means jumped forward.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States the diners were still/uttered low moans.",
+      "marks": 2
+     },
+     {
+      "text": "Explains tigers attack only when hungry and contrasts human violence.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions school closure and children’s excitement/fear.",
+      "marks": 2
+     },
+     {
+      "text": "Gives both parts: headmaster’s reaction and tiger’s liking.",
+      "marks": 2
+     },
+     {
+      "text": "Correct synonym for ‘hugging’.",
+      "marks": 1
+     },
+     {
+      "text": "Correct synonym for ‘delight’.",
+      "marks": 1
+     },
+     {
+      "text": "Correct synonym for ‘dignified’.",
+      "marks": 1
+     },
+     {
+      "text": "Correct meaning of ‘bounded’.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the tiger attacked the diners.",
+    "Writing that the children were scared only, without the joy of school closure.",
+    "Confusing ‘bounded’ with ‘walked’ or ‘ran lazily’."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2015-q3",
+   "subjectId": "english",
+   "chapterId": "en-letter",
+   "inSyllabus": true,
+   "topic": "Letter to the editor / Article writing",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Write a letter in 100–120 words to the Editor of *The Hindustan Times* expressing concern over a serious quarrel in a Delhi colony caused by loudspeakers at a public place, highlighting noise pollution and discord, and suggesting that unauthorised use of loudspeakers at public places should be banned.\n\nOR\n\nWrite an article in 100–120 words on ‘Floods – Causes and Prevention’ in the context of heavy rains in Jammu and Kashmir causing floods, landslides, house collapses and loss of life and property.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Letter to the Editor:\n\nF-112 Kailash Colony,\nDelhi\nJuly 26, 2023\nThe Editor,\nThe Hindustan Times,\nDelhi\nSir,\nSubject: Ban on Unauthorised Use of Loudspeakers\n\nI wish to express my deep concern over a recent quarrel in our colony caused by the use of loudspeakers at a public place. The loud noise disturbed peace and created disharmony among residents. Such incidents not only lead to nuisance but also cause noise pollution, harming the health and well-being of people, especially children and the elderly.\n\nI request the authorities to ban the unauthorised use of loudspeakers at public places and enforce strict rules to maintain peace and discipline.\n\nYours sincerely,\nAnjana\n\nOR\n\nArticle:\nFloods – Causes and Prevention\n\nFloods are one of the most destructive natural disasters. Heavy rains, overflowing rivers, deforestation and poor drainage systems are major causes of floods. Recently, Jammu and Kashmir suffered severe damage due to floods, landslides and house collapses.\n\nTo prevent floods, proper town planning, reforestation and efficient drainage systems are necessary. Flood-prone areas should be carefully managed, and rainwater harvesting should be encouraged. Public awareness and government action can reduce loss of life and property.\n\nIf timely steps are taken, the dangers of floods can be minimised.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Proper format: address, date, salutation, subject and closing OR suitable article heading.",
+      "marks": 1
+     },
+     {
+      "text": "Clear expression of concern about loudspeaker misuse / floods problem.",
+      "marks": 1
+     },
+     {
+      "text": "Relevant content: noise pollution/discord OR causes and preventive measures.",
+      "marks": 2
+     },
+     {
+      "text": "Coherent expression, word limit and correct language.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ignoring the prescribed format for the letter or article.",
+    "Writing only the incident without suggesting a solution.",
+    "Exceeding the word limit badly or using an informal tone for the letter."
+   ],
+   "alternative": {
+    "stem": "Write an article in 100–120 words on ‘Floods – Causes and Prevention’ in the context of heavy rains in Jammu and Kashmir causing floods, landslides, house collapses and loss of life and property.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Floods – Causes and Prevention\n\nFloods are among the most destructive natural disasters, causing huge loss of life and property. Recently, Jammu and Kashmir faced heavy floods due to continuous rains, landslides and collapsing houses. Deforestation, poor drainage and unplanned construction worsen the situation.\n\nTo prevent floods, we must protect forests, improve drainage systems and avoid building in flood-prone areas. Rainwater harvesting and proper town planning can also help. The government and citizens should work together to reduce the damage caused by floods and ensure safety for all.",
+    "markingPoints": [
+     {
+      "text": "Explains the flood situation and its effects.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions causes such as heavy rain, deforestation and poor drainage.",
+      "marks": 1
+     },
+     {
+      "text": "Suggests preventive measures such as reforestation, drainage and planning.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2015-q4",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Story writing",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Complete a story in 150–200 words ending with: “Ultimately I won it as I was determined to achieve my goal.” You may begin your own story, but you cannot change the end.\n\nOR\n\nComplete a story in 150–200 words from the outline:\nBirds lived in a forest — one year hot and dry — king bird suggested migration — a greedy sparrow noticed carts with baskets of grain — she dashed to eat — warned her friends not to go — birds were scared — owner spread a net — sparrow was caught.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Story 1:\n\nI was born in a humble family where life was always a struggle. There was no proper guidance or support, but I had a dream: to become successful on my own merits. People often laughed at my ambitions, yet I never gave up.\n\nThere were many difficulties along the way. I had limited resources, faced repeated failures and often felt discouraged. But each setback made me stronger. I kept working hard, learning from my mistakes and staying focused on my goal. My determination slowly turned into confidence.\n\nAfter years of hard work and patience, I finally got my chance. I proved my worth through dedication and perseverance. Success did not come easily, but the long struggle taught me to value every step of the journey.\n\nUltimately I won it as I was determined to achieve my goal.\n\nOR\n\nStory 2:\n\nOnce, birds lived happily in a forest. But one year, the forest became hot and dry, and there was little food and water. The king bird advised everyone to migrate to a better place.\n\nAs they were preparing to leave, a greedy sparrow saw carts filled with baskets of grain. Tempted by the food, she flew down to eat. She told the other birds not to join her, warning that the owner might kill them.\n\nThe other birds became frightened and flew away with the king bird. The greedy sparrow continued eating alone, enjoying her meal. But the cart owner had already spread a net nearby.\n\nSoon the sparrow was trapped in the net. She cried for help, but no one came. She realised too late that greed had cost her freedom.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Clear story with proper beginning, middle and end.",
+      "marks": 2
+     },
+     {
+      "text": "Uses the given hints appropriately.",
+      "marks": 4
+     },
+     {
+      "text": "Maintains coherence, creativity and correct ending/lesson.",
+      "marks": 3
+     },
+     {
+      "text": "Correct language and expression.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Changing the compulsory ending sentence.",
+    "Not using all the hints in the outline.",
+    "Writing too briefly instead of a full narrative story."
+   ],
+   "alternative": {
+    "stem": "Complete a story in 150–200 words from the given outline about the birds in a forest and the greedy sparrow.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Once upon a time, birds lived together in a beautiful forest. One year, the weather became extremely hot and dry. Food and water became scarce, so the king bird advised all the birds to migrate to a better forest.\n\nWhile the birds were getting ready to leave, a greedy sparrow noticed carts carrying baskets of grain. Unable to control her temptation, she dashed down to eat the grains. However, she warned her friends not to come with her, saying that the owner might kill them.\n\nThe other birds, afraid of danger, flew away with the king bird. The greedy sparrow kept eating happily, enjoying the grain all by herself. But the owner had already laid a net near the cart.\n\nAs soon as the sparrow tried to fly, she was caught in the net. She cried for help, but her friends were far away. In the end, she suffered because of her greed and selfishness. The story taught a valuable lesson: greed brings ruin, while wisdom and unity ensure safety.",
+    "markingPoints": [
+     {
+      "text": "Sets up the forest, drought and migration.",
+      "marks": 2
+     },
+     {
+      "text": "Describes the greedy sparrow and the warning to others.",
+      "marks": 2
+     },
+     {
+      "text": "Includes the trap and the sparrow being caught.",
+      "marks": 3
+     },
+     {
+      "text": "Brings out the moral clearly.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2015-q5",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Gap filling",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Fill in the blanks by choosing the most appropriate options:\n\nThe reason for Kalari being (a) _________ than a mere martial art can be attributed to the fact that Brahmins practised it. Their influence (b) ______ Kalari impart an all-round training (c) ________ the mind and body of the student to make him a complete man.",
+   "options": [
+    "many",
+    "much",
+    "more",
+    "most"
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) more\n(b) has made\n(c) for",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) more",
+      "marks": 1
+     },
+     {
+      "text": "(b) has made",
+      "marks": 1
+     },
+     {
+      "text": "(c) for",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing ‘much’ instead of ‘more’.",
+    "Using present continuous in place of present perfect.",
+    "Picking ‘to’ instead of ‘for’.",
+    "alternative\":null},{"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2015-q6",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Editing",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The following passage has not been edited. There is one error in each line. Write the incorrect word and the correction:\n\nThe implications of a sharp rise of temperatures\nis very damaging, according to environmentalists.\nEverybody will suffer by one way or the other,\ntemperatures will rise, there will been increased\nrisk in floods and landslides.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) is → are\n(b) by → in\n(c) been → be\n(d) in → of",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) is → are",
+      "marks": 1
+     },
+     {
+      "text": "(b) by → in",
+      "marks": 1
+     },
+     {
+      "text": "(c) been → be",
+      "marks": 1
+     },
+     {
+      "text": "(d) in → of",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing the subject-verb agreement in line (a).",
+    "Changing the wrong word in line (d).",
+    "Writing only the correct word without the incorrect one."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2015-q7",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Sentence reordering",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Rearrange the following words and phrases into meaningful sentences:\n\n(a) should / containers / water / clean / always be /\n(b) always / keep / we / them / covered / should /\n(c) our / keep / clean / sources / water / should / we / of",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Water containers should always be clean.\n(b) We should always keep them covered.\n(c) We should keep our sources of water clean.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly forms sentence (a).",
+      "marks": 1
+     },
+     {
+      "text": "Correctly forms sentence (b).",
+      "marks": 1
+     },
+     {
+      "text": "Correctly forms sentence (c).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Changing the meaning while reordering.",
+    "Forgetting the adverb ‘always’.",
+    "Using singular/plural forms incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2015-q8",
+   "subjectId": "english",
+   "chapterId": "ff-mijbil-the-otter",
+   "inSyllabus": true,
+   "topic": "Extract from Mijbil the Otter / Bholi alternative",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the extract and answer the questions:\n\nWhen I casually mentioned this to a friend, he replied that I had better get one in the Tigris marshes, for there they were as common as mosquitoes, and were often tamed by Arabs.\n\n(i) What did the author Maxwell casually mention to his friend?\n(ii) Where could Maxwell easily get his pet and why?\n(iii) What does the word ‘casually’ mean?\n\nOR\n\nShe was even bathed and oil was rubbed into her dry and matted hair. Only then did she begin to believe that she was being taken to a place better than her home.\n\n(i) Who is ‘she’?\n(ii) Where was she being taken to?\n(iii) What does the word ‘matted’ mean?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For Mijbil the Otter:\n\n(i) Maxwell casually mentioned that he would like to keep an otter instead of a dog.\n(ii) He could get his pet from the Tigris marshes because otters were common there and were often tamed by Arabs.\n(iii) ‘Casually’ means in a relaxed manner, without seriousness.\n\nOR\n\nFor Bholi:\n\n(i) ‘She’ refers to Bholi.\n(ii) She was being taken to a place better than her home.\n(iii) ‘Matted’ means tangled or twisted into a thick mass.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly identifies Maxwell’s wish for an otter.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the Tigris marshes and Arabs’ taming of otters.",
+      "marks": 1
+     },
+     {
+      "text": "Gives the meaning of ‘casually’.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing the extract with another character from the chapter.",
+    "Explaining ‘casually’ as ‘secretly’.",
+    "In the OR, not identifying Bholi correctly."
+   ],
+   "alternative": {
+    "stem": "She was even bathed and oil was rubbed into her dry and matted hair. Only then did she begin to believe that she was being taken to a place better than her home.\n\n(i) Who is ‘she’?\n(ii) Where was she being taken to?\n(iii) What does the word ‘matted’ mean?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) ‘She’ refers to Bholi.\n(ii) She was being taken to a place better than her home.\n(iii) ‘Matted’ means tangled or twisted into a thick mass.",
+    "markingPoints": [
+     {
+      "text": "Identifies Bholi.",
+      "marks": 1
+     },
+     {
+      "text": "States she was being taken to a better place than her home.",
+      "marks": 1
+     },
+     {
+      "text": "Gives the correct meaning of ‘matted’.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2015-q9",
+   "subjectId": "english",
+   "chapterId": "ff-madam-rides-the-bus",
+   "inSyllabus": true,
+   "topic": "Short answer questions from literature",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer the following questions in 30–40 words each:\n\n(i) Why does the conductor call Valli ‘madam’?\n(ii) What proves Kodavu people’s Arab descent?\n(iii) Why is the lawyer sent to New Mullion?\n(iv) What does Think-Tank infer on listening to the nursery rhyme, ‘Hey diddle diddle...’?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The conductor calls Valli ‘madam’ because she behaves confidently and independently like a grown-up woman when she boards the bus.\n\n(ii) The Kodavu people’s Arab descent is suggested by their physical features and traditions, which resemble those of Arabs.\n\n(iii) The lawyer is sent to New Mullion to locate and verify the missing person(s) connected with the case.\n\n(iv) On hearing the nursery rhyme, Think-Tank infers that nursery rhymes may contain hidden messages or secret codes passed down through generations.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains Valli’s confident behaviour as the reason for ‘madam’.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions the physical features/traditions of Kodavu people as evidence.",
+      "marks": 2
+     },
+     {
+      "text": "Gives the purpose of the lawyer’s visit to New Mullion.",
+      "marks": 2
+     },
+     {
+      "text": "States Think-Tank’s mistaken inference about hidden messages/codes.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only one-word answers.",
+    "Confusing Kodavu people with another community.",
+    "Forgetting that Think-Tank’s inference is irrational and humorous.",
+    "The lawyer is actually from 'The Midnight Visitor' and this question is off-syllabus, but included as asked."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2015-q10",
+   "subjectId": "english",
+   "chapterId": "ff-the-sermon-at-benares",
+   "inSyllabus": true,
+   "topic": "Long answer on coping with death / OR The Proposal",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Answer the following question in 80–100 words:\n\nThrough ‘The Sermon at Benares’, the Buddha preached that death is inevitable and we need to overcome the suffering and pain that follows. Based on your reading of the lesson, write how one should cope with the death of a loved one.\n\nOR\n\nChekov has used humour and exaggeration in the play to comment on courtship in his times. Illustrate with examples from ‘The Proposal’. Also mention the values you think any healthy relationship requires.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For The Sermon at Benares:\nOne should accept that death is inevitable and universal. Buddha teaches that grief cannot be removed by denial; it can only be overcome by understanding the truth of life. When a loved one dies, we should remember that all living beings are mortal. Instead of clinging to sorrow, we should cherish the good memories of the person and remain calm, compassionate and detached. This helps us heal and move forward with peace.\n\nOR\n\nFor The Proposal:\nChekhov uses humour and exaggeration to satirise courtship. Lomov comes to propose, but the meeting turns into silly quarrels over land and dogs. Natalya and Chubukov also behave ridiculously, shouting and arguing instead of discussing marriage seriously. Their exaggerated reactions make the play funny and reveal the artificial nature of relationships based on ego. A healthy relationship requires honesty, patience, understanding and respect.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Shows understanding that death is inevitable and universal.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions acceptance, detachment or calmness as the way to cope with grief.",
+      "marks": 1
+     },
+     {
+      "text": "OR: identifies humour/exaggeration through quarrels and absurd behaviour.",
+      "marks": 1
+     },
+     {
+      "text": "OR: states values like honesty, patience, understanding and respect.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing a moral essay without using the lesson’s idea of universality of death.",
+    "In The Proposal, focusing only on comedy without explaining the satire.",
+    "Using too many words and missing the main value points."
+   ],
+   "alternative": {
+    "stem": "Chekov has used humour and exaggeration in the play to comment on courtship in his times. Illustrate with examples from ‘The Proposal’. Also mention the values you think any healthy relationship requires.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Chekhov uses humour and exaggeration in ‘The Proposal’ to mock the marriage customs of his time. Lomov comes to propose to Natalya, but the proposal is interrupted by quarrels over Oxen Meadows and hunting dogs. Instead of love and sincerity, there is shouting, ego and confusion. Chubukov also behaves in an over-the-top manner. The play shows that a healthy relationship needs honesty, patience, understanding and mutual respect.",
+    "markingPoints": [
+     {
+      "text": "Mentions humour/exaggeration in the proposal scene.",
+      "marks": 1
+     },
+     {
+      "text": "Gives examples such as the quarrels over land and dogs.",
+      "marks": 1
+     },
+     {
+      "text": "States the satirical effect on courtship customs.",
+      "marks": 1
+     },
+     {
+      "text": "Lists values required for a healthy relationship.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2015-q11",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Long answer alternatives from deleted/old syllabus chapters",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer the following question in 150–200 words:\n\n(i) What was Mr. Otto Frank’s major contribution to the world?\n(ii) Anne describes herself as a ‘little bundle of contradictions’. Why?\n(iii) How did Helen benefit when Dr. Graham Bell accompanied her to the World Fair?\n(iv) How did Helen display her passion for Radcliffe College?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "All four alternatives are from chapters not included in the current syllabus. A model answer would depend on the chosen option, but the expected response should explain the contribution, incident or character trait with supporting details from the lesson and conclude with the broader significance of the person’s work or feelings.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Answer should be based on the specific alternative chosen.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up details from different chapters.",
+    "Writing a general answer without selecting one alternative.",
+    "Using textbook titles incorrectly or giving incomplete explanation."
+   ],
+   "alternative": null
+  }
+ ]
+}

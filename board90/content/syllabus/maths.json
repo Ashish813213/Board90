@@ -1,0 +1,167 @@
+{
+ "subject": {
+  "id": "maths",
+  "name": "Mathematics Standard",
+  "code": "041",
+  "blueprintId": "maths",
+  "internal": 20,
+  "units": [
+   {
+    "name": "Number Systems",
+    "marks": 6
+   },
+   {
+    "name": "Algebra",
+    "marks": 20
+   },
+   {
+    "name": "Coordinate Geometry",
+    "marks": 6
+   },
+   {
+    "name": "Geometry",
+    "marks": 15
+   },
+   {
+    "name": "Trigonometry",
+    "marks": 12
+   },
+   {
+    "name": "Mensuration",
+    "marks": 10
+   },
+   {
+    "name": "Statistics & Probability",
+    "marks": 11
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "m-real",
+   "subjectId": "maths",
+   "unit": "Number Systems",
+   "number": 1,
+   "title": "Real Numbers",
+   "weightage": 6.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-poly",
+   "subjectId": "maths",
+   "unit": "Algebra",
+   "number": 2,
+   "title": "Polynomials",
+   "weightage": 5.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-linear",
+   "subjectId": "maths",
+   "unit": "Algebra",
+   "number": 3,
+   "title": "Pair of Linear Equations in Two Variables",
+   "weightage": 5.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-quad",
+   "subjectId": "maths",
+   "unit": "Algebra",
+   "number": 4,
+   "title": "Quadratic Equations",
+   "weightage": 5.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-ap",
+   "subjectId": "maths",
+   "unit": "Algebra",
+   "number": 5,
+   "title": "Arithmetic Progressions",
+   "weightage": 5.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-coord",
+   "subjectId": "maths",
+   "unit": "Coordinate Geometry",
+   "number": 7,
+   "title": "Coordinate Geometry",
+   "weightage": 6.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-tri",
+   "subjectId": "maths",
+   "unit": "Geometry",
+   "number": 6,
+   "title": "Triangles",
+   "weightage": 7.5,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-circ",
+   "subjectId": "maths",
+   "unit": "Geometry",
+   "number": 10,
+   "title": "Circles",
+   "weightage": 7.5,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-trig",
+   "subjectId": "maths",
+   "unit": "Trigonometry",
+   "number": 8,
+   "title": "Introduction to Trigonometry",
+   "weightage": 6.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-trigapp",
+   "subjectId": "maths",
+   "unit": "Trigonometry",
+   "number": 9,
+   "title": "Some Applications of Trigonometry",
+   "weightage": 6.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-areas",
+   "subjectId": "maths",
+   "unit": "Mensuration",
+   "number": 11,
+   "title": "Areas Related to Circles",
+   "weightage": 5.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-sav",
+   "subjectId": "maths",
+   "unit": "Mensuration",
+   "number": 12,
+   "title": "Surface Areas and Volumes",
+   "weightage": 5.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-stats",
+   "subjectId": "maths",
+   "unit": "Statistics & Probability",
+   "number": 13,
+   "title": "Statistics",
+   "weightage": 5.5,
+   "inSyllabus": true
+  },
+  {
+   "id": "m-prob",
+   "subjectId": "maths",
+   "unit": "Statistics & Probability",
+   "number": 14,
+   "title": "Probability",
+   "weightage": 5.5,
+   "inSyllabus": true
+  }
+ ]
+}

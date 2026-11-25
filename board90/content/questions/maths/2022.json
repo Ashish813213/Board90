@@ -1,0 +1,659 @@
+{
+ "subjectId": "maths",
+ "year": 2022,
+ "title": "CBSE Class 10 Mathematics Standard (Outside Delhi) Term-II 2022",
+ "questions": [
+  {
+   "id": "maths-2022-q1",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Quadratic equations: sum and product of roots; common root",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) If the sum of the roots of the quadratic equation $ky^2-11y+(k-23)=0$ is $\\frac{13}{21}$ more than the product of the roots, then find the value of $k$.\n\nOR\n\n(b) If $x=-2$ is the common solution of quadratic equations $ax^2+x-3a=0$ and $x^2+bx+b=0$, then find the value of $a^2b$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a)** For $ky^2-11y+(k-23)=0$,\n\nSum of roots $= -\\dfrac{-11}{k}=\\dfrac{11}{k}$ and product of roots $=\\dfrac{k-23}{k}$.\n\nGiven,\n$$\\frac{11}{k}=\\frac{k-23}{k}+\\frac{13}{21}$$\n$$\\Rightarrow 11= k-23+\\frac{13k}{21}$$\n$$\\Rightarrow 34k=714$$\n$$\\Rightarrow k=21.$$\n\n**OR**\n\n**(b)** Since $x=-2$ is a common root:\n\nFrom $ax^2+x-3a=0$,\n$$a(-2)^2+(-2)-3a=0$$\n$$4a-2-3a=0$$\n$$a=2.$$\n\nFrom $x^2+bx+b=0$,\n$$(-2)^2+b(-2)+b=0$$\n$$4-b=0$$\n$$b=4.$$\n\nHence,\n$$a^2b=2^2\\cdot 4=16.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use sum/product of roots correctly and form the equation from the given condition.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to obtain the required value of $k$ or, in the alternative, find $a$ and $b$ and then compute $a^2b$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the wrong sign for sum of roots in $ax^2+bx+c=0$",
+    "Equating the given relation incorrectly as product greater than sum",
+    "Not substituting the common root into both equations"
+   ],
+   "alternative": {
+    "stem": "If $x=-2$ is the common solution of quadratic equations $ax^2+x-3a=0$ and $x^2+bx+b=0$, then find the value of $a^2b$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Since $x=-2$ is a common root:\n\nFrom $ax^2+x-3a=0$,\n$$a(-2)^2+(-2)-3a=0\\Rightarrow 4a-2-3a=0\\Rightarrow a=2.$$\nFrom $x^2+bx+b=0$,\n$$4-2b+b=0\\Rightarrow 4-b=0\\Rightarrow b=4.$$\nTherefore,\n$$a^2b=2^2\\cdot 4=16.$$",
+    "markingPoints": [
+     {
+      "text": "Find $a=2$ from the first equation using $x=-2$.",
+      "marks": 1
+     },
+     {
+      "text": "Find $b=4$ from the second equation and evaluate $a^2b=16$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2022-q2",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangents to concentric circles",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the figure, there are two concentric circles with centre $O$. If $ARC$ and $AQB$ are tangents to the smaller circle from the point $A$ lying on the larger circle, find the length of $AC$, if $AQ=5$ cm.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two concentric circles with centre $O$. Point $A$ lies on the larger circle at left. Tangent lines from $A$ touch the smaller circle at $Q$ (upper tangent) and $R$ (lower tangent). The upper tangent meets the larger circle at $B$ and the lower tangent meets the larger circle at $C$. Given $AQ=5$ cm, find chord/tangent length $AC$.",
+   "modelAnswer": "Since tangents from an external point to a circle are equal, $AQ=AR$.\n\nAlso, the line through $A$ touching the smaller circle at $Q$ and meeting the larger circle at $B$ gives the chord relation for the larger circle: the perpendicular from the centre bisects the chord, so the tangent segment from $A$ to the larger circle equals twice the corresponding half-segment.\n\nHence $AC=AB=2\\cdot AQ=2\\cdot 5=10$ cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State that tangents from the same external point to a circle are equal.",
+      "marks": 1
+     },
+     {
+      "text": "Use the given $AQ=5$ cm to get $AC=10$ cm.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $AQ$ itself as the required answer",
+    "Using properties of chords without identifying the tangent segments",
+    "Confusing the two concentric circles and their tangency points"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q3",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Cylinder: curved surface area and volume",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) The curved surface area of a right circular cylinder is $176\\text{ cm}^2$ and its volume is $1232\\text{ cm}^3$. What is the height of the cylinder?\n\nOR\n\n(b) The largest sphere is carved out of a solid cube of side $21$ cm. Find the volume of the sphere.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a)** Let radius be $r$ cm and height be $h$ cm.\n\nCurved surface area:\n$$2\\pi rh=176\\Rightarrow \\pi rh=88 \\quad ...(1)$$\nVolume:\n$$\\pi r^2h=1232 \\quad ...(2)$$\nDividing (2) by (1):\n$$r=\\frac{1232}{88}=14$$\nNow from (1):\n$$\\pi\\cdot 14\\cdot h=88$$\n$$\\Rightarrow \\frac{22}{7}\\cdot 14\\cdot h=88$$\n$$\\Rightarrow 44h=88$$\n$$\\Rightarrow h=2\\text{ cm}.$$ \n\n**OR**\n\n**(b)** The largest sphere carved from the cube has diameter equal to the side of the cube, so\n$$d=21\\text{ cm},\\quad r=\\frac{21}{2}\\text{ cm}.$$ \nVolume of sphere:\n$$V=\\frac{4}{3}\\pi r^3=\\frac{4}{3}\\pi\\left(\\frac{21}{2}\\right)^3$$\n$$=\\frac{4}{3}\\pi\\cdot\\frac{9261}{8}=\\frac{3087\\pi}{2}\\text{ cm}^3.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the two equations using CSA and volume, then divide to find $r=14$ cm, and finally find $h=2$ cm.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using total surface area instead of curved surface area",
+    "Dividing in the wrong direction and getting inverse of radius",
+    "For the sphere, taking radius as $21$ cm instead of $10.5$ cm"
+   ],
+   "alternative": {
+    "stem": "The largest sphere is carved out of a solid cube of side $21$ cm. Find the volume of the sphere.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The sphere inscribed in the cube has diameter equal to the side of the cube.\n\nSo, $d=21$ cm and $r=\\frac{21}{2}$ cm.\n\nVolume of sphere:\n$$V=\\frac{4}{3}\\pi r^3=\\frac{4}{3}\\pi\\left(\\frac{21}{2}\\right)^3=\\frac{3087\\pi}{2}\\text{ cm}^3.$$",
+    "markingPoints": [
+     {
+      "text": "Identify radius as half of cube side.",
+      "marks": 1
+     },
+     {
+      "text": "Use sphere volume formula correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2022-q4",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Arithmetic progression: number of terms from sum and last term",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the first term of an A.P. is $5$, the last term is $15$ and the sum of first $n$ terms is $30$, then find the value of $n$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given $a=5$, $l=15$, and $S_n=30$.\n\nNow,\n$$l=a+(n-1)d$$\n$$15=5+(n-1)d$$\n$$\\Rightarrow (n-1)d=10 \\quad ...(1)$$\nAlso,\n$$S_n=\\frac{n}{2}[2a+(n-1)d]$$\n$$30=\\frac{n}{2}[2\\cdot 5+10]$$\n$$30=\\frac{n}{2}\\cdot 20=10n$$\n$$\\Rightarrow n=3.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use the last-term formula to get $(n-1)d=10$.",
+      "marks": 1
+     },
+     {
+      "text": "Use the sum formula and solve to get $n=3$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $S_n=\\frac{n}{2}(a+l)$ incorrectly without checking values",
+    "Assuming $d$ directly without forming an equation",
+    "Forgetting that the last term is used in the sum formula"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q5",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mode of grouped data",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "For the following frequency distribution, find the mode:\n\n| Class | 25–30 | 30–35 | 35–40 | 40–45 | 45–50 |\n|---|---:|---:|---:|---:|---:|\n| Frequency | 12 | 5 | 14 | 8 | 9 |",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The highest frequency is $14$, so the modal class is $35$–$40$.\n\nHere, $l=35$, $h=5$, $f_1=14$, $f_0=5$, $f_2=8$.\n\nMode formula:\n$$\\text{Mode}=l+\\frac{f_1-f_0}{2f_1-f_0-f_2}\\times h$$\n$$=35+\\frac{14-5}{2\\cdot 14-5-8}\\times 5$$\n$$=35+\\frac{9}{15}\\times 5=35+3=38.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify modal class correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Apply the mode formula and compute the value as $38$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing the class with the largest class width instead of highest frequency",
+    "Taking $l$ as the lower limit of the wrong class",
+    "Substituting frequencies incorrectly in the mode formula"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q6",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mean of grouped data with missing frequency",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the mean of the following frequency distribution is $18$, then find the missing frequency $f$.\n\n| Class | 11–13 | 13–15 | 15–17 | 17–19 | 19–21 | 21–23 | 23–25 |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| Frequency | 3 | 6 | 9 | 13 | $f$ | 5 | 4 |",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Class marks are $12,14,16,18,20,22,24$.\n\nThen,\n$$\\Sigma f_i=3+6+9+13+f+5+4=40+f$$\n$$\\Sigma f_ix_i=36+84+144+234+20f+110+96=704+20f$$\nGiven mean $=18$,\n$$18=\\frac{704+20f}{40+f}$$\n$$720+18f=704+20f$$\n$$16=2f$$\n$$f=8.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Compute class marks and form $\\Sigma f_i$ and $\\Sigma f_ix_i$.",
+      "marks": 1
+     },
+     {
+      "text": "Use mean formula and solve for $f=8$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking upper limits instead of class marks",
+    "Missing one class while adding $\\Sigma f_ix_i$",
+    "Cross-multiplying incorrectly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q7",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Quadratic equation with equal roots / forming equation from condition",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Find the value of $p$ for which the quadratic equation $p(x-4)(x-2)+(x-1)^2=0$ has real and equal roots.\n\nOR\n\n(b) Had Aarush scored 8 more marks in a Mathematics test, out of 35 marks, 7 times these marks would have been 4 less than square of his actual marks. How many marks did he get in the test?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a)**\n\n$$p(x-4)(x-2)+(x-1)^2=0$$\n$$p(x^2-6x+8)+(x^2-2x+1)=0$$\n$$\\Rightarrow (p+1)x^2+(-6p-2)x+(8p+1)=0$$\n\nFor real and equal roots, discriminant $D=0$:\n$$(-6p-2)^2-4(p+1)(8p+1)=0$$\n$$36p^2+24p+4-32p^2-36p-4=0$$\n$$4p^2-12p=0$$\n$$4p(p-3)=0$$\nSo, $p=0$ or $p=3$.\n\n**OR**\n\n**(b)** Let Aarush's actual score be $x$.\n\nIf he had scored $8$ more, score would be $x+8$.\nGiven,\n$$7(x+8)=x^2-4$$\n$$x^2-7x-60=0$$\n$$x^2-12x+5x-60=0$$\n$$x(x-12)+5(x-12)=0$$\n$$ (x-12)(x+5)=0$$\nSo $x=12$ or $x=-5$.\nSince marks cannot be negative, $x=12$.\n\nHence, Aarush scored $12$ marks.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Expand the quadratic and write it in standard form.",
+      "marks": 1
+     },
+     {
+      "text": "Use $D=0$ and solve for $p$.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude $p=0$ or $3$; or in the alternative, form the equation from the word statement and solve for the positive root.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Expanding $(x-4)(x-2)$ incorrectly",
+    "Using sum and product conditions instead of discriminant for equal roots",
+    "Accepting the negative root in the marks problem"
+   ],
+   "alternative": {
+    "stem": "Had Aarush scored 8 more marks in a Mathematics test, out of 35 marks, 7 times these marks would have been 4 less than square of his actual marks. How many marks did he get in the test?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let Aarush's actual score be $x$.\n\nThen the increased score is $x+8$.\nAccording to the question,\n$$7(x+8)=x^2-4$$\n$$x^2-7x-60=0$$\n$$x^2-12x+5x-60=0$$\n$$ (x-12)(x+5)=0$$\nSo, $x=12$ or $x=-5$.\nMarks cannot be negative, hence $x=12$.\n\nTherefore, Aarush scored $12$ marks.",
+    "markingPoints": [
+     {
+      "text": "Form the correct equation from the statement.",
+      "marks": 1
+     },
+     {
+      "text": "Factorise and reject the negative root.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2022-q8",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Construction of pair of tangents to a circle",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 8,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Construct a pair of tangents to a circle of radius $4$ cm which are inclined to each other at an angle of $60^\\circ$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Construction problem: circle of radius 4 cm; two tangents must be drawn so that the angle between them is $60^\\circ$.",
+   "modelAnswer": "This is a construction question.\n\nConstruction steps:\n1. Draw a circle of radius $4$ cm with centre $O$.\n2. At $O$, construct an angle of $120^\\circ$ because the angle between the tangents is $60^\\circ$ and the angle between the radii to the points of contact is $180^\\circ-60^\\circ=120^\\circ$.\n3. Let the two rays meet the circle at $P$ and $Q$.\n4. Draw tangents at $P$ and $Q$.\n5. Let the tangents meet at point $T$.\nThen $\\angle PTQ=60^\\circ$ and $TP, TQ$ are the required tangents.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Draw the circle with centre and radius $4$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Use the relation between angle between tangents and central angle: $\\angle POQ=120^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Draw tangents at the two points of contact to obtain the required pair.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Constructing $60^\\circ$ at the centre instead of $120^\\circ$",
+    "Drawing secants instead of tangents",
+    "Not relating the angle between tangents to the central angle"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q9",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Heights and distances",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 9,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "There is a small island in the middle of a $100$ m wide river and a tall tree stands on the island. $P$ and $Q$ are points directly opposite to each other on two banks and in line with the tree. If the angles of elevation of the top of the tree from $P$ and $Q$ are respectively $30^\\circ$ and $45^\\circ$, find the height of the tree. Use $\\sqrt{3}=1.732$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A tree stands at point $A$ on an island between banks $P$ and $Q$. $PQ=100$ m. The angle of elevation from $P$ to top $A$ is $30^\\circ$ and from $Q$ is $45^\\circ$. Let the foot of the tree be $O$ on $PQ$, with height $AO=h$.",
+   "modelAnswer": "Let the height of the tree be $h$ m and let the foot of the tree be $O$ on $PQ$.\n\nFrom point $P$:\n$$\\tan 30^\\circ=\\frac{h}{OP}$$\n$$\\frac{1}{\\sqrt{3}}=\\frac{h}{OP}$$\n$$OP=\\sqrt{3}h \\quad ...(1)$$\n\nFrom point $Q$:\n$$\\tan 45^\\circ=\\frac{h}{OQ}$$\n$$1=\\frac{h}{OQ}$$\n$$OQ=h \\quad ...(2)$$\n\nAlso,\n$$PQ=OP+OQ=100$$\n$$\\sqrt{3}h+h=100$$\n$$h(\\sqrt{3}+1)=100$$\n$$h=\\frac{100}{2.732}\\approx 36.6\\text{ m}.$$ \nHence, the height of the tree is $36.6$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write the two tan relations for $30^\\circ$ and $45^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Express $OP$ and $OQ$ in terms of $h$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $OP+OQ=100$ and obtain $h\\approx 36.6$ m.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $OP$ and $OQ$ as the same length",
+    "Using $\\sin$ or $\\cos$ instead of $\\tan$",
+    "Adding the two expressions incorrectly without using $PQ=100$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q10",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Arithmetic progression: nth term from sum of first n terms",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In an A.P., the sum of first $n$ terms is $\\frac{n}{2}(3n+5)$. Find the $25^{\\text{th}}$ term of the A.P.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given,\n$$S_n=\\frac{n}{2}(3n+5).$$\n\nFirst term:\n$$a_1=S_1=\\frac{1}{2}(3\\cdot 1+5)=4.$$ \nSecond term:\n$$S_2=\\frac{2}{2}(3\\cdot 2+5)=11.$$ \nSince $S_2=a_1+a_2$,\n$$a_2=11-4=7.$$ \nTherefore,\n$$d=a_2-a_1=7-4=3.$$ \nNow,\n$$a_{25}=a+(25-1)d=4+24\\cdot 3=76.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $a_1$ from $S_1$.",
+      "marks": 1
+     },
+     {
+      "text": "Find $a_2$ from $S_2$ and hence common difference $d=3$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $a_n=a+(n-1)d$ to get $a_{25}=76$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Differentiating or expanding the sum formula directly without finding terms",
+    "Using $S_{25}$ instead of $a_{25}$",
+    "Taking $a_2=S_2$ rather than $S_2-S_1$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q11",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Heights and distances: building and tower",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "From the top of an $8$ m high building, the angle of elevation of the top of a cable tower is $60^\\circ$ and the angle of depression of its foot is $45^\\circ$. Determine the height of the tower. Take $\\sqrt{3}=1.732$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A building $AB$ of height $8$ m stands on the ground. From its top $E$, the angle of depression to the foot of the tower is $45^\\circ$ and the angle of elevation to the top of the tower is $60^\\circ$. Let the horizontal distance between the building and the tower be $x$ m and the tower height be $h$ m.",
+   "modelAnswer": "Let the height of the building be $8$ m and let the horizontal distance between the building and the tower be $x$ m. Let the height of the tower be $h$ m.\n\nFrom the angle of depression $45^\\circ$:\n$$\\tan 45^\\circ=\\frac{8}{x}$$\n$$1=\\frac{8}{x}$$\n$$x=8 \\quad ...(1)$$\n\nFrom the angle of elevation $60^\\circ$:\n$$\\tan 60^\\circ=\\frac{h-8}{x}$$\n$$\\sqrt{3}=\\frac{h-8}{x}$$\nUsing $(1)$,\n$$\\sqrt{3}=\\frac{h-8}{8}$$\n$$h-8=8\\sqrt{3}$$\n$$h=8(\\sqrt{3}+1).$$\nUsing $\\sqrt{3}=1.732$,\n$$h=8(2.732)=21.856\\text{ m}.$$ \nHence, the height of the tower is $21.856$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use the angle of depression to find the horizontal distance $x=8$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Use the angle of elevation to form $(h-8)/x=\\sqrt{3}$.",
+      "marks": 1
+     },
+     {
+      "text": "Substitute $x=8$ and compute the height $h=21.856$ m.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the angle of depression directly as an interior angle without conversion",
+    "Taking the tower height as $8\\sqrt{3}$ instead of $8(\\sqrt{3}+1)$",
+    "Using the wrong side in the tangent ratio"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q12",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangents to a circle and triangle with incircle",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 12,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) In the figure, if a circle touches the side $QR$ of $\\triangle PQR$ at $S$ and extended sides $PQ$ and $PR$ at $M$ and $N$, respectively, then prove that $PM=\\frac12(PQ+QR+PR)$.\n\nOR\n\n(b) In the figure, a triangle $ABC$ is drawn to circumscribe a circle of radius $4$ cm such that the segments $BD$ and $DC$ into which $BC$ is divided by the point of contact $D$ are of lengths $6$ cm and $8$ cm respectively. If the area of $\\triangle ABC$ is $84\\text{ cm}^2$, find the lengths of sides $AB$ and $AC$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "(a) Triangle $PQR$ with an incircle touching $QR$ at $S$, and the extensions of $PQ$ and $PR$ at $M$ and $N$ respectively. The tangent segments from vertices are shown. (b) Triangle $ABC$ with incircle of radius $4$ cm touching $BC$ at $D$ where $BD=6$ cm and $DC=8$ cm; $O$ is the centre.",
+   "modelAnswer": "**(a)** Let the circle touch $QR$ at $S$, $PQ$ produced at $M$ and $PR$ produced at $N$.\n\nBy properties of tangents from an external point:\n$$PM=PN \\quad ...(i)$$\n$$QM=QS \\quad ...(ii)$$\n$$RN=RS \\quad ...(iii)$$\n\nNow,\n$$2PM=PM+PN$$\n$$=PM+QM+PR+RN$$\n$$=PQ+QR+PR$$\n\nTherefore,\n$$PM=\\frac12(PQ+QR+PR).$$\nHence proved.\n\n**OR**\n\n**(b)** Since the circle is an incircle, tangents from the same external point are equal.\n\nLet the tangent lengths from $A$ be $x$ cm. Then:\n$$BE=BD=6\\text{ cm},\\quad CF=CD=8\\text{ cm}$$\nSo,\n$$AB=x+6,\\quad AC=x+8,\\quad BC=6+8=14.$$ \nGiven area $=84\\text{ cm}^2$ and inradius $r=4$ cm.\nUsing $\\text{Area}=r\\cdot s$,\n$$84=4\\cdot s\\Rightarrow s=21.$$ \nThus semiperimeter\n$$s=\\frac{AB+BC+AC}{2}=21$$\n$$\\frac{(x+6)+14+(x+8)}{2}=21$$\n$$2x+28=42$$\n$$x=7.$$ \nHence,\n$$AB=x+6=13\\text{ cm},\\qquad AC=x+8=15\\text{ cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use equal tangents from the same external point.",
+      "marks": 1
+     },
+     {
+      "text": "Express $PM$ in terms of $PQ, QR, PR$ and prove the result.",
+      "marks": 2
+     },
+     {
+      "text": "In the alternative, use equal tangents and area $=rs$ to find $x=7$, hence $AB=13$ cm and $AC=15$ cm.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing $PM=PQ+QM$ only and missing the full chain",
+    "Using the wrong formula for area of a triangle with inradius",
+    "Forgetting that tangent lengths from the same external point are equal"
+   ],
+   "alternative": {
+    "stem": "In the figure, a triangle $ABC$ is drawn to circumscribe a circle of radius $4$ cm such that the segments $BD$ and $DC$ into which $BC$ is divided by the point of contact $D$ are of lengths $6$ cm and $8$ cm respectively. If the area of $\\triangle ABC$ is $84\\text{ cm}^2$, find the lengths of sides $AB$ and $AC$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let the equal tangents from $A$ be $x$ cm.\n\nThen $AB=x+6$ and $AC=x+8$, while $BC=6+8=14$.\n\nUsing area of a triangle with inradius:\n$$84=r\\cdot s=4\\cdot s$$\n$$s=21.$$ \nSo,\n$$\\frac{AB+BC+AC}{2}=21$$\n$$\\frac{(x+6)+14+(x+8)}{2}=21$$\n$$2x+28=42$$\n$$x=7.$$ \nTherefore,\n$$AB=7+6=13\\text{ cm},\\quad AC=7+8=15\\text{ cm}.$$",
+    "markingPoints": [
+     {
+      "text": "Set $AB=x+6$, $AC=x+8$, $BC=14$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $\\text{Area}=rs$ to get the semiperimeter and solve for $x$.",
+      "marks": 2
+     },
+     {
+      "text": "Find $AB=13$ cm and $AC=15$ cm.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2022-q13",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Application of volumes: hemispherical bowl and cylindrical jar",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 13,
+    "section": "C"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Case Study-1\n\nKhurja pottery objects are shown in the figure. The objects are related to mathematical shapes like hemisphere and cylinder.\n\n(i) The internal radius of hemispherical bowl (filled completely with water) in I is $9$ cm and radius and height of cylindrical jar in II are $1.5$ cm and $4$ cm respectively. If the hemispherical bowl is to be emptied in cylindrical jars, then how many cylindrical jars are required?\n\n(ii) If in the cylindrical jar full of water, a conical funnel of same height and same diameter is immersed, then how much water will flow out of the jar?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A case-study figure showing pottery objects: object I is a hemispherical bowl; object II is a cylindrical jar. The question uses radius of hemisphere $9$ cm, and cylinder radius $1.5$ cm, height $4$ cm. Part (ii) refers to a cone with the same height and diameter as the cylinder immersed in a full cylinder.",
+   "modelAnswer": "**(i)** Volume of hemispherical bowl:\n$$V_1=\\frac{2}{3}\\pi r^3=\\frac{2}{3}\\pi(9)^3=486\\pi\\text{ cm}^3.$$ \nVolume of one cylindrical jar:\n$$V_2=\\pi r^2h=\\pi(1.5)^2(4)=9\\pi\\text{ cm}^3.$$ \nNumber of jars required:\n$$\\frac{V_1}{V_2}=\\frac{486\\pi}{9\\pi}=54.$$ \nSo, $54$ cylindrical jars are required.\n\n**(ii)** Since the conical funnel has the same height and diameter as the cylinder, its volume is one-third of the cylinder.\n\nCylinder volume:\n$$V_c=9\\pi\\text{ cm}^3.$$ \nCone volume:\n$$V_{cone}=\\frac13\\times 9\\pi=3\\pi\\text{ cm}^3.$$ \nHence, the amount of water that will flow out is $3\\pi\\text{ cm}^3$ (i.e. about $9.42\\text{ cm}^3$).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find volume of hemisphere and volume of one cylindrical jar correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Divide the two volumes to get $54$ jars.",
+      "marks": 1
+     },
+     {
+      "text": "Use cone volume as one-third of cylinder volume to get $3\\pi\\text{ cm}^3$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\pi r^2$ for hemisphere volume",
+    "Taking cylinder radius as $9$ cm instead of $1.5$ cm",
+    "For part (ii), not using that cone and cylinder have same base radius and height"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2022-q14",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Median and mean of grouped data",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 14,
+    "section": "C"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Case Study-2\n\nA 7-day Yoga camp enrolled people of different age groups as shown below.\n\n| Age Group | 15–25 | 25–35 | 35–45 | 45–55 | 55–65 | 65–75 | 75–85 |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| Number of People | 8 | 10 | 15 | 25 | 40 | 24 | 18 |\n\n(i) Find the median age of people enrolled for the camp.\n\n(ii) If $x$ more people of age group $65$–$75$ had enrolled for the camp, the mean age would have been $58$. Find the value of $x$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Table of age groups and frequencies: $15$–$25:8$, $25$–$35:10$, $35$–$45:15$, $45$–$55:25$, $55$–$65:40$, $65$–$75:24$, $75$–$85:18$.",
+   "modelAnswer": "**(i)** Total frequency:\n$$N=8+10+15+25+40+24+18=140.$$ \nSo, $N/2=70$.\nCumulative frequencies are $8,18,33,58,98,122,140$.\nSince $70$ lies in the class $55$–$65$, the median class is $55$–$65$.\n\nHere, $l=55$, $cf=58$, $f=40$, $h=10$.\n\nMedian formula:\n$$\\text{Median}=l+\\left(\\frac{\\frac{N}{2}-cf}{f}\\right)h$$\n$$=55+\\left(\\frac{70-58}{40}\\right)10$$\n$$=55+3=58.$$ \nHence, median age is $58$ years.\n\n**(ii)** If $x$ more people are added to the $65$–$75$ group, then total frequency becomes $140+x$.\n\nUsing class marks $20,30,40,50,60,70,80$:\n$$\\Sigma f_ix_i=160+300+600+1250+2400+70(24+x)+1440$$\n$$=7820+70x.$$ \nGiven mean $=58$,\n$$58=\\frac{7820+70x}{140+x}$$\n$$58(140+x)=7820+70x$$\n$$8120+58x=7820+70x$$\n$$300=12x$$\n$$x=25.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find total frequency and locate the median class.",
+      "marks": 1
+     },
+     {
+      "text": "Apply median formula correctly to get $58$.",
+      "marks": 1
+     },
+     {
+      "text": "Set up the new mean equation and solve for $x=25$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $N=140$ but taking the wrong median class",
+    "Forgetting to use cumulative frequency before the median class",
+    "In part (ii), adding $x$ to the wrong class or using wrong class marks"
+   ],
+   "alternative": null
+  }
+ ]
+}

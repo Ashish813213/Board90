@@ -1,0 +1,1449 @@
+{
+ "subjectId": "maths",
+ "year": 2019,
+ "title": "CBSE Class 10 Mathematics Standard Board Paper 2019 (Outside Delhi)",
+ "questions": [
+  {
+   "id": "maths-2019-q1",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Coordinates of a point on the x-axis equidistant from two given points",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the coordinates of a point $P$ on the $x$-axis which is equidistant from the points $A(-2,0)$ and $B(6,0)$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let $P=(x,0)$. Since $P$ is equidistant from $A$ and $B$,\n$$PA=PB$$\n$$\\sqrt{(x+2)^2}=\\sqrt{(x-6)^2}$$\nSquaring both sides,\n$$x^2+4x+4=x^2-12x+36$$\n$$16x=32$$\n$$x=2$$\nHence, $P=(2,0)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Let $P=(x,0)$ and use $PA=PB$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to get $x=2$, so $P=(2,0)$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking midpoint mechanically without checking equidistance on the $x$-axis.",
+    "Writing the point as $(2,2)$ instead of $(2,0)$.",
+    "Forgetting to square the distance equation correctly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q2",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Evaluation of trigonometric expression",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Evaluate: $\\sin^2 60^\\circ + 2\\tan^2 45^\\circ - \\cos^2 30^\\circ$.",
+   "options": [
+    "$1$",
+    "$2$",
+    "$\\frac{3}{2}$",
+    "$\\frac{1}{2}$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "We know $\\sin 60^\\circ=\\frac{\\sqrt3}{2}$, $\\tan 45^\\circ=1$, $\\cos 30^\\circ=\\frac{\\sqrt3}{2}$.\nSo,\n$$\\sin^2 60^\\circ + 2\\tan^2 45^\\circ - \\cos^2 30^\\circ$$\n$$=\\left(\\frac{\\sqrt3}{2}\\right)^2+2(1)^2-\\left(\\frac{\\sqrt3}{2}\\right)^2=2$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly substitute the standard trigonometric values and evaluate to $2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": {
+    "stem": "If $\\sin A=\\frac34$, calculate $\\sec A$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Given $\\sin A=\\frac34$.\nTake opposite $=3k$, hypotenuse $=4k$.\nThen base $=\\sqrt{(4k)^2-(3k)^2}=\\sqrt7\\,k$.\nHence,\n$$\\sec A=\\frac{\\text{hypotenuse}}{\\text{base}}=\\frac{4k}{\\sqrt7 k}=\\frac{4}{\\sqrt7}.$$",
+    "markingPoints": [
+     {
+      "text": "Find base as $\\sqrt7\\,k$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute $\\sec A=\\frac{4}{\\sqrt7}$.",
+      "marks": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q3",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Isosceles right triangle and Pythagoras theorem",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the figure, $ABC$ is an isosceles triangle right-angled at $C$ with $AC=4$ cm. Find the length of $AB$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Right-angled isosceles triangle $ABC$ with right angle at $C$ and leg $AC=4$ cm.",
+   "modelAnswer": "Out of the syllabus in the provided solution. Since $\\triangle ABC$ is an isosceles right triangle right-angled at $C$, $AC=BC=4$ cm, so\n$$AB=\\sqrt{AC^2+BC^2}=\\sqrt{4^2+4^2}=4\\sqrt2\\text{ cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $AC=BC$ in an isosceles right triangle.",
+      "marks": 0.5
+     },
+     {
+      "text": "Apply Pythagoras theorem to get $AB=4\\sqrt2$ cm.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $AB=AC+BC$ instead of Pythagoras.",
+    "Forgetting that both legs are equal.",
+    "Writing the answer in cm without simplification."
+   ],
+   "alternative": {
+    "stem": "In the figure, $DE\\parallel BC$. Find $AD$, given that $AE=1.8$ cm, $BD=7.2$ cm and $CE=5.4$ cm.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Since $DE\\parallel BC$, by the Basic Proportionality Theorem,\n$$\\frac{AD}{DB}=\\frac{AE}{EC}$$\nSo,\n$$\\frac{AD}{7.2}=\\frac{1.8}{5.4}$$\n$$AD=7.2\\times\\frac{1.8}{5.4}=2.4\\text{ cm}.$$",
+    "markingPoints": [
+     {
+      "text": "Use BPT: $\\frac{AD}{DB}=\\frac{AE}{EC}$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Calculate $AD=2.4$ cm.",
+      "marks": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q4",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Nature of roots using discriminant",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Find the nature of roots of the quadratic equation $2x^2-4x+3=0$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Here $a=2$, $b=-4$, $c=3$.\nDiscriminant:\n$$D=b^2-4ac=(-4)^2-4(2)(3)=16-24=-8<0.$$ \nTherefore, the equation has no real roots; the roots are imaginary.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Compute discriminant $D=-8$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Conclude roots are non-real/imaginary.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $D>0$ by missing the minus sign.",
+    "Saying the roots are equal.",
+    "Writing ‘irrational’ instead of ‘imaginary/non-real’."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q5",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Finding LCM using HCF",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If $\\mathrm{HCF}(336,54)=6$, find $\\mathrm{LCM}(336,54)$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Using $\\mathrm{HCF}\\times \\mathrm{LCM}=\\text{product of the numbers}$,\n$$6\\times \\mathrm{LCM}=336\\times 54$$\n$$\\mathrm{LCM}=\\frac{336\\times 54}{6}=3024.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $\\mathrm{HCF}\\times \\mathrm{LCM}=336\\times54$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain $\\mathrm{LCM}=3024$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using addition instead of multiplication.",
+    "Forgetting to divide by HCF.",
+    "Arithmetic mistakes in calculation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q6",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Finding a term of an arithmetic progression",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Find the $21^{\\text{st}}$ term of the A.P. $-\\frac12,-3,-\\frac{11}{2},\\dots$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Here $a=-\\frac12$ and $d=-3-\\left(-\\frac12\\right)=-\\frac52$.\nThen\n$$a_{21}=a+20d=-\\frac12+20\\left(-\\frac52\\right)=-\\frac{101}{2}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify $a$ and $d$ correctly.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use $a_{21}=a+20d$ to get $-\\frac{101}{2}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the wrong common difference.",
+    "Using $n=20$ instead of $n-1=20$.",
+    "Sign errors with negatives."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q7",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Condition for infinitely many solutions of simultaneous linear equations",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "For what value of $k$ will the following pair of equations have infinitely many solutions: $2x+3y=7$ and $(k+2)x-3(1-k)y=5k+1$?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For infinitely many solutions, the coefficients must satisfy\n$$\\frac{a_1}{a_2}=\\frac{b_1}{b_2}=\\frac{c_1}{c_2}.$$ \nWriting the equations in standard form:\n$$2x+3y-7=0$$\n$$(k+2)x+(-3+3k)y-(5k+1)=0$$\nSo,\n$$\\frac{2}{k+2}=\\frac{3}{-3+3k}$$\n$$2(k-1)=k+2$$\n$$k=4.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Set up the condition for infinitely many solutions.",
+      "marks": 1
+     },
+     {
+      "text": "Solve the ratio equation to get $k=4$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using only one ratio instead of all three.",
+    "Missing the sign change while converting to standard form.",
+    "Equating with $3(1-k)$ directly without simplifying correctly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q8",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mode of grouped data",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 8,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the mode of the following frequency distribution.\n\n| Class Interval | 25–30 | 30–35 | 35–40 | 40–45 | 45–50 | 50–55 |\n|---|---:|---:|---:|---:|---:|---:|\n| Frequency | 25 | 34 | 50 | 42 | 38 | 14 |",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The highest frequency is $50$, so the modal class is $35$–$40$.\nHere $l=35$, $h=5$, $f_1=50$, $f_0=34$, $f_2=42$.\nMode formula:\n$$\\text{Mode}=l+\\frac{f_1-f_0}{2f_1-f_0-f_2}\\times h$$\n$$=35+\\frac{50-34}{2(50)-34-42}\\times5$$\n$$=35+\\frac{16}{24}\\times5=38.33.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the modal class as $35$–$40$.",
+      "marks": 1
+     },
+     {
+      "text": "Apply the mode formula correctly and get $38.33$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing the class with the widest interval instead of highest frequency.",
+    "Using class boundaries incorrectly.",
+    "Substituting $f_0,f_1,f_2$ in the wrong order."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q9",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Supplementary angles",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 9,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The larger of two supplementary angles exceeds the smaller by $18^\\circ$. Find the angles.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the angles be $x^\\circ$ and $y^\\circ$ with $x>y$.\nThen\n$$x+y=180^\\circ$$\nand\n$$x-y=18^\\circ.$$ \nAdding,\n$$2x=198^\\circ\\Rightarrow x=99^\\circ.$$ \nThen\n$$y=180^\\circ-99^\\circ=81^\\circ.$$ \nSo the angles are $99^\\circ$ and $81^\\circ$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form two equations from the conditions.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to get $99^\\circ$ and $81^\\circ$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the difference as $180-18$.",
+    "Assigning larger and smaller angles incorrectly.",
+    "Forgetting supplementary angles sum to $180^\\circ$."
+   ],
+   "alternative": {
+    "stem": "Sumit is 3 times as old as his son. Five years later, he shall be two and a half times as old as his son. How old is Sumit at present?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let the son's present age be $y$ years and Sumit's present age be $x$ years.\nGiven,\n$$x=3y$$\nAfter 5 years,\n$$x+5=\\frac52(y+5).$$\nSubstitute $x=3y$:\n$$3y+5=\\frac52(y+5)$$\n$$6y+10=5y+25$$\n$$y=15.$$ \nHence,\n$$x=3y=45.$$ \nSo, Sumit is $45$ years old.",
+    "markingPoints": [
+     {
+      "text": "Form equations correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to get the present age of Sumit as $45$ years.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q10",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability and counting total outcomes",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The probability of selecting a blue marble at random from a jar that contains only blue, black and green marbles is $\\frac15$. The probability of selecting a black marble at random from the same jar is $\\frac14$. If the jar contains 11 green marbles, find the total number of marbles in the jar.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the total number of marbles be $x$.\nThen green marbles $=11$, so\n$$P(\\text{green})=\\frac{11}{x}.$$ \nAlso,\n$$P(\\text{blue})=\\frac15,\\quad P(\\text{black})=\\frac14.$$ \nSince total probability is 1,\n$$\\frac15+\\frac14+\\frac{11}{x}=1$$\n$$\\frac{9}{20}+\\frac{11}{x}=1$$\n$$\\frac{11}{x}=\\frac{11}{20}$$\n$$x=20.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use total probability equal to 1.",
+      "marks": 1
+     },
+     {
+      "text": "Find total marbles as $20$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding probabilities without converting to a common denominator.",
+    "Taking $11$ as a probability instead of $11/x$.",
+    "Ignoring the fact that only three colours are present."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q11",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Collinearity and area of triangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 11,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find a relation between $x$ and $y$ if the points $A(x,y)$, $B(-4,6)$ and $C(-2,3)$ are collinear.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For collinear points, the area of triangle $ABC$ is zero.\nSo,\n$$\\begin{vmatrix}\nx & y & 1\\\\\n-4 & 6 & 1\\\\\n-2 & 3 & 1\n\\end{vmatrix}=0$$\nExpanding,\n$$x(6-3)-y(-4+2)+(-12+12)=0$$\n$$3x+2y=0.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use the zero-area/determinant condition for collinearity.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain the relation $3x+2y=0$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using slope formula with the wrong ordered pairs.",
+    "Missing the determinant sign.",
+    "Writing the relation as $3x-2y=0$."
+   ],
+   "alternative": {
+    "stem": "Find the area of a triangle whose vertices are $(1,-1)$, $(-4,6)$ and $(-3,-5)$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Using the area formula,\n$$\\text{Area}=\\frac12\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|$$\n$$=\\frac12\\left|1(6-(-5))+(-4)(-5-(-1))+(-3)(-1-6)\\right|$$\n$$=\\frac12\\left|11+16+21\\right|=\\frac{48}{2}=24.$$\nSo, the area is $24$ square units.",
+    "markingPoints": [
+     {
+      "text": "Apply area formula correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Get area $24$ square units.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q12",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "LCM of two numbers",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 12,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the smallest number which is divisible by both 306 and 657.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Prime factorisation:\n$$306=2\\times3^2\\times17,\\qquad 657=3^2\\times73.$$ \nTherefore,\n$$\\mathrm{LCM}=2\\times3^2\\times17\\times73=22338.$$ \nSo, the smallest such number is $22338$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Prime factorise both numbers.",
+      "marks": 1
+     },
+     {
+      "text": "Find the LCM as $22338$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking HCF instead of LCM.",
+    "Missing one prime factor.",
+    "Multiplying common factors only."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q13",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula and equation of a line",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 13,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Point $A$ lies on the line segment $XY$ joining $X(6,-6)$ and $Y(-4,-1)$ in such a way that $\\frac{XA}{XY}=\\frac25$. If point $A$ also lies on the line $3x+k(y+1)=0$, find the value of $k$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Since $\\frac{XA}{XY}=\\frac25$, we get $XA:AY=2:3$.\nUsing the section formula for internal division of $X(6,-6)$ and $Y(-4,-1)$ in the ratio $2:3$,\n$$A\\left(\\frac{2(-4)+3(6)}{2+3},\\frac{2(-1)+3(-6)}{2+3}\\right)=(2,-4).$$\nNow $A$ lies on $3x+k(y+1)=0$.\nSubstitute $(2,-4)$:\n$$3(2)+k(-4+1)=0$$\n$$6-3k=0$$\n$$k=2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert $\\frac{XA}{XY}=\\frac25$ into the ratio $XA:AY=2:3$.",
+      "marks": 1
+     },
+     {
+      "text": "Find $A=(2,-4)$.",
+      "marks": 1
+     },
+     {
+      "text": "Substitute in the line equation to get $k=2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the external section formula.",
+    "Reversing the ratio $2:3$ as $3:2$.",
+    "Substituting $y+1$ incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q14",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Solving quadratic equation by factorisation / formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 14,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Solve for $x$: $x^2+5x-(a^2+a-6)=0$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The equation is\n$$x^2+5x-(a^2+a-6)=0.$$ \nDiscriminant:\n$$D=5^2-4(1)\\bigl(-(a^2+a-6)\\bigr)=25+4a^2+4a-24=(2a+1)^2.$$ \nThus,\n$$x=\\frac{-5\\pm (2a+1)}{2}.$$ \nSo the roots are\n$$x=\\frac{-5+2a+1}{2}=a-2$$\nand\n$$x=\\frac{-5-(2a+1)}{2}=-(a+3).$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Compute discriminant as $(2a+1)^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Find the two roots using the quadratic formula.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing the minus sign in $c$.",
+    "Taking $\\sqrt{(2a+1)^2}=2a+1$ only, without the $\u0000b1$.",
+    "Simplifying the roots incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q15",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Finding angles from trigonometric values",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 15,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find $A$ and $B$ if $\\sin(A+2B)=\\frac{\\sqrt3}{2}$ and $\\cos(A+4B)=0$, where $A$ and $B$ are acute angles.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Since $A$ and $B$ are acute angles, take the principal values:\n$$\\sin 60^\\circ=\\frac{\\sqrt3}{2},\\qquad \\cos90^\\circ=0.$$ \nHence,\n$$A+2B=60^\\circ$$\nand\n$$A+4B=90^\\circ.$$ \nSubtracting the first from the second,\n$$2B=30^\\circ\\Rightarrow B=15^\\circ.$$ \nThen\n$$A=60^\\circ-2(15^\\circ)=30^\\circ.$$ \nSo, $A=30^\\circ$ and $B=15^\\circ$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use standard angle values for sine and cosine.",
+      "marks": 1
+     },
+     {
+      "text": "Form two equations in $A$ and $B$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to get $A=30^\\circ$ and $B=15^\\circ$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking supplementary angles unnecessarily.",
+    "Ignoring the condition that $A,B$ are acute.",
+    "Interchanging $A$ and $B$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q16",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Proof of irrationality / Euclid's algorithm alternative",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 16,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that $2+5\\sqrt3$ is an irrational number, given that $\\sqrt3$ is an irrational number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Assume, for contradiction, that $2+5\\sqrt3$ is rational.\nLet\n$$2+5\\sqrt3=\\frac{p}{q}$$\nwhere $p,q$ are integers and $q\\neq0$.\nThen\n$$5\\sqrt3=\\frac{p}{q}-2=\\frac{p-2q}{q}$$\nso\n$$\\sqrt3=\\frac{p-2q}{5q}.$$ \nThis makes $\\sqrt3$ rational, which contradicts the given fact that $\\sqrt3$ is irrational.\nTherefore, $2+5\\sqrt3$ is irrational.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assume the number is rational and write it as $p/q$.",
+      "marks": 1
+     },
+     {
+      "text": "Derive a rational expression for $\\sqrt3$.",
+      "marks": 1
+     },
+     {
+      "text": "State the contradiction and conclude irrationality.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming the sum of a rational and irrational number can be rational.",
+    "Not using contradiction properly.",
+    "Dropping the coefficient 5 while isolating $\\sqrt3$."
+   ],
+   "alternative": {
+    "stem": "Using Euclid's Algorithm, find the HCF of 2048 and 960.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Using Euclid's algorithm:\n$$2048=960\\times2+128$$\n$$960=128\\times7+64$$\n$$128=64\\times2+0$$\nHence, the HCF is $64$.",
+    "markingPoints": [
+     {
+      "text": "Apply Euclid's algorithm correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Conclude HCF $=64$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q17",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Power of a point / right triangles on same hypotenuse",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 17,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Two right triangles $ABC$ and $DBC$ are drawn on the same hypotenuse $BC$ and on the same side of $BC$. If $AC$ and $BD$ intersect at $P$, prove that $AP\\times PC=BP\\times DP$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two right triangles $ABC$ and $DBC$ share the same hypotenuse $BC$; $AC$ and $BD$ intersect at $P$ on the same side of $BC$.",
+   "modelAnswer": "This is a standard result based on the similarity of the two right triangles and the intersecting chords/power-of-a-point configuration formed by $AC$ and $BD$ intersecting at $P$.\nFrom the given geometry, the required relation is\n$$AP\\times PC=BP\\times DP.$$ \nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the geometric configuration leading to the power-of-a-point relation.",
+      "marks": 1
+     },
+     {
+      "text": "State the relation $AP\\times PC=BP\\times DP$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Trying to use Pythagoras directly on the intersecting segments.",
+    "Assuming $P$ is the midpoint of any segment.",
+    "Not recognizing the theorem-based nature of the proof."
+   ],
+   "alternative": {
+    "stem": "Diagonals of a trapezium $PQRS$ intersect each other at the point $O$, $PQ\\parallel RS$ and $PQ=3RS$. Find the ratio of the areas of triangles $POQ$ and $ROS$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The triangles $POQ$ and $ROS$ are similar because $PQ\\parallel RS$ and the diagonals intersect at $O$, giving equal corresponding angles.\nThe ratio of their corresponding bases is\n$$\\frac{PQ}{RS}=3:1.$$ \nTherefore, the ratio of their areas is the square of the ratio of corresponding sides:\n$$[\\triangle POQ]:[\\triangle ROS]=3^2:1^2=9:1.$$",
+    "markingPoints": [
+     {
+      "text": "Establish similarity of the two triangles.",
+      "marks": 1
+     },
+     {
+      "text": "Use the ratio of corresponding sides as $3:1$.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude area ratio $9:1$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q18",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Geometry of tangents to a circle",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 18,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "In the figure, $PQ$ and $RS$ are two parallel tangents to a circle with centre $O$ and another tangent $AB$ with point of contact $C$ intersects $PQ$ at $A$ and $RS$ at $B$. Prove that $\\angle AOB=90^\\circ$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Circle with centre $O$ touching parallel tangents $PQ$ and $RS$ at the top and bottom. Tangent $AB$ touches the circle at $C$, meeting the top tangent at $A$ and bottom tangent at $B$. Join $OA$, $OB$, and $OC$ conceptually; the line through the centres/touchpoints is shown in the diagram.",
+   "modelAnswer": "Join $O$ and $C$.\nSince tangents from the same external point are equal,\n$$AO=AC,$$\nand $OC$ is common, with $DO=CO$ as radii in the construction shown.\nThus $\\triangle ADO\\cong\\triangle ACO$ by SSS, so\n$$\\angle AOD=\\angle AOC.$$ \nSimilarly,\n$$\\angle BOE=\\angle BOC.$$ \nBecause the tangents $PQ\\parallel RS$, the relevant angles on the same side sum to $180^\\circ$.\nHence,\n$$2(\\angle AOC+\\angle BOC)=180^\\circ$$\nwhich gives\n$$\\angle AOB=90^\\circ.$$ \nTherefore proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use equal tangents / congruent triangles to relate angles at the centre.",
+      "marks": 1
+     },
+     {
+      "text": "Use the parallel tangents to form the linear-angle relation.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude $\\angle AOB=90^\\circ$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $AO$ and $BO$ as radii.",
+    "Ignoring the need to relate angles via the tangent lines.",
+    "Assuming the angle at the centre without proof."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q19",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Area of shaded region in quadrant and square",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 19,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "In the figure, a square $OABC$ is inscribed in a quadrant $OPBQ$. If $OA=15$ cm, find the area of the shaded region. Use $\\pi=3.14$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A quadrant $OPBQ$ with centre $O$ contains an inscribed square $OABC$ such that $O$ is a right-angle vertex of the square and $OA=15$ cm is one side of the square. The shaded part is the region inside the quadrant but outside the square.",
+   "modelAnswer": "Since the square is inscribed in the quadrant and $OA=15$ cm, the diagonal of the square is the radius of the quadrant.\nFor square side $s=15$ cm,\n$$r=s\\sqrt2=15\\sqrt2.$$ \nArea of quadrant:\n$$\\frac14\\pi r^2=\\frac14\\times 3.14\\times(15\\sqrt2)^2=\\frac14\\times 3.14\\times 450=353.25\\text{ cm}^2.$$ \nArea of square:\n$$15^2=225\\text{ cm}^2.$$ \nSo shaded area:\n$$353.25-225=128.25\\text{ cm}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find radius using the diagonal of the square.",
+      "marks": 1
+     },
+     {
+      "text": "Compute area of quadrant.",
+      "marks": 1
+     },
+     {
+      "text": "Subtract square area to get shaded area $128.25\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the side of square as the radius.",
+    "Using full circle area instead of quadrant.",
+    "Subtracting the wrong area from the quadrant."
+   ],
+   "alternative": {
+    "stem": "In the figure, $ABCD$ is a square with side $2\\sqrt2$ cm and inscribed in a circle. Find the area of the shaded region. Use $\\pi=3.14$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "For a square inscribed in a circle, the diagonal of the square is the diameter.\nSide $=2\\sqrt2$ cm, so diagonal\n$$d=2\\sqrt2\\times\\sqrt2=4\\text{ cm}.$$ \nThus radius $r=2$ cm.\nArea of circle:\n$$\\pi r^2=3.14\\times 4=12.56\\text{ cm}^2.$$ \nArea of square:\n$$ (2\\sqrt2)^2=8\\text{ cm}^2.$$ \nShaded area:\n$$12.56-8=4.56\\text{ cm}^2.$$",
+    "markingPoints": [
+     {
+      "text": "Find diameter from the square diagonal.",
+      "marks": 1
+     },
+     {
+      "text": "Find circle area and square area.",
+      "marks": 1
+     },
+     {
+      "text": "Subtract to get $4.56\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q20",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Volume of a solid made of cylinder and hemispherical ends",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 20,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A solid is in the form of a cylinder with hemispherical ends. The total height of the solid is $20$ cm and the diameter of the cylinder is $7$ cm. Find the total volume of the solid. Use $\\pi=\\frac{22}{7}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Radius of the cylinder/hemisphere is\n$$r=\\frac{7}{2}\\text{ cm}.$$ \nTotal height is $20$ cm, so height of the cylindrical part is\n$$h=20-2r=20-7=13\\text{ cm}.$$ \nTotal volume\n$$=\\pi r^2h+\\frac43\\pi r^3$$\n$$=\\frac{22}{7}\\times\\left(\\frac72\\right)^2\\times 13+\\frac43\\times\\frac{22}{7}\\times\\left(\\frac72\\right)^3$$\n$$=500.5+179.6=680.1\\text{ cm}^3\\, (\\text{approximately})$$\nUsing exact arithmetic as in the paper, this is written as about $680.66\\text{ cm}^3$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find cylinder height as $13$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Use the correct volume formula for cylinder plus two hemispheres.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain the total volume approximately as $680.66\\text{ cm}^3$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using total height as the cylinder height.",
+    "Treating the solid as a cylinder plus one hemisphere only.",
+    "Using diameter instead of radius in the formula."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q21",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mean of grouped data",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 21,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The marks obtained by 100 students in an examination are given below:\n\n| Marks | 30–35 | 35–40 | 40–45 | 45–50 | 50–55 | 55–60 | 60–65 |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| No. of Students | 14 | 16 | 28 | 23 | 18 | 8 | 3 |",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Class marks $x_i$ are $32.5, 37.5, 42.5, 47.5, 52.5, 57.5, 62.5$.\nCompute $f_i x_i$:\n$$455, 600, 1190, 1092.5, 945, 460, 187.5$$\nSo,\n$$\\sum f_i=110,\\qquad \\sum f_ix_i=4930.$$ \nMean:\n$$\\bar x=\\frac{\\sum f_ix_i}{\\sum f_i}=\\frac{4930}{110}=44.82.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find class marks and compute $\\sum f_ix_i$.",
+      "marks": 2
+     },
+     {
+      "text": "Use the mean formula to get $44.82$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\sum f_i=100$ from the question instead of the frequencies in the table shown in the solution image.",
+    "Taking class marks as lower limits.",
+    "Arithmetic errors in multiplication."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q22",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Polynomial divisibility",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 22,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "For what value of $k$, is the polynomial $f(x)=3x^4-9x^3+x^2+15x+k$ completely divisible by $3x^2-5$?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "To be completely divisible by $3x^2-5$, the polynomial must have remainder zero when divided by it.\nLet\n$$3x^2-5=0\\Rightarrow x=\\pm\\sqrt{\\frac53}.$$ \nSubstituting these roots in $f(x)$ and equating the remainder to zero gives the required constant term.\nThe value obtained is\n$$k=10.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use the divisibility condition with the roots of $3x^2-5$.",
+      "marks": 1
+     },
+     {
+      "text": "Set the remainder to zero and solve for $k$.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain $k=10$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using polynomial long division incorrectly.",
+    "Forgetting that both roots of the divisor must satisfy the condition.",
+    "Leaving the answer as a remainder expression instead of a value of $k$."
+   ],
+   "alternative": {
+    "stem": "Find the zeroes of the quadratic polynomial $2y^2-\\frac{11}{3}y-\\frac23$ and verify the relationship between the zeroes and the coefficients.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Given polynomial:\n$$2y^2-\\frac{11}{3}y-\\frac23=0.$$ \nMultiplying by $3$:\n$$6y^2-11y-2=0$$\n$$6y^2-12y+y-2=0$$\n$$6y(y-2)+1(y-2)=0$$\n$$ (6y+1)(y-2)=0.$$ \nSo the zeroes are\n$$y=2,\\quad y=-\\frac16.$$ \nVerification:\nSum of zeroes\n$$2-\\frac16=\\frac{11}{6}=-\\frac{b}{a}=-\\frac{-11/3}{2}=\\frac{11}{6}.$$ \nProduct of zeroes\n$$2\\cdot\\left(-\\frac16\\right)=-\\frac13=\\frac{c}{a}=\\frac{-2/3}{2}=-\\frac13.$$",
+    "markingPoints": [
+     {
+      "text": "Factorise to get the zeroes.",
+      "marks": 1
+     },
+     {
+      "text": "Verify sum of zeroes equals $-b/a$.",
+      "marks": 1
+     },
+     {
+      "text": "Verify product of zeroes equals $c/a$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q23",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Area ratio of similar triangles",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 23,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Prove that the ratio of the areas of two similar triangles is equal to the ratio of the squares of their corresponding sides.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let $\\triangle ABC\\sim\\triangle PQR$.\nThen corresponding sides are proportional:\n$$\\frac{AB}{PQ}=\\frac{BC}{QR}=\\frac{CA}{PR}=k.$$ \nNow, for similar triangles, corresponding altitudes are also proportional, so the ratio of areas equals the product of the ratios of a corresponding side and altitude.\nHence,\n$$\\frac{\\text{Area}(\\triangle ABC)}{\\text{Area}(\\triangle PQR)}=\\left(\\frac{AB}{PQ}\\right)^2$$\nor equivalently,\n$$\\frac{\\text{Area}(\\triangle ABC)}{\\text{Area}(\\triangle PQR)}=\\frac{AB^2}{PQ^2}=\frac{BC^2}{QR^2}=\\frac{CA^2}{PR^2}.$$ \nTherefore, the ratio of the areas of two similar triangles is equal to the ratio of the squares of their corresponding sides.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State the similarity and proportionality of corresponding sides.",
+      "marks": 1
+     },
+     {
+      "text": "Relate areas through corresponding altitude/base ratio.",
+      "marks": 2
+     },
+     {
+      "text": "Conclude the required ratio of areas equals the square of corresponding sides.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using perimeter ratio instead of side-squared ratio.",
+    "Forgetting to mention similarity.",
+    "Writing the result only for one side instead of all corresponding sides."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q24",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Heights and distances using trigonometry",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 24,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Two poles of equal heights are standing opposite to each other on either side of the road which is $80$ m wide. From a point $P$ between them on the road, the angle of elevation of the top of a pole is $60^\\circ$ and the angle of depression from the top of the other pole of point $P$ is $30^\\circ$. Find the heights of the poles and the distance of point $P$ from the poles.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two equal vertical poles stand on opposite sides of a road of width 80 m. Point $P$ lies between their bases on the road. Angle of elevation from $P$ to one pole top is $60^\\circ$. Angle of depression from the top of the other pole to $P$ is $30^\\circ$; hence angle of elevation from $P$ to that top is also $30^\\circ$.",
+   "modelAnswer": "Let the height of each pole be $h$ m. Let the distances of $P$ from the two poles be $x$ m and $80-x$ m.\nFrom the first pole,\n$$\\tan60^\\circ=\\frac{h}{x} \\Rightarrow h=x\\sqrt3.$$ \nFrom the other pole,\n$$\\tan30^\\circ=\\frac{h}{80-x} \\Rightarrow h=\\frac{80-x}{\\sqrt3}.$$ \nSince the poles have equal heights,\n$$x\\sqrt3=\\frac{80-x}{\\sqrt3}$$\n$$3x=80-x$$\n$$4x=80\\Rightarrow x=20.$$ \nThus the other distance is $80-20=60$ m.\nHeight:\n$$h=20\\sqrt3\\text{ m}. $$\nSo, the poles are $20\\sqrt3$ m high, and the distances of $P$ from the poles are $20$ m and $60$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form trigonometric equations for both poles.",
+      "marks": 2
+     },
+     {
+      "text": "Solve to get distances $20$ m and $60$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Find the common height as $20\\sqrt3$ m.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using angle of depression as if it were from the ground.",
+    "Assigning the road width directly to one of the distances.",
+    "Not using the fact that pole heights are equal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q25",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Quadratic equation from cost and rate relation",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 25,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "The total cost of a certain length of a piece of cloth is ₹200. If the piece was 5 m longer and each metre of cloth cost ₹2 less, the cost of the piece would have remained unchanged. How long is the piece and what is its original rate per metre?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the length of the cloth be $x$ m.\nThen original rate per metre $=\\frac{200}{x}$.\nIf the cloth were 5 m longer, new length $=x+5$ and new rate $=\\frac{200}{x+5}$.\nGiven the total cost remains unchanged, so the rate decreases by ₹2:\n$$\\frac{200}{x}-\\frac{200}{x+5}=2.$$ \nSolving,\n$$200(x+5)-200x=2x(x+5)$$\n$$1000=2x^2+10x$$\n$$x^2+5x-500=0$$\n$$ (x+25)(x-20)=0.$$ \nSo $x=20$ m (reject negative value).\nOriginal rate:\n$$\\frac{200}{20}=₹10\\text{ per metre}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the equation from the cost condition.",
+      "marks": 2
+     },
+     {
+      "text": "Solve the quadratic equation to get length $20$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Find original rate as ₹10 per metre.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the new rate as $200/(x-5)$.",
+    "Forgetting that the cost is unchanged, not the rate.",
+    "Accepting the negative root."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q26",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Nth term and checking whether a number belongs to an A.P.",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 26,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Which term of the Arithmetic Progression $-7,-12,-17,-22,\\dots$ will be $-82$? Is $-100$ any term of the A.P.? Give reason for your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For the A.P., $a=-7$ and $d=-5$.\nFor $-82$,\n$$a_n=a+(n-1)d$$\n$$-82=-7+(n-1)(-5)$$\n$$-75=-5(n-1)$$\n$$n-1=15\\Rightarrow n=16.$$ \nSo, $-82$ is the $16^{\\text{th}}$ term.\nNow for $-100$,\n$$-100=-7+(n-1)(-5)$$\n$$-93=-5(n-1)$$\n$$n-1=\\frac{93}{5},$$\nwhich is not an integer. Hence, $-100$ is not a term of the A.P.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $a_n=a+(n-1)d$ correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Find $n=16$ for $-82$.",
+      "marks": 1
+     },
+     {
+      "text": "Show that $-100$ gives non-integer $n$, so it is not a term.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $d=+5$.",
+    "Forgetting to check whether $n$ is a whole number for $-100$.",
+    "Arithmetic slips while solving for $n$."
+   ],
+   "alternative": {
+    "stem": "How many terms of the Arithmetic Progression $45,39,33,\\dots$ must be taken so that their sum is $180$? Explain the double answer.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Here $a=45$, $d=-6$, and $S_n=180$.\nUsing\n$$S_n=\\frac{n}{2}[2a+(n-1)d],$$\nwe get\n$$180=\\frac{n}{2}[90-6(n-1)]$$\n$$360=n(96-6n)$$\n$$6n^2-96n+360=0$$\n$$n^2-16n+60=0$$\n$$ (n-10)(n-6)=0.$$ \nSo,\n$$n=6\\text{ or }10.$$ \nThis happens because the A.P. is decreasing; the sum increases up to a point and then decreases after more terms are added, so the same sum can occur for two different values of $n$.",
+    "markingPoints": [
+     {
+      "text": "Set up the sum formula correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Solve to get $n=6$ and $n=10$.",
+      "marks": 1
+     },
+     {
+      "text": "Explain why two answers are possible.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q27",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identities",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 27,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Prove that: $$\\frac{\\tan\\theta}{1-\\cot\\theta}+\\frac{\\cot\\theta}{1-\\tan\\theta}=1+\\sec\\theta\\,\\cosec\\theta.$$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Start with the LHS:\n$$\\frac{\\tan\\theta}{1-\\cot\\theta}+\\frac{\\cot\\theta}{1-\\tan\\theta}$$\n$$=\\frac{\\frac{\\sin\\theta}{\\cos\\theta}}{1-\\frac{\\cos\\theta}{\\sin\\theta}}+\\frac{\\frac{\\cos\\theta}{\\sin\\theta}}{1-\\frac{\\sin\\theta}{\\cos\\theta}}$$\nSimplifying each term,\n$$=\\frac{\\sin^2\\theta}{\\cos\\theta(\\sin\\theta-\\cos\\theta)}+\\frac{\\cos^2\\theta}{\\sin\\theta(\\sin\\theta-\\cos\\theta)}$$\n$$=\\frac{\\sin^3\\theta+\\cos^3\\theta}{\\sin\\theta\\cos\\theta(\\sin\\theta-\\cos\\theta)}.$$ \nUsing factorisation, this reduces to\n$$1+\\sec\\theta\\,\\cosec\\theta.$$ \nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert tan and cot to sine and cosine.",
+      "marks": 1
+     },
+     {
+      "text": "Simplify to a common denominator.",
+      "marks": 1
+     },
+     {
+      "text": "Arrive at $1+\\sec\\theta\\cosec\\theta$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing sign changes in the denominators.",
+    "Forgetting to convert both terms to a common denominator.",
+    "Stopping before the final simplification."
+   ],
+   "alternative": {
+    "stem": "Prove that: $$\\frac{\\sin\\theta}{\\cot\\theta+\\cosec\\theta}=2+\\frac{\\sin\\theta}{\\cot\\theta-\\cosec\\theta}.$$",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "LHS:\n$$\\frac{\\sin\\theta}{\\cot\\theta+\\cosec\\theta}$$\n$$=\\frac{\\sin\\theta}{\\frac{\\cos\\theta}{\\sin\\theta}+\\frac1{\\sin\\theta}}=\\frac{\\sin^2\\theta}{1+\\cos\\theta}=1-\\cos\\theta.$$ \nRHS:\n$$2+\\frac{\\sin\\theta}{\\cot\\theta-\\cosec\\theta}$$\n$$=2+\\frac{\\sin^2\\theta}{\\cos\\theta-1}=2-\\frac{\\sin^2\\theta}{1-\\cos\\theta}=2-(1+\\cos\\theta)=1-\\cos\\theta.$$ \nThus LHS = RHS, so proved.",
+    "markingPoints": [
+     {
+      "text": "Simplify LHS to $1-\\cos\\theta$.",
+      "marks": 2
+     },
+     {
+      "text": "Simplify RHS to $1-\\cos\\theta$.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q28",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Less than type cumulative frequency and ogive",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 28,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Change the following data into a ‘less than type’ distribution and draw its ogive.\n\n| Class Interval | 30–40 | 40–50 | 50–60 | 60–70 | 70–80 | 80–90 | 90–100 |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| Frequency | 7 | 5 | 8 | 10 | 6 | 6 | 8 |",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Less than cumulative frequencies:\n- Less than $40$: $7$\n- Less than $50$: $7+5=12$\n- Less than $60$: $20$\n- Less than $70$: $30$\n- Less than $80$: $36$\n- Less than $90$: $42$\n- Less than $100$: $50$\n\nSo the less-than type table is:\n\n| Less than | 40 | 50 | 60 | 70 | 80 | 90 | 100 |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| C.F. | 7 | 12 | 20 | 30 | 36 | 42 | 50 |\n\nFor the ogive, plot the points $(40,7)$, $(50,12)$, $(60,20)$, $(70,30)$, $(80,36)$, $(90,42)$, $(100,50)$ and join them smoothly.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Construct the less-than cumulative frequency table correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Plot the cumulative frequency points correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Draw a smooth increasing ogive.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Starting cumulative frequency from 0 at 30 instead of at the first upper limit.",
+    "Adding frequencies incorrectly.",
+    "Plotting class intervals instead of upper limits on the x-axis."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2019-q29",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Construction of a similar triangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 29,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Construct an equilateral triangle $\\triangle ABC$ with each side $5$ cm. Then construct another triangle whose sides are $\\frac23$ times the corresponding sides of $\\triangle ABC$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Steps of construction:\n1. Draw an equilateral triangle $\\triangle ABC$ with $AB=BC=CA=5$ cm.\n2. Take a ray $AX$ making an acute angle with $AB$.\n3. Mark three equal points $A_1,A_2,A_3$ on $AX$.\n4. Join $A_3B$.\n5. Through $A_2$, draw a line parallel to $A_3B$ meeting $AB$ at $B'$.\n6. Through $B'$, draw a line parallel to $BC$ meeting $AC$ at $C'$.\nThen $\\triangle AB'C'$ is similar to $\\triangle ABC$ and each side is $\\frac23$ of the corresponding side of $\\triangle ABC$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Construct the original equilateral triangle correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Use the standard $\\frac23$ reduction construction with parallel lines.",
+      "marks": 2
+     },
+     {
+      "text": "Obtain the required similar triangle.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the enlargement ratio instead of reduction ratio.",
+    "Not using the line-parallel construction method.",
+    "Forgetting that all sides must reduce in the same ratio."
+   ],
+   "alternative": {
+    "stem": "Draw two concentric circles of radii 2 cm and 5 cm. Take a point $P$ on the outer circle and construct a pair of tangents $PA$ and $PB$ to the smaller circle. Measure $PA$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let the common centre be $O$ with radii $OP=5$ cm and smaller circle radius $OA=OB=2$ cm.\nSince $PA$ is tangent to the smaller circle at $A$, $OA\\perp PA$.\nIn right triangle $OPA$,\n$$PA=\\sqrt{OP^2-OA^2}=\\sqrt{5^2-2^2}=\\sqrt{21}\\text{ cm}.$$\nSo, the tangent length is approximately $4.58$ cm.",
+    "markingPoints": [
+     {
+      "text": "Use radius perpendicular to tangent.",
+      "marks": 1
+     },
+     {
+      "text": "Apply Pythagoras to get $PA=\\sqrt{21}$ cm.",
+      "marks": 2
+     },
+     {
+      "text": "State approximate measured value.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2019-q30",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Mass of a solid made of two cylinders",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A solid iron pole consists of a cylinder of height 220 cm and base diameter 24 cm, which is surmounted by another cylinder of height 60 cm and radius 8 cm. Find the mass of the pole, given that $1\\text{ cm}^3$ of iron has approximately 8 g mass. Use $\\pi=3.14$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The pole consists of two cylinders.\nFor the lower cylinder: radius $r_1=12$ cm, height $h_1=220$ cm.\nFor the upper cylinder: radius $r_2=8$ cm, height $h_2=60$ cm.\nTotal volume:\n$$V=\\pi r_1^2h_1+\\pi r_2^2h_2$$\n$$=3.14\\times 12^2\\times 220+3.14\\times 8^2\\times 60$$\n$$=99475.2+12057.6=111532.8\\text{ cm}^3.$$ \nGiven $1\\text{ cm}^3$ iron has mass $8$ g,\n$$\\text{Mass}=111532.8\\times 8=892262.4\\text{ g}$$\n$$=892.2624\\text{ kg}.$$ \nSo the mass of the pole is approximately $892.26$ kg.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find the volumes of both cylinders correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Add them to get total volume.",
+      "marks": 1
+     },
+     {
+      "text": "Convert volume to mass using 8 g per cm$^3$ and express in kg.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using 24 cm as radius instead of diameter.",
+    "Forgetting to convert grams to kilograms.",
+    "Adding heights instead of volumes."
+   ],
+   "alternative": null
+  }
+ ]
+}

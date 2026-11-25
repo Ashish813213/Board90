@@ -1,0 +1,1435 @@
+{
+ "subjectId": "science",
+ "year": 2020,
+ "title": "CBSE Class 10 Science Board Paper 2020 (Outside Delhi) — Solved",
+ "questions": [
+  {
+   "id": "science-2020-q1",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Covalent bond formation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How are covalent bonds formed?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Covalent bonds are formed by the mutual sharing of one or more pairs of electrons between two atoms so that each atom attains a stable noble gas configuration.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Bond formed by sharing of electrons between atoms",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that electrons are transferred instead of shared",
+    "Not mentioning the aim of attaining stable outermost shell"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q2",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Electropositivity / trend in atomic radius of Group 1 elements",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Define electropositivity.\n\nOR\nThe atomic radii of first group elements are given below: Na $86$ pm, K $231$ pm, Rb $244$ pm, Cs $282$ pm. State the reason behind the observed trend in the above elements.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Electropositivity is the tendency of an atom to lose electrons and form a positive ion (cation).\n\nOR\nDown Group 1, atomic radius increases because a new shell gets added at each successive element and shielding effect increases, so the outermost electron is farther from the nucleus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines electropositivity as tendency to lose electrons and form cations",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up electropositivity with electronegativity",
+    "For the OR part, saying nucleus becomes larger instead of mentioning added shells and shielding"
+   ],
+   "alternative": {
+    "stem": "The atomic radii of first group elements are given below: Na $86$ pm, K $231$ pm, Rb $244$ pm, Cs $282$ pm. State the reason behind the observed trend in the above elements.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Down the group, atomic radius increases because each successive element has an additional shell and the shielding effect increases, reducing the effective nuclear pull on the outermost electron.",
+    "markingPoints": [
+     {
+      "text": "New shell is added down the group and shielding increases, so radius increases",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2020-q3",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Hydropower and Tehri Dam",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Answer question numbers 3(a) to 3(d) on the basis of your understanding of the following paragraph and the related studies concepts.\n\nThe Tehri dam is the highest dam in India and one of the highest in the world. It withholds a reservoir of capacity $4.0\\,\\text{km}^3$ and surface area $52\\,\\text{km}^2$. It is used for irrigation, municipal water supply and the generation of $1000\\,\\text{MW}$ of hydro electricity. The Tehri Dam has been the object of protests. Environment activist Shri Sunder Lal Bahuguna led the “Anti Tehri Dam Movement” from 1980s to 2014. The protest was against the displacement of town inhabitants and environmental consequences of the weak ecosystem. The relocation of more than $1,00,000$ people from the area has led to protracted legal battles over resettlement rights and ultimately resulted in the delayed completion of the project.\n\n(i) How is hydropower harnessed?\n(ii) Define $1\\,\\text{MW}$.\n(iii) Mention two disadvantages of constructing Tehri Dam.\n(iv) What happens when water from great heights is made to fall on blades of turbine?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Hydropower is harnessed by storing water at a height in a reservoir and allowing it to fall on turbine blades. The rotating turbine drives a generator and electrical energy is produced.\n\n(ii) $1\\,\\text{MW}=10^6\\,\\text{W}$.\n\n(iii) Two disadvantages of constructing Tehri Dam are:\n- Large-scale displacement of people.\n- Environmental damage / disturbance to the local ecosystem.\n\n(iv) When water falls from a great height on turbine blades, it possesses kinetic energy that makes the turbine rotate; this rotation is used to generate electricity.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Hydropower generated by letting stored water fall and rotate turbines connected to generators",
+      "marks": 1
+     },
+     {
+      "text": "$1\\,\\text{MW}=10^6\\,\\text{W}$",
+      "marks": 1
+     },
+     {
+      "text": "Any two disadvantages: displacement of people / ecological damage / submergence / resettlement issues",
+      "marks": 1
+     },
+     {
+      "text": "Water falling from height rotates turbine blades due to kinetic energy",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing MW with watts only and not writing $10^6$",
+    "Writing only one disadvantage instead of two",
+    "Not linking falling water to turbine rotation and electricity generation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q4",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Thyroid stimulating hormone (TSH) and thyroid health",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Questions numbers 4(a) to 4(d) are based on the table given below. Study the table in which the levels of Thyroid Stimulating Hormone (TSH) in women are given and answer the questions that follow on the basis of understanding of the following paragraph and the related studied concepts.\n\nAge range | Normal (mU/L) | Low (mU/L)\n- $18$–$29$ years | $0.4$–$2.34$ mU/L | $<0.4$ mU/L\n- $30$–$49$ years | $0.4$–$4.0$ mU/L | $<0.4$ mU/L\n- $50$–$79$ years | $0.46$–$4.68$ mU/L | $<0.46$ mU/L\n\nWomen are at greater risk for developing abnormal TSH levels during menstruation, while giving birth and after going through menopause. Around $5\\%$ of women in the United States have some kind of thyroid problem compared to $3\\%$ of men. Despite claims that high TSH increases your risk for heart disease, a 2013 study found no link between high TSH and heart diseases. But a 2017 study showed that older women are especially at risk for developing thyroid cancer if they have high TSH levels along with thyroid nodules.\n\n(i) A $35$ year old woman has TSH level $6.03\\,\\text{mU/L}$. What change should she bring in her diet to control this level?\n(ii) When do women face a greater risk of abnormal TSH level?\n(iii) State the consequence of low TSH level.\n(iv) Name the mineral that is responsible for synthesis of hormone secreted by thyroid gland.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A table showing normal and low TSH ranges for women in three age groups: 18–29 years (normal 0.4–2.34 mU/L, low <0.4 mU/L), 30–49 years (normal 0.4–4.0 mU/L, low <0.4 mU/L), 50–79 years (normal 0.46–4.68 mU/L, low <0.46 mU/L).",
+   "modelAnswer": "(i) She should take iodine-rich food in her diet, such as iodized salt, seafood and seaweed.\n\n(ii) Women face a greater risk of abnormal TSH level during menstruation, during childbirth/pregnancy, and after menopause.\n\n(iii) Low TSH level may indicate hyperthyroidism, and it can also lead to fertility problems.\n\n(iv) Iodine is the mineral required for synthesis of the thyroid hormone.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Suggests iodine-rich diet / iodized salt / seafood / seaweed",
+      "marks": 1
+     },
+     {
+      "text": "Mentions menstruation, childbirth/pregnancy, and menopause as risk periods",
+      "marks": 1
+     },
+     {
+      "text": "Low TSH indicates overactive thyroid / hyperthyroidism or fertility problems",
+      "marks": 1
+     },
+     {
+      "text": "Iodine",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Recommending calcium or iron instead of iodine",
+    "Confusing high and low TSH effects",
+    "Writing only one risk period when the question asks when women face greater risk"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q5",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Scattering of light at high altitude",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The sky appears dark to passengers flying at very high altitudes mainly because:",
+   "options": [
+    "Scattering of light is not enough at such heights.",
+    "There is no atmosphere at great heights.",
+    "The size of molecules is smaller than the wavelength of visible light.",
+    "The light gets scattered towards the earth."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "At very high altitudes, the atmosphere is much thinner, so there are fewer particles to scatter sunlight. Therefore, the sky appears dark.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Less atmospheric scattering at high altitude due to fewer particles",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q6",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Resistance, resistivity and length-area relation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A cylindrical conductor of length $l$ and uniform area of cross section $A$ has resistance $R$. The area of cross section of another conductor of same material and same resistance but of length $2l$ is",
+   "options": [
+    "$\\dfrac{A}{2}$",
+    "$\\dfrac{3A}{2}$",
+    "$2A$",
+    "$3A$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Using $R=\\rho\\dfrac{l}{A}$ for the same material and same resistance,\n$$\\rho\\dfrac{l}{A}=\\rho\\dfrac{2l}{A_2}$$\nSo,\n$$\\frac{l}{A}=\\frac{2l}{A_2}\\Rightarrow A_2=2A.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Uses $R=\\rho\\,l/A$ and equates resistances",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using inverse relation incorrectly",
+    "Keeping area unchanged despite doubling the length"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q7",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Maximum resistance from resistors in series",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The maximum resistance which can be made using four resistors each of resistance $\\tfrac{1}{2}\\,\\Omega$ is",
+   "options": [
+    "$2\\,\\Omega$",
+    "$1\\,\\Omega$",
+    "$2.5\\,\\Omega$",
+    "$8\\,\\Omega$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Maximum resistance is obtained by connecting all four resistors in series:\n$$R=\\frac12+\\frac12+\\frac12+\\frac12=2\\,\\Omega.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "All resistors in series give maximum resistance $2\\,\\Omega$",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q8",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Traditional water harvesting system / monoculture in forests",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A diagram of traditional water harvesting system is given below. The statement which defines the system and its parts is\n\nOR\nThe major ill effect of mono culture practice in forests is on the",
+   "options": [
+    "This is an ideal setting of the Khadin system and $A =$ Catchment area; $B =$ Saline area & $C =$ Shallow dugwell",
+    "This is an ideal setting of the Shallow dugwell system and $A =$ Catchment area; $B =$ Saline area and $C =$ Khadin",
+    "This is an ideal setting of Catchment area and $A =$ Khadin, $B =$ Saline area and $C =$ Shallow dugwell",
+    "This is showing Saline area and $A =$ Catchment area; $B =$ Khadin and $C =$ Shallow dugwell"
+   ],
+   "correctOption": 0,
+   "figure": "A traditional water harvesting diagram with A marking a catchment area on a slope with trees, B marking a saline area/earthen bund, and C marking a shallow dugwell downstream.",
+   "modelAnswer": "The correct statement is that this is an ideal setting of the Khadin system, with $A$ as the catchment area, $B$ as the saline area, and $C$ as the shallow dugwell.\n\nOR\nMonoculture in forests mainly harms biodiversity because it reduces species diversity and destroys the natural variety of the forest.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the Khadin system and labels A, B, C correctly",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing khadin with shallow dugwell",
+    "Mixing up catchment and saline areas"
+   ],
+   "alternative": {
+    "stem": "The major ill effect of mono culture practice in forests is on the",
+    "options": [
+     "biodiversity which faces large destruction",
+     "local people whose basic needs can no longer be met from such forests",
+     "industries",
+     "forest department"
+    ],
+    "correctOption": 0,
+    "modelAnswer": "Monoculture affects biodiversity most severely because it reduces the variety of plants and animals and disturbs the natural balance of the forest.",
+    "markingPoints": [
+     {
+      "text": "Biodiversity faces large destruction",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2020-q9",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Acidic and basic industrial wastes",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Several factories were pouring their wastes in rivers A and B. Water samples were collected from these two rivers. It was observed that sample collected from river A was acidic while that of river B was basic. The factories located near A and B are",
+   "options": [
+    "Soaps and detergents factories near A and alcohol distillery near B.",
+    "Soaps and detergents factories near B and alcohol distillery near A.",
+    "Lead storage battery manufacturing factories near A and soaps and detergents factories near B.",
+    "Lead storage battery manufacturing factories near B and soaps and detergents factories near A."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Lead storage battery manufacturing factories and alcohol distilleries generally release acidic wastes, so river A is likely near such factories. Soap and detergent factories release basic wastes, so river B is likely near them.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Acidic waste from lead storage battery factories / alcohol distillery; basic waste from soap and detergent factories",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing acidic and basic industrial wastes",
+    "Assuming soaps produce acidic waste"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q10",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Chemical and physical change: crystallisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In which of the following, the identity of initial substance remains unchanged?",
+   "options": [
+    "Curdling of milk",
+    "Formation of crystals by process of crystallisation",
+    "Fermentation of grapes",
+    "Digestion of food"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "During crystallisation, only the physical form changes; the chemical identity of the substance remains unchanged.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Crystallisation is a physical change; identity remains unchanged",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q11",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Phenolphthalein and pH",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "An aqueous solution ‘A’ turns phenolphthalein solution pink. On addition of an aqueous solution ‘B’ to ‘A’, the pink colour disappears. The following statement is true for solution ‘A’ and ‘B’.",
+   "options": [
+    "A is strongly basic and B is a weak base.",
+    "A is strongly acidic and B is a weak acid.",
+    "A has pH greater than 7 and B has pH less than 7.",
+    "A has pH less than 7 and B has pH greater than 7."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Phenolphthalein turns pink in a basic solution, so $A$ is basic and has pH greater than $7$. When an acidic solution $B$ is added, the pink colour disappears, so $B$ is acidic and has pH less than $7$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "A is basic ($\\text{pH}>7$) and B is acidic ($\\text{pH}<7$)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling A acidic because colour disappears after adding B",
+    "Confusing phenolphthalein with litmus"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q12",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Position in modern periodic table / element with proton number 13",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "An element ‘X’ is forming an acidic oxide. Its position in modern periodic table will be\n\nOR\nConsider the following statements about an element ‘X’ with number of protons 13.\n(A) It forms amphoteric oxide\n(B) Its valency is three\n(C) The formula of its chloride is XCl3\nThe correct statements(s) is/are",
+   "options": [
+    "Group 1 and Period 3",
+    "Group 2 and Period 3",
+    "Group 13 and Period 3",
+    "Group 16 and Period 3"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "An element forming acidic oxide and lying in Group 16, Period 3 corresponds to a non-metal such as sulfur.\n\nOR\nFor an element with proton number 13, the element is aluminium. It forms amphoteric oxide, has valency three, and forms $XCl_3$; hence all three statements are correct.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the correct group and period / or all three statements for proton number 13",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing a metal group for an acidic oxide",
+    "For the OR, forgetting that proton number 13 means aluminium"
+   ],
+   "alternative": {
+    "stem": "Consider the following statements about an element ‘X’ with number of protons 13.\n(A) It forms amphoteric oxide\n(B) Its valency is three\n(C) The formula of its chloride is XCl3\nThe correct statements(s) is/are",
+    "options": [
+     "only (A)",
+     "only (B)",
+     "(A) and (C)",
+     "(A), (B) and (C)"
+    ],
+    "correctOption": 3,
+    "modelAnswer": "Element with proton number 13 is aluminium. It forms amphoteric oxide, its valency is $3$, and its chloride is $XCl_3$. So all three statements are correct.",
+    "markingPoints": [
+     {
+      "text": "All statements A, B and C are correct",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2020-q13",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Homologous series",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): Following are the members of a homologous series: $CH_3OH,\\ CH_3CH_2OH,\\ CH_3CH_2CH_2OH$\nReason (R): A series of compounds with same functional group but differing by $-CH_2-$ unit is called a homologous series.",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+    "(A) is true but (R) is false.",
+    "(A) is false but (R) is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The given compounds are successive alcohols and differ by one $-CH_2-$ unit, while retaining the same functional group $-OH$. Hence they form a homologous series. The reason correctly explains the assertion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both assertion and reason are true and reason explains the assertion",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying they differ by $-CH_3$ instead of $-CH_2-$",
+    "Forgetting that same functional group is essential"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q14",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Alloys in electrical heating devices",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): Alloys are commonly used in electrical heating devices like electric iron and heater.\nReason (R): Resistivity of an alloy is generally higher than that of its constituent metals but the alloys have low melting points than their constituent metals.",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+    "(A) is true but (R) is false.",
+    "(A) is false but (R) is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Alloys are used in heating appliances because they have high resistivity, so they produce more heat, and they can withstand heating due to their suitable melting characteristics. Hence both the assertion and reason are true, and the reason explains the assertion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both assertion and reason are true and reason explains the assertion",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking low melting point is the only reason",
+    "Writing that alloys have lower resistivity than metals"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q15",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Colour changes in chemical reactions",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 15,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mention with reason the colour changes observed when:\n(i) silver chloride is exposed to sunlight.\n(ii) copper powder is strongly heated in the presence of oxygen.\n(iii) a piece of zinc is dropped in copper sulphate solution.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Silver chloride turns from white to grey on exposure to sunlight because it undergoes photodecomposition to form silver.\n\n(ii) Copper powder turns black on strong heating in oxygen because copper oxide is formed.\n\n(iii) The blue copper sulphate solution becomes colourless and a reddish-brown deposit of copper may appear because zinc displaces copper from $CuSO_4$ to form colourless zinc sulphate.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Silver chloride: white to grey due to photodecomposition to silver",
+      "marks": 1
+     },
+     {
+      "text": "Copper: reddish-brown to black due to formation of copper oxide",
+      "marks": 1
+     },
+     {
+      "text": "Zinc in copper sulphate: blue solution becomes colourless due to displacement reaction",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the wrong product for silver chloride sunlight reaction",
+    "Saying copper turns green instead of black",
+    "Forgetting to mention displacement and colour change together"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q16",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Chemical equations: amphoteric zinc, bicarbonate, hydronium ion",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 16,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Complete and balance the following chemical equations:\n(i) $NaOH(aq)+Zn(s)\\rightarrow$\n(ii) $CaCO_3(s)+H_2O(l)+CO_2(g)\\rightarrow$\n(iii) $HCl(aq)+H_2O(l)\\rightarrow$\n\nOR\nDuring electrolysis of brine, a gas ‘G’ is liberated at anode. When this gas ‘G’ is passed through slaked lime, a compound ‘C’ is formed, which is used for disinfecting drinking water.\n(i) Write formula of ‘G’ and ‘C’.\n(ii) State the chemical equation involved.\n(iii) What is common name of compound ‘C’? Give its chemical name.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) $2NaOH+Zn\\rightarrow Na_2ZnO_2+H_2$\n\n(ii) $CaCO_3+CO_2+H_2O\\rightarrow Ca(HCO_3)_2$\n\n(iii) $HCl+H_2O\\rightarrow H_3O^++Cl^-$\n\nOR\n(i) $G=Cl_2$ and $C=CaOCl_2$.\n(ii) $Ca(OH)_2+Cl_2\\rightarrow CaOCl_2+H_2O$\n(iii) Common name: bleaching powder; chemical name: calcium oxychloride.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Balances reaction of $NaOH$ with zinc correctly",
+      "marks": 1
+     },
+     {
+      "text": "Writes bicarbonate formation correctly",
+      "marks": 1
+     },
+     {
+      "text": "Writes hydronium and chloride ions correctly",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing zinc oxide instead of sodium zincate",
+    "Forgetting to balance the equations",
+    "Not writing hydronium ion in equation (iii)"
+   ],
+   "alternative": {
+    "stem": "During electrolysis of brine, a gas ‘G’ is liberated at anode. When this gas ‘G’ is passed through slaked lime, a compound ‘C’ is formed, which is used for disinfecting drinking water.\n(i) Write formula of ‘G’ and ‘C’.\n(ii) State the chemical equation involved.\n(iii) What is common name of compound ‘C’? Give its chemical name.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) $G=Cl_2$ and $C=CaOCl_2$.\n(ii) $Ca(OH)_2+Cl_2\\rightarrow CaOCl_2+H_2O$\n(iii) The common name is bleaching powder and the chemical name is calcium oxychloride.",
+    "markingPoints": [
+     {
+      "text": "Formula of gas and compound written correctly",
+      "marks": 1
+     },
+     {
+      "text": "Correct chemical equation",
+      "marks": 1
+     },
+     {
+      "text": "Common name and chemical name of $C$",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2020-q17",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Dobereiner’s triads / Mendeleev / Newlands",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 17,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Study the data of the following three categories A, B and C.\n\nCategory | Name of the element | Atomic Mass\nA | Li, Na, K | 7, 23, 39\nB | N, P, As | 14, 31, 74\nC | B, Al, Ga | 10.8, 27, 69.7\n\n(i) From the given three categories A, B and C, pick the one which forms Dobereiner’s Triads.\n(ii) Why did Mendeleev place elements of category A, B and C in three different groups?\n(iii) Is Newland law of octaves applicable to all the three categories? Give reason to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Category A forms Dobereiner’s triad because the atomic mass of the middle element is approximately the arithmetic mean of the first and third elements.\n\n(ii) Mendeleev placed them in different groups because although some properties were similar, their atomic masses and chemical properties did not fit one common group according to his arrangement.\n\n(iii) No, Newlands’ law of octaves is not applicable to all three categories because the law was found to work only up to calcium and could not accommodate elements beyond that properly.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies category A as Dobereiner’s triad",
+      "marks": 1
+     },
+     {
+      "text": "Mendeleev separated them because of atomic mass / properties mismatch",
+      "marks": 1
+     },
+     {
+      "text": "Newlands’ law is not applicable to all; limitation beyond calcium",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing the wrong category as Dobereiner’s triad",
+    "Saying Newlands’ law is valid for all elements",
+    "Giving vague reasons without linking to periodic arrangement"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q18",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Food chain, biomagnification and food web",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 18,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) From the following group of organisms create a food chain which is the most advantageous for human beings in terms of energy: Hawk, Rat, Cereal Plant, Goat, Snake, Human Being.\n(b) State the possible disadvantage if the cereal plant is growing in soil rich in pesticides.\n(c) Construct a food web using the organisms mentioned above.\n\nOR\n(a) Write two harmful effects of using plastic bags on the environment. Suggest alternatives to the usage of plastic bags.\n(b) List any two practices that can be followed to dispose of the waste produced in our homes.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Food web with Cereal plant at the base. Arrows go from cereal plant to human beings, goat and rat; rat to snake; snake to hawk; and goat to human beings.",
+   "modelAnswer": "(a) The most advantageous food chain for humans in terms of energy is:\nCereal plant $\\rightarrow$ Human beings.\n\n(b) If the cereal plant grows in pesticide-rich soil, pesticides will accumulate along the food chain and may cause biomagnification in humans.\n\n(c) A food web can be formed as follows: cereal plant is eaten by rat, goat and human beings; rat is eaten by snake; snake is eaten by hawk; and goat is eaten by human beings.\n\nOR\n(a) Two harmful effects of plastic bags:\n- They are non-biodegradable and pollute the environment for a long time.\n- They harm animals and clog drains/water bodies.\nAlternatives: cloth bags, jute bags, paper bags, reusable bags.\n\n(b) Two waste-disposal practices at home:\n- Segregate biodegradable and non-biodegradable waste.\n- Compost kitchen waste / organic waste.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Food chain: Cereal plant to human beings",
+      "marks": 1
+     },
+     {
+      "text": "Pesticides can biomagnify through the food chain",
+      "marks": 1
+     },
+     {
+      "text": "Food web uses given organisms correctly",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Placing human beings at the wrong trophic level",
+    "Choosing a longer food chain instead of the shortest energy-efficient one",
+    "Confusing food chain with food web"
+   ],
+   "alternative": {
+    "stem": "(a) Write two harmful effects of using plastic bags on the environment. Suggest alternatives to the usage of plastic bags.\n(b) List any two practices that can be followed to dispose of the waste produced in our homes.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(a) Harmful effects:\n- Plastic bags are non-biodegradable and remain in the environment for long periods.\n- They harm animals and choke drains, causing pollution.\nAlternatives: cloth bags, jute bags, paper bags, reusable bags.\n\n(b) Any two waste disposal practices:\n- Segregate waste into biodegradable and non-biodegradable.\n- Compost biodegradable kitchen waste.",
+    "markingPoints": [
+     {
+      "text": "Any two valid harmful effects of plastic bags",
+      "marks": 1
+     },
+     {
+      "text": "Suitable alternatives to plastic bags",
+      "marks": 1
+     },
+     {
+      "text": "Any two home waste-disposal practices",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2020-q19",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Digestive enzymes and villi",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 19,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) State the role played by the following in the process of digestion.\n(i) Enzyme trypsin\n(ii) Enzyme lipase\n(b) List two functions of finger-like projections present in the small intestine.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Trypsin breaks down proteins into smaller peptides.\n(ii) Lipase breaks down fats into fatty acids and glycerol.\n\n(b) Two functions of villi in the small intestine are:\n- They increase the surface area for absorption of digested food.\n- They contain blood capillaries and lacteals to absorb and transport nutrients.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Trypsin digests proteins into peptides",
+      "marks": 1
+     },
+     {
+      "text": "Lipase digests fats into fatty acids and glycerol",
+      "marks": 1
+     },
+     {
+      "text": "Villi increase surface area and absorb nutrients via blood vessels/lacteals",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that trypsin digests carbohydrates",
+    "Confusing villi with microvilli or stating only one function"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q20",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Homologous and analogous organs",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 20,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Classify the following as homologous or analogous pairs:\n(i) Broccoli and Cabbage\n(ii) Ginger and Radish\n(iii) Fore limbs of birds and lizard\n(iv) Wings of a bat and wings of a bird\n(b) State the main feature that categorises a given pair of organs as homologous or analogous.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Broccoli and cabbage — homologous\n(ii) Ginger and radish — analogous\n(iii) Fore limbs of birds and lizard — homologous\n(iv) Wings of a bat and wings of a bird — analogous\n\n(b) Homologous organs have the same basic structural plan and common origin but different functions. Analogous organs perform similar functions but have different origin and structure.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly classifies the four pairs",
+      "marks": 2
+     },
+     {
+      "text": "States the structural-origin basis for homologous/analogous organs",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Swapping homologous and analogous examples",
+    "Giving only function and not origin/structure basis"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q21",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Monohybrid cross and dominant trait",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A green stemmed rose plant denoted by $GG$ and a brown stemmed rose plant denoted by $gg$ are allowed to undergo a cross with each other.\n(a) List your observations regarding:\n(i) Colour of stem in their $F_1$ progeny\n(ii) Percentage of brown stemmed plants in $F_2$ progeny if $F_1$ plants are self pollinated.\n(iii) Ratio of $GG$ and $Gg$ in the $F_2$ progeny.\n(b) Based on the findings of this cross, what conclusion can be drawn?",
+   "options": null,
+   "correctOption": null,
+   "figure": "Punnett square of $GG \\times gg$ showing $F_1$ as all $Gg$, and $F_1$ selfing $Gg \\times Gg$ producing $GG$, $Gg$, $Gg$, $gg$.",
+   "modelAnswer": "In the cross $GG \\times gg$, all $F_1$ plants are $Gg$ and appear green because $G$ is dominant.\n\nOn selfing of $F_1$ plants, the $F_2$ genotypic ratio is $1GG:2Gg:1gg$.\nSo, brown-stemmed plants ($gg$) are $25\\%$ in $F_2$.\nThe ratio of $GG$ and $Gg$ in $F_2$ is $1:2$.\n\nConclusion: stem colour is controlled by a pair of alleles; green is dominant over brown.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "$F_1$ progeny is green / $Gg$",
+      "marks": 1
+     },
+     {
+      "text": "$F_2$ has 25% brown plants and genotypic ratio $1:2$ for $GG:Gg$",
+      "marks": 1
+     },
+     {
+      "text": "Conclusion: green is dominant over brown in a monohybrid cross",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing $F_1$ as brown",
+    "Giving phenotypic ratio instead of genotypic ratio for part (iii)",
+    "Forgetting that brown appears only in $gg$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q22",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Lens and image formation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "The diagram given below shows an object $O$ and its image $I$.\n\nWithout actually drawing the ray diagram, state the following:\n(i) Type of lens (Converging / Diverging)\n(ii) Name two optical instruments where such an image is obtained.\n(iii) List three characteristics of the image formed if this lens is replaced by a concave mirror of focal length $f$ and an object is placed at a distance $f/2$ in front of the mirror.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A lens placed at the centre with object $O$ between the optical centre and focus $F$ on the left side, and a larger upright image $I$ formed on the same side of the lens, beyond $2F$.",
+   "modelAnswer": "(i) The lens is a converging lens (convex lens).\n\n(ii) Such an image is obtained in a magnifying glass and in a microscope.\n\n(iii) If replaced by a concave mirror and the object is placed at $f/2$, the image will be virtual, erect and magnified.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Converging/convex lens",
+      "marks": 1
+     },
+     {
+      "text": "Any two instruments such as magnifying glass and microscope",
+      "marks": 1
+     },
+     {
+      "text": "For concave mirror at $f/2$: virtual, erect and magnified",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it a diverging lens",
+    "Writing real instead of virtual for the mirror case",
+    "Naming unrelated instruments"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q23",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Magnetic field of a solenoid and fuse rating",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Give reasons for the following:\n(i) There is either a convergence or a divergence of magnetic field lines near the ends of a current carrying straight solenoid.\n(ii) The current carrying solenoid when suspended freely rests along a particular direction.\n(iii) The burnt out fuse should be replaced by another fuse of identical rating.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Near the ends of a current-carrying solenoid, the magnetic field is strongest, so field lines crowd together and appear to converge/diverge there.\n\n(ii) A current-carrying solenoid behaves like a bar magnet with north and south poles, so when suspended freely it aligns itself along the north-south direction.\n\n(iii) The fuse must be replaced by one of identical rating; otherwise the circuit may suffer overloading or the appliance may be damaged, and electrical safety can be compromised.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Field lines are crowded near poles because magnetic field is strongest at the ends",
+      "marks": 1
+     },
+     {
+      "text": "Solenoid behaves like a bar magnet and aligns N-S",
+      "marks": 1
+     },
+     {
+      "text": "Identical fuse rating is needed for safety and correct protection",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying field lines stop at the ends",
+    "Writing that the solenoid aligns east-west",
+    "Replacing fuse with any wire of same length only"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q24",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Refraction through prism and dispersion",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) With the help of labelled ray diagram show the path followed by a narrow beam of monochromatic light when it passes through a glass prism.\n(b) What would happen if this beam is replaced by a narrow beam of white light?\n\nOR\n(a) A person is suffering from both myopia and hypermetropia.\n(i) What kind of lenses can correct this defect?\n(ii) How are these lenses prepared?\n(b) A person needs a lens of power $+3\\,D$ for correcting his near vision and $-3\\,D$ for correcting his distant vision. Calculate the focal lengths of the lenses required to correct these defects.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A triangular glass prism showing incident monochromatic ray entering one face and emergent ray deviating toward the base; labels include incident ray, refracted ray, emergent ray and angle of deviation.",
+   "modelAnswer": "(a) A monochromatic ray passes through a prism and emerges deviated toward the base of the prism. The ray bends on entering and leaving the prism.\n\n(b) If replaced by white light, the beam splits into seven colours due to dispersion.\n\nOR\n(a) (i) Bifocal lenses are used.\n(ii) They are prepared by combining a concave lens for myopia and a convex lens for hypermetropia in a single lens.\n\n(b) Using $P=\\frac1f$ (in metre):\nFor $+3D$, $f=\\frac{1}{3}$ m $=0.33$ m $=33.3$ cm.\nFor $-3D$, $f=\\frac{1}{-3}$ m $=-0.33$ m $=-33.3$ cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Monochromatic light suffers refraction and deviation through prism",
+      "marks": 1
+     },
+     {
+      "text": "White light disperses into seven colours",
+      "marks": 1
+     },
+     {
+      "text": "OR: bifocal lens / lens preparation / focal length calculation correct",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing a prism path without showing deviation toward the base",
+    "Saying white light only bends, without dispersion",
+    "For the OR, mixing up sign convention for power and focal length"
+   ],
+   "alternative": {
+    "stem": "(a) A person is suffering from both myopia and hypermetropia.\n(i) What kind of lenses can correct this defect?\n(ii) How are these lenses prepared?\n(b) A person needs a lens of power $+3D$ for correcting his near vision and $-3D$ for correcting his distant vision. Calculate the focal lengths of the lenses required to correct these defects.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Bifocal lenses are used.\n(ii) They are prepared by combining a concave lens for distant vision and a convex lens for near vision in one lens.\n(b) $f=\\frac1P$.\nFor $+3D$, $f=\\frac13$ m $=0.33$ m.\nFor $-3D$, $f=-\\frac13$ m $=-0.33$ m.",
+    "markingPoints": [
+     {
+      "text": "Bifocal lenses with concave and convex parts",
+      "marks": 1
+     },
+     {
+      "text": "Focal lengths computed correctly from power",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2020-q25",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Important chemical reactions and equations",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 25,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Write balanced chemical equations to explain what happens, when\n(i) Mercuric oxide is heated.\n(ii) Mixture of cuprous oxide and cuprous sulphide is heated.\n(iii) Aluminium is reacted with manganese dioxide.\n(iv) Ferric oxide is reduced with aluminium.\n(v) Zinc carbonate undergoes calcination.\n\nOR\n(i) By the transfer of electrons, illustrate the formation of bond in magnesium chloride and identify the ions present in this compound.\n(ii) Ionic compounds are solids. Give reasons.\n(iii) With the help of a labelled diagram show the experimental set up of action of steam on a metal.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) $2HgO \\xrightarrow{\\text{heat}} 2Hg+O_2$\n\n(ii) $2Cu_2O+2Cu_2S \\xrightarrow{\\text{heat}} 6Cu+SO_2$\n\n(iii) $3MnO_2+4Al\\rightarrow 2Al_2O_3+3Mn+\\text{heat}$\n\n(iv) $Fe_2O_3+2Al\\rightarrow Al_2O_3+2Fe+\\text{heat}$\n\n(v) $ZnCO_3 \\xrightarrow{\\text{heat}} ZnO+CO_2$\n\nOR\n(i) Magnesium loses two electrons to form $Mg^{2+}$ and two chlorine atoms each gain one electron to form $2Cl^-$. The ions present are $Mg^{2+}$ and $Cl^-$. \n(ii) Ionic compounds are solids because of strong electrostatic attraction between oppositely charged ions.\n(iii) The setup includes a hard glass tube containing metal sample, a source of steam, a delivery tube, and a water trough to collect hydrogen gas.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct decomposition of mercuric oxide",
+      "marks": 1
+     },
+     {
+      "text": "Correct heating reaction of cuprous oxide and cuprous sulphide",
+      "marks": 1
+     },
+     {
+      "text": "Thermite-type reaction with manganese dioxide and aluminium",
+      "marks": 1
+     },
+     {
+      "text": "Reduction of ferric oxide by aluminium",
+      "marks": 1
+     },
+     {
+      "text": "Calcination of zinc carbonate to zinc oxide and carbon dioxide",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting to balance the equations",
+    "Writing incorrect products for the copper and zinc reactions",
+    "Mixing up calcination and roasting"
+   ],
+   "alternative": {
+    "stem": "(i) By the transfer of electrons, illustrate the formation of bond in magnesium chloride and identify the ions present in this compound.\n(ii) Ionic compounds are solids. Give reasons.\n(iii) With the help of a labelled diagram show the experimental set up of action of steam on a metal.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Magnesium transfers two electrons to two chlorine atoms:\n$Mg\\rightarrow Mg^{2+}+2e^-$\n$2Cl+2e^-\\rightarrow 2Cl^-$\nThus, $Mg^{2+}$ and $Cl^-$ ions form ionic bond in $MgCl_2$.\n(ii) Ionic compounds are solids because the oppositely charged ions are held by strong electrostatic forces.\n(iii) The apparatus consists of a steam generator, delivery tube, hard glass tube with metal, burner, and water trough to collect hydrogen.",
+    "markingPoints": [
+     {
+      "text": "Electron transfer and ion formation in $MgCl_2$",
+      "marks": 2
+     },
+     {
+      "text": "Reason for solidity of ionic compounds",
+      "marks": 1
+     },
+     {
+      "text": "Labelled setup of action of steam on metal",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2020-q26",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Soaps, detergents, ethanol, cyclohexane and ethanal",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 26,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Compare soaps and detergents on the basis of their composition and cleansing action in hard water.\n(b) What happens when ethanol is treated with sodium metal? State the behaviour of ethanol in this reaction.\n(c) Draw the structure of cyclohexane.\n(d) Name the following compound.\n\nH—C—C—H\n—\n—\n—\n—\nO\nH\nH",
+   "options": null,
+   "correctOption": null,
+   "figure": "A structural formula representing $CH_3CHO$ (ethanal), with a carbonyl oxygen double-bonded to one carbon and hydrogen atoms attached to the carbon chain.",
+   "modelAnswer": "(a) Soaps are sodium or potassium salts of long-chain fatty acids, whereas detergents are generally sodium salts of sulphonic acids or ammonium salts. Soaps do not work well in hard water because $Ca^{2+}$ and $Mg^{2+}$ ions form scum with soap, but detergents work well in hard water.\n\n(b) Ethanol reacts with sodium to form sodium ethoxide and hydrogen gas:\n$$2Na+2CH_3CH_2OH\\rightarrow 2CH_3CH_2ONa+H_2$$\nEthanol behaves as an acid in this reaction.\n\n(c) Cyclohexane is a six-membered ring of carbon atoms with single bonds, each carbon having two hydrogens.\n\n(d) The compound is ethanal.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct comparison of soaps and detergents by composition and hard-water action",
+      "marks": 2
+     },
+     {
+      "text": "Reaction of ethanol with sodium and acidic behaviour of ethanol",
+      "marks": 1
+     },
+     {
+      "text": "Correct structure / ring formula of cyclohexane",
+      "marks": 1
+     },
+     {
+      "text": "Name of the compound: ethanal",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying detergents form scum in hard water like soaps",
+    "Writing ethanol behaves as a base",
+    "Naming the compound as ethanoic acid instead of ethanal"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q27",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Double circulation and blood vessels",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Write the correct sequence of steps followed during journey of oxygen rich blood from lungs to various organs of human body.\n(b) What happens when the system of blood vessels develop a leak?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Oxygen-rich blood from the lungs enters the left atrium, then moves into the left ventricle. The left ventricle pumps it into the aorta, which distributes it to various body organs through arteries and capillaries.\n\n(b) If blood vessels develop a leak, blood may escape from the circulation causing bleeding/haemorrhage, swelling, reduced blood flow, infection, clotting and damage to organs depending on the severity of the leak.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Lungs $\\rightarrow$ left atrium $\\rightarrow$ left ventricle",
+      "marks": 1
+     },
+     {
+      "text": "Left ventricle $\\rightarrow$ aorta $\\rightarrow$ body organs",
+      "marks": 1
+     },
+     {
+      "text": "Leak in blood vessels causes bleeding / haemorrhage and related complications",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing left and right sides of the heart",
+    "Forgetting the aorta in the sequence",
+    "Writing that oxygen-rich blood goes directly from lungs to body"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q28",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Pollination, fertilization and post-fertilization changes",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Draw a diagram showing germination of pollen on stigma of a flower and mark on it the following organs/parts:\n(i) Pollen grain\n(ii) Pollen tube\n(iii) Stigma\n(iv) Female germ cell\n(b) State the significance of pollen tube.\n(c) Name the parts of flower that develop after fertilization into:\n(i) Seed\n(ii) Fruit\n\nOR\n(a) “Use of a condom is beneficial for both the sexes involved in a sexual act.” Justify this statement giving two reasons.\n(b) How do oral contraceptives help in avoiding pregnancies?\n(c) What is sex selective abortion? How does it affect a healthy society? (State any one consequence)",
+   "options": null,
+   "correctOption": null,
+   "figure": "Diagram of pollen grain germinating on the stigma; a pollen tube grows down the style to the ovary containing the female germ cell, with labels for pollen grain, pollen tube, stigma, and female germ cell.",
+   "modelAnswer": "(a) A pollen grain lands on the stigma and germinates to form a pollen tube which grows through the style toward the ovary.\n\n(b) The pollen tube carries the male germ cell to the female germ cell, enabling fertilization.\n\n(c) After fertilization:\n(i) Ovule develops into seed.\n(ii) Ovary develops into fruit.\n\nOR\n(a) Condoms are beneficial because they prevent sexually transmitted infections and also help prevent unwanted pregnancy.\n\n(b) Oral contraceptives contain hormones that prevent ovulation and make fertilization difficult.\n\n(c) Sex-selective abortion is the abortion of a fetus based on sex. It can create gender imbalance and disturb the social balance of a healthy society.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct labelled diagram of pollen germination",
+      "marks": 2
+     },
+     {
+      "text": "Significance of pollen tube: carries male germ cell for fertilization",
+      "marks": 1
+     },
+     {
+      "text": "Ovule becomes seed and ovary becomes fruit",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Labeling ovary as seed",
+    "Saying pollen tube carries female gamete",
+    "Forgetting the role of condoms in preventing STIs"
+   ],
+   "alternative": {
+    "stem": "(a) “Use of a condom is beneficial for both the sexes involved in a sexual act.” Justify this statement giving two reasons.\n(b) How do oral contraceptives help in avoiding pregnancies?\n(c) What is sex selective abortion? How does it affect a healthy society? (State any one consequence)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(a) Condoms are beneficial because they provide protection against sexually transmitted infections and prevent unwanted pregnancies.\n\n(b) Oral contraceptives avoid pregnancy by inhibiting ovulation and by making the cervical mucus thicker, which blocks sperm entry.\n\n(c) Sex-selective abortion is the termination of a fetus based on its sex. It leads to gender imbalance in society.",
+    "markingPoints": [
+     {
+      "text": "Two reasons: STI protection and pregnancy prevention",
+      "marks": 2
+     },
+     {
+      "text": "Oral contraceptives prevent ovulation / thicken cervical mucus",
+      "marks": 1
+     },
+     {
+      "text": "Definition and consequence of sex-selective abortion",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2020-q29",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Equivalent resistance and electric heating",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) For the combination of resistors shown in the following figure, find the equivalent resistance between M & N.\n(b) State Joule’s law of heating.\n(c) Why we need a $5\\,A$ fuse for an electric iron which consumes $1\\,kW$ power at $220\\,V$?\n(d) Why is it impracticable to connect an electric bulb and an electric heater in series?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circuit with $R_1$ and $R_2$ in series leading to a parallel combination of $R_3$ and $R_4$, connected between terminals M and N.",
+   "modelAnswer": "(a) Since $R_3$ and $R_4$ are in parallel,\n$$R' = \\frac{R_3R_4}{R_3+R_4}.$$ \nThen $R_1$, $R_2$ and $R'$ are in series, so\n$$R_{eq}=R_1+R_2+\\frac{R_3R_4}{R_3+R_4}.$$ \n\n(b) Joule’s law of heating states that heat produced in a conductor is directly proportional to the square of current, resistance and time:\n$$H \\propto I^2Rt.$$ \n\n(c) For the iron,\n$$P=VI$$\n$$I=\\frac{1000}{220}\\approx 4.54\\,A.$$ \nSo a fuse of rating higher than the maximum current, i.e. $5\\,A$, is required.\n\n(d) An electric bulb and heater have different resistances and power ratings. In series, the same current flows through both, causing improper voltage distribution; the bulb may not glow properly and the heater may overheat or not work efficiently.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Parallel combination of $R_3$ and $R_4$ and final expression for equivalent resistance",
+      "marks": 2
+     },
+     {
+      "text": "Statement of Joule’s law of heating",
+      "marks": 1
+     },
+     {
+      "text": "Current in iron $\\approx 4.54\\,A$ and hence $5\\,A$ fuse",
+      "marks": 1
+     },
+     {
+      "text": "Different resistances/power ratings make series connection impracticable",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating all resistors as parallel",
+    "Using $P=I^2R$ without finding current",
+    "Writing that fuse rating should be lower than current"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2020-q30",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex mirror and concave lens for magnified image",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 30,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) A security mirror used in a big showroom has radius of curvature $5\\,m$. If a customer is standing at a distance of $20\\,m$ from the cash counter, find the position, nature and size of the image formed in the security mirror.\n(b) Neha visited a dentist in his clinic. She observed that the dentist was holding an instrument fitted with a mirror. State the nature of this mirror and reason for its use in the instrument used by dentist.\n\nOR\nRishi went to a palmist to show his palm. The palmist used a special lens for this purpose.\n(i) State the nature of the lens and reason for its use.\n(ii) Where should the palmist place/hold the lens so as to have a real and magnified image of an object?\n(iii) If the focal length of this lens is $10\\,cm$ and the lens is held at a distance of $5\\,cm$ from the palm, use lens formula to find the position and size of the image.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The security mirror is a convex mirror. Its focal length is\n$$f=\\frac{R}{2}=\\frac{5}{2}=+2.5\\,m.$$ \nFor a customer $20\\,m$ in front of the mirror, $u=-20\\,m$.\nUsing the mirror formula,\n$$\\frac1f=\\frac1v+\\frac1u$$\n$$\\frac1{2.5}=\\frac1v-\\frac1{20}$$\n$$\\frac1v=\\frac1{2.5}+\\frac1{20}=\\frac{9}{20}$$\n$$v=\\frac{20}{9}\\approx 2.22\\,m.$$ \nSo the image is formed $2.22\\,m$ behind the mirror, and it is virtual, erect and diminished.\n\nMagnification is\n$$m=\\frac{v}{u}=\\frac{2.22}{20}\\approx 0.11,$$\nso the image is much smaller than the object.\n\n(b) The mirror used by the dentist is a concave mirror. It gives a magnified and clear image of teeth for examination.\n\nOR\n(i) The lens is a convex lens because it gives a magnified image of nearby objects.\n(ii) The object should be placed within the focal length, preferably between $F$ and $2F$, so that a real and magnified image can be obtained when needed.\n(iii) Using lens formula,\n$$\\frac1f=\\frac1v-\\frac1u$$\nHere, $f=+10\\,cm$ and $u=-5\\,cm$.\n$$\\frac1{10}=\\frac1v-\\left(\\frac1{5}\\right)$$\n$$\\frac1v=\\frac1{10}+\\frac1{5}=\\frac3{10}$$\n$$v=\\frac{10}{3}\\,cm$$\nThe image is virtual and magnified. Magnification:\n$$m=\\frac{v}{u}=\\frac{10/3}{-5}=-\\frac23,$$\nso image size is $\\frac23$ times the object in magnitude, with negative sign indicating inversion in the adopted sign convention.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct identification of convex mirror and use of mirror formula to find $v\\approx 2.22\\,m$",
+      "marks": 2
+     },
+     {
+      "text": "Image nature: virtual, erect and diminished; size smaller than object",
+      "marks": 1
+     },
+     {
+      "text": "Dentist uses concave mirror for magnified and clear image",
+      "marks": 1
+     },
+     {
+      "text": "OR part: convex lens and focal-length reasoning / lens formula application",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $R$ instead of $R/2$ for focal length",
+    "Forgetting sign convention in mirror formula",
+    "Writing concave mirror for the security mirror"
+   ],
+   "alternative": {
+    "stem": "Rishi went to a palmist to show his palm. The palmist used a special lens for this purpose.\n(i) State the nature of the lens and reason for its use.\n(ii) Where should the palmist place/hold the lens so as to have a real and magnified image of an object?\n(iii) If the focal length of this lens is $10\\,cm$ and the lens is held at a distance of $5\\,cm$ from the palm, use lens formula to find the position and size of the image.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) The lens is a convex lens because it can produce a magnified image.\n(ii) The object should be placed between the focal point and $2F$ of the convex lens for a real and magnified image.\n(iii) Using lens formula, $\\frac1f=\\frac1v-\\frac1u$, with $f=10\\,cm$ and $u=-5\\,cm$:\n$$\\frac1{10}=\\frac1v+\\frac1{5}$$\n$$\\frac1v=\\frac1{10}-\\frac1{5}=-\\frac1{10}$$\nSo $v=-10\\,cm$. Magnification is $m=-v/u=2$, hence the image is twice the size of the object.",
+    "markingPoints": [
+     {
+      "text": "Nature of lens and reason",
+      "marks": 1
+     },
+     {
+      "text": "Correct placement for real magnified image",
+      "marks": 1
+     },
+     {
+      "text": "Lens formula and magnification result",
+      "marks": 3
+     }
+    ]
+   }
+  }
+ ]
+}

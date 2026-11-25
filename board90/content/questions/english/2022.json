@@ -1,0 +1,290 @@
+{
+ "subjectId": "english",
+ "year": 2022,
+ "title": "CBSE Class 10 English Language & Literature Board Paper 2022 (Outside Delhi, Term II)",
+ "questions": [
+  {
+   "id": "english-2022-q1",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: Sifting through the sands of time",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Read the passage given below:\n\nSifting through the sands of time\n\n(i) When you’re on the beach, you’re stepping on ancient mountains, skeletons of marine animals, even tiny diamonds. Sand provides a mineral treasure-trove, a record of geology’s earth-changing processes.\n\n(ii) Sand: as children we play on it and as adults we relax on it. It is something we complain about when it gets in our food, and praise when it’s moulded into castles. But we don’t often look at it. If we did, we would discover an account of a geological past and a history of marine life that goes back thousands and, in some cases, millions of years.\n\n(iii) Sand covers not just sea-shores, but also ocean beds, deserts and mountains. It is one of the most common substances on Earth. And it is a major element in man-made items too-concrete is largely sand, while glass is made of little else.\n\n(iv) What exactly is sand? Well, it is larger than fine dust and smaller than shingle. Depending on its age and origin, a particular sand can consist of tiny pebbles or porous granules. Its grain may have the shape of stars or spirals, their edges jagged or smooth. They have come from the erosion of rocks, or from the skeletons of marine organisms which accumulate on the bottom of the oceans, or even from volcanic eruptions.\n\n(v) Colour is another clue to sand’s origins. If it is a dazzling white, its grains may be derived from nearby coral outcrops, from crystalline quartz rocks or from gypsum. On Pacific islands jet black sands form from volcanic minerals.\n\n(vi) Usually, the older the granules, the finer they are and the smoother the edges. The fine, white beaches, for instance, are recycled from sandstone several hundred million years old. Perhaps they will be stone once more, in another few hundred million.\n\n(vii) Sand is an irreplaceable industrial ingredient whose uses are legion. But it has one vital function you might never even notice. Sand cushions our land from the sea’s impact, and geologists say it often does a better job of protecting our shores than the most advanced coastal technology.\n\nAnswer any five questions from the six given below:\n\n(i) How is sand a ‘treasure-trove’?\n(ii) How is sand both a pain and a pleasure?\n(iii) Name two man-made materials that contain sand.\n(iv) List the different shapes of sand.\n(v) What is the origin of white sand?\n(vi) In what ways are older granules different from recent granules?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Sand is a ‘treasure-trove’ because it contains traces of ancient mountains, marine skeletons and tiny diamonds, and it preserves a record of Earth’s geological history.\n\n(ii) Sand is both a pain and a pleasure because children play on it and adults relax on it, but it also causes irritation when it gets into our food.\n\n(iii) Two man-made materials that contain sand are concrete and glass.\n\n(iv) Sand grains may be shaped like stars or spirals. Their edges may be jagged or smooth.\n\n(v) White sand may come from nearby coral outcrops, crystalline quartz rocks or gypsum.\n\n(vi) Older granules are finer and have smoother edges than recent granules.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any five correct answers, 1 mark each; each answer should match the passage meaning.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing vague answers without using details from the passage.",
+    "Confusing the sources of white sand with black sand.",
+    "Saying sand is 'treasure-trove' only because it is common, instead of explaining its geological record."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2022-q2",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: Extraction and Purification of Drinking Water",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the passage given below:\n\nExtraction and Purification of Drinking Water\n\n(i) Some consumers choose to purchase bottled drinking water, rather than relying on city tap water supplies. Bottled water has typically been extracted from underground sources. If water exists underground, but has no natural exit points, bottling companies may construct a water table well by drilling down to extract water from an unconfined aquifer. This is done when the Earth’s natural water level - known as a water table - is much lower than the Earth’s surface. In some cases, as with a valley or gully on a mountain, the level of the water table may be higher than the Earth’s surface, and a natural spring can emerge. Bottling companies are permitted to extract this water from a hole drilled into the underground spring, but the composition of the water must be identical to that of the naturally surfacing variety nearby.\n\n(ii) Artesian water is drawn from a confined aquifer, a deep underground cavity of porous rock that holds water and bears pressure from a confining layer above it. This water can be accessed if companies drill a vertical channel down into the confined aquifer. Due to the pressurised nature of this aquifer, water will often rise up from within it and form a flowing artesian well, which appears as an explosive fountain at the Earth’s surface. However, this only occurs when the surface is lower than the natural water table. If the surface is not lower than the natural water table, it is still possible to draw artesian water by using an extraction pump.\n\n(iii) Some bottled water is advertised as ‘purified’, which means it has been subjected to a variety of cleansing processes. A common filtering procedure, known as reverse osmosis, involves the water being pressed through microscopic membranes that prevent larger contaminants from passing through. The microscopic size of these holes is such that they can even obstruct germs, but they are most effective against undesirable materials such as salt, nitrates and lime scale. One disadvantage of reverse osmosis is that a lot of unusable water is generated as a by-product of the procedure; this must be thrown away.\n\n(iv) For treating pathogens, an impressive newer option is ultraviolet (UV) light. Powerful UV light has natural antibacterial qualities, so this process simply requires water to be subjected to a sufficient strength of UV light as it passes through a treatment chamber. The light neutralises many harmful germs by removing their DNA, thereby impeding their ability to replicate. A particularly impressive quality of UV light is its ability to neutralise highly resistant viral agents such as hepatitis.\n\n(v) The overall effects of UV light treatment are variable, however, which leaves many municipal water treatment processes relying on chlorination. Its powerful and comprehensive antimicrobial effect notwithstanding, chlorination is also extremely inexpensive and remains the only antimicrobial treatment capable of ensuring water remains contaminant free all the way through the pipes and to the taps of domestic homes. Many members of the public remain suspicious of water that has been treated with such a harsh chemical. Its ease of use and affordability has meant that chlorine often plays an important role in making tainted water supplies safe for consumption immediately after natural disasters have occurred.\n\nAnswer any five questions from the six given below:\n\n(i) Under what conditions does a natural spring emerge?\n(ii) What is a confined aquifer?\n(iii) What forms a flowing artesian well?\n(iv) Explain the term ‘purified’ water.\n(v) How are pathogens treated?\n(vi) Why is municipal water treated by chlorination?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) A natural spring emerges when the water table level is higher than the Earth’s surface, such as in a valley or gully on a mountain.\n\n(ii) A confined aquifer is a deep underground cavity of porous rock that holds water and is under pressure from a confining layer above it.\n\n(iii) A flowing artesian well is formed when pressurised water in a confined aquifer rises up to the Earth’s surface after drilling.\n\n(iv) Purified water means water that has been subjected to various cleansing processes.\n\n(v) Pathogens are treated by ultraviolet (UV) light, which neutralises harmful germs by damaging their DNA.\n\n(vi) Municipal water is treated by chlorination because it is inexpensive, effective, and keeps water free from contaminants all the way through pipes to household taps.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any five correct answers, 1 mark each; responses should be faithful to the passage.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up unconfined aquifer and confined aquifer.",
+    "Not mentioning pressure in the definition of artesian water.",
+    "Answering in general science terms instead of using passage-based wording."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2022-q3",
+   "subjectId": "english",
+   "chapterId": "en-letter",
+   "inSyllabus": true,
+   "topic": "Formal letter of enquiry / paragraph writing on success",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Attempt any one from (i) and (ii).\n\n(i) You are Ankita/Ankit, Computer In-charge of Maharani Public School, Bangalore. Blackboards are to be replaced by smart boards. You wish to place an order for fifteen smart boards and computer accessories. Write a letter of enquiry to Ensonic Computech, M.G. Road, Bangalore enquiring about prices, discounts and after sales service.\n\n(ii) Study the bar graph given below, which shows the most important factors for achieving success, according to the younger and older generations:\nWrite a paragraph in 120 words analysing factors for success as the ultimate goal.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Bar graph titled 'Factors for Success'. The x-axis categories are Hard work, Talent, Honesty, Intelligence, Luck, Contacts, Money. The y-axis is in percentages from 0% to 60%+. Two bars per category show Younger and Older generations. Hard work is highest for both (about 60% younger, 65% older). Talent is about 20% younger, 10% older. Honesty is about 10% younger, 15% older. Intelligence is about 15% younger, 12% older. Luck is about 10% younger, 8% older. Contacts is about 5% younger, 3% older. Money is about 5% younger, 8% older.",
+   "modelAnswer": "(i) Formal Letter:\n\nMaharani Public School\nBangalore\nKarnataka\n27th March, 2022\n\nThe Manager\nEnsonic Computech\nM.G. Road\nBangalore\n\nRespected Sir,\n\nSubject: Enquiry regarding smart boards and computer accessories\n\nWe, at Maharani Public School, are planning to replace blackboards with smart boards. We would like to enquire about the details of placing an order with your reputed company.\n\nWe wish to place an order for fifteen smart boards and the required computer accessories with your company. Kindly let us know the prices offered by you. Since we are regular customers, we would also like to know about any discounts available. Please provide details regarding after-sales service as well.\n\nWe look forward to hearing from you at the earliest.\n\nThanking you.\nYours truly,\nAnkita\n(Computer In-charge)\n\n(ii) Paragraph:\n\nThe bar graph shows that hard work is considered the most important factor for success by both younger and older generations. Around 60% of the younger generation and 65% of the older generation value hard work the most. Talent comes next, followed by honesty and intelligence. Luck, contacts and money are given much less importance. This shows that success is not seen as something that depends mainly on fortune or wealth, but on consistent effort, discipline and skill. Overall, both age groups agree that hard work is the key to success, while other factors only support it. Therefore, success as an ultimate goal is best achieved through dedication and perseverance.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For option (i): content/format, expression and accuracy in a proper formal letter.",
+      "marks": 5
+     },
+     {
+      "text": "For option (ii): clear analysis of the graph, correct comparison of generations and coherent paragraph structure.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Leaving out the subject line and proper letter format in option (i).",
+    "In option (ii), merely describing the graph without analysing the meaning of the data.",
+    "Ignoring the comparison between younger and older generations."
+   ],
+   "alternative": {
+    "stem": "Study the bar graph given below, which shows the most important factors for achieving success, according to the younger and older generations:\nWrite a paragraph in 120 words analysing factors for success as the ultimate goal.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The bar graph shows that hard work is considered the most important factor for success by both younger and older generations. Around 60% of the younger generation and 65% of the older generation value hard work the most. Talent comes next, followed by honesty and intelligence. Luck, contacts and money are given much less importance. This shows that success is not seen as something that depends mainly on fortune or wealth, but on consistent effort, discipline and skill. Overall, both age groups agree that hard work is the key to success, while other factors only support it. Therefore, success as an ultimate goal is best achieved through dedication and perseverance.",
+    "markingPoints": [
+     {
+      "text": "Content: relevant ideas on success from the graph and proper comparison between generations.",
+      "marks": 3
+     },
+     {
+      "text": "Organisation and expression: coherent paragraph with logical flow and proper language.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2022-q4",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Error correction",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The following paragraph has not been edited. There is one error in each line. Identify the error and write its correction against the correct blank number. Remember to underline the correction. The first one has been done for you.\n\nShe reminds us that it are\nimportant to visiting museums in\nour country to experience a impact\nthat a work of art leaves in our senses.\n\nIdentify the errors in (a), (b) and (c).",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The correct sentences are:\n\n(a) visiting → visit\n(b) a → the\n(c) in → on\n\nThe corrected lines are:\nIt is important to visit museums in our country to experience the impact that a work of art leaves on our senses.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) visiting → visit",
+      "marks": 1
+     },
+     {
+      "text": "(b) a → the",
+      "marks": 1
+     },
+     {
+      "text": "(c) in → on",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Keeping the same form of the verb after 'to'.",
+    "Using 'a' instead of 'the' before 'impact'.",
+    "Writing 'in our senses' instead of 'on our senses'."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2022-q5",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Reported speech / passage completion",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the conversation below and complete the passage that follows:\n\nSanjay: I am surprised to see you here in London. When did you come?\nVijay: I came here yesterday. I have been offered a job here.\n\nSanjay told Vijay that (a) __________ and asked when he had come. Vijay replied that he had come the previous day and added that (b) __________.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Sanjay told Vijay that he was surprised to see him there in London and asked when he had come. Vijay replied that he had come the previous day and added that he had been offered a job there.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) he was surprised to see him there in London",
+      "marks": 1
+     },
+     {
+      "text": "(b) he had been offered a job there",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using direct speech instead of indirect speech.",
+    "Failing to change 'here' to 'there' and 'came' to 'had come'.",
+    "Not changing present perfect passive to past perfect passive."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2022-q6",
+   "subjectId": "english",
+   "chapterId": "ff-the-sermon-at-benares",
+   "inSyllabus": true,
+   "topic": "Short answers from literature (all compulsory except the out-of-syllabus item)",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 6,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 12,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Answer any six questions in 30-40 words each:\n\n(i) Grief is often seen as a measure of love. Justify your response to Buddha’s sermon.\n(ii) How did the baker become synonymous with celebrations and occasions in Goa? (Glimpses of India)\n(iii) ‘Amanda is alone but not lonely in the world she envisions.’ Give instances from the poem to justify.\n(iv) How would you describe Custard the Dragon?\n(v) ‘A parent should try to be a companion to a child.’ Explain with reference to Richard’s mother. (The Making of a Scientist)\n(vi) How did the necklace change the life of Loisel?\n(vii) Do you agree with the poet Walt Whitman’s perception of animal life. Justify. (Animals) [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Buddha explains that grief is natural when we lose a loved one, but it should not blind us to the truth of life. Death is inevitable, so sorrow should be controlled with understanding and wisdom.\n\n(ii) The baker was linked to celebrations in Goa because no occasion was complete without his bread. His special bread was used in marriages, Christmas, feasts and other happy events.\n\n(iii) Amanda imagines herself as a mermaid, an orphan in a tower, and Rapunzel. In each fantasy she enjoys freedom and solitude, showing that she is alone by choice and not lonely.\n\n(iv) Custard the Dragon is timid, cowardly and childlike. Though he looks dangerous with spikes, scales and teeth, he keeps asking for a safe cage and is afraid of attacks.\n\n(v) Richard’s mother encouraged his curiosity and supported his scientific interests. She gave him books and equipment like microscopes and telescopes, acting as a companion, guide and motivator.\n\n(vi) The necklace changed Loisel’s life completely. To repay the debt for replacing it, he and Matilda had to live in poverty and perform hard labour for ten years.\n\n(vii) Out of the syllabus. If attempted, the response should focus on Whitman’s view that animals are calm, content and free from human greed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any six in-syllabus answers, 2 marks each, with 1 mark for relevant content and 1 mark for explanation/clarity.",
+      "marks": 12
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing too long or too short answers instead of 30-40 words.",
+    "Giving plot summary without directly answering the question.",
+    "Attempting the out-of-syllabus question instead of one of the six in-syllabus questions."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2022-q7",
+   "subjectId": "english",
+   "chapterId": "ff-madam-rides-the-bus",
+   "inSyllabus": true,
+   "topic": "Long answers from literature",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 7,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Answer any two of the following in about 120 words each:\n\n(i) Describe how Oliver Lutkins made a fool of the young driver. (The Hack Driver) [OS]\n(ii) Valli was sensitive, but at the same time she was fearless and quite determined. Explain with reference to the text.\n(iii) Russian society emerges as an important character in the play, ‘The Proposal’. Support your answer giving instances.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Out of the syllabus.\n\n(ii) Valli is both sensitive and fearless. She plans her bus journey carefully, saves money, and quietly watches everything without seeking help from others. She is determined enough to resist temptations like buying things at the town. At the same time, her sensitive side is revealed when she sees the dead cow on her return journey and feels deeply upset. This contrast shows that she is mature for her age, brave enough to travel alone, and yet emotionally aware of the suffering around her. Thus, Valli is a bold, independent and sensitive child.\n\n(iii) In The Proposal, Russian society acts almost like a character because the play reflects the values and manners of the wealthy class. People are obsessed with property, money and social status, as seen in the quarrel over Oxen Meadows and the dogs. Marriage is treated as a business arrangement, not a matter of affection, and tempers rise quickly over trivial matters. These behaviours show a society that is proud, materialistic and argumentative. Chekhov uses such social habits to create humour while also criticising the shallow and aggressive nature of Russian upper-class life.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For the attempted two answers: each answer should contain relevant textual reference, explanation and conclusion.",
+      "marks": 8
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using events from the chapter without explaining how they prove the trait asked.",
+    "For (ii), missing the contrast between sensitivity and fearlessness.",
+    "For (iii), focusing only on the proposal of marriage and ignoring social satire and property obsession."
+   ],
+   "alternative": null
+  }
+ ]
+}

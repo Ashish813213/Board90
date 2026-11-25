@@ -1,0 +1,37 @@
+{
+ "chapterId": "m-circ",
+ "subjectId": "maths",
+ "sections": [
+  {
+   "kind": "concept",
+   "title": "Key concepts",
+   "body": "- A **tangent** to a circle is a line that touches the circle at exactly one point.\n- That point is the **point of contact**.\n- A tangent has only one common point with the circle; a **secant** cuts the circle at two points.\n- Through a point on a circle, there is **exactly one tangent**.\n- **The tangent at any point of a circle is perpendicular to the radius through the point of contact.**\n- The converse is used in constructions: a line through a point on the circle and perpendicular to the radius is a tangent.\n- From an **external point**, the lengths of the two tangents to a circle are **equal**.\n- In proof questions, always join the **centre** to the points of contact and use congruent triangles.\n- For two tangents from an external point, the line from the centre to the external point **bisects** the angle between the tangents.\n- **Angle between tangent and chord** at the point of contact equals the angle in the **alternate segment** (very common board application).\n- For numericals, the safest setup is: radius \\(\\perp\\) tangent, then use right-triangle congruence or angle sum in a quadrilateral."
+  },
+  {
+   "kind": "formula",
+   "title": "Formulas & facts",
+   "body": "- Tangent at contact: $OT \\perp PT$\n- Two tangents from external point $P$ touching at $A,B$: $PA = PB$\n- Proof setup: $\\triangle OAP \\cong \\triangle OBP$ by **RHS** (right angle, hypotenuse, one side)\n- Therefore: $\\angle APO = \\angle OPB$ and $OP$ bisects $\\angle APB$\n- Angle between tangents: $\\angle APB + \\angle AOB = 180^\\circ$\n- Hence: $\\angle APB = 180^\\circ - \\angle AOB$\n- Tangent-chord theorem: angle between tangent and chord = angle in the alternate segment\n- If the central angle subtending a chord is $2\\theta$, then the angle between the tangent and that chord is $\\theta$\n- In any standard proof, state the theorem first, then write the congruence/angle relation, then conclude the required equality"
+  },
+  {
+   "kind": "diagram",
+   "title": "Must-know diagrams",
+   "body": "1) **Tangent at a point**\n- Draw a circle with centre $O$, point of contact $T$, and tangent line at $T$\n- Labels: $O, T$, radius $OT$, tangent line, right-angle mark at $T$\n- Marks: 1 mark for neat figure/labels, 1 mark for correct theorem use\n\n2) **Two tangents from an external point**\n- Draw external point $P$ with tangents $PA$ and $PB$ touching the circle at $A$ and $B$\n- Labels: $O, P, A, B$, radii $OA, OB$, tangents $PA, PB$, right-angle marks at $A$ and $B$\n- Marks: 1 mark for figure, 1 mark for correct congruence setup, 1 mark for final result\n\n3) **Tangent and chord**\n- Draw tangent at point $P$ and a chord through $P$; show the angle between them\n- Labels: point of contact $P$, chord, tangent line, and if needed centre $O$\n- Marks: 1 mark for correct figure, 1 mark for identifying the correct angle, 1 mark for the theorem/application\n\nAnswer-writing rule: figure first, then theorem name, then one clean chain of reasons."
+  },
+  {
+   "kind": "mistakes",
+   "title": "Common mistakes",
+   "body": "- Treating a tangent as a line that cuts the circle at two points; fix: a tangent touches at exactly one point.\n- Putting the right angle at the wrong place; fix: only the radius through the point of contact is perpendicular to the tangent.\n- Writing $\\angle APB = \\angle AOB$; fix: for two tangents, they are supplementary: $\\angle APB + \\angle AOB = 180^\\circ$.\n- Forgetting to draw radii to the points of contact in proof questions; fix: always join the centre to both contact points.\n- Claiming equal tangents without proof; fix: use $\\triangle OAP \\cong \\triangle OBP$ and then conclude $PA = PB$.\n- Mixing up chord, radius, and diameter; fix: radius goes from centre to circle, diameter is a chord through the centre.\n- Using the tangent-chord result as if it were the central angle; fix: tangent-chord angle equals the angle in the alternate segment, not the central angle itself.\n- Missing labels/tick marks; fix: mark equal tangents with ticks and right angles with small squares."
+  },
+  {
+   "kind": "pyq_hotlist",
+   "title": "PYQ hotlist",
+   "body": "1) **Lengths of tangents from an external point are equal** — asked in 2018, 2016, 2015, 2017.\n   - Approach: Join the centre to both contact points, prove right triangles congruent by **RHS**, then conclude the tangents are equal.\n\n2) **Angle between two tangents / finding $OP$ or a central angle** — asked in 2017, 2016, 2014, 2023, 2024.\n   - Approach: Use $OA \\perp PA$ and $OB \\perp PB$ to get $\\angle APB + \\angle AOB = 180^\\circ$; if a length is needed, use the two right triangles.\n\n3) **Tangent-chord angle / alternate segment** — asked in 2024, 2017, 2015.\n   - Approach: Replace the tangent-chord angle by the angle in the alternate segment; then use the standard circle-angle relation if needed.\n\n4) **Tangent perpendicular to radius** — asked in 2014 and used repeatedly in later questions.\n   - Approach: State the theorem directly; for converse-based questions, say a line through a point on the circle and perpendicular to the radius is a tangent.\n\n5) **Mixed proof from a diagram** — seen in 2019, 2023, 2024.\n   - Approach: Spot the two right triangles first, then use congruence or supplementary angles; do not start with random angle chasing.\n\nLikely in 2027:\n- A 2- or 3-mark proof on equal tangents or angle bisector of the tangents, because this is the most repeated theorem set.\n- A 1-mark MCQ/Assertion-Reason on $OT \\perp PT$ or $PA = PB$, because these are quick theorem checks.\n- A diagram-based angle question using tangent-chord or two tangents, because boards like to mix one theorem with one angle relation."
+  },
+  {
+   "kind": "last_night",
+   "title": "Last-night revision",
+   "body": "- **Tangent** = touches the circle at one point only.\n- The touching point is the **point of contact**.\n- Radius at contact is perpendicular to tangent.\n- A line through the contact point and perpendicular to the radius is a tangent.\n- Two tangents from the same external point are equal.\n- In proofs, join the centre to both contact points.\n- Use $\\triangle OAP \\cong \\triangle OBP$ by **RHS** for equal tangents.\n- For two tangents, $\\angle APB = 180^\\circ - \\angle AOB$.\n- $OP$ bisects the angle between the tangents.\n- Tangent-chord angle = angle in the alternate segment.\n- Draw neat figures with right-angle marks and equal-tick marks.\n- Revise these 3 proofs only: tangent \\(\\perp\\) radius, equal tangents, tangent-chord angle."
+  }
+ ],
+ "pyqCount": 31
+}

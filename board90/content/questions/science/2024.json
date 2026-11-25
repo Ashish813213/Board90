@@ -1,0 +1,1727 @@
+{
+ "subjectId": "science",
+ "year": 2024,
+ "title": "CBSE Class 10 Science Solved Paper 2024",
+ "questions": [
+  {
+   "id": "science-2024-q1",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Homologous series",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Consider the following statements about homologous series of carbon compounds:\n\nA. All succeeding members differ by $-CH_2$ unit.\nB. Melting point and boiling point increases with increasing molecular mass.\nC. The difference in molecular masses between two successive members is $16\\,u$.\nD. $C_2H_2$ and $C_3H_4$ are NOT the successive members of alkyne series.\n\nThe correct statements are-",
+   "options": [
+    "(A) and (B)",
+    "(B) and (C)",
+    "(A) and (C)",
+    "(C) and (D)"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "In a homologous series, successive members differ by a $-CH_2$ group, whose mass is $14\\,u$, not $16\\,u$. Also, $C_2H_2$ and $C_3H_4$ are successive members of the alkyne series. Hence, the correct statements are (A) and (C).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State that successive members differ by $-CH_2$ group.",
+      "marks": 1
+     },
+     {
+      "text": "Therefore, statements (A) and (C) are correct.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the mass difference as $16\\,u$ instead of $14\\,u$",
+    "Thinking $C_2H_2$ and $C_3H_4$ are not successive alkynes"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q2",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Electronic configuration",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The number of shells required to write the electronic configuration of Potassium (At. No. 19)",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Potassium has electronic configuration $2,8,8,1$. Therefore, $4$ shells are required.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Potassium has configuration $2,8,8,1$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting only occupied subshells instead of shells",
+    "Writing $2,8,7,2$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q3",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Combination reaction",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Select from the following a process in which a combination reaction is involved:",
+   "options": [
+    "Black and White photography",
+    "Burning of coal",
+    "Burning of methane",
+    "Digestion of food"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Burning of coal is a combination reaction because carbon combines with oxygen to form a single product, carbon dioxide: $C+O_2\\rightarrow CO_2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify burning of coal as combination reaction.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing decomposition or oxidation examples like digestion",
+    "Missing that the product must be a single compound"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q4",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Amphoteric oxide",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The oxide which can react with HCl as well as KOH to give corresponding salt and water is",
+   "options": [
+    "CuO",
+    "Al$_2$O$_3$",
+    "Na$_2$O",
+    "K$_2$O"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "$Al_2O_3$ is amphoteric; it reacts with both acids and bases to form salt and water.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Select $Al_2O_3$ as amphoteric oxide.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing a basic oxide like $Na_2O$",
+    "Confusing amphoteric with neutral oxide"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q5",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Alloys",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following is an alloy of copper and tin?",
+   "options": [
+    "Nichrome",
+    "Brass",
+    "Constantan",
+    "Bronze"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Bronze is an alloy of copper and tin.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Bronze is the alloy of copper and tin.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing bronze with brass",
+    "Mixing up alloy compositions"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q6",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Tooth decay and pH",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Tooth decay begins at the pH of:",
+   "options": [
+    "5.1",
+    "5.8",
+    "6.5",
+    "8.0"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Tooth decay begins when mouth pH falls below about $5.5$. Hence, among the options, $5.1$ is correct.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Tooth decay starts below pH $5.5$; option $5.1$ matches.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Memorising a wrong threshold value",
+    "Choosing the closest neutral pH"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q7",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Reaction of calcium oxide with water",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Solid Calcium oxide reacts vigorously with water to form Calcium hydroxide accompanied by the liberation of heat. From the information given above it may be concluded that this reaction",
+   "options": [
+    "is endothermic and pH of the solution formed is more than 7.",
+    "is exothermic and pH of the solution formed is 7.",
+    "is endothermic and pH of the solution formed is 7.",
+    "is exothermic and pH of the solution formed is more than 7."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Since heat is released, the reaction is exothermic. Calcium hydroxide formed is basic, so the solution has pH more than $7$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Reaction is exothermic.",
+      "marks": 1
+     },
+     {
+      "text": "Solution is basic, so pH $>7$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it endothermic because the reaction is vigorous",
+    "Saying pH is exactly 7"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q8",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Breathing mechanism",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In human respiratory system, when a person breathes in, the position of ribs and diaphragm will be :",
+   "options": [
+    "lifted ribs and curve/dome shaped diaphragm.",
+    "lifted ribs and flattened diaphragm.",
+    "relaxed ribs and flattened diaphragm.",
+    "relaxed ribs and curve/dome shaped diaphragm."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "During inhalation, ribs move up and out and the diaphragm contracts and flattens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ribs are lifted and diaphragm becomes flattened.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing inhalation and exhalation changes",
+    "Forgetting that diaphragm flattens on inhalation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q9",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Endocrine glands",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Select out of the following a gland which does NOT occur as a pair in the human body:",
+   "options": [
+    "Pituitary",
+    "Ovary",
+    "Testis",
+    "Adrenal"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The pituitary gland is a single gland and does not occur as a pair.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Pituitary is unpaired.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing pituitary with adrenal glands",
+    "Thinking all endocrine glands are paired"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q10",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Human heart blood flow",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Which of the following statement(s) is (are) true about human heart?\n\n(A) Right atrium receives oxygenated blood from lungs through pulmonary artery.\n(B) Left atrium transfers oxygenated blood to left ventricle which sends it to various parts of the body.\n(C) Right atrium receives deoxygenated blood through vena cava from upper and lower body.\n(D) Left atrium transfers oxygenated blood to aorta which sends it to different parts of the body.",
+   "options": [
+    "(A)",
+    "(A) and (D)",
+    "(B) and (C)",
+    "(B) and (D)"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Statements (B) and (C) are true. The left atrium sends blood to the left ventricle, and the right atrium receives deoxygenated blood through the vena cava.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify statements (B) and (C) as true.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the right atrium receives oxygenated blood",
+    "Confusing the role of atrium and ventricle"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q11",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Asexual reproduction in fungi",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following organism is represented by this diagram?\n\nSpores",
+   "options": [
+    "Spirogyra",
+    "Planaria",
+    "Yeast",
+    "Rhizopus"
+   ],
+   "correctOption": 3,
+   "figure": "A sporangium with stalk and spore case releasing spores, characteristic of bread mould.",
+   "modelAnswer": "The diagram shows sporangia bearing spores, which is characteristic of Rhizopus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the organism as Rhizopus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing yeast because of asexual reproduction",
+    "Ignoring the sporangium structure"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q12",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Monohybrid cross",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A cross made between two pea plants produces 50% tall and 50% short pea plants. The gene combination of the parental pea plants must be",
+   "options": [
+    "Tt and Tt",
+    "TT and Tt",
+    "Tt and tt",
+    "TT and tt"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "A $Tt\\times tt$ cross gives $50\\%$ tall and $50\\%$ short offspring.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Parental genotype is $Tt$ and $tt$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing $Tt\\times Tt$ which gives $3:1$ ratio",
+    "Forgetting that short phenotype is recessive"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q13",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Factors affecting magnetic field of solenoid",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Strength of magnetic field produced by a current carrying solenoid DOES NOT depend upon:",
+   "options": [
+    "number of turns in the solenoid.",
+    "direction of the current flowing through it",
+    "radius of solenoid",
+    "material of core of the solenoid"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The magnetic field strength of a solenoid depends on current, number of turns and core material, but not on the radius of the solenoid.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Radius of solenoid does not affect field strength.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming larger radius always means stronger field",
+    "Mixing up direction with magnitude"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q14",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Resistivity unit",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "S.I. unit of electrical resistivity is",
+   "options": [
+    "ohm per metre$^3$",
+    "ohm per metre$^2$",
+    "ohm . metre",
+    "ohm. metre$^3$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The SI unit of resistivity is $\\Omega\\,m$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write unit as $\\Omega\\,m$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing unit of resistance instead of resistivity",
+    "Using inverse units"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q15",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Equivalent resistance",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The minimum resistance which can be made using five resistors each of resistance $10\\,\\Omega$ is:",
+   "options": [
+    "$\\frac{1}{50}\\,\\Omega$",
+    "$\\frac{1}{5}\\,\\Omega$",
+    "$2\\,\\Omega$",
+    "$1\\,\\Omega$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Minimum resistance is obtained in parallel: $1/R=5/10$, so $R=2\\,\\Omega$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Parallel combination gives minimum resistance.",
+      "marks": 1
+     },
+     {
+      "text": "Compute $R=2\\,\\Omega$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding resistances in series",
+    "Not using reciprocal formula for parallel"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q16",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Human eye facts",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Consider the following statements in the context of human eye:\n\n(A) The diameter of the eye ball is about 2.3 cm.\n(B) Iris is a dark muscular diaphragm that controls the size of the pupil.\n(C) Most of the refraction for the light rays entering the eye occurs at the crystalline lens.\n(D) While focusing on the objects at different distances the distance between the crystalline lens and the retina is adjusted by ciliary muscles.\n\nThe correct statements are–",
+   "options": [
+    "(A) and (B)",
+    "(A), (B) and (C)",
+    "(B), (C) and (D)",
+    "(A), (C) and (D)"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Statements (A) and (B) are correct. Most refraction occurs at the cornea, not the crystalline lens, and ciliary muscles change the focal length of the lens, not the lens-retina distance.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Statements (A) and (B) are true.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking the lens does most refraction",
+    "Saying ciliary muscles change lens-retina distance"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q17",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Magnetic field due to current",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): The deflection of a compass needle placed near a current carrying wire decreases when the magnitude of an electric current in the wire is increased.\nReason (R): Strength of the magnetic field at a point due to a current carrying conductor increases on increasing the current in the conductor.",
+   "options": null,
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Assertion is false because compass deflection increases when current increases. Reason is true because magnetic field strength increases with current.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion is false and reason is true.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing the relation between current and magnetic field strength",
+    "Marking both statements true"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q18",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Sex determination",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): Human female has a perfect pair of sex chromosome.\nReason (R): Sex chromosome contributed by the human male in the zygote decides the sex of a child.",
+   "options": null,
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Both statements are true, but the reason does not explain why the female has a perfect pair of sex chromosomes. It only explains sex determination in the offspring.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both statements are true, but reason is not the correct explanation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the reason explains the assertion directly",
+    "Confusing sex of child with female chromosome pair"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q19",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Myopia",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): Myopic eye cannot see distant objects distinctly.\nReason (R): For the correction of myopia converging lenses of appropriate power are prescribed by eye-surgeons.",
+   "options": null,
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Assertion is true. Reason is false because myopia is corrected by a diverging/concave lens, not a converging lens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion is true and reason is false.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing convex lens for myopia",
+    "Confusing myopia with hypermetropia"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q20",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Ores and extraction",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): Metals in the middle of activity series are found in nature as sulphides or carbonates.\nReason (R): The sulphide ores are calcinated whereas carbonate ores are roasted to extract metals from them.",
+   "options": null,
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Assertion is true. Reason is false because sulphide ores are roasted and carbonate ores are calcined.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion is true and reason is false.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging roasting and calcination",
+    "Thinking all ores are extracted by the same method"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q21",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Decomposition reaction",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Define a decomposition reaction. Write an equation to show thermal decomposition of ferrous sulphate crystals.\nOR\n(b) What is meant by a balanced chemical equation? Why is it necessary for the equation to be balanced?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) A decomposition reaction is one in which a single compound breaks down into two or more simpler substances.\n\nOn heating ferrous sulphate crystals:\n$$2FeSO_4(s) \\xrightarrow{\\Delta} Fe_2O_3(s) + SO_2(g) + SO_3(g)$$\n\nOR\n\n(b) A balanced chemical equation has equal number of atoms of each element on both sides of the equation. It is necessary to satisfy the law of conservation of mass, i.e. mass is neither created nor destroyed in a chemical reaction.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define decomposition reaction as breaking of one compound into simpler substances.",
+      "marks": 1
+     },
+     {
+      "text": "Write correct thermal decomposition equation of ferrous sulphate.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one product",
+    "Forgetting heating arrow or incorrect products"
+   ],
+   "alternative": {
+    "stem": "What is meant by a balanced chemical equation? Why is it necessary for the equation to be balanced?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "A balanced chemical equation has the same number of atoms of each element on both sides. It is necessary because mass is conserved in a chemical reaction, so atoms must be balanced.",
+    "markingPoints": [
+     {
+      "text": "Define balanced chemical equation.",
+      "marks": 1
+     },
+     {
+      "text": "State law of conservation of mass as reason.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2024-q22",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Digestion and saliva",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Two test tubes A and B are taken, each containing one mL of starch solution. Add 1 mL of saliva to test tube 'A' only and leave both the test tubes undisturbed for a few minutes. Now add a few drops of dilute iodine solution to both the test tubes.\n\n(a) Which one of the two test tubes shows change in colour? Write the changed colour observed in this test tube.\n(b) What can we conclude from this activity?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Test tube B changes colour to blue-black because starch is still present. Test tube A does not turn blue-black as saliva contains amylase, which breaks starch into sugars.\n\nThus, saliva digests starch.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State that test tube B turns blue-black.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude that saliva contains amylase that digests starch.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that test tube A turns blue-black",
+    "Not mentioning the enzyme amylase"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q23",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Human germ cells",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name two types of germ cells present in human beings. List two structural differences between the two.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The two types of germ cells are sperm and ovum.\n\nTwo structural differences:\n1. Sperm is small and motile, whereas ovum is large and non-motile.\n2. Sperm has very little food reserve, whereas ovum contains nutrient reserves.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name sperm and ovum as germ cells.",
+      "marks": 1
+     },
+     {
+      "text": "Write any two structural differences.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing somatic cells instead of germ cells",
+    "Giving functional differences only"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q24",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Laws of refraction / refractive index",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) State two laws of refraction of light.\nOR\n(b) Define the term absolute refractive index of a medium. A ray of light enters from vacuum to glass of absolute refractive index 1.5. Find the speed of light in glass. The speed of light in vacuum is $3\\times10^8\\,m/s$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Two laws of refraction:\n1. The incident ray, the refracted ray and the normal at the point of incidence lie in the same plane.\n2. For a given pair of media, $\\dfrac{\\sin i}{\\sin r}=\\text{constant}$.\n\nOR\n\n(b) Absolute refractive index of a medium is the ratio of speed of light in vacuum to speed of light in the medium.\nGiven $\\mu=1.5$, $c=3\\times10^8\\,m/s$.\n$$\\mu=\\frac{c}{v}$$\n$$v=\\frac{3\\times10^8}{1.5}=2\\times10^8\\,m/s$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State one correct law of refraction.",
+      "marks": 1
+     },
+     {
+      "text": "State the second law / Snell's law.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up incident and refracted angles",
+    "Writing only one law"
+   ],
+   "alternative": {
+    "stem": "Define the term absolute refractive index of a medium. A ray of light enters from vacuum to glass of absolute refractive index 1.5. Find the speed of light in glass. The speed of light in vacuum is $3\\times10^8\\,m/s$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Absolute refractive index is the ratio of speed of light in vacuum to speed of light in the medium:\n$$\\mu=\\frac{c}{v}$$\nFor glass, $\\mu=1.5$ and $c=3\\times10^8\\,m/s$.\n$$v=\\frac{c}{\\mu}=\\frac{3\\times10^8}{1.5}=2\\times10^8\\,m/s$$",
+    "markingPoints": [
+     {
+      "text": "Define absolute refractive index correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate speed as $2\\times10^8\\,m/s$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2024-q25",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Ohm's law in series circuit",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Use Ohm's law to determine the potential difference across the $3\\,\\Omega$ resistor in the circuit shown in the following diagram when key is closed:",
+   "options": null,
+   "correctOption": null,
+   "figure": "A series circuit with a $2\\,V$ source and three resistors $1\\,\\Omega$, $2\\,\\Omega$, and $3\\,\\Omega$ connected in series with key $K$.",
+   "modelAnswer": "The resistors are in series, so total resistance is\n$$R=1+2+3=6\\,\\Omega$$\nCurrent in the circuit:\n$$I=\\frac{V}{R}=\\frac{2}{6}=\\frac{1}{3}\\,A$$\nPotential difference across $3\\,\\Omega$ resistor:\n$$V=IR=\\frac{1}{3}\\times3=1\\,V$$\nSo, the potential difference across the $3\\,\\Omega$ resistor is $1\\,V$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find total resistance $6\\,\\Omega$.",
+      "marks": 1
+     },
+     {
+      "text": "Find current and voltage across $3\\,\\Omega$ as $1\\,V$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating series combination as parallel",
+    "Using total current incorrectly for a single resistor"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q26",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Non-biodegradable substances",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Name the term used for the materials which cannot be broken down by biological processes. Give two ways by which they harm various components of an ecosystem.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Such materials are called non-biodegradable substances.\n\nThey harm ecosystems by:\n1. Persisting for a long time and causing pollution.\n2. Entering food chains and accumulating, thereby harming organisms at higher trophic levels.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name them as non-biodegradable substances.",
+      "marks": 1
+     },
+     {
+      "text": "Write two harms such as persistence/pollution and food-chain accumulation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing biodegradable instead of non-biodegradable",
+    "Giving only one harmful effect"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q27",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Respiration and digestive system",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Give reasons for the following:\n(i) Alveoli in lungs are richly supplied with blood capillaries.\n(ii) Respiratory pigment in the blood takes up oxygen and not carbon dioxide.\n(iii) During anaerobic respiration, a 3-carbon molecule is formed as an end product instead of $CO_2$ in human beings.\nOR\n(b) (i) Name the movements that occur all along the gut in human digestive system. How do they help in digestion?\n(ii) Where is bile juice stored in human body? List two roles of bile juice.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Alveoli are richly supplied with capillaries to provide a large surface area and rapid exchange of gases between air and blood.\n(ii) Haemoglobin has a high affinity for oxygen and therefore carries oxygen from lungs to tissues; carbon dioxide is mostly transported in dissolved form.\n(iii) In humans, anaerobic respiration converts pyruvate into lactic acid, a 3-carbon compound, instead of releasing $CO_2$.\n\nOR\n\n(b)\n(i) The movement is peristalsis. It pushes food forward through the gut and helps mixing with digestive juices.\n(ii) Bile juice is stored in the gall bladder. It emulsifies fats and neutralises acidic chyme.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain alveoli capillary supply / gas exchange.",
+      "marks": 1
+     },
+     {
+      "text": "Explain oxygen affinity of haemoglobin.",
+      "marks": 1
+     },
+     {
+      "text": "State lactic acid formation in anaerobic respiration in humans.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing ethanol as the end product in human anaerobic respiration",
+    "Saying bile is stored in liver"
+   ],
+   "alternative": {
+    "stem": "(i) Name the movements that occur all along the gut in human digestive system. How do they help in digestion?\n(ii) Where is bile juice stored in human body? List two roles of bile juice.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The movements are peristaltic movements (peristalsis). They push food along the alimentary canal and mix it with digestive juices.\n\nBile juice is stored in the gall bladder. Its two roles are:\n1. Emulsification of fats.\n2. Neutralisation of acidic food coming from the stomach.",
+    "markingPoints": [
+     {
+      "text": "Name peristalsis and its function.",
+      "marks": 1
+     },
+     {
+      "text": "State gall bladder and two roles of bile.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2024-q28",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Fertilisation in flowering plants",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) In angiosperms why fertilisation cannot take place in flowers if pollination does not take place? Where is zygote located in a flower after fertilisation? What does it develop into?\n(b) Write the names of those parts of a flower which serve the same function as the following do in animals:\n(i) testis (ii) ovary",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Fertilisation cannot take place without pollination because pollen grains must first be transferred to the stigma so that male gametes can reach the ovule. After fertilisation, the zygote is located in the ovule. It develops into the embryo.\n\n(b)\n(i) Testis in animals corresponds to the stamen in a flower, which produces pollen grains (male germ cells).\n(ii) Ovary in animals corresponds to the ovary of the flower, which contains ovules (female germ cells).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain pollination as necessary for transfer of pollen to stigma.",
+      "marks": 1
+     },
+     {
+      "text": "State zygote is in ovule and develops into embryo.",
+      "marks": 1
+     },
+     {
+      "text": "Match testis with stamen and ovary with flower ovary.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying fertilisation occurs directly on the stigma",
+    "Confusing ovule with ovary"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q29",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Electrolysis of water",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) State any two observations when an electric current is passed through acidulated water, in a container having each electrode covered by test tubes filled with water.\n(b) Write the ratio of the mass of the gas collected at the cathode to the mass of the gas collected at the anode.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) On passing current through acidulated water:\n1. Bubbles of gas are seen at both electrodes.\n2. More gas is collected at the cathode than at the anode.\n\n(b) The gas at the cathode is hydrogen and at the anode is oxygen. From the reaction\n$$2H_2O\\rightarrow 2H_2+O_2$$\nthe ratio of the masses of hydrogen to oxygen is $2:16=1:8$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write any two observations, e.g. gas bubbles and unequal collection.",
+      "marks": 2
+     },
+     {
+      "text": "State mass ratio of gases at cathode and anode as $1:8$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing equal masses of gases",
+    "Confusing cathode gas with oxygen"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q30",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Electrolytic refining of copper",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 30,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Draw a labeled diagram to show electrolytic refining of copper. State what happens when electric current is passed through the electrolyte taken in this case.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Electrolytic refining setup with impure copper anode, pure copper cathode, acidified copper sulphate solution, and anode mud.",
+   "modelAnswer": "In electrolytic refining of copper, the impure copper slab is made the anode and a thin sheet of pure copper is made the cathode. The electrolyte is acidified copper sulphate solution.\n\nWhen current is passed, copper from the anode dissolves as $Cu^{2+}$ ions into the electrolyte and an equivalent amount of pure copper is deposited on the cathode. Insoluble impurities settle below as anode mud.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Draw/describe anode, cathode and electrolyte correctly.",
+      "marks": 1
+     },
+     {
+      "text": "State copper dissolves from anode and deposits on cathode.",
+      "marks": 1
+     },
+     {
+      "text": "Mention anode mud/impurities settle down.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing anode and cathode",
+    "Forgetting acidified copper sulphate electrolyte"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q31",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Image formation by concave mirror",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 31,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) An object is placed in front of a concave mirror of focal length 12 cm. If distance of the object from the pole of the mirror is 8 cm, then use mirror formula to determine the position of the image formed. Draw a labeled ray diagram to justify your answer in this case.\nOR\n(b) (i) The image of an object formed by a mirror is real, inverted and is of magnification –1. If the image is at a distance of 30 cm from the mirror, where is the object placed? Give reason to justify your answer.\n(ii) Where would the image be if the object is moved 15 cm towards the mirror? Draw ray diagram for the new position of the object to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) For a concave mirror, using sign convention: $f=-12\\,cm$, $u=-8\\,cm$.\nMirror formula:\n$$\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}$$\n$$\\frac{1}{-12}=\\frac{1}{v}+\\frac{1}{-8}$$\n$$\\frac{1}{v}=\\frac{1}{-12}+\\frac{1}{8}=\\frac{-2+3}{24}=\\frac{1}{24}$$\nSo, $v=+24\\,cm$.\nHence the image is formed $24\\,cm$ behind the mirror, i.e. virtual and erect.\n\nOR\n\n(b)(i) Magnification $m=-1$ implies the image is real, inverted and of same size as the object. For a mirror, $m=-v/u$, so $v=u$. Since image is at $30\\,cm$, the object is also at $30\\,cm$ in front of the mirror.\n(ii) If the object is moved $15\\,cm$ towards the mirror, it becomes at $15\\,cm$. For a concave mirror of this case, the image will form beyond $30\\,cm$ on the same side of the mirror, and it will be real and inverted.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply mirror formula with correct sign convention.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain $v=+24\\,cm$.",
+      "marks": 1
+     },
+     {
+      "text": "State image is virtual and erect behind the mirror.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using wrong sign convention",
+    "Concluding real image for a positive image distance in mirror formula"
+   ],
+   "alternative": {
+    "stem": "(i) The image of an object formed by a mirror is real, inverted and is of magnification –1. If the image is at a distance of 30 cm from the mirror, where is the object placed? Give reason to justify your answer.\n(ii) Where would the image be if the object is moved 15 cm towards the mirror? Draw ray diagram for the new position of the object to justify your answer.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Magnification $m=-1$ means the image is same size as the object and $v=u$ in magnitude. If the image is at $30\\,cm$, the object is also at $30\\,cm$ from the mirror.\n(ii) If the object is moved $15\\,cm$ towards the mirror, its new distance is $15\\,cm$. The image will shift farther away on the same side of the mirror; it will remain real and inverted.",
+    "markingPoints": [
+     {
+      "text": "Object is at $30\\,cm$.",
+      "marks": 1
+     },
+     {
+      "text": "State the new image position qualitatively.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2024-q32",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Fleming's left hand rule",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 32,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) State Fleming's left hand rule. Apply this rule to determine the direction of force experienced by a straight current carrying conductor AB placed in a uniform magnetic field as shown.\n\nElectric Current\nA\nB\nMagnetic\nfield\n\n(b) What will happen to an electron which enters in the same field in the same direction in which the current is flowing in the conductor AB? Give reason to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A straight conductor AB carrying current upward from B to A, placed in a uniform magnetic field directed from left to right.",
+   "modelAnswer": "(a) Fleming's left hand rule: Stretch the thumb, forefinger and middle finger of the left hand so that they are mutually perpendicular. The forefinger represents the magnetic field, the middle finger the current, and the thumb gives the direction of force/motion.\nFor the given figure, the force on conductor AB is into the page.\n\n(b) An electron entering in the same field and in the same direction as conventional current will experience force out of the page, because electron charge is negative and the direction of force is opposite to that for conventional current.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State Fleming's left hand rule correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Direction of force on conductor is into the page.",
+      "marks": 1
+     },
+     {
+      "text": "Electron experiences force out of the page with reason.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using right hand rule here",
+    "Forgetting that electron force is opposite to current direction"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q33",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Biomagnification",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 33,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Use of pesticides to protect our crops affect organisms at various trophic levels especially human beings. Name the phenomenon involved and explain how does it happen.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The phenomenon is biological magnification (biomagnification).\nPesticides and other non-biodegradable chemicals enter soil or water, are absorbed by plants and then pass into food chains. Since these substances are not broken down, their concentration keeps increasing at each successive trophic level. Humans, being at the top of the food chain, accumulate the highest concentration.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name the phenomenon as biomagnification.",
+      "marks": 1
+     },
+     {
+      "text": "Explain entry into food chain via plants/water/soil.",
+      "marks": 1
+     },
+     {
+      "text": "Explain progressive increase in concentration at higher trophic levels.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the term bioaccumulation without explanation",
+    "Saying concentration decreases at higher levels"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q34",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex and concave lens ray diagrams",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 34,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) Upper half of a convex lens is covered with a black paper. Draw a ray diagram to show the formation of image of an object placed at a distance of 2F from such a lens. Mention the position and nature of the image formed. State the observable difference in the image obtained if the lens is uncovered. Give reason to justify your answer.\n(b) An object is placed at a distance of 30 cm from the optical centre of a concave lens of focal length 15 cm. Use lens formula to determine the distance of the image from the optical centre of the lens.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A convex lens with its upper half covered, object placed at $2F_1$ on the left and image expected at $2F_2$ on the right; also a concave lens with object at 30 cm and focal length 15 cm.",
+   "modelAnswer": "(a) For a convex lens with object at $2F_1$, the image forms at $2F_2$ on the other side of the lens. The image is real, inverted and of the same size as the object.\nIf the upper half of the lens is covered, the complete image is still formed, but it becomes dimmer because fewer rays pass through the lens. When the lens is uncovered, the image is brighter.\n\n(b) For the concave lens, using sign convention: $u=-30\\,cm$, $f=-15\\,cm$.\nLens formula:\n$$\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}$$\n$$\\frac{1}{-15}=\\frac{1}{v}-\\frac{1}{-30}$$\n$$\\frac{1}{v}=-\\frac{1}{15}-\\frac{1}{30}=-\\frac{1}{10}$$\nSo, $v=-10\\,cm$.\nHence the image is formed $10\\,cm$ from the optical centre on the same side as the object.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For part (a), state image at $2F_2$, real, inverted and same size.",
+      "marks": 2
+     },
+     {
+      "text": "State that covering half lens only reduces brightness, not image size/position.",
+      "marks": 1
+     },
+     {
+      "text": "For part (b), use lens formula correctly and get $v=-10\\,cm$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking half a lens forms only half an image",
+    "Using wrong sign convention for concave lens"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2024-q35",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Carbon compounds and homologous series",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 35,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) (i) Give reason why carbon can neither form $C^{4+}$ cations nor $C^{4-}$ anions but form covalent compounds.\n(ii) What is homologous series of carbon compound? Write the molecular formula of any two consecutive members of homologous series of aldehydes.\n(iii) Draw the structure of the molecule of cyclohexane ($C_6H_{12}$).\nOR\n(b) (i) Name a commercially important carbon compound having functional group –OH and write its molecular formula.\n(ii) Write chemical equation to show its reaction with\n(1) Sodium metal\n(2) Excess conc. sulphuric acid\n(3) Ethanoic acid in the presence of an acid catalyst\n(4) Acidified potassium dichromate\nAlso write the name of the product formed in each case.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Carbon has four valence electrons. Forming $C^{4+}$ would require removal of four electrons, which needs a very large amount of energy. Forming $C^{4-}$ would mean gaining four electrons into a small nucleus with six protons, which is unstable. Hence carbon forms covalent bonds by sharing electrons.\n(ii) A homologous series is a family of organic compounds having the same functional group and same general formula, in which successive members differ by a $-CH_2$ unit.\nTwo consecutive aldehydes are methanal $HCHO$ and ethanal $CH_3CHO$.\n(iii) Cyclohexane is a six-membered ring of carbon atoms with each carbon attached to two hydrogens, formula $C_6H_{12}$.\n\nOR\n\n(b)\n(i) Ethanol is a commercially important compound with functional group $-OH$; its molecular formula is $C_2H_5OH$.\n(ii)\n1. With sodium:\n$$2C_2H_5OH+2Na\\rightarrow 2C_2H_5ONa+H_2\\uparrow$$\nProduct: sodium ethoxide and hydrogen.\n2. With excess conc. sulfuric acid:\n$$C_2H_5OH \\xrightarrow[170^\\circ C]{conc.\\ H_2SO_4} C_2H_4+H_2O$$\nProduct: ethene.\n3. With ethanoic acid:\n$$CH_3COOH+C_2H_5OH \\xrightarrow{conc.\\ H_2SO_4} CH_3COOC_2H_5+H_2O$$\nProduct: ethyl ethanoate.\n4. With acidified potassium dichromate:\n$$C_2H_5OH+2[O]\\rightarrow CH_3COOH+H_2O$$\nProduct: ethanoic acid.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain why carbon does not form $C^{4+}$ or $C^{4-}$ and forms covalent compounds.",
+      "marks": 2
+     },
+     {
+      "text": "Define homologous series and give two consecutive aldehydes.",
+      "marks": 2
+     },
+     {
+      "text": "Draw correct cyclohexane structure / ring formula.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing methane/ethane instead of aldehydes for example",
+    "Forgetting that homologous series members differ by $-CH_2$"
+   ],
+   "alternative": {
+    "stem": "(i) Name a commercially important carbon compound having functional group –OH and write its molecular formula.\n(ii) Write chemical equation to show its reaction with\n(1) Sodium metal\n(2) Excess conc. sulphuric acid\n(3) Ethanoic acid in the presence of an acid catalyst\n(4) Acidified potassium dichromate\nAlso write the name of the product formed in each case.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The commercially important compound is ethanol, $C_2H_5OH$.\n\nIts reactions are:\n1. With sodium:\n$$2C_2H_5OH+2Na\\rightarrow 2C_2H_5ONa+H_2\\uparrow$$\n2. With excess conc. $H_2SO_4$:\n$$C_2H_5OH \\xrightarrow[170^\\circ C]{conc.\\ H_2SO_4} C_2H_4+H_2O$$\n3. With ethanoic acid in presence of acid catalyst:\n$$CH_3COOH+C_2H_5OH \\xrightarrow{conc.\\ H_2SO_4} CH_3COOC_2H_5+H_2O$$\n4. With acidified potassium dichromate:\n$$C_2H_5OH+2[O]\\rightarrow CH_3COOH+H_2O$$",
+    "markingPoints": [
+     {
+      "text": "Name ethanol and give formula.",
+      "marks": 1
+     },
+     {
+      "text": "Write correct equations for reactions with sodium, acid, and oxidising agent.",
+      "marks": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2024-q36",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Co-ordination in plants and animals / brain functions",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 36,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) (i) Distinguish between hormonal co-ordination in plants and animals.\n(ii) Which part of the brain is responsible for–\n(1) intelligence\n(2) riding a bicycle\n(3) vomiting\n(4) controlling hunger\n(iii) How is brain and spinal-cord protected against mechanical injuries?\nOR\n(b) (i) What are tropic movements? Give an example of a plant hormone which (1) inhibits growth and (2) promotes cell division.\n(ii) Explain directional movement of a tendril in pea plant in response to touch. Name the hormone responsible for this movement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) In plants, hormones are generally transported slowly and control growth and movement; in animals, hormones are secreted by endocrine glands, transported by blood and regulate growth, metabolism and body functions.\n(ii)\n1. Intelligence – cerebrum\n2. Riding a bicycle – cerebellum\n3. Vomiting – medulla oblongata\n4. Controlling hunger – hypothalamus\n(iii) The brain is protected by the skull (cranium) and the spinal cord by the vertebral column. Both are also covered by meninges and cushioned by cerebrospinal fluid.\n\nOR\n\n(b)\n(i) Tropic movements are directional growth movements of plants in response to an external stimulus. Abscisic acid inhibits growth and cytokinins promote cell division.\n(ii) In pea tendrils, the side touching the support grows slower than the opposite side, so the tendril bends and coils around the support. The hormone responsible is auxin, which accumulates on the away-from-touch side.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Differentiate hormonal coordination in plants and animals.",
+      "marks": 2
+     },
+     {
+      "text": "Identify correct brain parts for the four functions.",
+      "marks": 2
+     },
+     {
+      "text": "State protective structures of brain and spinal cord.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Swapping cerebrum and cerebellum",
+    "Saying medulla controls intelligence"
+   ],
+   "alternative": {
+    "stem": "(i) What are tropic movements? Give an example of a plant hormone which (1) inhibits growth and (2) promotes cell division.\n(ii) Explain directional movement of a tendril in pea plant in response to touch. Name the hormone responsible for this movement.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Tropic movements are directional growth movements of plants in response to stimuli.\nAn example of a hormone that inhibits growth is abscisic acid (ABA), and one that promotes cell division is cytokinin.\n\nWhen a pea tendril touches a support, auxin redistributes to the side away from the touch. The touched side grows slower, the opposite side grows faster, and the tendril coils around the support. The hormone responsible is auxin.",
+    "markingPoints": [
+     {
+      "text": "Define tropic movements.",
+      "marks": 1
+     },
+     {
+      "text": "Name one inhibitory and one growth-promoting hormone.",
+      "marks": 2
+     },
+     {
+      "text": "Explain tendril bending with auxin.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2024-q37",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Heating effect of electric current",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 37,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "When electric current flows in a purely resistive circuit electrical energy gets fully converted into heat energy. The amount of heat produced ($H$) in the circuit is found to be directly proportional to (i) the square of current ($I^2$) (ii) the resistance ($R$) of the conductor and (iii) the time ($t$) for which current flows. In other words $H=I^2Rt$. Electrical devices such an electric fuse, electric heater, electric iron etc. are all based on this effect called heating effect of electric current.\n\n(a) List two properties of heating elements.\n(b) List two properties of electric fuse.\n(c) Name the principle on which an electric fuse works. Explain how a fuse wire is capable of saving electrical appliances from getting damaged due to accidentally produced high currents.\nOR\n(c) The power of an electric heater is 1100 W. If the potential difference between the two terminals of the heater is 220 V, find the current flowing in the circuit. What will happen to an electric fuse of rating 5A connected in this circuit?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Two properties of heating elements are: high resistivity and high melting point.\n\n(b) Two properties of electric fuse are: low melting point and high conductivity.\n\n(c) An electric fuse works on the heating effect of current. When excessive current flows, heat produced in the fuse wire increases as per Joule's law. The wire melts and breaks the circuit, thereby protecting the appliances from damage.\n\nOR\n\n(c) Using $P=VI$,\n$$I=\\frac{P}{V}=\\frac{1100}{220}=5\\,A$$\nA $5\\,A$ fuse will be at its limiting value; it should not blow under normal operation, but if current exceeds $5\\,A$ it will melt.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "List any two properties of heating element.",
+      "marks": 1
+     },
+     {
+      "text": "List any two properties of fuse wire.",
+      "marks": 1
+     },
+     {
+      "text": "Explain fuse works by heating effect and melts on excess current.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing low resistivity for heating element",
+    "Saying fuse works by magnetic effect"
+   ],
+   "alternative": {
+    "stem": "The power of an electric heater is 1100 W. If the potential difference between the two terminals of the heater is 220 V, find the current flowing in the circuit. What will happen to an electric fuse of rating 5A connected in this circuit?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Using $P=VI$,\n$$I=\\frac{P}{V}=\\frac{1100}{220}=5\\,A$$\nSo the current is $5\\,A$.\nA fuse of rating $5\\,A$ will be just suitable for this circuit; it will not blow under normal conditions, but any current above $5\\,A$ will melt it.",
+    "markingPoints": [
+     {
+      "text": "Calculate current as $5\\,A$.",
+      "marks": 1
+     },
+     {
+      "text": "State that a $5\\,A$ fuse is just suitable and will blow only if current exceeds rating.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2024-q38",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Salts and pH",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 38,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Salts play a very important role in our daily life. Sodium chloride which is known as common salt is used almost in every kitchen. Baking soda is also a salt used in faster cooking as well as in baking industry. The family of salts is classified on the basis of cations and anions present in them.\n\n(a) Identify the acid and base from which Sodium chloride is formed.\n(b) Find the cation and the anion present in Calcium sulphate.\n(c) \"Sodium chloride and washing soda both belong to the same family of salts.\" Justify this statement.\nOR\n(c) Define the term pH scale. Name the salt obtained by the reaction of Potassium hydroxide and Sulphuric acid and give the pH value of its aqueous solution.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Sodium chloride is formed from hydrochloric acid ($HCl$) and sodium hydroxide ($NaOH$).\n\n(b) In calcium sulphate, the cation is $Ca^{2+}$ and the anion is $SO_4^{2-}$.\n\n(c) Sodium chloride and washing soda belong to the same family because both are sodium salts; they contain the same cation $Na^+$.\n\nOR\n\n(c) The pH scale is a scale used to measure the hydrogen ion concentration in a solution.\nThe salt formed by potassium hydroxide and sulphuric acid is potassium sulphate:\n$$2KOH+H_2SO_4\\rightarrow K_2SO_4+2H_2O$$\nIts aqueous solution is neutral, so its pH is $7$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify $HCl$ and $NaOH$ for common salt.",
+      "marks": 1
+     },
+     {
+      "text": "State ions in calcium sulphate correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Justify family of salts by common cation $Na^+$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing sodium carbonate instead of sodium chloride as family member",
+    "Confusing sulfate ion with sulfite"
+   ],
+   "alternative": {
+    "stem": "Define the term pH scale. Name the salt obtained by the reaction of Potassium hydroxide and Sulphuric acid and give the pH value of its aqueous solution.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "pH scale is a scale used to measure the hydrogen ion concentration in a solution.\nThe salt obtained is potassium sulphate, $K_2SO_4$.\nSince it is formed from a strong acid and a strong base, its aqueous solution is neutral with pH $7$.",
+    "markingPoints": [
+     {
+      "text": "Define pH scale.",
+      "marks": 1
+     },
+     {
+      "text": "Name potassium sulphate and state pH 7.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2024-q39",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Regeneration",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 39,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Asexual reproduction involves a single parent to produce offsprings without the formation of gametes. It occurs by the following ways:\nFission, Buddling, Fragmentation, Spore formation and Regeneration. In one of the methods like regeneration, Planaria A is cut horizontally into three pieces- L, M and N and Planaria B is cut vertically into two equal halves –O and P.\n\n(a) Which of the cut pieces of the two Planaria could regenerate to form a complete organism?\n(b) Give an example of another organism which follows the same mode of reproduction as Planaria.\n(c) What is the meaning of 'development' in regeneration?\nOR\n(c) Differentiate between regeneration and fragmentation.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Planaria A is cut into three horizontal pieces L, M, N; Planaria B is cut vertically into two equal halves O and P, each capable of regeneration.",
+   "modelAnswer": "(a) All the cut pieces of Planaria A ($L$, $M$ and $N$) and Planaria B ($O$ and $P$) can regenerate to form complete organisms.\n(b) Hydra is another organism that reproduces by regeneration.\n(c) In regeneration, development means that specialised cells proliferate and differentiate in an organised sequence to form a complete organism.\n\nOR\n\n(c) Regeneration is the process in which a cut body part develops into a complete organism. Fragmentation is a mode of asexual reproduction in which the parent body breaks into fragments and each fragment grows into a new individual.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State that all pieces $L, M, N, O, P$ can regenerate.",
+      "marks": 1
+     },
+     {
+      "text": "Give example: Hydra.",
+      "marks": 1
+     },
+     {
+      "text": "Explain development in regeneration as organised cell division and differentiation.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying only one piece can regenerate",
+    "Confusing regeneration with budding"
+   ],
+   "alternative": {
+    "stem": "Differentiate between regeneration and fragmentation.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Regeneration is the process in which a cut part of the body can develop into a complete organism. Fragmentation is a form of asexual reproduction where the parent body breaks into fragments and each fragment develops into a new individual.",
+    "markingPoints": [
+     {
+      "text": "Define regeneration.",
+      "marks": 1
+     },
+     {
+      "text": "Define fragmentation and contrast the two.",
+      "marks": 1
+     }
+    ]
+   }
+  }
+ ]
+}

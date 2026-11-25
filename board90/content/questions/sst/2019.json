@@ -1,0 +1,1352 @@
+{
+ "subjectId": "sst",
+ "year": 2019,
+ "title": "CBSE Class 10 Social Science Board Paper 2019 (Outside Delhi)",
+ "questions": [
+  {
+   "id": "sst-2019-q1",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Zollverein and economic unification of German states",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 1,
+    "section": "Section-A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Explain the aim to form ‘Zollverein’, a Customs Union, in 1834 in Germany.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The aim of forming the Zollverein in 1834 was to promote economic unity among the German states and remove trade barriers between them.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Promote economic unity among the German states",
+      "marks": 0.5
+     },
+     {
+      "text": "Remove trade barriers between the German states",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing about political unification instead of economic unification",
+    "Mentioning Austria, which was kept out of the union"
+   ],
+   "alternative": {
+    "stem": "Explain the main reason responsible for the eruption of a major protest in Saigon native girls school in Vietnam in 1926.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the Syllabus",
+    "markingPoints": [
+     {
+      "text": "Out of the Syllabus",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q2",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Printing in China and Imperial sponsorship",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 2,
+    "section": "Section-A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why was printing of textbooks sponsored by the Imperial State in China?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Imperial State sponsored the printing of textbooks to promote education and literacy, and to spread the ideas of Confucianism and loyalty to the emperor.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "To promote education and literacy",
+      "marks": 0.5
+     },
+     {
+      "text": "To spread Confucian ideas and loyalty to the emperor",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying it was only for official records",
+    "Missing the role of Confucianism"
+   ],
+   "alternative": {
+    "stem": "Why did Chandu Menon give up the idea of translation of ‘English Novels’ in Malayalam?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the Syllabus",
+    "markingPoints": [
+     {
+      "text": "Out of the Syllabus",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q3",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Rainwater harvesting in Shillong and Tamil Nadu",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 3,
+    "section": "Section-A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How has Shillong solved the problem of acute shortage of water?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Shillong has solved the problem of water shortage by adopting rooftop rainwater harvesting, which helps meet the household water requirement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Rooftop rainwater harvesting is widely practiced",
+      "marks": 0.5
+     },
+     {
+      "text": "It helps meet household water requirement",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing about dams or rivers instead of rooftop harvesting",
+    "Giving the Tamil Nadu method instead of Shillong"
+   ],
+   "alternative": {
+    "stem": "How has Tamil Nadu solved the problem of acute shortage of water?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Tamil Nadu has solved water shortage by making rooftop rainwater harvesting mandatory for all houses under law.",
+    "markingPoints": [
+     {
+      "text": "Adopted rooftop rainwater harvesting",
+      "marks": 0.5
+     },
+     {
+      "text": "Made it mandatory by law for all houses",
+      "marks": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q4",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Alienation among Sri Lankan Tamils",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 4,
+    "section": "Section-A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How did the feeling of alienation develop among the Sri Lankan Tamils?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The feeling of alienation developed because the government adopted discriminatory policies favouring the Sinhalese majority and denied equal opportunities and rights to Tamils in education, employment, language, and culture.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Discriminatory policies favoured the Sinhalese majority",
+      "marks": 0.5
+     },
+     {
+      "text": "Tamils were denied equal opportunities and rights",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only language issue",
+    "Ignoring discrimination in jobs and education"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q5",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Developmental goals of different groups",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 5,
+    "section": "Section-A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "What may be a developmental goal of farmers who depend only on rain for growing crops?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A developmental goal may be better water management, such as rainwater harvesting and efficient irrigation, to ensure better crop yield and livelihood.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Better water management / rainwater harvesting",
+      "marks": 0.5
+     },
+     {
+      "text": "Efficient irrigation to improve crop yield and livelihood",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering in terms of general income only",
+    "Not linking the goal to rainfall dependence"
+   ],
+   "alternative": {
+    "stem": "What may be a developmental goal of urban unemployed youth?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "A developmental goal may be to gain skills and education and get meaningful employment with a stable income.",
+    "markingPoints": [
+     {
+      "text": "Acquire skills and education",
+      "marks": 0.5
+     },
+     {
+      "text": "Get meaningful employment and stable income",
+      "marks": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q6",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Modern and older currency examples",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 6,
+    "section": "Section-A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Give one example each of modern currency and older currency.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "An example of modern currency is the Euro, and an example of older currency is the Roman denarius.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Example of modern currency: Euro",
+      "marks": 0.5
+     },
+     {
+      "text": "Example of older currency: Roman denarius",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving both examples from the same era",
+    "Writing barter goods instead of currency"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q7",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Quality logo for electrical goods",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 7,
+    "section": "Section-A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If you want to purchase an electrical valuable good, what logo would you like to see to confirm its quality?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the Syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the Syllabus",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q8",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Economic hardship in Europe during the 1930s",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 8,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe the great economic hardship that prevailed in Europe during the 1930s.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "During the 1930s, Europe faced severe economic hardship due to the Great Depression. Unemployment rose sharply, poverty spread, agricultural prices fell, and the industrial sector suffered from declining production and demand.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Great Depression caused widespread unemployment and poverty",
+      "marks": 1
+     },
+     {
+      "text": "Agricultural prices fell sharply",
+      "marks": 1
+     },
+     {
+      "text": "Industrial production and demand declined",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only one sector",
+    "Writing about the 1929 crash without explaining its effects"
+   ],
+   "alternative": {
+    "stem": "Describe the serious problem faced by the modern part of Hanoi in 1903.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the Syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of the Syllabus",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q9",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Print culture and reading in Europe",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 9,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How had the printing press created a new culture of reading in Europe? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The printing press created a new culture of reading in Europe by making books cheaper and more available, which increased literacy. It helped spread new ideas and knowledge, and also supported the growth of journalism through the wider circulation of information.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Made books more affordable and increased literacy",
+      "marks": 1
+     },
+     {
+      "text": "Spread new ideas and knowledge",
+      "marks": 1
+     },
+     {
+      "text": "Helped journalism and circulation of information",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Only describing the invention of printing",
+    "Not linking printing to cheaper books and literacy"
+   ],
+   "alternative": {
+    "stem": "How had Charles Dickens depicted the terrible effects of industrialisation on peoples lives and characters? Explain with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the Syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of the Syllabus",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q10",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Alluvial soil and black soil features",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 10,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe any three main features of ‘Alluvial soil’ found in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Alluvial soil is very fertile because it is rich in humus and minerals. It is found mainly in the Indo-Gangetic plains and river valleys. It is deposited by rivers during floods.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Rich in humus and minerals; fertile",
+      "marks": 1
+     },
+     {
+      "text": "Found in Indo-Gangetic plains and river valleys",
+      "marks": 1
+     },
+     {
+      "text": "Deposited by rivers during floods",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing alluvial soil with black soil",
+    "Forgetting its river-deposited nature"
+   ],
+   "alternative": {
+    "stem": "Describe any three main features of ‘Black soil’ found in India.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Black soil is fine-textured and clayey, so it is suitable for cotton cultivation. It is formed from weathered lava rocks and is dark in colour. It has high moisture-retaining capacity and is very fertile in most places.",
+    "markingPoints": [
+     {
+      "text": "Fine-textured, clayey and suitable for cotton",
+      "marks": 1
+     },
+     {
+      "text": "Formed from weathered lava rocks and dark in colour",
+      "marks": 1
+     },
+     {
+      "text": "High moisture retention and fertility",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q11",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Dams and floods",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 11,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "“The dams that were constructed to control floods have triggered floods.” Analyse the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The statement shows the unintended effects of dams. Dams store excess water during heavy rain, but sudden release of water can cause downstream flooding. Also, siltation reduces reservoir capacity over time, increasing flood risk downstream.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Dams are built to regulate water and control floods",
+      "marks": 1
+     },
+     {
+      "text": "Sudden release of water can cause downstream floods",
+      "marks": 1
+     },
+     {
+      "text": "Siltation reduces flood-control capacity over time",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the benefits of dams",
+    "Ignoring the role of siltation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q12",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Concurrent List and division of power",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 12,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Name any two subjects that are included in Concurrent List. How are laws made on these subjects? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two subjects in the Concurrent List are education and forests. On such subjects, both the Union and State governments can make laws. If a bill is passed by the legislature and receives Presidential assent, it becomes law and is applicable to both levels of government.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any two Concurrent List subjects, e.g. education and forests",
+      "marks": 1
+     },
+     {
+      "text": "Both Union and State governments can make laws on these subjects",
+      "marks": 1
+     },
+     {
+      "text": "After passing and Presidential assent, the bill becomes law",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing subjects from the Union List",
+    "Saying only Parliament can make laws"
+   ],
+   "alternative": {
+    "stem": "How is sharing of power between the Union and the State Governments basic to the structure of the Constitution of India? Explain.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Power sharing is basic to the Constitution because it balances national unity with regional diversity. The Constitution divides powers between the Union and the States through the Union, State, and Concurrent Lists. This ensures each government has its own jurisdiction, promoting decentralisation, democracy, and federalism.",
+    "markingPoints": [
+     {
+      "text": "Balances national unity and regional diversity",
+      "marks": 1
+     },
+     {
+      "text": "Power is divided through Union, State and Concurrent Lists",
+      "marks": 1
+     },
+     {
+      "text": "Promotes decentralisation, democracy and federalism",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q13",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Social differences and social division",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 13,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Every social difference does not lead to social division.” Justify the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the Syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the Syllabus",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q14",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Caste in politics",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 14,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How can caste take several forms in politics? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Caste can influence politics in several ways: political parties may be based on caste identities; parties may use caste as a vote bank; caste identities may be mobilised through appeal to grievances; and caste often affects candidate selection in elections. For example, parties may field candidates from influential castes in a constituency.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Caste-based political parties or caste-based support",
+      "marks": 1
+     },
+     {
+      "text": "Caste used as vote banks and for mobilisation",
+      "marks": 1
+     },
+     {
+      "text": "Caste influences candidate selection or electoral strategy",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only one example",
+    "Confusing caste with religion"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q15",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Conservation of crude oil and alternatives",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 15,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Crude oil reserves are limited all over the world. If people continue to extract it at the present rate, the reserves would last only 35 - 40 years more.” Explain any three ways to solve this problem.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Three ways to address the problem are: promoting renewable energy sources like solar and wind, improving energy efficiency in transport and industry, and investing in research and development of alternative fuels such as biofuels, hydrogen fuel cells and electric vehicles.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Promote renewable energy sources",
+      "marks": 1
+     },
+     {
+      "text": "Improve energy efficiency in industries, transport and households",
+      "marks": 1
+     },
+     {
+      "text": "Develop alternative fuels and technologies through R&D",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Only saying ‘use less oil’ without solutions",
+    "Mentioning unrelated conservation measures"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q16",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Banking in rural areas and formal credit",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 16,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why is it necessary to increase a large number of banks mainly in rural areas? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Banks are needed mainly in rural areas so that people get access to banking services and formal credit. This prevents financial exclusion and reduces dependence on moneylenders. Formal banking also offers cheaper and safer loans, helping rural people avoid debt traps.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Rural people lack access to banking services",
+      "marks": 1
+     },
+     {
+      "text": "It reduces financial exclusion and improves access to credit",
+      "marks": 1
+     },
+     {
+      "text": "It helps reduce exploitation by moneylenders and debt traps",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about savings accounts",
+    "Not linking banks to rural credit"
+   ],
+   "alternative": {
+    "stem": "Why are service conditions of formal sector loans better than informal sector? Explain.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Formal sector loans are better because they are regulated by the government and financial institutions. They have fixed guidelines for interest rates, repayment schedules and eligibility, which protect borrowers. Informal loans are usually unregulated, costlier and less transparent.",
+    "markingPoints": [
+     {
+      "text": "Formal loans are regulated and supervised",
+      "marks": 1
+     },
+     {
+      "text": "They follow set standards for interest, repayment and eligibility",
+      "marks": 1
+     },
+     {
+      "text": "Informal loans are unregulated, costlier and riskier",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q17",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Making globalisation fair and its impact on India",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 17,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "How can the Government of India play a major role to make globalisation more fair? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Government of India can make globalisation fair by ensuring that its benefits are shared equitably, regulating foreign investment and trade to protect domestic industries, and strengthening infrastructure and human capital to attract investment and create jobs. For example, policies can support small producers and workers affected by global competition.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ensure benefits of globalisation are distributed equitably",
+      "marks": 1
+     },
+     {
+      "text": "Regulate foreign investment and trade to protect domestic industries",
+      "marks": 1
+     },
+     {
+      "text": "Promote infrastructure and human capital to attract fair investment",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only liberalisation",
+    "Ignoring the role of government regulation"
+   ],
+   "alternative": {
+    "stem": "How has globalisation affected the life of Indians? Explain with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Globalisation has affected Indians both positively and negatively. Positively, it has brought more trade, investment, technology transfer and jobs in sectors like IT, BPOs and e-commerce. Negatively, it has increased inequality, job insecurity in some sectors, and environmental problems. Overall, its impact depends on policies and conditions.",
+    "markingPoints": [
+     {
+      "text": "Positive effects: trade, investment, technology and jobs",
+      "marks": 1.5
+     },
+     {
+      "text": "Negative effects: inequality, job insecurity and environmental damage",
+      "marks": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q18",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Right to be informed in consumer awareness",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 18,
+    "section": "Section-B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How are consumers enjoying the ‘right to be informed’ in their daily life? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the Syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the Syllabus",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q19",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "First World War and economic problems in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 19,
+    "section": "Section-C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "How had the ‘First World War’ created economic problems in India? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The First World War created severe economic problems in India. Trade and commerce were disrupted, which reduced exports and affected industries like jute and cotton. Prices rose sharply, causing inflation and hardship, and the Bengal famine was intensified by war conditions. Indian resources were drained for the British war effort, taxes increased, and forced recruitment burdened people. Agricultural production also declined as many farmers were drawn into the war effort.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "War disrupted trade and commerce and reduced exports",
+      "marks": 1
+     },
+     {
+      "text": "Prices rose sharply, causing inflation and hardship",
+      "marks": 1
+     },
+     {
+      "text": "Indian resources were drained for the British war effort",
+      "marks": 1
+     },
+     {
+      "text": "Taxes increased and forced recruitment burdened the economy",
+      "marks": 1
+     },
+     {
+      "text": "Agricultural production declined as farmers were recruited",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about soldiers and not the economy",
+    "Missing the impact on prices and exports"
+   ],
+   "alternative": {
+    "stem": "How had a variety of cultural processes developed a sense of collective belongingness in India during the 19th century? Explain with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "A sense of collective belongingness developed through the promotion of vernacular languages and literature, revival of traditional art forms and festivals, and the spreading of the idea of a common cultural heritage. Reformers like Raja Ram Mohan Roy and Swami Vivekananda strengthened this feeling. Nationalist organisations also encouraged a shared struggle against British rule and ideas of religious unity.",
+    "markingPoints": [
+     {
+      "text": "Promotion of vernacular languages and literature",
+      "marks": 1
+     },
+     {
+      "text": "Revival of traditional art forms and festivals",
+      "marks": 1
+     },
+     {
+      "text": "Idea of shared cultural heritage and national identity",
+      "marks": 1
+     },
+     {
+      "text": "Shared struggle against British colonialism",
+      "marks": 1
+     },
+     {
+      "text": "Promotion of religious unity",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q20",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Technology and transformation of the world in the nineteenth century",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 20,
+    "section": "Section-C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Describe the role of ‘technology’ in transformation of the world in the nineteenth century.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Technology transformed the world in the nineteenth century in many ways. New machines and tools such as the spinning jenny and power loom revolutionised textile production. Steam engines and railways improved transport and expanded trade and commerce. Telegraph and telephone improved communication and connected distant regions. New energy sources like coal and oil boosted industrial production and mobility. Refrigerated ships made it possible to transport perishable goods over long distances.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "New machines and tools increased industrial production",
+      "marks": 1
+     },
+     {
+      "text": "Steam engines and railways transformed transport and trade",
+      "marks": 1
+     },
+     {
+      "text": "Telegraph and telephone improved communication",
+      "marks": 1
+     },
+     {
+      "text": "Coal and oil supported industrial growth and mobility",
+      "marks": 1
+     },
+     {
+      "text": "Refrigerated ships enabled long-distance transport of perishables",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing inventions without explaining their impact",
+    "Forgetting transport and communication changes"
+   ],
+   "alternative": {
+    "stem": "Describe the life of workers during the nineteenth century in England.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Workers in nineteenth-century England lived harsh lives. They worked long hours, often up to 16 hours a day for six days a week, in factories, mills and mines. Working conditions were unsafe, cramped and poorly ventilated. Wages were low, housing was overcrowded and unsanitary, and there was little job security because machines could replace labour.",
+    "markingPoints": [
+     {
+      "text": "Long hours, low wages and harsh conditions",
+      "marks": 1
+     },
+     {
+      "text": "Unsafe and cramped workplaces",
+      "marks": 1
+     },
+     {
+      "text": "Overcrowded and unsanitary living conditions",
+      "marks": 1
+     },
+     {
+      "text": "No job security / replacement by machines",
+      "marks": 1
+     },
+     {
+      "text": "Workers employed mainly in factories, mines and mills",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q21",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Beverage crops in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 21,
+    "section": "Section-C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Name the two major beverage crops grown in India. Describe their growing areas.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The two major beverage crops grown in India are tea and coffee. Tea is mainly grown in Assam, West Bengal and Tripura in the northeast, especially in the Brahmaputra and Barak valleys and the Darjeeling hills. Coffee is mainly grown in Karnataka, Kerala and Tamil Nadu, especially in the hilly regions of the Western Ghats, with Coorg in Karnataka being a major centre.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Tea and coffee named correctly",
+      "marks": 1
+     },
+     {
+      "text": "Tea grown mainly in Assam, West Bengal and Tripura",
+      "marks": 1
+     },
+     {
+      "text": "Tea growing areas include Brahmaputra/Barak valleys and Darjeeling hills",
+      "marks": 1
+     },
+     {
+      "text": "Coffee grown mainly in Karnataka, Kerala and Tamil Nadu",
+      "marks": 1
+     },
+     {
+      "text": "Coffee growing areas include Western Ghats/Coorg",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing beverage crops with plantation crops generally",
+    "Mixing tea and coffee growing regions"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q22",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Reducing industrial pollution of fresh water",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 22,
+    "section": "Section-C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "How can the industrial pollution of fresh water be reduced? Explain various ways.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Industrial pollution of fresh water can be reduced by installing wastewater treatment plants, using cleaner and non-toxic production processes, and strictly regulating the discharge of pollutants into water bodies. Industries should also create awareness about conservation, use green technologies, and recycle water used in production to reduce freshwater consumption and contamination.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Install pollution control and wastewater treatment measures",
+      "marks": 1
+     },
+     {
+      "text": "Use cleaner, non-toxic production processes and materials",
+      "marks": 1
+     },
+     {
+      "text": "Strictly regulate and monitor discharge into water bodies",
+      "marks": 1
+     },
+     {
+      "text": "Promote awareness and education about freshwater conservation",
+      "marks": 1
+     },
+     {
+      "text": "Use green technologies and recycle water",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about household water pollution",
+    "Missing treatment and regulation measures"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q23",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Democracy and economic inequalities",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 23,
+    "section": "Section-C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "“Democracies do not appear to be very successful in reducing economic inequalities.” Justify the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The statement is justified because economic inequalities are deeply rooted in society and cannot be removed by politics alone. Democratic governments are often influenced by powerful economic interests, and wealthy people can affect policy. Although democracies can introduce progressive taxation, welfare schemes and labour laws to reduce inequality, they often fail to do so effectively. Thus, democracies may reduce inequality only partly, not completely.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Economic inequalities are deeply rooted and cannot be removed by politics alone",
+      "marks": 1
+     },
+     {
+      "text": "Governments are influenced by powerful economic interests",
+      "marks": 1
+     },
+     {
+      "text": "Democracies often fail to address inequality adequately",
+      "marks": 1
+     },
+     {
+      "text": "Democracies can still reduce inequality through taxation and welfare measures",
+      "marks": 1
+     },
+     {
+      "text": "Conclusion that democracies are not very successful overall but can mitigate inequality",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the merits of democracy",
+    "Not explaining why inequality persists"
+   ],
+   "alternative": {
+    "stem": "“Democracy is a better form of government than any other form of government.” Justify the statement.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Democracy is considered better because it allows citizen participation in decision-making, protects individual rights and freedoms, ensures peaceful transfer of power, and promotes accountability and transparency. Though it has limitations such as delay and inefficiency, it remains superior because it respects the people and allows correction of mistakes.",
+    "markingPoints": [
+     {
+      "text": "Participation of citizens in decision-making",
+      "marks": 1
+     },
+     {
+      "text": "Protection of rights and freedoms",
+      "marks": 1
+     },
+     {
+      "text": "Peaceful and non-violent transfer of power",
+      "marks": 1
+     },
+     {
+      "text": "Transparency and accountability in governance",
+      "marks": 1
+     },
+     {
+      "text": "Balanced conclusion acknowledging limitations but superiority of democracy",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2019-q24",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Political party and characteristics",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 24,
+    "section": "Section-C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is a political party? Explain any four characteristics of a political party.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A political party is a group of people who come together to contest elections and hold power in the government. Its characteristics include an organisational structure, an ideology, a political programme or manifesto, and participation in elections. Parties also campaign among voters to gain support.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Definition of a political party",
+      "marks": 1
+     },
+     {
+      "text": "Organisational structure",
+      "marks": 1
+     },
+     {
+      "text": "Ideology",
+      "marks": 1
+     },
+     {
+      "text": "Political programme/manifesto",
+      "marks": 1
+     },
+     {
+      "text": "Participation in elections",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Defining party only as a group of politicians",
+    "Writing only three characteristics"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q25",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Private sector and public sector comparison",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 25,
+    "section": "Section-C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Compare the economic activities of the private sector with that of the public sector.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The private sector is driven by profit, while the public sector works for social welfare and essential services. The private sector is often more efficient, dynamic and flexible, but is guided by market competition. The public sector is controlled by government regulations and provides services like infrastructure, education and healthcare. Both sectors may also work together for common goals.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Private sector is profit-oriented; public sector serves social objectives",
+      "marks": 1
+     },
+     {
+      "text": "Private sector is more efficient/dynamic/flexible",
+      "marks": 1
+     },
+     {
+      "text": "Public sector is regulated by government and provides essential services",
+      "marks": 1
+     },
+     {
+      "text": "Private sector works under market forces and competition",
+      "marks": 1
+     },
+     {
+      "text": "Both sectors can work together for common goals",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing only differences without comparison",
+    "Saying public sector is always inefficient"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2019-q26",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map work: Congress session and Dandi; industrial locations and facilities",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 26,
+    "section": "Section-D"
+   },
+   "type": "map",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(A) Two features ‘a’ and ‘b’ are marked on the given political outline map of India. Identify these features with the help of the following information and write their correct names on the lines marked near them:\n\n(i) The place where the Indian National Congress Session was held.\n(ii) The place where Gandhiji violated the salt law.\n\n(B) Locate and label any three of the following with appropriate symbols on the same given outline political map of India:\n\n(i) Bokaro - Iron and Steel Plant\n(ii) Gandhinagar - Software Technology Park\n(iii) Tarapur - Nuclear Power Plant\n(iv) Salal - Dam\n(v) Tuticorin - Sea Port",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India showing mark (a) in coastal Tamil Nadu near Chennai/Madras, and mark (b) on the Gujarat coast at Dandi. For part (B), the map asks to locate Bokaro (east-central India), Gandhinagar (Gujarat), Tarapur (Maharashtra coast), Salal (Jammu and Kashmir), and Tuticorin (southern Tamil Nadu coast).",
+   "modelAnswer": "(A) The marked places are:\n(a) Chennai (Madras)\n(b) Dandi\n\n(B) Any three of the following can be located and labelled on the map with correct symbols:\n- Bokaro — Iron and Steel Plant\n- Gandhinagar — Software Technology Park\n- Tarapur — Nuclear Power Plant\n- Salal — Dam\n- Tuticorin — Sea Port",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(A) Chennai (Madras) identified correctly",
+      "marks": 1
+     },
+     {
+      "text": "(A) Dandi identified correctly",
+      "marks": 1
+     },
+     {
+      "text": "Any three correct locations from part (B), 1 mark each",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Marking Ahmedabad instead of Dandi",
+    "Locating Tarapur or Bokaro in the wrong state",
+    "Writing only the names without map placement"
+   ],
+   "alternative": null
+  }
+ ]
+}

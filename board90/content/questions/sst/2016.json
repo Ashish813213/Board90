@@ -1,0 +1,1392 @@
+{
+ "subjectId": "sst",
+ "year": 2016,
+ "title": "CBSE Solved Paper Outside Delhi Term-II 2016 – Social Science",
+ "questions": [
+  {
+   "id": "sst-2016-q1",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Metternich's remark on France and Europe",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 1,
+    "section": "Very Short Answer"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Who remarked “when France sneezes the rest of Europe catches cold.”",
+   "options": [
+    "Metternich",
+    "Bismarck",
+    "Napoleon",
+    "Garibaldi"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Metternich.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly identifies Metternich as the author of the remark.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": {
+    "stem": "Who were called colons in Vietnam?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The French colonisers/settlers in Vietnam were called colons.",
+    "markingPoints": [
+     {
+      "text": "States that the French settlers/colonisers in Vietnam were called colons.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2016-q2",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Use of cattle cake as fuel",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 2,
+    "section": "Very Short Answer"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why should the use of cattle cake as fuel be discouraged?",
+   "options": [
+    "It causes air pollution and wastes manure that could be used as fertiliser",
+    "It is too expensive",
+    "It cannot burn at all",
+    "It increases soil fertility"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Use of cattle cake as fuel should be discouraged because burning it causes air pollution and also wastes a useful organic manure resource.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Burning cattle cake causes harmful air pollution / greenhouse gas emissions.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q3",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Pressure groups and political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 3,
+    "section": "Very Short Answer"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Distinguish between Pressure Groups and Political Parties by stating any one point of distinction.",
+   "options": [
+    "Political parties contest elections, pressure groups do not",
+    "Pressure groups form the government, political parties do not",
+    "Pressure groups have no members, political parties do",
+    "Political parties work only in villages"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Political parties contest elections and form the government, whereas pressure groups do not contest elections.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States one correct distinction, e.g. political parties contest elections while pressure groups do not.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q4",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Reasons for multi-party system in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 4,
+    "section": "Very Short Answer"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why did India adopt multi-party system?",
+   "options": [
+    "To promote democratic values and represent diverse interests",
+    "To end elections",
+    "To stop political participation",
+    "To establish one-party rule"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "India adopted a multi-party system to promote democratic values and ensure representation of diverse interests and opinions.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions representation of diverse interests/opinions in democracy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q5",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Sectional interest groups",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 5,
+    "section": "Very Short Answer"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name any two sectional interest groups.",
+   "options": [
+    "Business associations and trade unions",
+    "Political parties and courts",
+    "Schools and hospitals",
+    "Parliament and judiciary"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Any two sectional interest groups are business associations and trade unions.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Names any two sectional interest groups correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q6",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "MNC location decisions",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 6,
+    "section": "Very Short Answer"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why do MNCs set up their offices and factories in those regions where they get cheap labour and other resources?",
+   "options": [
+    "To reduce production costs and increase profit margins",
+    "To help local governments",
+    "To avoid export taxes only",
+    "To increase wages"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "MNCs set up offices and factories where labour and resources are cheap in order to reduce production costs and increase profits.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions reducing production costs / increasing profits.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q7",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Consumer right to compensation",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 7,
+    "section": "Very Short Answer"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If any damage is done to a consumer by a trader, under which consumer right can one move to consumer court to get compensation?",
+   "options": [
+    "Right to seek redressal",
+    "Right to safety",
+    "Right to information",
+    "Right to choose"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "A consumer can move to the consumer court under the Right to Seek Redressal.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the Right to Seek Redressal.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q8",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Need for supervision of formal loans",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 8,
+    "section": "Very Short Answer"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why is the supervision of the functioning of formal sources of loans necessary?",
+   "options": [
+    "To ensure fair, transparent and accountable lending practices",
+    "To stop all lending",
+    "To increase moneylenders' profits",
+    "To reduce savings"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Supervision is necessary to ensure fair, transparent and accountable lending practices.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that supervision ensures fair, transparent and accountable lending.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q9",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Economic hardship in Europe in the 1830s",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 9,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“The decade of 1830 had brought great economic hardship in Europe”. Support the statement with arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The decade of 1830 brought great economic hardship in Europe because:\n\n1. Agricultural productivity declined due to bad weather and crop diseases.\n2. Demand for manufactured goods fell because of recession in the global economy.\n3. Unemployment and poverty increased as displaced rural workers moved to towns and cities.\n\nThese factors together created widespread distress and social unrest in Europe.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions decline in agricultural productivity due to poor weather/crop disease.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions decline in demand for manufactured goods due to recession.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions rise in unemployment and poverty / migration of displaced workers leading to hardship.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one reason instead of three",
+    "Confusing economic hardship with political causes",
+    "Failing to connect rural distress and urban unemployment"
+   ],
+   "alternative": {
+    "stem": "“The Ho Chi Minh Trail became advantageous to Vietnamese in the war against U.S.” Support the statement with arguments.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The Ho Chi Minh Trail became advantageous to the Vietnamese because it formed a vital network of roads and paths through Laos and Cambodia. It helped the North Vietnamese to transport men and supplies to the South, even when roads were bombed. It also enabled guerrilla warfare and kept the resistance supplied and connected. Thus, it played a major role in Vietnam’s struggle against the U.S.",
+    "markingPoints": [
+     {
+      "text": "Explains that the trail was a network for transport of men and supplies.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions that it remained useful despite bombing / difficult terrain.",
+      "marks": 1
+     },
+     {
+      "text": "Links the trail to guerrilla warfare and advantage in resistance.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2016-q10",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Swadeshi Movement flag",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 10,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What type of flag was designed during the ‘Swadeshi Movement’ in Bengal? Explain its main features.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The flag designed during the Swadeshi Movement in Bengal was a tricolour flag with horizontal bands of saffron, white and green.\n\nIts main features were:\n- Saffron stood for courage and sacrifice.\n- White stood for purity and truth.\n- Green stood for faith and chivalry.\n- It had eight lotuses representing the eight provinces of British India.\n- A spinning wheel was placed in the centre, symbolising self-reliance and self-sufficiency.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the flag as a tricolour with saffron, white and green bands.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the symbolism of the colours / eight lotuses / spinning wheel.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions the central spinning wheel or the lotuses representing provinces.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing this flag with the later national flag",
+    "Omitting the symbolism of colours",
+    "Forgetting the spinning wheel or lotuses"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q11",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Plantation workers and Swaraj",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 11,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“The plantation workers in Assam had their own understanding of Mahatma Gandhi and the notion of Swaraj”. Support the statement with arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The plantation workers in Assam had their own understanding of Mahatma Gandhi and Swaraj.\n\n- They saw Gandhi as a leader who could help them improve their living conditions and address their grievances.\n- They interpreted Swaraj as economic and social justice and the right to control their own lives and resources.\n- They expressed this understanding through strikes, demonstrations and boycotts as part of the wider national movement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that workers saw Gandhi as someone who could address their grievances.",
+      "marks": 1
+     },
+     {
+      "text": "Explains their idea of Swaraj as justice / control over their lives and resources.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions protest actions like strikes, demonstrations or boycotts.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing Gandhi’s views instead of workers’ understanding",
+    "Not explaining their idea of Swaraj",
+    "Missing examples of protest"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q12",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Classification of industries by source of raw material",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 12,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Classify industries on the basis of source of raw material. How are they different from each other?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "On the basis of source of raw material, industries are classified into:\n\n1. Agro-based industries: These use agricultural raw materials such as cotton, jute, sugarcane, fruits and vegetables.\n2. Mineral-based industries: These use minerals and ores obtained from mines.\n\nThey differ in:\n- Nature of raw materials used.\n- Their location: agro-based industries are usually near agricultural areas, while mineral-based industries are near mines and mineral deposits.\n- Their distribution and environmental impact.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Classifies industries into agro-based and mineral-based.",
+      "marks": 1
+     },
+     {
+      "text": "Explains agro-based industries correctly with examples.",
+      "marks": 1
+     },
+     {
+      "text": "Explains mineral-based industries / one point of difference correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up agro-based and mineral-based industries",
+    "Writing examples without defining the categories",
+    "Not stating differences"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q13",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Energy conservation and sustainable development",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 13,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "‘Consumption of energy in all forms has been rising all over the country. There is an urgent need to develop a sustainable path of energy development and energy saving’. Suggest and explain any three measures to solve this burning problem.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Three measures to develop a sustainable path of energy development are:\n\n1. Promote renewable energy sources such as solar, wind and hydel power.\n2. Encourage energy conservation and efficiency through awareness campaigns and careful use.\n3. Frame and enforce policies that support sustainable energy use and discourage wastage and pollution.\n\nThese steps will reduce dependence on conventional fuels and help conserve energy for the future.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Suggests use of renewable energy sources.",
+      "marks": 1
+     },
+     {
+      "text": "Encourages energy conservation and efficiency / public awareness.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions policies or regulations that promote sustainable energy and discourage wastage.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only causes of energy shortage",
+    "Mentioning non-renewable sources as solutions",
+    "Not explaining how the measure helps"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q14",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Reducing environmental degradation by industries",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 14,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Suggest any three steps to minimise the environmental degradation caused by the industrial development in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Three steps to minimise environmental degradation caused by industrial development are:\n\n1. Enforce strict pollution control norms and monitoring.\n2. Use green technologies and cleaner sources of energy.\n3. Treat effluents and wastes before releasing them into water bodies or the environment.\n\nThese measures reduce pollution and protect natural resources.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions pollution control norms / monitoring.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions use of green technology / cleaner energy.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions treatment of effluents / waste management / awareness.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving generic environment slogans only",
+    "Not mentioning treatment of effluents",
+    "Writing more than three without clarity"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q15",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Regional political party and recognition criteria",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 15,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is meant by regional political party? State the conditions required to be recognised as a ‘regional political party’.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A regional political party is a political party that operates mainly in a particular region or state.\n\nTo be recognised as a regional political party, it must:\n1. Secure at least 6% of the total votes in an election to the Legislative Assembly of a state.\n2. Win at least 2 seats in the Legislative Assembly.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines regional political party correctly.",
+      "marks": 1
+     },
+     {
+      "text": "States the 6% vote condition.",
+      "marks": 1
+     },
+     {
+      "text": "States the requirement of winning at least 2 Assembly seats.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it a national party",
+    "Giving incorrect vote/seat conditions",
+    "Omitting either one of the conditions"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q16",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Public interest pressure groups",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 16,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What are public interest pressure groups? Describe their functioning.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Public interest pressure groups are groups that work to protect and promote the common good or public welfare rather than the interest of a narrow section.\n\nTheir functioning includes:\n- Raising awareness about public issues.\n- Mobilising public opinion through campaigns, rallies and petitions.\n- Pressuring the government to adopt policies in the public interest.\n- Using democratic methods such as protests, media and legal action.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines public interest pressure groups as groups working for the common good/public welfare.",
+      "marks": 1
+     },
+     {
+      "text": "Explains one or more methods of functioning such as awareness campaigns or mobilisation.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions pressure on government through democratic means / protests / petitions / legal action.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing them with sectional groups",
+    "Writing only examples without defining them",
+    "Ignoring their methods of functioning"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q17",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Challenges before political parties in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 17,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Which three challenges do you feel are being faced by political parties in India? Give your opinion.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Three major challenges faced by political parties in India are:\n\n1. Lack of internal democracy, where a few leaders control most decisions.\n2. Growing role of money and muscle power in elections.\n3. Factionalism and internal conflicts within parties.\n\nThese problems reduce transparency, unity and public trust in parties.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions lack of internal democracy.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions money/muscle power in elections.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions factionalism or internal conflict.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing challenges of democracy in general instead of parties",
+    "Repeating the same idea in different words",
+    "Not naming three distinct challenges"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q18",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Benefits of bank deposits",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 18,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Deposits with the banks are beneficial to the depositers as well as to the nation.” Examine the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Deposits with banks are beneficial to both depositors and the nation.\n\n- Depositors earn interest on their savings, which gives income and safety.\n- Banks use these deposits to give loans to businesses and individuals, which supports economic growth.\n- The nation benefits from an efficient banking system that mobilises savings, allocates resources and promotes financial stability.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Depositors earn interest and gain financial security.",
+      "marks": 1
+     },
+     {
+      "text": "Banks use deposits to lend and support economic growth.",
+      "marks": 1
+     },
+     {
+      "text": "Nation benefits through savings mobilisation, resource allocation and financial stability/inclusion.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Stating only benefits to banks",
+    "Not linking deposits with lending",
+    "Ignoring national benefits"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q19",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Barriers to foreign trade after independence",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 19,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why had the Indian government put barriers to foreign trade and foreign investments after independence? Analyse the reasons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Indian government put barriers to foreign trade and foreign investment after independence because:\n\n1. India wanted to protect domestic industries from foreign competition so they could develop.\n2. The country had limited resources and wanted to conserve foreign exchange and use resources for domestic needs.\n3. The government aimed at self-reliance and reducing dependence on foreign powers.\n\nThese steps were seen as necessary for building a strong national economy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Protect domestic industries from foreign competition.",
+      "marks": 1
+     },
+     {
+      "text": "Conserve scarce resources / foreign exchange.",
+      "marks": 1
+     },
+     {
+      "text": "Promote self-reliance and reduce dependence on foreign powers.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one reason",
+    "Confusing barriers with globalisation policies",
+    "Not mentioning self-reliance"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q20",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Need for rules and regulations in the market",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 20,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Rules and regulations are required for the protection of the consumers in the market place.” Justify the statement with arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Rules and regulations are necessary to protect consumers because:\n\n- They stop traders from exploiting consumers through unfair trade practices.\n- They ensure proper quality, quantity and fair price of goods and services.\n- They provide a legal mechanism for grievance redressal if a consumer is cheated or harmed.\n\nThus, rules and regulations create a fair and safe market for consumers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Prevents exploitation/unfair trade practices.",
+      "marks": 1
+     },
+     {
+      "text": "Ensures quality, quantity and fair price.",
+      "marks": 1
+     },
+     {
+      "text": "Provides grievance redressal / legal protection.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only examples without reasons",
+    "Not mentioning consumer protection explicitly",
+    "Writing about producer regulations instead of consumer protection"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q21",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Napoleon and administrative reforms",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 21,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "“Napoleon had destroyed democracy in France but in the administrative field he had incorporated revolutionary principles in order to make the whole system more rational and efficient.” Analyse the statement with arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Napoleon destroyed democracy in France by becoming a dictator, but in administration he introduced many revolutionary principles.\n\n- All privileges based on birth were removed.\n- Equality before law was established.\n- The right to property was recognised.\n- Administrative divisions were simplified.\n- The feudal system was abolished and peasants were freed from serfdom and manorial dues.\n\nThese reforms made the administrative system more rational, uniform and efficient, even though democracy was curtailed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that Napoleon destroyed democracy / became authoritarian.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions removal of birth-based privileges and equality before law.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions right to property / simplified administrative divisions.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions abolition of feudalism and freeing of peasants.",
+      "marks": 1
+     },
+     {
+      "text": "Concludes that reforms made the system rational and efficient.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Discussing only Napoleon’s military life",
+    "Ignoring the administrative reforms",
+    "Failing to balance destruction of democracy with reforms"
+   ],
+   "alternative": {
+    "stem": "“The peace negotiations in Geneva followed the division of Vietnam that set in motion a series of events that turned Vietnam into a battle field.” Analyse the statement with arguments.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The Geneva negotiations divided Vietnam into North and South Vietnam along the 17th parallel. This division did not bring peace; instead, it created political conflict and tension. The South was supported by the U.S., while the North was led by the communists. The division led to increasing interference by foreign powers, civil conflict, and finally a full-scale war that turned Vietnam into a battlefield.",
+    "markingPoints": [
+     {
+      "text": "Mentions division of Vietnam at Geneva along the 17th parallel.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that the division created political conflict / tension.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions foreign intervention and support to South/North.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that this led to civil war / battlefield situation.",
+      "marks": 1
+     },
+     {
+      "text": "Shows the chain of events clearly and logically.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2016-q22",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Withdrawal of Civil Disobedience Movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 22,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Why did Mahatma Gandhi decide to call off the Civil Disobedience Movement? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Mahatma Gandhi decided to call off the Civil Disobedience Movement because the situation had become violent and the government had launched severe repression.\n\n- After the arrest of Indian leaders, there were violent protests in many places, including Peshawar.\n- After Gandhiji’s arrest, workers attacked police stations, government offices, courts and railway stations.\n- The government responded brutally: women and children were beaten, satyagrahis were attacked, and around 100,000 people were detained.\n- Lord Irwin then invited Gandhiji for talks, leading to the Gandhi-Irwin Pact.\n\nIn these circumstances, Gandhi felt it was necessary to withdraw the movement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions violent protests after arrests.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions attacks on government property / escalation by workers.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions brutal repression by the government.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions Gandhi-Irwin Pact / talks with Lord Irwin.",
+      "marks": 1
+     },
+     {
+      "text": "States that Gandhi called off the movement because of these circumstances.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the movement failed without explanation",
+    "Ignoring government repression",
+    "Not mentioning the Gandhi-Irwin Pact"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q23",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Conservation of minerals",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 23,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Explain the importance of conservation of minerals. Highlight any three measures to conserve them.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Minerals are important to conserve because they are finite, non-renewable resources and take millions of years to form. Once exhausted, they cannot be quickly replaced.\n\nMeasures to conserve minerals:\n1. Use minerals in a planned and sustainable manner.\n2. Promote recycling and reuse of mineral-based products.\n3. Adopt efficient mining and processing methods to reduce waste and environmental damage.\n4. Develop alternatives and reduce unnecessary consumption.\n\nConservation is essential for future generations and for environmental balance.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains that minerals are finite / non-renewable / take millions of years to form.",
+      "marks": 1
+     },
+     {
+      "text": "States importance of conservation for future generations / sustainability.",
+      "marks": 1
+     },
+     {
+      "text": "Suggests planned and sustainable use.",
+      "marks": 1
+     },
+     {
+      "text": "Suggests recycling and reuse.",
+      "marks": 1
+     },
+     {
+      "text": "Suggests efficient mining/processing or alternatives to reduce waste.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only conservation methods without importance",
+    "Saying minerals are renewable",
+    "Giving vague measures without explanation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q24",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Roadways versus railways in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 24,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "“Roadways still have an edge over railways in India.” Support the statement with arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Roadways still have an edge over railways in India because:\n\n- They provide better connectivity to remote areas, villages and small towns.\n- They are more accessible and allow door-to-door travel.\n- For short distances, they are often more cost-effective.\n- They are flexible for freight transport and can carry goods directly to destinations.\n- They offer better last-mile connectivity.\n\nHence, despite the importance of railways, road transport remains more useful in many parts of India.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Connectivity to remote areas, villages and towns.",
+      "marks": 1
+     },
+     {
+      "text": "Accessibility and door-to-door service.",
+      "marks": 1
+     },
+     {
+      "text": "Cost-effectiveness for short distances.",
+      "marks": 1
+     },
+     {
+      "text": "Useful for freight transport / direct delivery of goods.",
+      "marks": 1
+     },
+     {
+      "text": "Better last-mile connectivity / flexibility.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Stating only one advantage",
+    "Comparing speed instead of accessibility/connectivity",
+    "Ignoring freight and last-mile connectivity"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q25",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Popular struggle of Bolivia",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 25,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Describe the popular struggle of Bolivia.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "In Bolivia, people rose in a popular struggle against the privatisation of water. The government handed over the city’s water supply to a multinational company, which sharply increased water charges. Ordinary people, workers and farmers united in protest. They held strikes, demonstrations and road blockades. The movement forced the government to withdraw the contract. This struggle became famous as the ‘water war’ and showed the power of collective action by citizens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions privatisation of water / rise in water charges.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions united public protest by people, workers and farmers.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions methods like strikes, demonstrations or road blockades.",
+      "marks": 1
+     },
+     {
+      "text": "States that the government had to withdraw the contract.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies it as the ‘water war’ / shows power of popular struggle.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Bolivia with another country",
+    "Writing about elections instead of the water struggle",
+    "Not mentioning the reason for the protest"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q26",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Political parties and democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 26,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "“Political parties are a necessary condition for a democracy”. Analyse the statement with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Political parties are necessary for democracy because:\n\n- They provide representation and allow citizens to participate in politics.\n- They help voters express their preferences and compete for power through peaceful elections.\n- They make the government accountable and act as a check on its actions.\n- Opposition parties criticise the government and offer alternative policies.\n- In India, parties like the Congress and BJP have shaped political life by representing different ideologies and interests.\n\nTherefore, democracy cannot function properly without political parties.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Political parties provide representation and participation.",
+      "marks": 1
+     },
+     {
+      "text": "They allow peaceful competition for power through elections.",
+      "marks": 1
+     },
+     {
+      "text": "They make government accountable / act as a check.",
+      "marks": 1
+     },
+     {
+      "text": "Opposition provides criticism and alternative policies.",
+      "marks": 1
+     },
+     {
+      "text": "Supports with example(s) such as Congress/BJP or Indian democracy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only functions without linking to democracy",
+    "Using examples without explanation",
+    "Confusing parties with pressure groups"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q27",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Formal sector loans for poor farmers and workers",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 27,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "How can the formal sector loans be made beneficial for poor farmers and workers? Suggest any five measures.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Formal sector loans can be made beneficial for poor farmers and workers by:\n\n1. Expanding bank and cooperative lending to rural poor people.\n2. Providing cheap and affordable credit.\n3. Ensuring that loans are available to everyone without discrimination.\n4. Promoting Self Help Group (SHG) bank linkage.\n5. Increasing the number of banks and cooperatives in rural areas.\n\nThese steps will reduce dependence on moneylenders and make credit more accessible.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Increase lending by banks/cooperatives to poor people in rural areas.",
+      "marks": 1
+     },
+     {
+      "text": "Provide cheap and affordable credit.",
+      "marks": 1
+     },
+     {
+      "text": "Ensure wider and fair access to loans.",
+      "marks": 1
+     },
+     {
+      "text": "Promote SHG bank linkage.",
+      "marks": 1
+     },
+     {
+      "text": "Increase banks/cooperatives in rural areas.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one or two measures",
+    "Ignoring affordability of credit",
+    "Not connecting measures to reducing dependence on moneylenders"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q28",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Impact of globalisation on Indian economy",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 28,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Describe the impact of Globalization on Indian economy with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Globalisation has had a major impact on the Indian economy:\n\n- Foreign trade increased, and Indian goods and services reached global markets.\n- Foreign direct investment grew, bringing in multinational companies and new jobs.\n- Technology transfer improved production and quality in many sectors.\n- Cultural exchange increased, affecting lifestyles, fashion and consumption.\n- Employment grew in sectors like IT and BPO.\n\nExamples include the growth of software exports, the presence of multinational companies, and the expansion of IT-related jobs in India.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Increase in foreign trade / exports and imports.",
+      "marks": 1
+     },
+     {
+      "text": "Growth of foreign direct investment and multinational companies.",
+      "marks": 1
+     },
+     {
+      "text": "Transfer of technology / improved productivity.",
+      "marks": 1
+     },
+     {
+      "text": "Cultural exchange / lifestyle changes.",
+      "marks": 1
+     },
+     {
+      "text": "Employment growth in IT/BPO or similar sectors with example.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only positive or only negative effects",
+    "Not giving examples",
+    "Confusing globalization with liberalisation only"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q29",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Locate historical places on political map of India",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 29,
+    "section": "Map Work"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Three features (a), (b) and (c) are marked on the given political outline map of India. Identify these features with the help of the following information and write their correct names on the lines marked in the map:\n\n(i) The place where cotton mill workers organised Satyagraha.\n(ii) The place related to the calling off the Non-Cooperation Movement.\n(iii) The place where the Indian National Congress Session September 1920, was held.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India with three marked points. (a) is in western India near Gujarat; (b) is in north-central India in present Uttar Pradesh; (c) is in eastern India in West Bengal near the coast.",
+   "modelAnswer": "(a) Ahmedabad\n(b) Chauri-Chaura\n(c) Calcutta (Kolkata)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Marks Ahmedabad for cotton mill workers’ Satyagraha.",
+      "marks": 1
+     },
+     {
+      "text": "Marks Chauri-Chaura as the place related to calling off the Non-Cooperation Movement.",
+      "marks": 1
+     },
+     {
+      "text": "Marks Calcutta (Kolkata) for the Indian National Congress Session of September 1920.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Ahmedabad with Surat or Mumbai",
+    "Writing Chauri-Chaura as Chauri-Chauri",
+    "Calling Calcutta by an unrelated city name"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2016-q30",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Locate resources and industries on political map of India",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 30,
+    "section": "Map Work"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "On the given political outline map of India locate and label the following with appropriate symbols:\n\n(i) Oil Field Digboi\n(ii) Iron and Steel Plant-Bhilai\n(iii) Major Sea Port-Kochi",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India with three marked locations. (a) is in north-eastern India in Assam; (b) is in central-eastern India in Chhattisgarh; (c) is on the south-west coast of India in Kerala.",
+   "modelAnswer": "(a) Digboi\n(b) Bhilai\n(c) Kochi",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Locates Digboi oil field correctly in Assam.",
+      "marks": 1
+     },
+     {
+      "text": "Locates Bhilai iron and steel plant correctly in Chhattisgarh.",
+      "marks": 1
+     },
+     {
+      "text": "Locates Kochi major sea port correctly in Kerala.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Digboi with other Assam oil fields",
+    "Marking Bhilai in the wrong state",
+    "Placing Kochi on the east coast instead of Kerala coast"
+   ],
+   "alternative": null
+  }
+ ]
+}

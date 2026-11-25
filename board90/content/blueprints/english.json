@@ -1,0 +1,81 @@
+{
+ "id": "english",
+ "title": "English Language & Literature (184)",
+ "durationMin": 180,
+ "totalMarks": 80,
+ "sections": [
+  {
+   "label": "A",
+   "title": "Reading skills",
+   "guideMin": 40,
+   "slots": [
+    {
+     "types": [
+      "passage"
+     ],
+     "marks": 10,
+     "count": 2
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": "Grammar & creative writing",
+   "guideMin": 45,
+   "slots": [
+    {
+     "types": [
+      "grammar"
+     ],
+     "marks": 10,
+     "count": 1
+    },
+    {
+     "types": [
+      "writing"
+     ],
+     "marks": 5,
+     "count": 2
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": "Literature",
+   "guideMin": 95,
+   "slots": [
+    {
+     "types": [
+      "extract"
+     ],
+     "marks": 5,
+     "count": 2
+    },
+    {
+     "types": [
+      "sa"
+     ],
+     "marks": 12,
+     "count": 1,
+     "note": "Any 4 of 5, First Flight"
+    },
+    {
+     "types": [
+      "sa"
+     ],
+     "marks": 6,
+     "count": 1,
+     "note": "Any 2 of 3, Footprints"
+    },
+    {
+     "types": [
+      "la"
+     ],
+     "marks": 6,
+     "count": 2
+    }
+   ]
+  }
+ ],
+ "verifiedFrom": "CBSE 2024 board paper general instructions; re-check against the 2026-27 Sample Question Paper"
+}

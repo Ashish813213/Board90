@@ -1,0 +1,493 @@
+{
+ "subjectId": "english",
+ "year": 2018,
+ "title": "CBSE Class 10 English Language & Literature Board Paper (2018) — Delhi/Outside Delhi (Solved)",
+ "questions": [
+  {
+   "id": "english-2018-q1",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: Floating Post Office in Srinagar",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 8,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the passage and answer any eight of the following questions:\n\n(i) What is the location of the Floating Post Office in Srinagar?\n(ii) What is special about the seal used in the post office?\n(iii) How is the post office helpful in promoting tourism?\n(iv) Who renamed the post office as ‘Floating Post Office’?\n(v) What are the two rooms of the post office used for?\n(vi) How is the post office beneficial to the locals?\n(vii) What is the greatest fear that the post office has?\n(viii) How is the post office a big boon to the people?\n(ix) Find the word from the passage which means the same as ‘attraction’. (para 5)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1.1 (i) The Floating Post Office is located on a maroon houseboat on the western edge of Dal Lake in Srinagar.\n\n(ii) The seal is unique. It carries the date, the address, and the design of a boatman rowing a shikara on Dal Lake.\n\n(iii) It promotes Kashmir as a tourist destination because letters posted from here carry pictures of Dal Lake and Srinagar city across the world.\n\n(iv) The chief postmaster, John Samuel, renamed it ‘Floating Post Office’.\n\n(v) One room is used as the office and the other is a small museum tracing the philatelic history of the state postal department.\n\n(vi) It is beneficial to the locals because about ₹1–2 crore is deposited every month by the communities living in and around Dal Lake.\n\n(vii) Its greatest fear is a repeat of the 2014-like floods, which could carry the houseboat away uncontrollably.\n\n(viii) It is a big boon because it remains naturally cool; there is no need for a fan at any time of the year.\n\n(ix) The word is ‘fascination’.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any eight correct answers from the passage, 1 mark each.",
+      "marks": 8
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only ‘Dal Lake’ without mentioning Srinagar/houseboat location clearly.",
+    "Missing the special boatman/shikara design in the seal.",
+    "Giving a vague answer for tourism promotion without mentioning the scenic pictures on letters."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2018-q2",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: Smart phones and their uses and drawbacks",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 12,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the passage and answer:\n\n2.1 On the basis of your reading of the passage, answer any four of the following questions in 30–40 words each:\n(i) How are smart phones helpful in communication?\n(ii) What are the benefits of mobile phones for the young generation?\n(iii) How can mobile phones be considered ‘lifesavers’?\n(iv) Mention any two demerits of mobile phones.\n(v) How is a prepaid card useful to mobile phone users?\n\n2.2 On the basis of your reading of the passage, answer any four of the following:\n(a) In para 1, synonym of ‘innovation’ is ________.\n(b) Mobile internet can provide access to:\n(c) Grown-ups should _________ the use of new technology by the young people.\n(d) Meaning of the word ‘adverse’ in para 4 is:\n(e) According to the passage, one can opt for __________ plan if prepaid plan doesn’t suit.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "2.1\n(i) Smart phones have made communication effective and instant. They help people convey messages across the globe to loved ones quickly and without spending much money.\n\n(ii) For the young generation, smart phones help broaden minds and improve skills through online research. They also help students look up new words and complete assignments on time through online teaching.\n\n(iii) Mobile phones are lifesavers in emergencies. They can also help prevent crimes by allowing people to pass information to the security forces in time.\n\n(iv) Any two demerits:\n• They can become addictive for young people.\n• They may lead to involvement in undesirable internet activities.\n• They may adversely affect academic performance.\n\n(v) A prepaid card allows users to load talk time or text credits without a long-term contract. It can be recharged through credit/debit cards or by buying prepaid cards.\n\n2.2\n(a) invention\n(b) emails\n(c) monitor\n(d) negative\n(e) monthly",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "2.1: Any four answers, 2 marks each. Award 1 mark for each relevant content point, 1 mark for expression/clarity.",
+      "marks": 8
+     },
+     {
+      "text": "2.2: Any four correct options, 1 mark each.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining smart phones only as entertainment devices and missing communication/research benefits.",
+    "Confusing ‘lifesaver’ with general usefulness instead of emergency and crime prevention use.",
+    "Choosing ‘production’ or ‘positive’ in vocabulary items by guessing rather than context."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2018-q3",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Article writing: Ill effects of too much television on students",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "You are Pratibha/Rahul of Class X. Write an article in 100–120 words on ‘Ill effects on students of too much of television’. You can use the following clues:\n– Increasing addiction\n– A great variety of programmes\n– Easy availability\n– Neglect of studies\n– Drop in academic performance\n– Result – poor physical and mental health",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Ill Effects on Students of Too Much Television\nBy Pratibha\n\nIn today’s fast-paced world, television has become an integral part of our lives, offering a great variety of programmes that cater to different interests. However, excessive television viewing among students has several harmful effects.\n\nFirst, the increasing addiction to television diverts students from studies and other useful activities. With easy availability of channels and programmes, many students spend long hours in front of the screen. This leads to neglect of studies and a drop in academic performance.\n\nMoreover, too much television affects health. It causes poor eyesight, obesity, lack of exercise, and mental fatigue. Students also lose concentration and become less disciplined.\n\nThus, television should be watched in moderation. Students must manage their time wisely and give priority to studies, physical activity, and healthy habits.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format: title/byline and article format.",
+      "marks": 1
+     },
+     {
+      "text": "Content: explains the ill effects using relevant points from the clues.",
+      "marks": 4
+     },
+     {
+      "text": "Accuracy: grammar, spelling, sentence structure.",
+      "marks": 1.5
+     },
+     {
+      "text": "Fluency and coherence.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing a speech or essay instead of an article format.",
+    "Mentioning only ‘TV is bad’ without explaining effects on studies and health.",
+    "Exceeding the word limit heavily or ignoring the given clues."
+   ],
+   "alternative": {
+    "stem": "You are Prabhu Kumar/Parvati of I7E, Ravi Dass Road, Kochi. Write a letter in 100–120 words to the editor of a newspaper about the nuisance caused by loudspeakers in the city during examination days drawing attention of the concerned authorities to the problem.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "17E, Ravi Dass Road\nKochi\n14th July, 2018\nThe Editor\nThe Times of India\nKochi\n\nSubject: Nuisance caused by loudspeakers during examination days\n\nDear Sir/Madam,\n\nThrough the columns of your esteemed newspaper, I wish to draw the attention of the concerned authorities to the nuisance caused by loudspeakers in our city during examination days. Their loud and continuous use disturbs students badly and creates an unhealthy atmosphere for study.\n\nThis is the time when students need peace and concentration, but the blaring sound prevents them from preparing well. It also affects their health and mental balance.\n\nI request the authorities to enforce strict rules on the use of loudspeakers, especially near schools and colleges during exams.\n\nYours truly,\nPrabhu Kumar",
+    "markingPoints": [
+     {
+      "text": "Format: sender’s address, date, receiver’s address, subject, salutation and closing.",
+      "marks": 1
+     },
+     {
+      "text": "Content: explains the nuisance and appeals for action.",
+      "marks": 4
+     },
+     {
+      "text": "Accuracy.",
+      "marks": 1.5
+     },
+     {
+      "text": "Fluency.",
+      "marks": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2018-q4",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Story writing",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Complete the story in 150–200 words which begins as the following:\nThere was a joint family of six members including grandparents. It was the 75th birthday of the grandmother and the family planned to celebrate ............\n\nOR\nWrite a story in 150–200 words with the help of the following outline:\nTortoise and hare – good friends – tortoise – known for his slow speed – hare has fast speed – makes fun of tortoise – challenges him – referee selected – race starts – hare overconfident – takes a nap – tortoise wins.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A Legacy of Love: Honoring Grandmother’s 75th Birthday in a Joint Family\n\nThere was a joint family of six members, including grandparents. It was the 75th birthday of the grandmother, and the family planned to celebrate it in a special way. Everyone wanted to make the day memorable for her.\n\nThe family decided to organise a surprise party at their ancestral home. The children and grandchildren decorated the house with flowers and lights. They made a scrapbook of memories and prepared her favourite dishes. In the evening, relatives and close friends arrived, and the house was filled with laughter and joy.\n\nWhen the grandmother entered, she was overwhelmed with happiness. Each family member blessed her and expressed love and gratitude. The grandchildren presented their handmade scrapbook, which brought tears to her eyes.\n\nThe celebration not only honoured the grandmother but also strengthened the family bond. It became a beautiful memory for everyone.\n\nOR\n\nThe Hare and the Tortoise\n\nOnce upon a time, there lived a tortoise and a hare who were good friends. The tortoise was famous for his slow speed, while the hare was known for his speed and agility. One day, the hare made fun of the tortoise and challenged him to a race. The animals of the forest decided to choose a referee.\n\nThe race began. The hare raced ahead and soon became overconfident. Thinking he had plenty of time, he lay down under a tree and fell asleep. Meanwhile, the tortoise kept moving steadily without stopping.\n\nWhen the hare woke up, he found the tortoise close to the finish line. He ran as fast as he could, but it was too late. The tortoise won the race.\n\nThe hare learned a lesson that slow and steady wins the race.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Title/intro and a meaningful storyline.",
+      "marks": 1
+     },
+     {
+      "text": "Coherent development of events.",
+      "marks": 4
+     },
+     {
+      "text": "Accuracy and language control.",
+      "marks": 2.5
+     },
+     {
+      "text": "Fluency and expression.",
+      "marks": 2.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not maintaining past tense and sequence of events throughout the story.",
+    "Forgetting the moral/ending in the hare-tortoise story.",
+    "Writing a very short narrative that does not reach the required length."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2018-q5",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Editing: error correction",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The following paragraph has not been edited. There is an error in each line. Write the error as well as the correction as shown in the example. Do any four.\n\nIn the prisoner’s room a candle is burning dimly. A prisoner himself sat by the table. Only him back, the hair by his head, and his hands are visible from outside through any window.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) A → The\n(b) him → his\n(c) by → on\n(d) are → were\n(e) any → the",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any four correct error-correction pairs, 1 mark each.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Changing the sentence meaning instead of correcting only the underlined/incorrect word.",
+    "Writing only the corrected word but not the error-correction pair as required.",
+    "Missing the article correction in line (a)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2018-q6",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Sentence reordering",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Rearrange the following words/phrases to form meaningful sentences. Do any four.\n\n(i) work and play / things / different / parents see / as two\n(ii) is a / of time / they / waste / think / that playing\n(iii) important / games / studies / are as / as\n(iv) a student / to both / proper / should / attention / pay\n(v) can / life / only / succeed / he / in / then",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Parents see work and play as two different things.\n(ii) They think that playing is a waste of time.\n(iii) Games are as important as studies.\n(iv) A student should pay proper attention to both.\n(v) Only then can he succeed in life.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any four correct sentences, 1 mark each.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Keeping the given word order without adjusting articles and auxiliaries.",
+    "Missing ‘as…as’ structure in sentence (iii).",
+    "Writing grammatically correct but incomplete sentences."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2018-q7",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Gap filling with correct grammar",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Fill in any four of the blanks in the paragraph given below with the help of options that follow:\n\nThe modern student ___(a)___ the importance ___(b)___ physical exercise. He spends one to two hours in open air ___(c)___ he takes part in different sports. However, care should ___(d)___ not to overstrain ___(e)___ body.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) understands\n(b) of\n(c) where\n(d) be taken\n(e) the",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any four correct answers, 1 mark each.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using ‘understand’ instead of ‘understands’ with singular subject.",
+    "Choosing the wrong preposition in blank (b).",
+    "Missing the passive construction ‘be taken’ in blank (d)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2018-q8",
+   "subjectId": "english",
+   "chapterId": "ff-the-proposal",
+   "inSyllabus": true,
+   "topic": "Literature extract: The Proposal / The Tale of Custard the Dragon",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the extract and answer the questions that follow:\n\n“But, please, Stephen Stepanovitch, how can they be yours? Do be a reasonable man! My aunt’s grandmother gave the Meadows for the temporary and free use of your grandfather’s peasants. The peasants used the land for forty years and got accustomed to it as if it was their own, when it happened that ............\n\n(a) Who is the speaker of the above lines?\n(b) Why did his aunt’s grandmother give the meadows?\n(c) Why did the peasants treat the land as their own?\n(d) What light do these lines throw on the speaker’s character?\n\nOR\n\nBelinda tickled him, she tickled him unmerciful,\nInk, Blink and Mustard, they rudely called him Percival,\nThey all sat laughing in the little red wagon\nAt the realio, trulio, cowardly dragon.\n\n(a) Who was tickled by Belinda?\n(b) Why did she tickle ‘him’?\n(c) Who are Ink, Blink and Mustard?\n(d) Why did they all laugh at ‘him’?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Answer 8 (from The Proposal)\n(a) The speaker is Natalya.\n(b) Her aunt’s grandmother gave the Meadows for the temporary and free use of Stephen Stepanovitch’s grandfather’s peasants.\n(c) The peasants treated the land as their own because they had used it for forty years and had become accustomed to it.\n(d) These lines show that Natalya is assertive and confident. She strongly defends her point of view.\n\nOR\n\nAnswer 8 (from The Tale of Custard the Dragon)\n(a) Custard the dragon was tickled by Belinda.\n(b) She tickled him because she considered him a coward and wanted to make fun of him.\n(c) Ink is a kitten, Blink is a mouse, and Mustard is a dog; they are Belinda’s pets.\n(d) They laughed at him because he was called a cowardly dragon and asked for a cage for safety.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any four correct sub-answers, 1 mark each.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up the speakers and characters in ‘The Proposal’.",
+    "Describing the meadows ownership without mentioning the forty years of use.",
+    "In the dragon extract, identifying Ink/Blink/Mustard incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2018-q9",
+   "subjectId": "english",
+   "chapterId": "ff-glimpses-of-india",
+   "inSyllabus": true,
+   "topic": "Short answer questions from literature",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer any four of the following questions in 30–40 words each:\n\n(a) Why did Matilda (Mme Loisel) leave the ball in a hurry? What does it show about her character?\n(b) What was Horace Danby’s hobby? How did he manage to fulfill it?\n(c) ‘He senses first responsibility’ – What responsibility is referred to here? (The Ball Poem)\n(d) In which queer way did Anil make a living? (The Thief’s Story)\n(e) What excited Rajvir? Why did Pranjol not share his excitement?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Matilda left the ball in a hurry because she did not have suitable wraps to cover herself in the cold morning air. This shows that she was insecure, proud, and dissatisfied with her social position.\n\n(b) Horace Danby’s hobby was reading expensive books. He fulfilled this habit by robbing a rich house every year and using the stolen money to buy books.\n\n(c) The responsibility referred to is the responsibility of accepting loss. The poet says a child must learn to bear the loss of the ball and understand that possessions are temporary.\n\n(d) Anil made a living by writing for magazines and selling his books to publishers. He earned money in an irregular, unusual way—sometimes borrowing and sometimes lending.\n\n(e) Rajvir was excited by the tea plantations in Assam. Pranjol was not excited because he was born there and was already used to seeing them.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any four answers, 2 marks each.",
+      "marks": 8
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving plot summary without directly answering the asked reason or meaning.",
+    "Confusing the ball poem’s ‘responsibility’ with general responsibility.",
+    "Mixing Rajvir’s excitement with Pranjol’s background and upbringing."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2018-q10",
+   "subjectId": "english",
+   "chapterId": "ff-the-sermon-at-benares",
+   "inSyllabus": true,
+   "topic": "Long answer: Buddha’s lesson on death and suffering",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer the following question in 100–120 words:\n\nWhat lesson on death and suffering did the Buddha teach Gotami in the chapter, ‘The Sermon at Benaras’?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the Syllabus\n\nOR\n\nGautama Buddha taught Kisa Gotami a profound lesson on death and suffering. He asked her to bring a handful of mustard seeds from a house where no one had died. Through this task, she realised that such a house did not exist and that death is universal and inevitable.\n\nBuddha explained that life is fleeting, full of pain, and subject to death. He compared human life to an earthen vessel made by a potter, which must eventually break. He also said that ripe fruits are always in danger of falling, just as mortal beings are always exposed to death. No one, whether young or old, can escape it.\n\nThus, Buddha taught her to accept the truth of impermanence and to overcome grief by understanding that death is a natural part of existence.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Main question: no answer provided in the source (out of syllabus).",
+      "marks": 0
+     },
+     {
+      "text": "Alternative: explains universality of death through the mustard seed episode.",
+      "marks": 2
+     },
+     {
+      "text": "Alternative: mentions Buddha’s comparisons of life with an earthen vessel and ripe fruit.",
+      "marks": 2
+     },
+     {
+      "text": "Alternative: states the lesson of impermanence and acceptance of suffering.",
+      "marks": 2
+     },
+     {
+      "text": "Alternative: presents a coherent concluding understanding for Kisa Gotami.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the mustard-seed story without stating the lesson.",
+    "Forgetting Buddha’s comparisons and the idea of universality of death.",
+    "Using too few points for an 8-mark long answer."
+   ],
+   "alternative": {
+    "stem": "What lesson on death and suffering did the Buddha teach Gotami in the chapter, ‘The Sermon at Benaras’?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Gautama Buddha taught Kisa Gotami a profound lesson on death and suffering. He asked her to bring a handful of mustard seeds from a house where no one had died. Through this task, she realised that such a house did not exist and that death is universal and inevitable.\n\nBuddha explained that life is fleeting, full of pain, and subject to death. He compared human life to an earthen vessel made by a potter, which must eventually break. He also said that ripe fruits are always in danger of falling, just as mortal beings are always exposed to death. No one, whether young or old, can escape it.\n\nThus, Buddha taught her to accept the truth of impermanence and to overcome grief by understanding that death is a natural part of existence.",
+    "markingPoints": [
+     {
+      "text": "States that death is universal and inevitable.",
+      "marks": 2
+     },
+     {
+      "text": "Explains the mustard seed episode and the realization it brings.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions Buddha’s comparisons to an earthen vessel/ripe fruits.",
+      "marks": 2
+     },
+     {
+      "text": "Concludes with acceptance of impermanence and freedom from grief.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2018-q11",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Long answer: out of syllabus alternatives",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer the following question in 200–250 words:\n\nHelen Keller’s determination to study and compete with the normal children helps her to enter Radcliffe College. What does this show about her personality?\n\nOR\nDescribe how Miss Sullivan succeeds in helping Helen Keller achieve her aim in life.\n\nOR\nDescribe the importance of diary in Anne Frank’s life.\n\nOR\nWhat problems do Margot and Anne face with regard to the way their parents treat them?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the Syllabus",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "No answer provided in the supplied solved paper text.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Attempting to infer answers from unseen chapters when the provided solution marks the question as out of syllabus.",
+    "Writing chapter content not supported by the supplied solution text.",
+    "Ignoring the fact that all four alternatives are marked out of syllabus in the source."
+   ],
+   "alternative": null
+  }
+ ]
+}

@@ -1,0 +1,902 @@
+{
+ "subjectId": "english",
+ "year": 2014,
+ "title": "CBSE Class 10 English Language & Literature Term-II Solved Paper 2014",
+ "questions": [
+  {
+   "id": "english-2014-q1",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Unseen passage: Cheraw dance",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the passage and choose the most appropriate option for each statement.\n\n(a) According to the passage, Cheraw is ________.\n(b) Cheraw is performed ________.\n(c) The dancers in Cheraw dance to ________.\n(d) The statement — __________ is correct.\n(e) The word 'redemption' in the passage means _______.",
+   "options": [
+    "a form of art",
+    "a festival of lights",
+    "a form of dance",
+    "a Mizo animal"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "(a) a form of dance\n(b) for sanctification and redemption\n(c) the beats of bamboos\n(d) The sound of bamboos forms the rhythm of the dance\n(e) deliverance from evil ways",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Each correct MCQ response carries 1 mark.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Cheraw with a festival or folk art in general.",
+    "Choosing the wrong meaning of 'redemption'.",
+    "Missing the role of bamboo beats in the rhythm."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q2",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Unseen passage: Pindari glacier",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the passage and choose the most appropriate option for each statement.\n\n(a) Pindari glacier is ________.\n(b) A trip to Pindari glacier ________.\n(c) ________ made the members suffer while trekking to their destination.\n(d) The temperature in the area is ________.\n(e) The word in the passage which means the same as 'characteristics' is ________.",
+   "options": [
+    "a glacier range of four mountains namely Sunderdunga, Namik, Pindari and Kafni",
+    "a mountain peak surrounded by Sunderdunga, Namik and Kafni",
+    "a forest in the Himalayan region",
+    "a range of four glaciers, namely Sunderdunga, Namik, Pindari and Kafni"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "(a) a range of four glaciers, namely Sunderdunga, Namik, Pindari and Kafni\n(b) is an adventurous experience as one has to face bad weather and difficult treks\n(c) High altitude sickness, lack of oxygen and steep climb\n(d) below zero degree\n(e) features",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Each correct MCQ response carries 1 mark.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting 'glacier range' instead of the exact wording from the passage.",
+    "Choosing only one difficulty factor instead of all listed problems.",
+    "Missing the synonym 'features' for 'characteristics'."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q3",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Poetry comprehension: The nightingale and the glow-worm",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the poem and answer the following:\n\n(a) How was the nightingale busy for the whole day?\n(b) How did the nightingale recognize the glow-worm?\n(c) Why was the glow-worm feeling scared?\n(d) With what words of wisdom did the glow-worm persuade the nightingale not to do him any wrong?\n(e) Find the word from the poem which means the same as 'loudly appealed to persuade'.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The nightingale spent the whole day singing and cheering the villagers with its song.\n(b) It recognized the glow-worm by the worm's shining light or spark.\n(c) The glow-worm was scared because it knew the nightingale intended to eat it.\n(d) The glow-worm told the nightingale that just as the nightingale loved its song, it should respect the glow-worm's light and not harm it, since both were created by the same divine power.\n(e) harangued",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Describes the nightingale singing all day and entertaining the village.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies the glow-worm through its light/spark.",
+      "marks": 1
+     },
+     {
+      "text": "States the glow-worm feared being eaten by the nightingale.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the moral reasoning given by the glow-worm about equal worth/divine creation.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly identifies 'harangued'.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that the nightingale was resting all day.",
+    "Confusing 'spark' with the nightingale's song.",
+    "Giving a vague moral without the idea of divine equality."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q4",
+   "subjectId": "english",
+   "chapterId": "en-letter",
+   "inSyllabus": true,
+   "topic": "Informal letter to a friend / letter to editor",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "You are Rahul/Rohini, a resident of K-Block, Rajouri Garden, New Delhi. Your friend Rajat/Rajni, who lives in another city, has met with an accident in which he/she has fractured his/her leg. Fortunately the injury is not very serious but he/she will have to miss his/her SA-II Examination (or final examination). Write a letter, in about 120 words, to enquire about his/her well-being, cheering him/her up, playing down the seriousness of missing the examination. Wish him/her a speedy recovery.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Examination Hall\n24 July 2013\n\nDear Rajni,\n\nI was very sorry to hear about your accident and hope you are recovering well. Though a fractured leg is painful, I am relieved that the injury is not serious. Please do not worry too much about missing the SA-II examination. Health comes first, and you can always appear in the examination later.\n\nTake complete rest and follow the doctor’s advice carefully. I am sure you will get well soon and regain your strength. Everyone at home and school is concerned about you and sends their good wishes.\n\nDo not lose heart. Think positively and recover soon.\n\nYours lovingly,\nRahul",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Expresses concern and enquires about the friend's health.",
+      "marks": 1
+     },
+     {
+      "text": "Encourages the friend and reduces worry about missing the exam.",
+      "marks": 2
+     },
+     {
+      "text": "Wishes speedy recovery and suggests rest/medical care.",
+      "marks": 1
+     },
+     {
+      "text": "Uses proper letter format and tone.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using an informal tone that sounds careless or insensitive.",
+    "Forgetting date/salutation/complimentary close.",
+    "Over-emphasising the exam instead of the friend's health."
+   ],
+   "alternative": {
+    "stem": "You are Rahul/Rohini, a resident of J-Block, Rajouri Garden, New Delhi. The water pipe that supplies drinking water to your area is damaged and there has not been any water supply for two days now. Write a letter, in about 120 words, to the editor of a local daily drawing the attention of the authorities towards the difficulties of the residents and asking for immediate repair of the pipe. Demand the supply of drinking water through tankers.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The Editor\nThe Times of India\nNew Delhi\n23 March 2013\n\nSubject: Urgent repair of damaged water pipe and supply of drinking water through tankers\n\nSir/Madam,\n\nThrough the columns of your esteemed newspaper, I wish to draw the attention of the concerned authorities to the acute water shortage in J-Block, Rajouri Garden. The water pipe supplying drinking water to our area has been damaged, and there has been no water supply for the last two days.\n\nThis has caused great inconvenience to the residents, especially the elderly, children and homemakers. We are forced to purchase water at high cost. The authorities should immediately repair the pipe and arrange drinking water through tankers until normal supply is restored.\n\nKindly publish this matter to speed up action.\n\nYours faithfully,\nRohini",
+    "markingPoints": [
+     {
+      "text": "Mentions the damaged pipe and two-day water shortage.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the difficulties faced by residents.",
+      "marks": 2
+     },
+     {
+      "text": "Requests immediate repair and tanker supply.",
+      "marks": 1
+     },
+     {
+      "text": "Follows proper formal letter format.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2014-q5",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Article / speech writing on midday meal or dengue",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Write one of the following in 120-150 words:\n\n(i) Article on 'Midday Meal Scheme — How to improve it?'\n(ii) Speech on dengue fever for the morning assembly.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Article: Midday Meal Scheme — How to Improve It?\n\nThe Midday Meal Scheme was started to bring children to school and improve their nutrition. However, recent negligence and tragic food-poisoning incidents have raised serious concerns. To make the scheme successful, strict quality control must be ensured at every stage—from purchasing ingredients to cooking and serving food. Regular training of cooks and helpers in hygiene and nutrition is essential. Clean kitchens, safe drinking water and proper storage facilities should be provided in every school. Health checks of children and surprise inspections by authorities can further ensure safety. The menu should be balanced and nutritious so that it truly benefits growing children. If these measures are followed, the scheme will fulfill its noble purpose.\n\nOR\n\nSpeech on Dengue Fever\n\nGood morning respected teachers and my dear friends. Today I want to speak about dengue, a dangerous viral disease that spreads through the bite of the Aedes mosquito. After the rainy season, stagnant water becomes a breeding ground for mosquitoes, and many cases are reported in hospitals. Symptoms include high fever, headache, body pain and weakness. To prevent dengue, we must keep our surroundings clean, cover water containers, avoid stagnant water, and use mosquito repellents. Wearing full-sleeved clothes and sleeping under mosquito nets can also help. Prevention is better than cure, so let us all stay alert and safe.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Introduces the issue clearly and stays on topic.",
+      "marks": 1
+     },
+     {
+      "text": "Gives practical ways to improve the Midday Meal Scheme / prevent dengue.",
+      "marks": 2
+     },
+     {
+      "text": "Uses relevant examples, causes, and preventive measures.",
+      "marks": 1
+     },
+     {
+      "text": "Maintains proper article/speech format and word limit.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only complaints without suggesting solutions.",
+    "Ignoring hygiene, safety or preventive measures.",
+    "Using an informal style in speech/article writing."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q6",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Report writing / story writing",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Write one of the following in 120-150 words:\n\n(i) A report on your city celebrating Vijay Dashmi/Dussehra.\n(ii) A story based on the outline given.\n\nOutline: A bee falls into a stream — a dove flies past — drops a leaf into the river — the bee climbs on it — escapes — a hunter aims at the dove — the bee stings the hunter — misses the aim — the dove is saved — moral.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Report: Dussehra Celebrations in Our City\n\nOur city celebrated Dussehra with great enthusiasm and joy. The main function was held at the town ground where thousands of people gathered to witness the grand event. Adequate security and traffic arrangements were made by the administration. Several dignitaries, including the Mayor and district officials, were present on the occasion. Cultural programmes, tableaux and the dramatic enactment of scenes from the Ramayana added colour to the celebrations. The highlight of the evening was the burning of the effigy of Ravana amid loud cheers. Fireworks and crackers lit up the sky and delighted the crowd. The celebration ended with a strong message that truth and goodness always triumph over evil.\n\nOR\n\nThe Bee’s Brave Rescue\n\nOnce, a thirsty bee fell into a stream and struggled helplessly to save itself. A kind dove flying nearby noticed the bee’s plight. It quickly dropped a leaf into the water. The bee climbed onto the leaf and escaped safely.\n\nSome days later, the same dove was in danger. A hunter aimed an arrow at it. The grateful bee flew to the hunter and stung him sharply on the hand. The hunter missed his aim, and the dove escaped unharmed.\n\nMoral: One good deed deserves another.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Includes all key outline points in correct sequence.",
+      "marks": 2
+     },
+     {
+      "text": "Uses clear language and proper story/report format.",
+      "marks": 2
+     },
+     {
+      "text": "Gives a suitable moral or concluding message.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Leaving out the moral in the story.",
+    "Missing important outline events or presenting them out of sequence.",
+    "Writing a report/story without a proper title or format."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q7",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Tense and passive/continuous forms",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 7,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the passage and fill in the blanks with the most appropriate words:\n\nA rich man from Punjab who (a) ____ to Rohtak to purchase land, (b) _______ of 30 lakhs from his car on Monday. His son (c) ________ inside the car when the robbery took place.",
+   "options": [
+    "came",
+    "was robbed",
+    "was sitting"
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) came\n(b) was robbed\n(c) was sitting",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly fills (a) with 'came'.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly fills (b) with 'was robbed'.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly fills (c) with 'was sitting'.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using present tense instead of past tense.",
+    "Confusing passive voice with active voice.",
+    "Using 'sat' instead of past continuous 'was sitting'."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q8",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Dialogue completion",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complete the dialogue by choosing the correct options:\n\nStranger: (a) __________________ here?\nPoliceman: They (b) ____________ the shooting of a film.\nStranger: Which film (c) _______________________?",
+   "options": [
+    "Why are the people gather",
+    "Why have the people gathered",
+    "Why did the people gather",
+    "Why have the people gather"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "(a) Why have the people gathered\n(b) have come here to watch\n(c) is being shot here",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Uses correct present perfect question form.",
+      "marks": 1
+     },
+     {
+      "text": "Uses correct present perfect structure with infinitive of purpose.",
+      "marks": 1
+     },
+     {
+      "text": "Uses correct passive continuous form.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using 'why are people gather' instead of 'have gathered'.",
+    "Forgetting the infinitive 'to watch'.",
+    "Choosing an active form instead of passive voice."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q9",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Sentence rearrangement",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Rearrange the words into meaningful sentences:\n\n(a) innocent / was / a very / and / fellow / simple / he /\n(b) for him / a problem / old donkey, / his / had become /\n(c) sold / it, / the donkey / the potter / fed up with / being /",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) He was a very simple and innocent fellow.\n(b) His old donkey had become a problem for him.\n(c) The potter being fed up with it sold the donkey.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Forms a grammatically correct sentence for (a).",
+      "marks": 1
+     },
+     {
+      "text": "Forms a grammatically correct sentence for (b).",
+      "marks": 1
+     },
+     {
+      "text": "Forms a grammatically correct sentence for (c).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not maintaining correct word order.",
+    "Missing articles and auxiliary verbs.",
+    "Writing a sentence that changes the meaning of the given words."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q10",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Error correction",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The following passage has not been edited. There is an error in each line. Write the incorrect word and the correction.\n\nIf your children is overweight,\n(a) avoids fruit but vegetables,\n(b) and prefers computer games than real\n(c) ones, you should being concerned.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) but → and\n(b) than → over\n(c) being → be",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Corrects conjunction in line (a).",
+      "marks": 1
+     },
+     {
+      "text": "Corrects comparison in line (b).",
+      "marks": 1
+     },
+     {
+      "text": "Corrects verb form in line (c).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Changing the wrong word in the line.",
+    "Giving only the correction without the incorrect word.",
+    "Missing the base verb form after 'should'."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q11",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Transformation of sentences",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Do as directed:\n\n(a) He is too fat to run fast. (Remove 'too' without changing the meaning)\n(b) We shall see her. (Change the voice)\n(c) He heard the happy news. He was overjoyed. (Combine the sentences beginning with 'On hearing...')",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) He is so fat that he cannot run fast.\n(b) She shall be seen by us.\n(c) On hearing the happy news, he was overjoyed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Uses the correct 'so...that' structure.",
+      "marks": 1
+     },
+     {
+      "text": "Changes active voice to passive voice correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Combines the sentences using 'On hearing...'.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using an incorrect transformation such as 'He is fat, so he cannot run fast' when exact structure is expected.",
+    "Forgetting to change pronouns in passive voice.",
+    "Not retaining the participle clause form in part (c)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q12",
+   "subjectId": "english",
+   "chapterId": "ff-glimpses-of-india",
+   "inSyllabus": true,
+   "topic": "Coorg passage comprehension",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 12,
+    "section": "D"
+   },
+   "type": "passage",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the passage and answer the following:\n\n(a) Why is the monsoon season not the best period to visit Coorg?\n(b) What is the best period for the visitors?\n(c) Which word in the passage means the same as 'starts'?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The monsoon brings heavy rain, making travel difficult and keeping many visitors away.\n(b) From September to March is the best period for visitors.\n(c) commences",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that heavy monsoon rain makes travel difficult.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions September to March as the best time.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly identifies 'commences'.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering only 'because it rains' without explaining the inconvenience.",
+    "Confusing the best season with monsoon.",
+    "Writing 'begins' instead of the exact word from the passage."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q13",
+   "subjectId": "english",
+   "chapterId": "ff-the-proposal",
+   "inSyllabus": true,
+   "topic": "Dialogue/passage based on The Proposal",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 13,
+    "section": "D"
+   },
+   "type": "passage",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the passage and answer the following:\n\n'I’m off my balance with joy, absolutely off my balance! Oh, with all my soul ... I’ll go and call Natalya, and all that.'\n\n(a) Who is the speaker?\n(b) Why is he so very happy?\n(c) Why is he going to call Natalya?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Stepan Stepanovitch Chubukov is the speaker.\n(b) He is very happy because Ivan Lomov has come to propose marriage to his daughter.\n(c) He is going to call Natalya to meet Lomov and approve the proposal.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the speaker correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Gives the reason for his joy (marriage proposal).",
+      "marks": 1
+     },
+     {
+      "text": "Explains why Natalya is being called.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up Chubukov with Lomov or Natalya.",
+    "Saying he is happy because of a business deal only.",
+    "Writing an incomplete reason for calling Natalya."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q14",
+   "subjectId": "english",
+   "chapterId": "po-the-tale-of-custard-the-drag",
+   "inSyllabus": true,
+   "topic": "Poetry extract from The Tale of Custard the Dragon",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 14,
+    "section": "D"
+   },
+   "type": "extract",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the extract and answer the following:\n\nBelinda tickled him, she tickled him unmerciful,\nInk, Blink and Mustard, they rudely called him Percival,\nThey all sat laughing in the little red wagon\nAt the realio, trulio, cowardly dragon.\n\n(a) Who is Belinda?\n(b) How did Belinda and the other pets laugh at the dragon?\n(c) Which word in this extract means the same as 'unkind'?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Belinda is the girl who lived in the white house with her pets.\n(b) They laughed at the dragon by tickling him and rudely mocking him, calling him Percival and laughing at his cowardice.\n(c) unmerciful",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies Belinda as the owner of the pets/central character.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the teasing and mocking of Custard the dragon.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly identifies 'unmerciful'.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that Belinda is a pet.",
+    "Ignoring the mocking names used for the dragon.",
+    "Choosing 'rudely' instead of 'unmerciful'."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q15",
+   "subjectId": "english",
+   "chapterId": "fp-the-book-that-saved-the-eart",
+   "inSyllabus": true,
+   "topic": "Short answer questions from textbook chapters",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 15,
+    "section": "D"
+   },
+   "type": "sa",
+   "marks": 12,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer the following questions in 30-40 words each:\n\n(a) How can you say, 'bread-baking is still popular in Goa'?\n(b) How did the Buddha teach Kisa Gotami the truth of life?\n(c) Give an example from the text to show that Mijbil is an intelligent animal.\n(d) Why did Richard Ebright raise a flock of butterflies?\n(e) Why was Matilda sad after the ball?\n(f) How did the book change Think-Tank's opinion about the Earthlings?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Bread-baking is still popular in Goa because one can still see bakers, bread loaves, moulds and mixers in use, and bread is sold in the markets and neighbourhoods.\n(b) Buddha asked Kisa Gotami to bring mustard seeds from a house where no one had ever died. She failed to find such a house and understood that death is universal.\n(c) Mijbil showed intelligence by inventing games, especially by sliding and splashing in the water and by learning new tricks quickly.\n(d) Richard Ebright raised butterflies to study their life cycle and because he was deeply interested in collecting and observing them.\n(e) Matilda was sad after the ball because she lost the borrowed diamond necklace and feared the humiliation and cost of replacing it.\n(f) The book made Think-Tank wrongly believe that Earthlings were highly intelligent and dangerous, so he abandoned his plan to invade Earth.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains how bread-baking remains visible in Goa through bakers and bread-selling.",
+      "marks": 2
+     },
+     {
+      "text": "Describes the mustard-seed lesson and the universality of death.",
+      "marks": 2
+     },
+     {
+      "text": "Provides a valid example of Mijbil's intelligence.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions Ebright's scientific curiosity and butterfly collection.",
+      "marks": 2
+     },
+     {
+      "text": "States why Matilda felt sad after the ball.",
+      "marks": 2
+     },
+     {
+      "text": "Explains the book's effect on Think-Tank's view of Earthlings.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing answers that are too long and drift from the asked point.",
+    "Confusing the chapters or characters involved.",
+    "Giving vague moral statements instead of text-based examples."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2014-q16",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Character analysis and lesson from The Thief's Story",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 16,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Do you think Lutkins was right in befooling the lawyer and earning money by using unfair means? What precautions should one take to avoid a situation like the one in which the lawyer was placed?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "No, Lutkins was not right in befooling the lawyer. He used deception, wasted the lawyer’s time, and behaved dishonestly just to earn money unfairly. His conduct shows lack of integrity and respect for others.\n\nTo avoid such a situation, one should verify facts before trusting strangers, ask for clear identification, stay alert, and cross-check information from reliable sources. It is also wise not to depend blindly on a single unknown guide and to remain cautious in unfamiliar places.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States clearly that Lutkins' behaviour was wrong and dishonest.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that he cheated/wasted the lawyer's time for unfair gain.",
+      "marks": 1
+     },
+     {
+      "text": "Suggests practical precautions like verification, caution and cross-checking.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling the prank harmless or justified.",
+    "Mentioning only general moral advice without linking it to the story.",
+    "Not addressing both parts of the question."
+   ],
+   "alternative": {
+    "stem": "Behaviour of the conductor in 'Madam Rides the Bus' is an example of good manners. Mention the instances of good manners shown by the conductor in the story and write how you can make your life happy by observing good manners.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The conductor in 'Madam Rides the Bus' is polite, helpful and considerate. He addresses Valli respectfully, helps her board the bus, gives her a good seat, and behaves warmly with her throughout the journey. He is cheerful and uses good manners while dealing with passengers.\n\nGood manners make life pleasant because they create goodwill, respect and happiness around us. If we speak politely, help others, and behave kindly, people trust and like us. Good manners make our own life peaceful and successful as well.",
+    "markingPoints": [
+     {
+      "text": "Mentions polite, helpful and respectful behaviour of the conductor.",
+      "marks": 2
+     },
+     {
+      "text": "Gives instances from the story showing good manners.",
+      "marks": 1
+     },
+     {
+      "text": "Explains how good manners make life happier and better.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2014-q17",
+   "subjectId": "english",
+   "chapterId": "ff-from-the-diary-of-anne-frank",
+   "inSyllabus": true,
+   "topic": "Anne Frank's diary entries",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 17,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "PART (a): On the basis of diary entries of May 1944, explain her father’s reaction to Anne’s rebellious letter to him. What was it that brought about a change in her feelings towards her father?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Anne’s father reacted calmly and thoughtfully to her rebellious letter. He did not become angry or harsh; instead, he tried to understand Anne’s feelings and gave her time to realise her mistake. He knew she was growing up and becoming sensitive.\n\nAnne’s feelings towards her father changed when she realised his love, patience and understanding. She saw that he was gentle and always tried to support her. This made her respect him more and softened her rebellious attitude.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Describes the father's calm, understanding reaction.",
+      "marks": 2
+     },
+     {
+      "text": "Explains that he was patient and did not respond harshly.",
+      "marks": 1
+     },
+     {
+      "text": "States what changed Anne's feelings towards him.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the father punished Anne harshly.",
+    "Ignoring Anne's own change of heart.",
+    "Writing only a summary of the diary without addressing the question."
+   ],
+   "alternative": {
+    "stem": "Write a character sketch of Anne. OR After reading the diary entries of Anne, what impression do you form about Mrs. Van Daan?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Anne is intelligent, sensitive, honest and expressive. She is outspoken and does not hesitate to tell the truth, even when it causes trouble. She is witty and humorous, but also deeply thoughtful and self-aware. At times she is emotional and rebellious, especially in her relationship with her mother and other adults. Yet she is affectionate and eager to improve herself. Her diary shows that she is a lively, courageous and gifted girl with a strong mind and heart.\n\nOR\n\nMrs. Van Daan appears vain, quarrelsome and self-centered. She is often dissatisfied, complains frequently and creates tension in the hiding place. She is emotional and at times rude or tactless. Her behaviour shows little patience and maturity, though she can also be seen as a frightened woman struggling under pressure.",
+    "markingPoints": [
+     {
+      "text": "For Anne: gives personality traits with examples from the diary.",
+      "marks": 5
+     },
+     {
+      "text": "OR For Mrs. Van Daan: gives relevant character traits with evidence.",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2014-q18",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Character sketch / personal response",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 18,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "PART (b): The allegation of plagiarism many a time suffocates a budding writer. How did Helen survive this allegation and start writing again?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Helen survived the allegation of plagiarism by staying patient, courageous and determined. She did not let the accusation destroy her confidence. Instead, she kept faith in her own abilities and continued to write with renewed effort. Support from her inner strength and encouragement from people who believed in her helped her overcome the shock. Eventually, she regained her confidence and started writing again with a positive spirit.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that Helen did not lose confidence despite the allegation.",
+      "marks": 2
+     },
+     {
+      "text": "Explains that patience, courage and support helped her recover.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions that she resumed writing again with determination.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing about a different chapter or writer.",
+    "Saying she gave up writing permanently.",
+    "Answering in a purely emotional way without explaining the recovery."
+   ],
+   "alternative": {
+    "stem": "Write a character sketch of Alexander Graham Bell as portrayed by Helen. OR Helen had a special attachment to trees. Give two examples to illustrate her love for the trees.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Alexander Graham Bell, as portrayed by Helen, was a brilliant, warm-hearted and helpful man. He was a great inventor with a scientific mind and a generous nature. He encouraged Helen, respected her abilities and treated her with kindness. He had a lively imagination and was deeply interested in communication and invention. Helen admired his wisdom, humanity and affectionate personality.\n\nOR\n\nHelen loved trees deeply. She was delighted by their beauty, shade and life-giving presence. She found comfort in their company and enjoyed being around them. She also felt sad when trees were cut, showing that she regarded them as living companions and symbols of peace and nature.",
+    "markingPoints": [
+     {
+      "text": "For Bell: describes his genius, kindness and helpful nature.",
+      "marks": 5
+     },
+     {
+      "text": "OR For trees: gives two clear examples showing Helen's love for them.",
+      "marks": 5
+     }
+    ]
+   }
+  }
+ ]
+}

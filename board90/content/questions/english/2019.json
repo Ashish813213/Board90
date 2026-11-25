@@ -1,0 +1,623 @@
+{
+ "subjectId": "english",
+ "year": 2019,
+ "title": "CBSE Solved Paper 2019 (Outside Delhi) – English Language & Literature",
+ "questions": [
+  {
+   "id": "english-2019-q1",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: Hyderabad – The City of Nizams",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the passage given below and answer the questions that follow.\n\nHyderabad – The City of Nizams\n\nGOLCONDA FORT\n\n(1) In the 16th century, when Golconda was the capital of Qutb Shahi Kingdom, it is believed that a shepherd boy came across an idol on the hill. It was then that the Kakatiya dynasty’s ruler built the fort, which is 120 m high. After it was captured by Aurangzeb, the Mughal emperor, the fort fell into ruins.\n\n(2) The beautiful ruins of the fort have a story to tell. They make you wonder how the fort may have looked in its days of glory and grandeur. The fort also organises a sound and light show every day and the history of this fort is narrated in such an interesting manner that even a child can understand and enjoy it. The climb to the fort is a difficult one and unless you are physically fit, you should avoid the climb and relax in the gardens below. The view from the top is breathtaking.\n\nCHARMINAR\n\n(3) The next place is Charminar. The literal meaning of the monument is ‘four minarets’. There is a mosque on the second floor. It is said that when the state was hit by severe plague, Sultan Muhammad Quli Qutb Shah, the fifth ruler of the Qutb Shahi dynasty, prayed to end the plague and promised to build a mosque in the very place where he was praying. Thus, Charminar came into being!\n\n(4) The walk from the bottom to the top of the monument is a little frightening, owing to the narrowness of the pathway and the steepness of the steps. Once you reach the top, the view of the crowds moving below will surely lift your spirits.\n\n(5) Make sure you visit the nearby Laad Bazaar, where there are rows of shops selling the famous Hyderabadi glass bangles and lac bangles.\n\nSALAR JUNG MUSEUM\n\n(6) The Salar Jung Museum is the third largest museum in the country and boasts of owning the biggest one-man collection of antiques in the world. A visit to the Salar Jung Museum is a must even if you are not a fan of antique stuff. You can view the Nizam’s collection of textiles, arms, metalware, ivory carvings, Indian bronzes and carpets.\n\n(7) The main attraction is definitely the Musical Clock, made by Cook and Kelvy of England. Inside the clock is a timekeeper. Every hour, he comes out and beats a gong as many times as the time indicates. Another attraction of the museum is the Veiled Rebecca, an amazing sculpture made by the Italian sculptor, Giovanni Maria Benzoni.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Answer the following:\n\n(a) The Golconda Fort was constructed after a shepherd boy came across an idol on the hill.\n\n(b) The fort was destroyed and fell into ruins after it was captured by Aurangzeb.\n\n(c) The interest in the fort is kept alive by the daily sound and light show that narrates its history in an interesting way.\n\n(d) ‘Breathtaking’ means astonishing / awe-inspiring / remarkable.\n\n(e) Quli Qutb Shah built a mosque after praying to end the severe plague and promising to build a mosque at the place where he was praying.\n\n(f) After reaching the top of Charminar, one feels uplifted and joyous.\n\n(g) The Salar Jung Museum is unique because it is the third largest museum in India and has the biggest one-man collection of antiques in the world.\n\n(h) Apart from antiques, one can find textiles, arms, metalware, ivory carvings, Indian bronzes and carpets.\n\n(i) The two attractions are the Musical Clock and the Veiled Rebecca.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Shepherd boy found an idol; fort built by Kakatiya ruler.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Captured by Aurangzeb; fort fell into ruins.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Daily sound and light show narrating history.",
+      "marks": 1
+     },
+     {
+      "text": "(d) Correct meaning of ‘breathtaking’.",
+      "marks": 1
+     },
+     {
+      "text": "(e) Built after prayer to end plague; promised mosque at that place.",
+      "marks": 1
+     },
+     {
+      "text": "(f) Feeling of upliftment/elation after reaching top.",
+      "marks": 1
+     },
+     {
+      "text": "(g) Third largest museum; biggest one-man collection of antiques.",
+      "marks": 1
+     },
+     {
+      "text": "(h) Mention of textiles, arms, metalware, ivory carvings, bronzes, carpets.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only the place name instead of the specific detail from the passage.",
+    "Writing vague meanings for vocabulary questions instead of a precise synonym.",
+    "Missing one part of the answer where the question asks for two details."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2019-q2",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: Go, Get Yourself a Hobby",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 12,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the passage given below and answer the questions that follow.\n\nGo, Get Yourself a Hobby\n\n(1) Do you have a hobby? Is there anything that you are passionate about? Something creative that you really like doing, or are deeply involved with? Something that grips you, makes you forget all else — even makes you forget to eat or sleep? No, I am not talking about your job or your daily chores.\n\n(2) By developing a parallel line, other than that of your job, and following it like crazy, you energise your life. It will keep you going even when all other activities have stopped.\n\n(3) It did not make much sense to me until I ran into a retired officer turned passionate writer. Let’s call him Mr. X.\n\n(4) What was amazing was his appearance. He looked 10 years younger than his self-proclaimed 75 — dark grey hair, tall and robust. Well-preserved, as some would say. “I don’t want to take much of your time, but just wanted to show you my work,” he said. In his bag, he was carrying dozens of books that he had written after retirement. Short stories and novels in his mother tongue and in English, for children and adults.\n\n(5) Mr. X retired after putting in 30 years of service. But he did not retire from life. No way. “In fact, I lead a much busier life now — writing.” “So writing is your hobby?” I asked him. “No, it is my only interest. While I was working, I did not have enough time to write. But now I work 10 – 12 hours a day writing, writing, writing.”\n\n(6) “Why? Is that the way you support yourself?” “No, my writings don’t pay me financially, but they fulfil me otherwise,” he said. Mr. X lives on his savings, but he relies on his passion to take care of his mental and physical wellbeing. In fact, such is the energy and sense of satisfaction and contentment that he draws from his writing that he has managed to survive many upheavals in life. Thanks to his passion, retirement never became a sad phase of life for him; instead, it gave him a new lease of life, an opportunity to do that which he missed out on or had no time for earlier.\n\n(7) And his level of commitment was impressive. He does not want publicity nor is he interested in advertising himself. “It will take me away from my writing and pull me into the world of Internet. I would rather follow my passion,” he says. Gathering his books, he was soon ready to leave — eager to go back to his passion. He left me with the motivation to seek one, too. Thank you Mr. X.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "2.1 Answer any four in 30–40 words each:\n\n(a) A hobby is a parallel interest pursued passionately by a person, apart from one’s job or daily chores. It is something creative and engrossing that gives fulfilment and satisfaction.\n\n(b) Mr. X looked 10 years younger because of his passion and energy for writing, which kept him mentally and physically active.\n\n(c) No, writing was not his livelihood. It did not pay him financially; he lived on his savings. However, it fulfilled him in other ways.\n\n(d) Retirement became a happy phase because he devoted himself to writing for 10–12 hours a day and got a new lease of life.\n\n(e) He was not interested in publicity because it would distract him from writing and pull him into the world of the Internet.\n\n2.2 Answer any four:\n\n(a) savings\n(b) upheavals\n(c) passionate\n(d) robust\n(e) hobby",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "2.1(a) Defines hobby as a passionate parallel interest beyond work.",
+      "marks": 2
+     },
+     {
+      "text": "2.1(b) Links youthful appearance to passion/energy for writing.",
+      "marks": 2
+     },
+     {
+      "text": "2.1(c) States that writing did not pay financially and he lived on savings.",
+      "marks": 2
+     },
+     {
+      "text": "2.1(d) Explains retirement as a fulfilling writing phase/new lease of life.",
+      "marks": 2
+     },
+     {
+      "text": "2.1(e) Publicity would distract him from writing and the Internet.",
+      "marks": 2
+     },
+     {
+      "text": "2.2 any four correct responses @ 1 mark each.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Repeating phrases from the passage without explaining the idea in own words for 2-mark questions.",
+    "Confusing hobby with livelihood or profession.",
+    "Choosing the wrong vocabulary option because of surface similarity."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2019-q3",
+   "subjectId": "english",
+   "chapterId": "en-letter",
+   "inSyllabus": true,
+   "topic": "Formal letter to editor / article writing",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "You are Rohit/Reena of 1/117, Kailash Colony, Mathura. You are preparing for your X Class Board examination, but due to frequent electricity cuts, it is becoming difficult for you to concentrate. Write a letter in 100-120 words to the Editor, ‘The National News’ highlighting the problem.\n\nOR\n\nSchool students are the worst victims of malnutrition. This affects their studies. They enjoy junk food sold at some of the school canteens. Write an article in 100-120 words for your school magazine on the topic ‘Importance of Healthy Food’. You are Vaibhav/Vaibhavi.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Letter:\n\n1/117, Kailash Colony,\nMathura\n22nd July, 2019\n\nThe Editor\nThe National News\nVaranasi\n\nSubject: Highlighting the problem of frequent electricity cuts\n\nRespected Sir/Madam,\n\nThrough the columns of your esteemed newspaper, I wish to draw the attention of the concerned authorities towards the frequent electricity cuts in our locality. As a Class X board examinee, I am finding it extremely difficult to prepare for my examination.\n\nThe power cuts occur mostly during evening study hours and continue for long periods. This disturbs concentration, wastes valuable time and creates stress among students. The problem is affecting all households, but students are the worst sufferers.\n\nI request the authorities to take immediate action and ensure an uninterrupted power supply.\n\nYours sincerely,\nRohit\n\nArticle:\n\nImportance of Healthy Food\n\nHealthy food is essential for school students because it supports growth, concentration and overall well-being. Sadly, many students depend on junk food available in school canteens. Such food may taste good, but it lacks nutrition and can lead to weakness, poor health and reduced attention in class.\n\nA balanced diet with fruits, vegetables, grains, milk and proteins gives us energy and keeps us active. It also improves memory and helps us perform better in studies. Schools should encourage healthy eating habits and provide nutritious food options.\n\nLet us choose healthy food and build a healthy future.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format: proper heading/address/date/subject/salutation/closing for the letter or title/intro/body/conclusion for the article.",
+      "marks": 1
+     },
+     {
+      "text": "Content: clearly highlights the problem of electricity cuts or importance of healthy food.",
+      "marks": 4
+     },
+     {
+      "text": "Accuracy of grammar, spellings and vocabulary.",
+      "marks": 1.5
+     },
+     {
+      "text": "Fluency and coherence.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing formal letter format or article title.",
+    "Writing too short or exceeding the word limit too much.",
+    "Only narrating the issue without suggesting any request/action."
+   ],
+   "alternative": {
+    "stem": "School students are the worst victims of malnutrition. This affects their studies. They enjoy junk food sold at some of the school canteens. Write an article in 100-120 words for your school magazine on the topic ‘Importance of Healthy Food’. You are Vaibhav/Vaibhavi.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See article model answer above under the OR option.",
+    "markingPoints": [
+     {
+      "text": "Title and clear article format.",
+      "marks": 1
+     },
+     {
+      "text": "Explains why healthy food is important for students.",
+      "marks": 4
+     },
+     {
+      "text": "Language accuracy.",
+      "marks": 1.5
+     },
+     {
+      "text": "Fluency and organisation.",
+      "marks": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2019-q4",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Short story writing",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Write a short story in 200-250 words with the help of the cues given below. Give a suitable title to your story.\n\nI saw a cute puppy __ looked sick and scared __ gripped with pity __ started petting the puppy __ decided to take it home __ my mother not happy __ narrated the whole story __ gave milk __ named it Tabby __ now a most loved member of my family.\n\nOR\n\nTwo friends __ Sheena and Seema __ loved to dance __ competition held __ both participants at inter-school dance competition __ both wished each other __ audience applauded both of them __ the result time __ both stood first __ became best friends forever.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Sample story 1:\n\nTabby: The Beloved New Member\n\nOne sunny afternoon, as I was walking through the park, I saw a cute puppy. It looked sick and scared. I was gripped with pity and gently started petting the puppy. It wagged its tail weakly, and I decided to take it home.\n\nMy mother was not happy when she saw me carrying the puppy. She worried about the extra responsibility. I narrated the whole story and explained that the puppy needed care and love. Hearing this, my mother softened. We gave the puppy milk and some food. Soon, it began to feel better. We named it Tabby.\n\nDay by day, Tabby became healthier and livelier. It played with us, followed us around and filled our home with joy. Today, Tabby is the most loved member of my family.\n\nSample story 2:\n\nBest Friends Forever\n\nOnce in a small town, there were two friends, Sheena and Seema, who loved to dance. When an inter-school dance competition was announced, both decided to participate. They practised hard and wished each other luck before stepping on stage.\n\nThe audience applauded both of them loudly. Their performances were graceful and confident. When the results were announced, both Sheena and Seema stood first. They were overjoyed.\n\nTheir success made their friendship stronger. From that day on, they became best friends forever.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Title and proper story form.",
+      "marks": 1
+     },
+     {
+      "text": "Development of cue points in a logical sequence.",
+      "marks": 4
+     },
+     {
+      "text": "Creative expression and narrative coherence.",
+      "marks": 2.5
+     },
+     {
+      "text": "Grammar, spelling and fluency.",
+      "marks": 2.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ignoring the given cues and writing an unrelated story.",
+    "Not maintaining the required word limit.",
+    "Skipping a proper ending or title."
+   ],
+   "alternative": {
+    "stem": "Two friends __ Sheena and Seema __ loved to dance __ competition held __ both participants at inter-school dance competition __ both wished each other __ audience applauded both of them __ the result time __ both stood first __ became best friends forever.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See sample story 2 above under the OR option.",
+    "markingPoints": [
+     {
+      "text": "Title and story format.",
+      "marks": 1
+     },
+     {
+      "text": "Uses all cues in sequence.",
+      "marks": 4
+     },
+     {
+      "text": "Creativity and coherence.",
+      "marks": 2.5
+     },
+     {
+      "text": "Language accuracy and fluency.",
+      "marks": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2019-q5",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Gap filling with options",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Fill in the blanks in the paragraph given below by choosing the most appropriate options from the ones that follow. Attempt any four. Write the answers in your answer sheet against the correct blank numbers.\n\nOur school (a) ______ to be closed for summer vacation (b) ______ the next Monday. I am (c) ______ happy. I plan to go to (d) ______ hill station along with my friends. We (e) ______ to go to Shimla.",
+   "options": [
+    "is going",
+    "was going",
+    "gone",
+    "went",
+    "from",
+    "of",
+    "for",
+    "with",
+    "more",
+    "many",
+    "very",
+    "too",
+    "a",
+    "an",
+    "the",
+    "some",
+    "have decided",
+    "decide",
+    "decides",
+    "decided"
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) is going\n(b) from\n(c) very\n(d) a\n(e) have decided",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Each correct option carries 1 mark.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing a tense that does not match the future arrangement in the sentence.",
+    "Confusing ‘from’ with other prepositions.",
+    "Using ‘the’ instead of ‘a’ before hill station."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2019-q6",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Omission of words",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the following paragraph, one word has been omitted in each line. Write the missing word along with the word that comes before and the word that comes after it against the correct blank number. The first one has been done for you. Attempt any four.\n\nIt is perfectly natural us to use\n\na dictionary we come across\n\nan unfamiliar word.\n\nSome students use dictionary\n\ntoo much which\n\nmay not necessary at all.\n\nDictionary may be\n\nused not too much. While\n\nreading an article in\n\na newspaper or a magazine\n\nwe likely to meet a number\n\nof difficult words.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) dictionary – when – we\n(b) use – the – dictionary\n(c) not – be – necessary\n(d) used – but – not\n(e) we – are – likely",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any four correct omissions with the words before and after each.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the missing word instead of all three words.",
+    "Using the wrong form of the verb in the sentence.",
+    "Missing the grammatical connector required between the given words."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2019-q7",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Sentence reordering",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Rearrange any four of the following groups of words/phrases to make meaningful sentences:\n\n(a) the temple architecture / form an / sculptures and paintings / of / essential part\n(b) the architecture / is / an artistic / in some temples / masterpiece\n(c) is / situated in / the Konark temple / corner of Puri / north-eastern / the\n(d) people / lakhs of / every year / visit / the / Konark temple\n(e) the Sun God / dedicated / to / this / temple / beautiful / is",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The sculptures and paintings form an essential part of the temple architecture.\n\n(b) In some temples, the architecture is an artistic masterpiece.\n\n(c) The Konark temple is situated in the north-eastern corner of Puri.\n\n(d) Lakhs of people visit the Konark temple every year.\n\n(e) This beautiful temple is dedicated to the Sun God.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Each correctly rearranged sentence carries 1 mark (attempt any four).",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Changing the meaning of the sentence while rearranging.",
+    "Omitting articles or prepositions needed for a correct sentence.",
+    "Not preserving the proper subject-verb order."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2019-q8",
+   "subjectId": "english",
+   "chapterId": "po-the-trees",
+   "inSyllabus": true,
+   "topic": "Poetry extract: The Trees / Nelson Mandela extract",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the extract given below and answer the questions that follow:\n\nMy head is full of whispers\nwhich tomorrow will be silent.\nListen. The glass is breaking.\nThe trees are stumbling forward\ninto the night. Winds rush to meet them.\nThe moon is broken like a mirror,\nits pieces flash now in the crown\nof the tallest oak.\n\n(a) Why would the whispers be silent tomorrow?\n(b) Why are the trees stumbling?\n(c) Which word in the stanza means the same as ‘quiet’?\n(d) Which poetic device has been used in the sixth line of the stanza?\n\nOR\n\nWe, who were outlaws not so long ago, have today been given the rare privilege to be host to the nations of the world on our own soil. We thank all of our distinguished international guests for having come to take possession with the people of our country of what is, after all, a common victory for justice, for peace, for human dignity. We have, at last, achieved our political emancipation. We pledge ourselves to liberate all our people from the continuing bondage of poverty, deprivation, suffering, gender and other discrimination.\n\n(a) Who does the pronoun ‘we’ refer to in the first line of the passage?\n(b) What did ‘we’ achieve at last?\n(c) What does the word ‘bondage’ mean in the passage?\n(d) What have ‘we’ pledged to do?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For the first extract:\n\n(a) The whispers would be silent tomorrow because the speaker refers to a temporary disturbance; the calm after the current turmoil will follow.\n(b) The trees are stumbling because they are being forced outward / uprooted as the glass breaks.\n(c) The word is ‘silent’.\n(d) A simile has been used: ‘The moon is broken like a mirror.’\n\nOR\n\n(a) ‘We’ refers to the people of South Africa.\n(b) They achieved political emancipation.\n(c) ‘Bondage’ means slavery / oppression.\n(d) They have pledged to liberate all people from poverty, deprivation, suffering, gender and other discrimination.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Correct inference about silence tomorrow.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Explains trees stumbling because of disturbance/uprooting.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Identifies ‘silent’.",
+      "marks": 1
+     },
+     {
+      "text": "(d) Identifies simile.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Quoting the lines instead of explaining their meaning.",
+    "Confusing the two extracts under the OR option.",
+    "Naming a metaphor instead of the simile in line six."
+   ],
+   "alternative": {
+    "stem": "We, who were outlaws not so long ago, have today been given the rare privilege to be host to the nations of the world on our own soil. We thank all of our distinguished international guests for having come to take possession with the people of our country of what is, after all, a common victory for justice, for peace, for human dignity. We have, at last, achieved our political emancipation. We pledge ourselves to liberate all our people from the continuing bondage of poverty, deprivation, suffering, gender and other discrimination.\n\n(a) Who does the pronoun ‘we’ refer to in the first line of the passage?\n(b) What did ‘we’ achieve at last?\n(c) What does the word ‘bondage’ mean in the passage?\n(d) What have ‘we’ pledged to do?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See answers above under the OR option.",
+    "markingPoints": [
+     {
+      "text": "Any correct answer for each subpart.",
+      "marks": 1
+     },
+     {
+      "text": "Total: 4 marks.",
+      "marks": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2019-q9",
+   "subjectId": "english",
+   "chapterId": "fp-footprints-without-feet",
+   "inSyllabus": true,
+   "topic": "Short answers from literature",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer any four of the following questions in 30-40 words each:\n\n(a) How is the Coorgi tradition of courage and bravery recognised in modern India?\n(b) How did the seagull’s parents try to make him fly?\n(c) How did Griffin find himself invisible but naked in the chill January air for the second time?\n(d) What does the hack driver do to help the lawyer to look for Oliver Lutkins?\n(e) Was Tricki suffering from any ailment in reality? If not, then what made him inactive and lethargic?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The Coorgi tradition of courage and bravery is recognised through their contribution to the Indian Army. The Coorg regiment is one of the most decorated regiments, and Coorgis are allowed to carry firearms without a license because of their martial tradition.\n\n(b) The seagull’s parents tried to make him fly by coaxing, cajoling and finally pushing him from the ledge, forcing him to attempt flight.\n\n(c) Griffin became invisible but naked for the second time because he had taken the invisibility drug again and miscalculated the dosage, leaving him invisible in the cold January air.\n\n(d) Out of syllabus.\n\n(e) No, Tricki was not suffering from any real ailment. He became inactive and lethargic because of overfeeding, pampering and lack of exercise.\n\n(Any four answers carry full credit.)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Mentions army contribution / decorated regiment / firearms licence exception.",
+      "marks": 2
+     },
+     {
+      "text": "(b) Coaxing, cajoling and pushing from the ledge.",
+      "marks": 2
+     },
+     {
+      "text": "(c) Invisibility drug and miscalculated dosage; naked in January air.",
+      "marks": 2
+     },
+     {
+      "text": "(d) Question not from current syllabus / out of syllabus.",
+      "marks": 2
+     },
+     {
+      "text": "(e) Overfeeding, pampering and lack of exercise caused inactivity.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing too much plot and not answering directly in 30–40 words.",
+    "Confusing chapters and characters across different prose lessons.",
+    "For Tricki, saying he had a disease instead of lifestyle-induced obesity and laziness."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2019-q10",
+   "subjectId": "english",
+   "chapterId": "ff-mijbil-the-otter",
+   "inSyllabus": true,
+   "topic": "Long answer: Mijbil in the bathroom / Bholi OR",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer the following question in 100-120 words:\n\nWhat happened when Maxwell took Mijbil to the bathroom? What did it do two days after that?\n\nOR\n\nIt was education which made Bholi bold enough to say ‘No’ to Bishamber when he demanded five thousand rupees as dowry. Comment.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "When Maxwell took Mijbil to the bathroom, the otter showed great delight. It jumped into the water, rolled about, plunged and splashed joyfully in the bathtub. Mijbil clearly loved water and behaved as if it had found its natural element. Two days later, it independently went to the bathroom and opened the tap with its paws to play in the water again. This showed that Mijbil had learnt the way to the bathroom and had developed a strong liking for water.\n\nOR\n\nEducation transformed Bholi from a shy, timid and stammering girl into a confident and courageous person. At school, her teacher gave her love, encouragement and self-respect. Because of this, Bholi learnt to value herself and understand the evil of dowry. When Bishamber demanded five thousand rupees, she refused to marry him and boldly said ‘No’. Her decision showed that education had made her independent, aware and brave enough to oppose social injustice.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mijbil loved the bathroom water and played joyfully in it.",
+      "marks": 2
+     },
+     {
+      "text": "Two days later he went to the bathroom on his own and opened the tap.",
+      "marks": 2
+     },
+     {
+      "text": "OR: Education gave Bholi confidence and self-respect.",
+      "marks": 2
+     },
+     {
+      "text": "Bholi could reject the dowry demand and say ‘No’.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only that Mijbil liked water without describing his actions.",
+    "For the OR, talking only about Bholi’s appearance instead of education’s role.",
+    "Not linking the answer to dowry and self-confidence clearly."
+   ],
+   "alternative": {
+    "stem": "It was education which made Bholi bold enough to say ‘No’ to Bishamber when he demanded five thousand rupees as dowry. Comment.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See answer above under the OR option.",
+    "markingPoints": [
+     {
+      "text": "Education made Bholi confident and aware.",
+      "marks": 4
+     },
+     {
+      "text": "She refused the dowry demand and said ‘No’.",
+      "marks": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2019-q11",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Long answer: Anne Frank / human spirit / Anne Sullivan",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Answer the following question in 200-250 words:\n\nWhat was Anne’s attitude towards her mother in the beginning? How did it change over a period of time?\n\nOR\n\nHuman spirit triumphs under all circumstances. Elaborate in the light of ‘The Diary of a Young Girl’.\n\nOR\n\nWrite a character sketch of Anne Sullivan as an ideal teacher.\n\nOR\n\nWrite in detail the methods adopted by Miss Sullivan to teach Helen Keller.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus in the provided solved paper key. No solution is given in the source.\n\nIf attempted from the syllabus text of ‘From the Diary of Anne Frank’, Anne initially had a strained relationship with her mother because she felt misunderstood and did not share a close emotional bond with her. Over time, as she matured and reflected more deeply, her attitude became less harsh and more understanding, though the relationship remained complicated.\n\nThe other OR options in the provided key are also marked out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Source key marks this question as out of syllabus.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing an answer from memory without checking the paper’s provided key.",
+    "Attempting the off-syllabus Anne Sullivan options as if they were part of the CBSE Class 10 syllabus here.",
+    "Not noticing that the provided solved paper marks this question as out of syllabus."
+   ],
+   "alternative": {
+    "stem": "Human spirit triumphs under all circumstances. Elaborate in the light of ‘The Diary of a Young Girl’.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of syllabus in the provided key.",
+    "markingPoints": [
+     {
+      "text": "Marked out of syllabus in source.",
+      "marks": 10
+     }
+    ]
+   }
+  }
+ ]
+}

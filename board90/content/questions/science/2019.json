@@ -1,0 +1,1271 @@
+{
+ "subjectId": "science",
+ "year": 2019,
+ "title": "CBSE Class 10 Science Solved Paper 2019 (Outside Delhi)",
+ "questions": [
+  {
+   "id": "science-2019-q1",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Industries based on forest produce",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name two industries based on forest produce.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not applicable in current syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Attempting to answer from older syllabus instead of marking it as out of syllabus."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q2",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Heating effect of electric current; resistance of alloys",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why are the heating elements of electric toasters and electric irons made of an alloy rather than a pure metal?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Heating elements are made of alloys because alloys have higher resistivity, higher melting point, and do not oxidise easily at high temperatures. Hence they can produce more heat without melting quickly.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Alloys have higher resistivity / produce more heat.",
+      "marks": 1
+     },
+     {
+      "text": "They have higher melting point and do not oxidise easily.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that alloys are cheaper or stronger.",
+    "Saying pure metals are used because they conduct better."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q3",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Ethene molecular formula and electron dot structure",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the molecular formula of ethene and draw its electron dot structure.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The molecular formula of ethene is $C_2H_4$. Its electron dot structure has a double bond between the two carbon atoms, and each carbon atom shares electrons with two hydrogen atoms:\n\n$$H_2C=CH_2$$\n\nIn electron-dot form, each carbon completes its octet by sharing two pairs of electrons with the other carbon and one pair each with two hydrogen atoms.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct molecular formula: $C_2H_4$.",
+      "marks": 1
+     },
+     {
+      "text": "Correct electron dot structure of ethene showing double bond and shared pairs.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing ethane $C_2H_6$ instead of ethene.",
+    "Drawing only a structural formula without electron pairs."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q4",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Reactivity and properties of metals; corrosion",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Give reasons:\n\n(i) Platinum, gold and silver are used to make jewellery.\n(ii) Metals like sodium and potassium are stored under oil.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Platinum, gold and silver are used for jewellery because they are very less reactive, lustrous, malleable and ductile, and do not corrode easily.\n\n(ii) Sodium and potassium are stored under oil because they react violently with air and moisture/water. Oil prevents their contact with air and water, avoiding oxidation and fire.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Platinum, gold and silver are less reactive and lustrous/corrosion resistant.",
+      "marks": 1
+     },
+     {
+      "text": "Sodium and potassium react violently with water/air, so they are stored under oil.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying they are stored under oil because they are soft.",
+    "Confusing low reactivity with high density."
+   ],
+   "alternative": {
+    "stem": "Silver articles become black when kept in open for some time, whereas copper vessels lose their shiny brown surfaces and gain a green coat when kept in open. Name the substances present in air with which these metals react and write the name of the products formed.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Silver reacts with hydrogen sulphide present in air to form silver sulphide, which is black:\n\n$$2Ag + H_2S \\rightarrow Ag_2S + H_2$$\n\nCopper reacts with moist carbon dioxide, oxygen and water in air to form a green layer of copper hydroxide and copper carbonate:\n\n$$2Cu + H_2O + CO_2 + O_2 \\rightarrow Cu(OH)_2 + CuCO_3$$",
+    "markingPoints": [
+     {
+      "text": "Silver reacts with $H_2S$ to form silver sulphide $Ag_2S$.",
+      "marks": 1
+     },
+     {
+      "text": "Copper reacts with moist $CO_2$, $O_2$ and $H_2O$ to form copper carbonate and copper hydroxide.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q5",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Refractive index and speed of light",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The absolute refractive index of Ruby is 1.7. Find the speed of light in Ruby. The speed of light in vacuum is $3 \\times 10^8\\,\\text{m/s}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Using the relation\n$$n=\\frac{c}{v}$$\nwhere $n=1.7$ and $c=3\\times 10^8\\,\\text{m/s}$,\n\n$$v=\\frac{c}{n}=\\frac{3\\times 10^8}{1.7}=1.764\\times 10^8\\,\\text{m/s}$$\n\nSo, the speed of light in ruby is $1.764\\times 10^8\\,\\text{m/s}$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $n=c/v$.",
+      "marks": 1
+     },
+     {
+      "text": "Correct calculation: $v=1.764\\times 10^8\\,\\text{m/s}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using multiplication instead of division.",
+    "Forgetting units or writing the answer in $10^7$ instead of $10^8$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q6",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Thermal decomposition of copper(II) nitrate",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 6,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "On heating blue coloured powder of copper(II) nitrate in a boiling tube, black copper oxide, $O_2$ and a brown gas X is formed.\n\n(i) Identify the type of reaction and the gas X.\n(ii) Write balanced chemical equation of the reaction.\n(iii) Write the pH range of aqueous solution of the gas X.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The reaction is a decomposition reaction. The brown gas $X$ is nitrogen dioxide, $NO_2$.\n\n(ii) Balanced equation:\n$$2Cu(NO_3)_2(s) \\rightarrow 2CuO(s) + 4NO_2(g) + O_2(g)$$\n\n(iii) Since $NO_2$ is an acidic oxide, its aqueous solution is acidic. Therefore, its pH is less than 7.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the reaction as decomposition and gas X as $NO_2$.",
+      "marks": 1
+     },
+     {
+      "text": "Balanced chemical equation.",
+      "marks": 1
+     },
+     {
+      "text": "Aqueous solution of $NO_2$ is acidic, so pH is less than 7.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it a displacement reaction.",
+    "Writing the gas as $NO$ or $CO_2$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q7",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Dilution of acids; dry HCl and litmus",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 7,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(i) While diluting an acid, why is it recommended that the acid should be added to water and not water to the acid?\n(ii) Dry hydrogen chloride gas does not change the colour of dry litmus paper. Why?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Diluting acids is highly exothermic. Acid should be added slowly to water with stirring. If water is added to concentrated acid, the heat generated may cause the acid to splash out and cause burns.\n\n(ii) Dry hydrogen chloride gas does not ionise in the absence of water. Acidic behaviour is due to $H^+$ ions in aqueous solution. Since dry HCl does not produce ions on dry litmus paper, it does not change its colour.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Dilution of acid is exothermic; acid is added to water to avoid splashing/burns.",
+      "marks": 2
+     },
+     {
+      "text": "Dry HCl does not ionise without water, so dry litmus is unaffected.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying water should be added to acid to cool it faster.",
+    "Attributing litmus change to chlorine in HCl gas."
+   ],
+   "alternative": {
+    "stem": "How is sodium hydroxide manufactured in industries? Name the process. In this process a gas X is formed as by-product. This gas reacts with lime water to give a compound Y, which is used as a bleaching agent in the chemical industry. Identify X and Y and write the chemical equation of the reactions involved.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Sodium hydroxide is manufactured by electrolysis of brine. The process is called the chlor-alkali process.\n\nThe by-product gas $X$ is chlorine, $Cl_2$.\n\nWhen chlorine reacts with lime water/calcium hydroxide, it forms bleaching powder $Y$, calcium oxychloride:\n\n$$2NaCl(aq)+2H_2O(l)\\rightarrow 2NaOH(aq)+Cl_2(g)+H_2(g)$$\n$$Ca(OH)_2+Cl_2\\rightarrow CaOCl_2+H_2O$$",
+    "markingPoints": [
+     {
+      "text": "Name the chlor-alkali process for manufacturing $NaOH$.",
+      "marks": 1
+     },
+     {
+      "text": "Identify $X$ as chlorine and $Y$ as bleaching powder/$CaOCl_2$.",
+      "marks": 1
+     },
+     {
+      "text": "Write the relevant chemical equations.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q8",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Amphoteric oxides",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What are amphoteric oxides? Give an example. Write balanced chemical equations to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Amphoteric oxides are metal oxides that react with both acids and bases to form salt and water.\n\nExample: aluminium oxide, $Al_2O_3$.\n\nReactions:\n$$Al_2O_3 + 6HCl \\rightarrow 2AlCl_3 + 3H_2O$$\n$$Al_2O_3 + 2NaOH \\rightarrow 2NaAlO_2 + H_2O$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define amphoteric oxides correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Give a correct example such as $Al_2O_3$.",
+      "marks": 1
+     },
+     {
+      "text": "Write balanced reactions with acid and base.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving non-metal oxides as amphoteric.",
+    "Writing unbalanced equations."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q9",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Homologous series",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is a homologous series of carbon compounds? Give an example and list its three characteristics.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A homologous series is a family of carbon compounds in which the same functional group is present and successive members differ by a $-CH_2-$ unit.\n\nExample: alkanes, such as methane, ethane, propane.\n\nCharacteristics:\n1. They have the same general formula and functional group.\n2. Successive members differ by $CH_2$ and by 14 u in molecular mass.\n3. They show similar chemical properties.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define homologous series correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Give a suitable example.",
+      "marks": 1
+     },
+     {
+      "text": "State any three correct characteristics.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that all members have the same molecular formula.",
+    "Confusing homologous series with isotopes or allotropes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q10",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Autotrophic and heterotrophic nutrition",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "List in tabular form three distinguishing features between autotrophic nutrition and heterotrophic nutrition.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "| Feature | Autotrophic nutrition | Heterotrophic nutrition |\n|---|---|---|\n| Source of energy/food | Uses light energy and synthesises food from inorganic raw materials | Depends on ready-made organic food |\n| Nutrient requirement | Makes its own food | Cannot make its own food |\n| Examples | Green plants, algae, some bacteria | Animals, fungi, most bacteria |\n",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write correct distinction in terms of food source/energy source.",
+      "marks": 1
+     },
+     {
+      "text": "Write correct distinction in terms of ability to synthesize food.",
+      "marks": 1
+     },
+     {
+      "text": "Write correct examples.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Swapping the definitions of autotrophic and heterotrophic nutrition.",
+    "Giving incorrect examples like animals as autotrophs."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q11",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Transpiration and translocation",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is transpiration? List its two functions.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Transpiration is the loss of water vapour from aerial parts of a plant, mainly through stomata in leaves.\n\nFunctions:\n1. It creates transpiration pull, helping absorption and upward transport of water and minerals.\n2. It cools the plant and prevents overheating.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define transpiration correctly.",
+      "marks": 1
+     },
+     {
+      "text": "State one function: transpiration pull for absorption/transport.",
+      "marks": 1
+     },
+     {
+      "text": "State second function: cooling of plant.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying transpiration is only evaporation from roots.",
+    "Listing only one function."
+   ],
+   "alternative": {
+    "stem": "(i) What is translocation? Why is it essential for plants?\n(ii) Where do the substances in plants reach as a result of translocation?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Translocation is the transport of soluble food materials such as sucrose and amino acids from leaves to other parts of the plant through phloem. It is essential because it distributes food and nutrients throughout the plant.\n\n(ii) The substances reach growing regions, storage organs, roots, stems, fruits, flowers and other parts of the plant.",
+    "markingPoints": [
+     {
+      "text": "Define translocation correctly.",
+      "marks": 1
+     },
+     {
+      "text": "State its importance in distribution of food/nutrients.",
+      "marks": 1
+     },
+     {
+      "text": "Mention destination parts of the plant.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q12",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Carpel and its parts",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 12,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is carpel? Write the function of its various parts.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Carpel is the female reproductive part of a flower. It consists of stigma, style and ovary.\n\nFunctions:\n- Stigma: receives pollen grains during pollination.\n- Style: provides a passage for the pollen tube to reach the ovary.\n- Ovary: contains ovules; after fertilisation the ovules become seeds and the ovary becomes fruit.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define carpel as the female reproductive part of flower.",
+      "marks": 1
+     },
+     {
+      "text": "State function of stigma and style.",
+      "marks": 1
+     },
+     {
+      "text": "State function of ovary/ovules.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up carpel with stamen.",
+    "Writing that ovary becomes seed instead of fruit."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q13",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Concave mirror activity and focal length / lens formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 13,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A student holding a mirror in his hand, directed the reflecting surface of the mirror towards the Sun. He then directed the reflected light on to a sheet of paper held close to the mirror.\n\n(i) What should he do to burn the paper?\n(ii) Which type of mirror does he have?\n(iii) Will he be able to determine the approximate value of focal length of this mirror from this activity? Give reason and draw ray diagram to justify your answer in this case.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A concave mirror is shown facing the Sun; parallel rays incident on the mirror converge after reflection to a point F in front of the mirror, and a paper is held near that point to burn. The mirror is a converging mirror with principal axis, pole, focus and a paper position near focus.",
+   "modelAnswer": "(i) He should adjust the mirror so that the reflected rays are focused to a very small bright spot on the paper. When the paper is placed at the focus, the concentrated solar energy can burn it.\n\n(ii) The mirror is a concave mirror.\n\n(iii) Yes, he can determine the approximate focal length. Since sunlight consists of nearly parallel rays, after reflection from a concave mirror they converge at its focus. The distance between the mirror and the burning spot is approximately the focal length.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Adjust the mirror to focus reflected sunlight to a small spot on the paper.",
+      "marks": 1
+     },
+     {
+      "text": "Identify the mirror as concave.",
+      "marks": 0.5
+     },
+     {
+      "text": "State that focal length can be found because sunlight focuses at the focus of a concave mirror.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Identifying the mirror as plane mirror.",
+    "Saying the paper must be kept far away rather than at focus."
+   ],
+   "alternative": {
+    "stem": "A 10 cm tall object is placed perpendicular to the principal axis of a convex lens of focal length 12 cm. The distance of the object from the lens is 18 cm. Find the nature, position and size of the image formed.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Given: $h=10\\,\\text{cm}$, $f=12\\,\\text{cm}$, $u=-18\\,\\text{cm}$.\n\nUsing lens formula:\n$$\\frac{1}{v}-\\frac{1}{u}=\\frac{1}{f}$$\n$$\\frac{1}{v}=\\frac{1}{12}-\\frac{1}{18}=\\frac{1}{36}$$\nSo, $v=36\\,\\text{cm}$.\n\nMagnification:\n$$m=\\frac{v}{u}=\\frac{h'}{h}$$\n$$\\frac{36}{-18}=\\frac{h'}{10}$$\nHence, $h'=-20\\,\\text{cm}$.\n\nTherefore, the image is real, inverted and enlarged, formed $36\\,\\text{cm}$ on the other side of the lens, with size $20\\,\\text{cm}$.",
+    "markingPoints": [
+     {
+      "text": "Apply lens formula correctly and obtain $v=36\\,\\text{cm}$.",
+      "marks": 1
+     },
+     {
+      "text": "Find image height as $20\\,\\text{cm}$ with negative sign indicating inversion.",
+      "marks": 1
+     },
+     {
+      "text": "State nature: real, inverted and enlarged.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q14",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Solar cells and solar panel",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 14,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What are solar cells? Explain the structure of solar panel. List two principal advantages associated with solar cells.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not applicable in current syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Trying to answer a deleted topic instead of marking it as out of syllabus."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q15",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Ozone layer, formation and depletion",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 15,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Write the essential function performed by ozone at the higher levels of the Earth’s atmosphere? How is it produced? Name the synthetic chemicals mainly responsible for the drop of amount of ozone in the atmosphere. How can the use of these chemicals be reduced?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Ozone at the higher levels of the atmosphere absorbs harmful ultraviolet radiation from the Sun and protects living beings from its harmful effects.\n\nIt is formed when UV radiation splits oxygen molecules into oxygen atoms, which then combine with oxygen molecules:\n$$O_2 \\xrightarrow{UV} O + O$$\n$$O + O_2 \\rightarrow O_3$$\n\nThe main chemicals responsible for ozone depletion are chlorofluorocarbons (CFCs).\n\nTheir use can be reduced by avoiding CFC-based refrigerants and aerosol propellants, and by minimizing leakage from air conditioners and refrigerators.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State ozone's protective function against UV rays.",
+      "marks": 1
+     },
+     {
+      "text": "Explain ozone formation from oxygen under UV radiation.",
+      "marks": 1
+     },
+     {
+      "text": "Name CFCs and mention ways to reduce their use.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying ozone produces UV rays.",
+    "Naming chlorides or carbon dioxide instead of CFCs."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q16",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Mendeleev’s periodic law; metallic character in Modern Periodic Table",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 16,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(i) List any three observations which posed a challenge to Mendeleev’s Periodic Law.\n(ii) How does the metallic character of elements vary on moving from (a) left to right in a period, (b) top to bottom in a group of the Modern Periodic Table? Give reason for your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not applicable in current syllabus.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Attempting to answer deleted periodic table content instead of marking it off-syllabus."
+   ],
+   "alternative": {
+    "stem": "The electrons in the atoms of four elements A, B, C and D are distributed in three shells having 1, 3, 5 and 7 electrons respectively in their outermost shells. Write the group numbers in which these elements are placed in the Modern Periodic Table. Write the electronic configuration of the atoms of B and D and the molecular formula of the compound formed when B and D combine.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The group numbers are:\n- A: Group 1\n- B: Group 13\n- C: Group 15\n- D: Group 17\n\nIf they are in three shells, B has electronic configuration $2,8,3$ and D has $2,8,7$.\n\nB and D will combine to form the compound $BD_3$ if B is trivalent and D is monovalent? Actually with elements of group 13 and 17, the common molecular formula is $B D_3$ in symbolic form, such as $BCl_3$ for boron and chlorine.",
+    "markingPoints": [
+     {
+      "text": "Identify correct group numbers from valence electrons.",
+      "marks": 2
+     },
+     {
+      "text": "Write electronic configurations of B and D.",
+      "marks": 1
+     },
+     {
+      "text": "Write molecular formula of compound formed by B and D.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q17",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Iodine deficiency and nerve impulse conduction; hydrotropism alternative",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 17,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(i) Why is the use of iodised salt advisable? Name the disease caused due to deficiency of iodine in our diet and state its one symptom.\n(ii) How do nerve impulses travel in the body? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Iodine is needed for the synthesis of thyroid hormones. Therefore, iodised salt is advisable to prevent iodine deficiency. Deficiency of iodine causes goitre, and one symptom is swelling of the neck due to enlargement of the thyroid gland.\n\n(ii) Nerve impulses travel along a neuron from dendrite to cell body and then through the axon as electrical signals. At the synapse, the impulse is transferred chemically by neurotransmitters to the next neuron, so the impulse continues from one neuron to another.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain need for iodine in thyroid hormone synthesis and use of iodised salt.",
+      "marks": 1
+     },
+     {
+      "text": "Name goitre and mention one symptom.",
+      "marks": 1
+     },
+     {
+      "text": "Describe impulse path through dendrite, cell body, axon and synapse.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying iodised salt prevents diabetes or anaemia.",
+    "Stating that impulses travel only as electrical signals at synapses."
+   ],
+   "alternative": {
+    "stem": "What is hydrotropism? Design an experiment to demonstrate this phenomenon.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Hydrotropism is the directional growth of roots in response to water.\n\nExperiment:\n- Take two troughs A and B with soil and plant seedlings in both.\n- Water trough A uniformly.\n- In trough B keep soil dry but place a small clay pot with water buried in the soil.\n- Leave for a few days.\n\nObservation:\n- Roots in A grow straight.\n- Roots in B bend towards the clay pot containing water.\n\nConclusion: roots grow towards water, proving hydrotropism.",
+    "markingPoints": [
+     {
+      "text": "Define hydrotropism correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Describe the experimental setup and observation.",
+      "marks": 2
+     },
+     {
+      "text": "State conclusion that roots grow towards water.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q18",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Homologous structures and sex determination in humans",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 18,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(i) What are homologous structures? Give an example.\n(ii) “The sex of a newborn child is a matter of chance and none of the parents may be considered responsible for it.” Justify this statement with the help of a flow chart showing sex-determination in human beings.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Sex determination flow chart: Father is XY, mother is XX. Father produces X or Y gametes; mother produces X gametes only. Fertilization gives XX (female) or XY (male) in approximately 50% each.",
+   "modelAnswer": "(i) Homologous structures are organs that have the same basic structural plan and common origin but perform different functions. Example: forelimbs of humans and wings of birds.\n\n(ii) In humans, the mother has $XX$ chromosomes and the father has $XY$. The mother always contributes an $X$ chromosome, while the father contributes either $X$ or $Y$. Therefore, there is a 50% chance of a female child ($XX$) and a 50% chance of a male child ($XY$). Hence, the sex of the child is determined by chance and not by either parent alone.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define homologous structures and give an example.",
+      "marks": 2
+     },
+     {
+      "text": "Explain sex determination using $XX$ and $XY$ chromosomes.",
+      "marks": 2
+     },
+     {
+      "text": "Conclude that sex of child is a matter of chance / 50-50 probability.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing homologous with analogous structures.",
+    "Blaming only the mother for the sex of the child."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q19",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Myopia and hypermetropia; correction with lenses",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 19,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "When do we consider a person to be myopic or hypermetropic? List two causes of hypermetropia. Explain using ray diagrams how the defect associated with hypermetropic eye can be corrected.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Ray diagram for correction of hypermetropia using a convex lens placed in front of the eye so that rays from a near object are converged to form an image on the retina.",
+   "modelAnswer": "A person is myopic when nearby objects are seen clearly but distant objects are not. A person is hypermetropic when distant objects are seen clearly but nearby objects are not.\n\nTwo causes of hypermetropia are:\n1. The eyeball is shorter than normal.\n2. The eye lens has insufficient converging power / has less flexibility.\n\nHypermetropia is corrected by using a convex lens of suitable power in front of the eye. The convex lens converges the rays before they enter the eye so that the image is formed on the retina instead of behind it.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define myopia and hypermetropia correctly.",
+      "marks": 2
+     },
+     {
+      "text": "State any two causes of hypermetropia.",
+      "marks": 1
+     },
+     {
+      "text": "Explain correction using a convex lens with image formed on retina.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up myopia and hypermetropia.",
+    "Suggesting a concave lens for hypermetropia."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q20",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Series and parallel circuits; equivalent resistance",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 20,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(i) How will you infer with the help of an experiment that the same current flows through every part of a circuit containing three resistors in series connected to a battery?\n(ii) Consider the given circuit and find the current flowing in the circuit and potential difference across the $15\\,\\Omega$ resistor when the circuit is closed.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A series circuit with a $30\\,\\text{V}$ battery and three resistors of $5\\,\\Omega$, $10\\,\\Omega$ and $15\\,\\Omega$ connected in series.",
+   "modelAnswer": "(i) Connect three resistors in series with a battery and an ammeter in the circuit. Measure current at different points in the series circuit. The same reading is obtained everywhere because in a series circuit the current has only one path.\n\n(ii) Total resistance:\n$$R=5+10+15=30\\,\\Omega$$\nCurrent:\n$$I=\\frac{V}{R}=\\frac{30}{30}=1\\,A$$\nPotential difference across the $15\\,\\Omega$ resistor:\n$$V=IR=1\\times 15=15\\,V$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Describe experiment showing same current in series circuit.",
+      "marks": 2
+     },
+     {
+      "text": "Find total resistance as $30\\,\\Omega$ and current as $1\\,A$.",
+      "marks": 2
+     },
+     {
+      "text": "Find potential difference across $15\\,\\Omega$ resistor as $15\\,V$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding current values in series circuits.",
+    "Using $V=IR$ with wrong total resistance."
+   ],
+   "alternative": {
+    "stem": "(i) Three resistors $R_1$, $R_2$ and $R_3$ are connected in parallel and the combination is connected to a battery, ammeter, voltmeter and key. Draw suitable circuit diagram and obtain an expression for the equivalent resistance of the combination of the resistors.\n(ii) Calculate the equivalent resistance of the following network: two $20\\,\\Omega$ resistors in parallel between A and B, in series with a $10\\,\\Omega$ resistor.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "For parallel combination, the potential difference across each resistor is same.\n\nCurrent through each branch:\n$$I_1=\\frac{V}{R_1},\\quad I_2=\\frac{V}{R_2},\\quad I_3=\\frac{V}{R_3}$$\nTotal current:\n$$I=I_1+I_2+I_3$$\nIf $R_{eq}$ is equivalent resistance,\n$$I=\\frac{V}{R_{eq}}$$\nHence,\n$$\\frac{V}{R_{eq}}=\\frac{V}{R_1}+\\frac{V}{R_2}+\\frac{V}{R_3}$$\n$$\\Rightarrow \\frac{1}{R_{eq}}=\\frac{1}{R_1}+\\frac{1}{R_2}+\\frac{1}{R_3}$$\n\nFor the given network:\n$$\\frac{1}{R'}=\\frac{1}{20}+\\frac{1}{20}=\\frac{1}{10}$$\nSo, $R'=10\\,\\Omega$.\nNow total resistance:\n$$R_{eq}=10+10=20\\,\\Omega$$",
+    "markingPoints": [
+     {
+      "text": "Derive parallel resistance formula.",
+      "marks": 3
+     },
+     {
+      "text": "Find equivalent of two $20\\,\\Omega$ in parallel as $10\\,\\Omega$.",
+      "marks": 1
+     },
+     {
+      "text": "Add series $10\\,\\Omega$ to get $20\\,\\Omega$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q21",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Magnetic field due to current-carrying straight conductor",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 21,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Draw the pattern of magnetic field lines produced around a current carrying straight conductor passing perpendicularly through a horizontal cardboard. State and apply right-hand thumb rule to mark the direction of the field lines. How will the strength of the magnetic field change when the point where magnetic field is to be determined is moved away from the straight conductor? Give reason to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A straight conductor passes vertically through a horizontal cardboard. The magnetic field lines are concentric circles centered at the conductor on the cardboard; the direction is given by the right-hand thumb rule.",
+   "modelAnswer": "The magnetic field lines around a straight current-carrying conductor are concentric circles centered on the conductor.\n\nRight-hand thumb rule: Hold the conductor in the right hand with the thumb pointing in the direction of current. The curled fingers then show the direction of magnetic field lines.\n\nThe magnetic field strength decreases as the point is moved away from the conductor because the field strength is inversely proportional to the distance from the conductor.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Draw concentric circular magnetic field lines around the conductor.",
+      "marks": 2
+     },
+     {
+      "text": "State right-hand thumb rule correctly.",
+      "marks": 2
+     },
+     {
+      "text": "State that field strength decreases with distance and give reason.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing straight field lines instead of concentric circles.",
+    "Reversing the direction of current and magnetic field in the thumb rule."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q22",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "pH values of common substances",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 22,
+    "section": "E"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A teacher provided acetic acid, water, lemon juice, aqueous solution of sodium hydrogen carbonate and sodium hydroxide to students in the school laboratory to determine the pH values of these substances using pH papers. One of the students reported the pH values of the given substances as 3, 12, 4, 8 and 14 respectively. Which one of these values is not correct? Write its correct value stating the reason.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The pH value of water is incorrect. Water is neutral and has pH 7, not 12.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify water as the incorrect entry.",
+      "marks": 1
+     },
+     {
+      "text": "Correct pH of water is 7 because it is neutral.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assigning pH 12 to water because it is in the middle of the list.",
+    "Confusing water with sodium hydroxide."
+   ],
+   "alternative": {
+    "stem": "What would a student report nearly after 30 minutes of placing duly cleaned strips of aluminium, copper, iron and zinc in freshly prepared iron sulphate solution taken in four beakers?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Aluminium and zinc, being more reactive than iron, displace iron from iron sulphate solution. Copper and iron do not displace iron.\n\nObservations:\n- Aluminium: reaction occurs; iron is displaced.\n- Copper: no reaction.\n- Iron: no reaction.\n- Zinc: reaction occurs; iron is displaced.",
+    "markingPoints": [
+     {
+      "text": "Aluminium displaces iron from $FeSO_4$.",
+      "marks": 1
+     },
+     {
+      "text": "Copper and iron show no reaction.",
+      "marks": 1
+     },
+     {
+      "text": "Zinc displaces iron from $FeSO_4$.",
+      "marks": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q23",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Reaction of acetic acid with sodium hydrogencarbonate",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 23,
+    "section": "E"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is observed when a pinch of sodium hydrogen carbonate is added to 2 mL of acetic acid taken in a test tube? Write chemical equation for the reaction involved in this case.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Brisk effervescence is observed due to the evolution of carbon dioxide gas.\n\nChemical equation:\n$$CH_3COOH + NaHCO_3 \\rightarrow CH_3COONa + H_2O + CO_2$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State observation of effervescence due to $CO_2$ evolution.",
+      "marks": 1
+     },
+     {
+      "text": "Write the correct balanced equation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing hydrogen gas instead of carbon dioxide.",
+    "Using sodium carbonate instead of sodium hydrogencarbonate in the equation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q24",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Germination of dicot seeds / binary fission alternative",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 24,
+    "section": "E"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "List in proper sequence four steps of obtaining germinating dicot seeds.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The proper sequence is:\n1. Imbibition of water by dry seed.\n2. Activation of respiration and release of energy.\n3. Mobilisation of food reserves and growth regulators.\n4. Growth of embryo axis into a seedling.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write the steps in correct sequence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up the order of imbibition and mobilisation of reserves.",
+    "Writing unrelated steps from plant physiology."
+   ],
+   "alternative": {
+    "stem": "After examining a prepared slide under the high power of a compound microscope, a student concludes that the given slide shows the various stages of binary fission in a unicellular organism. Write two observations on the basis of which such a conclusion may be drawn.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Two observations are:\n1. The nucleus appears divided into two daughter nuclei.\n2. The cell appears elongated / constricted in the middle, indicating division into two cells.",
+    "markingPoints": [
+     {
+      "text": "Presence of two daughter nuclei.",
+      "marks": 1
+     },
+     {
+      "text": "Cell elongation or constriction indicating division.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q25",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Preparation of temporary mount of leaf peel to show stomata",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 25,
+    "section": "E"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "List four precautions which a student should observe while preparing a temporary mount of a leaf peel to show stomata in his school laboratory.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Precautions:\n1. Use a freshly plucked leaf.\n2. Take the lower epidermal peel because it has more stomata.\n3. Use a clean glass slide and clean forceps.\n4. Place the cover slip gently to avoid air bubbles.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any four correct precautions.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using a dry or torn peel.",
+    "Forgetting to avoid air bubbles under the cover slip."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2019-q26",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Refraction through glass slab / prism",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 26,
+    "section": "E"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Draw the path of a ray of light when it enters one of the faces of a glass slab at an angle of nearly 45°. Label on it (i) angle of refraction, (ii) angle of emergence and (iii) lateral displacement.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A rectangular glass slab with an incident ray at about $45^\\circ$ to the normal, refracted ray inside the slab, emergent ray parallel to the incident ray, and lateral displacement between them.",
+   "modelAnswer": "The incident ray bends towards the normal on entering the glass slab and emerges parallel to the incident ray. The angle inside the slab is the angle of refraction, the angle made by the emergent ray with the normal is the angle of emergence, and the perpendicular shift between the incident and emergent rays is lateral displacement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Draw correct ray path through slab with incident and emergent rays parallel.",
+      "marks": 1
+     },
+     {
+      "text": "Label angle of refraction and angle of emergence correctly.",
+      "marks": 0.5
+     },
+     {
+      "text": "Show and label lateral displacement.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing emergent ray not parallel to incident ray.",
+    "Labeling displacement along the ray instead of perpendicular shift."
+   ],
+   "alternative": {
+    "stem": "A student traces the path of a ray of light through a glass prism as shown in the diagram, but leaves it incomplete and unlabelled. Redraw and complete the diagram. Also label on it $\\angle i$, $\\angle e$, $\\angle r$ and $\\angle D$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The completed diagram should show:\n- $\\angle i$ as angle of incidence at first face,\n- $\\angle r$ as angle of refraction inside the prism,\n- $\\angle e$ as angle of emergence at the second face,\n- $\\angle D$ as angle of deviation between the emergent ray and the extension of the incident ray.",
+    "markingPoints": [
+     {
+      "text": "Complete the prism ray diagram correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Label $\\angle i$, $\\angle e$, $\\angle r$ and $\\angle D$ correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2019-q27",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Least count of meters and resistance calculation",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 27,
+    "section": "E"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The current flowing through a resistor connected in a circuit and the potential difference developed across its ends are as shown in the diagram by milliammeter and voltmeter readings respectively:\n\n(i) What are the least counts of these meters?\n(ii) What is the resistance of the resistor?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A milliammeter scale marked 100, 200, 300 mA with ten equal divisions between major marks, and a voltmeter scale marked 1, 2, 3 V with ten equal divisions between major marks. The pointer shows about 250 mA on the ammeter and 2.4 V on the voltmeter.",
+   "modelAnswer": "(i) Least count of voltmeter = $0.1\\,\\text{V}$; least count of milliammeter = $10\\,\\text{mA}$.\n\n(ii) Current $I=0.25\\,\\text{A}$ and voltage $V=2.4\\,\\text{V}$.\nSo resistance:\n$$R=\\frac{V}{I}=\\frac{2.4}{0.25}=9.6\\,\\Omega$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State least count of voltmeter as $0.1\\,\\text{V}$ and ammeter as $10\\,\\text{mA}$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate resistance as $9.6\\,\\Omega$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reading the ammeter as 25 mA instead of 250 mA.",
+    "Using $I=0.25$ mA instead of $0.25$ A."
+   ],
+   "alternative": null
+  }
+ ]
+}

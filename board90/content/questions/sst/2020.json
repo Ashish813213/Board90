@@ -1,0 +1,1619 @@
+{
+ "subjectId": "sst",
+ "year": 2020,
+ "title": "CBSE Social Science Board Paper 2020 (Outside Delhi)",
+ "questions": [
+  {
+   "id": "sst-2020-q1",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Napoleonic Code of 1804",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name the Civil Code of 1804 which established equality before law and secured the right to property in France.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Civil Code of 1804 was the Napoleonic Code.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly names the Civil Code of 1804 as the Napoleonic Code.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing 'French Civil Code' without the specific name.",
+    "Confusing it with the Declaration of the Rights of Man."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q2",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Author of Vande Mataram",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Who among the following wrote the Vande Mataram?",
+   "options": [
+    "Rabindranath Tagore",
+    "Bankim Chandra Chattopadhyay",
+    "Abanindranath Tagore",
+    "Dwarkanath Tagore"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The correct answer is Bankim Chandra Chattopadhyay.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies Bankim Chandra Chattopadhyay as the writer of Vande Mataram.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q3",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Popularity of scientific ideas in 18th century Europe",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following was NOT the reason for the popularity of scientific ideas among the common people in eighteenth century Europe?",
+   "options": [
+    "Printing of idea of Isaac Newton",
+    "Development of printing press",
+    "Interest of people in science and reason",
+    "Traditional aristocratic groups supported it"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Traditional aristocratic groups supported it was not a reason for the popularity of scientific ideas.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects the statement that was not a reason for popularity of scientific ideas.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q4",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Second World War hostile groups",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name the two hostile groups of Second World War.\nOR\nName the two industrialists of Bombay who built huge industrial empires during nineteenth century.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The two hostile groups were the Allied Powers and the Axis Powers.\n\nOR\nThe two industrialists of Bombay were Dinshaw Petit and Jamsetjee Nusserwanjee Tata.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Names the Allied Powers and the Axis Powers.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only one bloc.",
+    "Mixing up countries belonging to each bloc."
+   ],
+   "alternative": {
+    "stem": "Name the two industrialists of Bombay who built huge industrial empires during nineteenth century.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The two industrialists were Dinshaw Petit and Jamsetjee Nusserwanjee Tata.",
+    "markingPoints": [
+     {
+      "text": "Names both industrialists correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q5",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Liberal nationalism",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which among the following best signifies the idea of liberal nationalism of nineteenth century Europe?",
+   "options": [
+    "Emphasis on social justice",
+    "State planned socio-economic system",
+    "Freedom for individual and equality before law",
+    "Supremacy of State oriented nationalism"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Liberal nationalism stressed freedom for the individual and equality before law.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects freedom for individual and equality before law as the best sign of liberal nationalism.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q6",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Mazzini and Matternich quote",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "“When France sneezes, the rest of Europe catches cold”. Who among the following said this popular line?",
+   "options": [
+    "Giuseppe Mazzini",
+    "Matternich",
+    "Otto Von Bismarck",
+    "Guiseppe Garibaldi"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The line was said by Matternich.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies Matternich as the speaker of the quote.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q7",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Chronological order of events in nationalist movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Certain events are given below. Choose the appropriate chronological order:\n\n(i) Coming of Simon Commission to India.\n(ii) Demand of Purna Swaraj in Lahore Session of INC.\n(iii) Government of India Act, 1919.\n(iv) Champaran Satyagraha.\n\nChoose the correct option.",
+   "options": [
+    "(iii)-(ii)-(iv)-(i)",
+    "(i)-(ii)-(iv)-(iii)",
+    "(ii)-(iii)-(i)-(iv)",
+    "(iv)-(iii)-(i)-(ii)"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The correct chronological order is Champaran Satyagraha (1917), Government of India Act, 1919, Simon Commission (1928), and Purna Swaraj demand (1929).\nSo the correct option is (iv)-(iii)-(i)-(ii).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Arranges the events in correct chronological order.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Placing the Simon Commission before the 1919 Act.",
+    "Confusing Lahore Session with the Salt March period."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q8",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Means of transport",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complete the following table with appropriate terms in places of A and B.\n\nMeans of Transportation\nLand\nRailways\nRoadways\nWater\nB – ?\nA – ?\nInland waterways\nAir\nInternational\nDomestic",
+   "options": null,
+   "correctOption": null,
+   "figure": "A flow chart of means of transportation: Land includes Roadways, Railways and A; Water includes Inland waterways and B; Air includes Domestic and International.",
+   "modelAnswer": "A = Pipeline transport and B = Overseas transport.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies A as pipeline transport.",
+      "marks": 0.5
+     },
+     {
+      "text": "Identifies B as overseas transport.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing sea transport for B instead of overseas.",
+    "Missing the specific term pipeline for A."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q9",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Export of IT services",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "India has emerged as a software giant at the International level. Suggest any one way to enhance the export of information technology.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "One way is to improve global connectivity and promote international trade in IT services.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Suggests any valid measure such as globalisation, better connectivity, or promotion of IT exports.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only 'increase production' without relating it to exports.",
+    "Mentioning unrelated industrial measures."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q10",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "BPO and industry type",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Business Process Outsourcing (BPO) is an example of ________ industry in India.\nOR\nLime stone, sillica, alumina and gypsum are the raw materials of ________ industry.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "BPO is an example of the Information Technology industry in India.\n\nOR\nLime stone, silica, alumina and gypsum are the raw materials of the cement industry.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that BPO belongs to the Information Technology industry.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing BPO with manufacturing.",
+    "For the alternative, writing steel instead of cement."
+   ],
+   "alternative": {
+    "stem": "Lime stone, sillica, alumina and gypsum are the raw materials of ________ industry.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "These are raw materials of the cement industry.",
+    "markingPoints": [
+     {
+      "text": "Identifies cement industry correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q11",
+   "subjectId": "sst",
+   "chapterId": "g-resources",
+   "inSyllabus": true,
+   "topic": "Soil type based on features",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the following features of a soil and name the related soil:\n(a) Develops in high rainfall area\n(b) Intense leaching process takes place\n(c) Humus content is low",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The soil is laterite soil.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Names laterite soil correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing red soil or black soil.",
+    "Not linking high rainfall with leaching."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q12",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Maize crop requirement / Wheat rainfall",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the temperature requirement of Maize crop.\nOR\nWrite the amount of annual rainfall required for the cultivation of Wheat.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Maize requires a temperature of $21^\u00000$C to $27^\u0000$C.\n\nOR\nWheat requires annual rainfall of about $50$-$75$ cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States maize temperature requirement as $21^\u00000$C to $27^\u0000$C.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving the rainfall requirement instead of temperature.",
+    "Writing a wide or incorrect temperature range."
+   ],
+   "alternative": {
+    "stem": "Write the amount of annual rainfall required for the cultivation of Wheat.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Wheat requires annual rainfall of about $50$-$75$ cm.",
+    "markingPoints": [
+     {
+      "text": "States wheat rainfall requirement as $50$-$75$ cm.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q13",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Freedom to practice religion",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the following information and write a single term for it.\nThe constitution of India provides freedom to profess and practice any religion to all its citizens. The constitution of India prohibits discrimination on religious grounds.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The single term is secularism.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Writes secularism / secular correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing democracy.",
+    "Writing equality instead of secularism."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q14",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Language policy of Indian federation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Consider the following statements regarding language policy of Indian Federation.\n(i) Hindi was identified as the official language.\n(ii) Besides Hindi, there are 21 other languages recognised as scheduled languages.\n(iii) English can be used along with Hindi for official purpose.\nChoose the right option from the following:",
+   "options": [
+    "(i) and (iii)",
+    "(i) and (ii)",
+    "Only (i)",
+    "(i), (ii) and (iii)"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "All the three statements are correct.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option showing all three statements are correct.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q15",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Democracy as legitimate government",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): Democracy is a legitimate government.\nReason (R): Regular, free and fair elections are the spirit of democracy.",
+   "options": [
+    "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are incorrect.",
+    "(A) is correct, but (R) is incorrect.",
+    "(A) is incorrect, but (R) is correct."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Democracy is legitimate because it is based on the consent of the people through regular, free and fair elections. Hence both statements are true and the reason correctly explains the assertion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both Assertion and Reason are true, and Reason correctly explains Assertion.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating legitimacy as only about popularity.",
+    "Marking the reason as unrelated to legitimacy."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q16",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Making political parties responsive / public participation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Suggest any one way to make political parties more responsive to the people’s need and demand.\nOR\nSuggest any one way to promote the public participation in the Political Parties for enhancing the quality of democracy.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "One way is to increase transparency in the functioning of political parties.\n\nOR\nOne way is to encourage youth and marginalized groups to join political parties and take part in decision-making.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Suggests one valid measure to improve responsiveness or participation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving vague answers like 'be good' or 'serve people'.",
+    "For the OR part, not linking participation with party membership or decision-making."
+   ],
+   "alternative": {
+    "stem": "Suggest any one way to promote the public participation in the Political Parties for enhancing the quality of democracy.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "One way is to encourage youth and marginalized groups to join political parties and take part in decision-making.",
+    "markingPoints": [
+     {
+      "text": "Suggests a valid way to promote public participation in parties.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q17",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Globalisation and liberalisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Correct the following statement and rewrite it.\nRemoving barriers or restrictions by the government is known as Globalisation.\nOR\nInternational Monetary Fund (IMF) is an organisation whose aim is to liberalise international trade.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Removing barriers or restrictions by the government is known as Liberalisation.\n\nOR\nWorld Trade Organisation (WTO) is an organisation whose aim is to liberalise international trade.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Replaces Globalisation with Liberalisation correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Swapping the terms globalisation and liberalisation.",
+    "Writing IMF instead of WTO for the second statement."
+   ],
+   "alternative": {
+    "stem": "International Monetary Fund (IMF) is an organisation whose aim is to liberalise international trade.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "World Trade Organisation (WTO) is an organisation whose aim is to liberalise international trade.",
+    "markingPoints": [
+     {
+      "text": "Replaces IMF with WTO correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q18",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Issuer of currency notes",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which among the following issues currency notes on behalf of the Central Government?",
+   "options": [
+    "State Bank of India",
+    "Reserve Bank of India",
+    "Commercial Bank of India",
+    "Union Bank of India"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The Reserve Bank of India issues currency notes on behalf of the Central Government.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects Reserve Bank of India.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q19",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Identify incorrect sector classification",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Choose the incorrect option from the following:\n\nList-I / List-II",
+   "options": [
+    "Courier – Tertiary Sector",
+    "Fisherman – Primary Sector",
+    "Carpenter – Primary Sector",
+    "Banker – Tertiary Sector"
+   ],
+   "correctOption": 2,
+   "figure": "A two-column table matching occupations with sectors: Courier-Tertiary, Fisherman-Primary, Carpenter-Primary, Banker-Tertiary.",
+   "modelAnswer": "The incorrect option is Carpenter – Primary Sector. Carpenter belongs to the secondary sector.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies Carpenter – Primary Sector as incorrect.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking carpenter is primary because it involves work with tools.",
+    "Ignoring that carpentry is a manufacturing/service related activity and not extraction-based."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q20",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Per capita income / literacy rate",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Define the term Per Capita income.\nOR\nDefine the term Literacy rate.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Per capita income refers to the average income earned per person in a particular area or country. It is calculated by dividing total income by population.\n\nOR\nLiteracy rate refers to the percentage of the population above a certain age who can read and write in a particular language.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines per capita income correctly as average income per person.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing total income instead of average income.",
+    "For literacy rate, forgetting it is a percentage of people who can read and write."
+   ],
+   "alternative": {
+    "stem": "Define the term Literacy rate.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Literacy rate refers to the percentage of the population above a certain age who can read and write in a particular language.",
+    "markingPoints": [
+     {
+      "text": "Defines literacy rate correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q21",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Implications of First World War on India",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe the implications of First World War on the economic and political situation of India.\nOR\nDescribe the role of poor peasantry in the Civil Disobedience Movement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The First World War had serious implications for India.\n\nEconomically:\n1. India became a major exporter of raw materials and food grains, which led to inflation and hardship for ordinary people.\n2. War expenditure increased India’s debt burden, which had to be repaid with interest.\n\nPolitically:\n3. India’s contribution to the war was not adequately recognised, which strengthened nationalist feeling and the demand for self-government.\n\nOR\nPoor peasantry played an important role in the Civil Disobedience Movement.\n1. They formed a large part of the movement and helped it become a mass movement.\n2. They were badly affected by high rents, taxes and oppressive policies.\n3. Their participation showed that the struggle for freedom included the poor and not only the educated elite.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains economic impact: inflation / hardship due to exports and war needs.",
+      "marks": 1
+     },
+     {
+      "text": "Explains debt burden caused by war expenditure.",
+      "marks": 1
+     },
+     {
+      "text": "Explains political consequence: rise in nationalist demand / self-government.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one dimension of the war impact.",
+    "Mentioning non-relevant World War I facts without linking to India."
+   ],
+   "alternative": {
+    "stem": "Describe the role of poor peasantry in the ‘Civil Disobedience Movement’.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Poor peasantry played an important role in the Civil Disobedience Movement. They formed a large part of the movement and helped it become a mass movement. They were badly affected by high rents, taxes and oppressive British policies, which increased their resentment. Their participation showed that the freedom struggle was not limited to educated and privileged classes.",
+    "markingPoints": [
+     {
+      "text": "States that poor peasants formed a bulk of participants and helped make it a mass movement.",
+      "marks": 1
+     },
+     {
+      "text": "States they were affected by oppressive policies, rents or taxes.",
+      "marks": 1
+     },
+     {
+      "text": "States their participation widened the social base of the movement.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q22",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Indian trade and British benefit / handmade goods in Britain",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How had Indian trade been beneficial for the British during seventeenth century? Explain.\nOR\nWhy did the elite of Britain prefer hand made goods in the mid-nineteenth century? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Indian trade was beneficial for the British because:\n1. India supplied raw materials such as cotton, silk and spices, which were in great demand in Europe.\n2. The British established trading posts and monopolies through the East India Company, which helped them control trade.\n3. Profits from Indian trade helped strengthen British wealth and supported industrial growth.\n\nOR\nThe elite of Britain preferred handmade goods because:\n1. Handmade goods were seen as luxurious and refined and matched their social status.\n2. They believed handmade goods reflected quality and craftsmanship.\n3. They often considered mass-produced goods inferior in finish and prestige.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains India as a source of raw materials demanded in Europe.",
+      "marks": 1
+     },
+     {
+      "text": "Explains British trading posts/monopoly or East India Company control.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that profits from Indian trade strengthened Britain economically.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Only mentioning British profit without explaining how trade worked.",
+    "For the OR, writing that handmade goods were cheaper."
+   ],
+   "alternative": {
+    "stem": "Why did the elite of Britain prefer hand made goods in the mid-nineteenth century? Explain.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The elite of Britain preferred handmade goods because they were seen as luxurious and refined, suitable for their social status. They believed handmade goods had better quality and craftsmanship. They also considered mass-produced goods inferior in finish and prestige.",
+    "markingPoints": [
+     {
+      "text": "Handmade goods symbolised luxury and status.",
+      "marks": 1
+     },
+     {
+      "text": "Belief in better quality and craftsmanship.",
+      "marks": 1
+     },
+     {
+      "text": "Mass-produced goods seen as inferior.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q23",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Sustainable use of minerals",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“A concerted effort has to be made in order to use mineral resources in a planned and sustainable manner.” Suggest and explain any three measures.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Three measures to use mineral resources in a planned and sustainable manner are:\n1. Proper planning and management of resources, including identification of mineral-rich areas and regulated extraction.\n2. Use of environmentally friendly mining practices, such as minimising waste and using cleaner energy sources.\n3. Monitoring and regulation of mining activities so that environmental and safety standards are followed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions proper planning and regulated extraction.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions eco-friendly mining practices / waste reduction.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions monitoring and regulation for environmental and safety standards.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only 'save minerals' without explaining measures.",
+    "Repeating the same idea in different words."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q24",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Communication sector / roadways over railways",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“The pace of change in the communication sector has been rapid in modern times.” Support the statement with examples.\nOR\n“Roadways have an edge over Railways.” Support the statement with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The communication sector has changed rapidly in modern times. Examples include:\n1. Mobile phones and telecommunication networks have transformed instant communication.\n2. E-commerce and digital payments have made business transactions faster.\n3. Social media, video conferencing and instant messaging apps have changed the way people communicate across the world.\n\nOR\nRoadways have an edge over railways because:\n1. Roads are more flexible and can connect remote areas.\n2. Road transport is cheaper and more efficient for short distances.\n3. Roads do not require dedicated tracks and stations like railways.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Gives one valid example of rapid change in communication.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a second valid example.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a third valid example or a well-supported explanation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing gadgets without explaining the change in communication.",
+    "For the OR, saying railways are always cheaper for short distances."
+   ],
+   "alternative": {
+    "stem": "“Roadways have an edge over Railways.” Support the statement with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Roadways have an edge over railways because roads offer greater flexibility and accessibility, connecting even remote areas. Road transport is generally cheaper and more efficient for short distances. Roadways also do not need fixed tracks and stations, unlike railways.",
+    "markingPoints": [
+     {
+      "text": "Roads are flexible and reach remote areas.",
+      "marks": 1
+     },
+     {
+      "text": "Road transport is cheaper for short distances.",
+      "marks": 1
+     },
+     {
+      "text": "Roadways do not need dedicated tracks/stations.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q25",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Rationale of decentralisation in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe the rationale behind the implementation of Decentralisation in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The rationale behind decentralisation in India is to promote good governance and local accountability. It transfers power and decision-making to local bodies such as panchayats and municipalities. This helps the local people participate in governance, ensures that local needs are understood better, and improves service delivery and development at the grassroots level.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States decentralisation promotes good governance and accountability.",
+      "marks": 1
+     },
+     {
+      "text": "Explains transfer of power to local bodies.",
+      "marks": 1
+     },
+     {
+      "text": "Explains local needs, participation and better service delivery.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Defining decentralisation without explaining why it was introduced.",
+    "Ignoring local governance and accountability."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q26",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Democracy and outcome",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "case",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the sources given below and answer the questions that follow:\n\nOver a hundred countries of the world today claim and practice some kind of democratic politics: they have formal constitutions, they hold elections, they have parties and they guarantee rights of citizens. While these features are common to most of them, these democracies are very much different from each other in terms of their social situations, their economic achievements and their cultures. Clearly, what may be achieved or not achieved under each of these democracies will be very different.\n\n(i) Explain the fascination for democracy amongst various countries.\n(ii) Explain democracy on the basis of expected and actual outcome.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Democracy is attractive to countries because it allows people to participate in decision-making, elect their representatives, protect rights and ensure equality and freedom.\n\n(ii) The expected outcome of democracy is that it will deliver equality, participation, freedom and protection of rights. The actual outcome may differ from country to country because social conditions, economic development and culture vary, so different democracies achieve different results.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains democracy as participation, equality, rights and elected representatives.",
+      "marks": 1
+     },
+     {
+      "text": "Explains expected outcome of democracy.",
+      "marks": 1
+     },
+     {
+      "text": "Explains actual outcome varies due to different social/economic/cultural conditions.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Rewriting the passage without answering the question.",
+    "Not distinguishing expected and actual outcome."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q27",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Growth of tertiary sector / preference for organised sector",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 27,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why is the tertiary sector becoming more important in India? Explain.\nOR\nWhy is organised sector preferred by the employees? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The tertiary sector is becoming more important in India because:\n1. Service industries like IT, banking and finance are growing rapidly.\n2. Demand for services such as education, health care, transport and tourism is increasing.\n3. Urbanisation and a consumer-oriented economy require more services.\n\nOR\nEmployees prefer the organised sector because:\n1. It provides job security and fixed working conditions.\n2. It offers better wages, benefits and career opportunities.\n3. Employees get legal protection, minimum wages and social security.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States growth of service industries like IT/finance.",
+      "marks": 1
+     },
+     {
+      "text": "States rising demand for services like education/health/tourism.",
+      "marks": 1
+     },
+     {
+      "text": "States urbanisation and consumer-driven economy increase services.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying tertiary sector means only trade.",
+    "For the OR, ignoring legal protection and job security."
+   ],
+   "alternative": {
+    "stem": "Why is organised sector preferred by the employees? Explain.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Employees prefer the organised sector because it offers job stability and security, better working conditions and benefits, and legal protection such as minimum wages and social security.",
+    "markingPoints": [
+     {
+      "text": "Job stability and security.",
+      "marks": 1
+     },
+     {
+      "text": "Better conditions, benefits and growth.",
+      "marks": 1
+     },
+     {
+      "text": "Legal protection and social security.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q28",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Significance of RBI",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 28,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe the significance of the Reserve Bank of India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Reserve Bank of India is significant because it acts as the central bank of the country and regulates the banking system. It formulates and implements monetary policy to control inflation and promote growth. It also manages foreign exchange reserves and helps maintain the stability of the rupee.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Acts as central bank and regulates banking system.",
+      "marks": 1
+     },
+     {
+      "text": "Formulates and implements monetary policy.",
+      "marks": 1
+     },
+     {
+      "text": "Manages foreign exchange reserves and maintains rupee stability.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that RBI prints money.",
+    "Ignoring monetary policy and reserve management."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q29",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Print culture and public debate",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "case",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Read the sources given below and answer the questions that follows:\n\nSource-1: Religious Reform and Public Debates\nThere were intense controversies between social and religious reformers and the Hindu orthodoxy over matters like widow immolation, monotheism, Brahmanical priesthood, and idolatry. In Bengal, as the debate developed, tracts and newspapers proliferated, circulating a variety of argument.\n\nSource-2: New Forms of Publication\nNew literary forms also entered the world of reading lyrics, short stories, essays about social and political matters. In different ways, they reinforced the new emphasis on human lives and intimate feelings, about the political and social rules that shaped such things.\n\nSource-3: Women and Print\nSince social reforms and novels had already created a great interest in women’s lives and emotions, there was also an interest in what women would have to say about their own lives.\n\n(i) Evaluate how did the print shape the nature of the debate in the early nineteenth century in India.\n(ii) To what extent do you agree that print opened up new worlds of experience and gave a vivid sense of diversity of human lives?\n(iii) To what extent did the print culture reflect a great interest in women’s lives and emotions? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Print shaped debate by providing a platform for reformers and orthodox groups to present their views through tracts and newspapers. It widened the discussion and allowed arguments on widow immolation, monotheism, priesthood and idolatry to circulate widely.\n\n(ii) I agree to a great extent because print introduced new literary forms such as lyrics, short stories and essays. These forms highlighted human lives, intimate feelings and the diversity of social and political experiences, creating a vivid sense of different lives and cultures.\n\n(iii) Print culture reflected strong interest in women’s lives because novels and reform writings created curiosity about women’s feelings and experiences. Women’s writings and discussions on their lives became important, helping to bring their voices into public debate.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains print as a platform for debate through tracts/newspapers and reform controversies.",
+      "marks": 1
+     },
+     {
+      "text": "Explains new literary forms and diversity of human lives.",
+      "marks": 2
+     },
+     {
+      "text": "Explains interest in women’s lives/emotions and their voices in print.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering only one source and ignoring the others.",
+    "Writing general statements about print without linking to reform debates and women."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q30",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Factors responsible for location of industries / reducing industrial water pollution",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 30,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Explain the factors which are responsible for location of industries.\nOR\nExplain the ways through which the industrial pollution of fresh water can be reduced.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The location of industries is influenced by several factors:\n1. Availability of raw materials, because industries are often located near sources of raw materials to reduce transport cost.\n2. Availability of labour and skilled workforce for smooth production.\n3. Access to transport and communication facilities like roads, railways, ports and airports.\n4. Availability of power and water, which are essential for industrial operations.\n5. Government policies such as incentives, subsidies and tax concessions.\n\nOR\nIndustrial pollution of fresh water can be reduced by:\n1. Treating industrial wastewater before discharging it into rivers and lakes.\n2. Enforcing strict regulations to limit pollutants discharged by industries.\n3. Using eco-friendly technologies and reducing water use through recycling and reuse.\n4. Adopting cleaner sources of energy.\n5. Creating awareness about water conservation and pollution prevention.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains raw materials as a factor.",
+      "marks": 1
+     },
+     {
+      "text": "Explains labour/skilled workforce as a factor.",
+      "marks": 1
+     },
+     {
+      "text": "Explains transport/communication or power/water as a factor.",
+      "marks": 1
+     },
+     {
+      "text": "Explains government policy as a factor.",
+      "marks": 1
+     },
+     {
+      "text": "Gives any other valid location factor / well-structured explanation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing points without explaining them.",
+    "Mentioning only one or two factors and not covering multiple determinants."
+   ],
+   "alternative": {
+    "stem": "Explain the ways through which the industrial pollution of fresh water can be reduced.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Industrial pollution of fresh water can be reduced by treating wastewater before discharge, enforcing strict pollution-control regulations, using eco-friendly technologies, reducing and recycling water, and shifting to cleaner energy sources. Public awareness about water conservation also helps.",
+    "markingPoints": [
+     {
+      "text": "Treat wastewater before discharge.",
+      "marks": 1
+     },
+     {
+      "text": "Enforce pollution-control regulations.",
+      "marks": 1
+     },
+     {
+      "text": "Use eco-friendly technology / recycle water / reduce water use.",
+      "marks": 1
+     },
+     {
+      "text": "Use cleaner energy sources.",
+      "marks": 1
+     },
+     {
+      "text": "Awareness about conservation and prevention.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q31",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Communalism in politics",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 31,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "‘Communalism can take various forms in politics.’ Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Communalism in politics can take several forms:\n1. Communal violence, where violence is used to achieve political goals based on religion or ethnicity.\n2. Electoral politics, where parties appeal to religious identities to win elections.\n3. Regional communalism, where regional identities are used to create divisions.\n4. Caste communalism, where caste identities are used for vote banks.\n5. Linguistic communalism, where language identities are used to divide people and gain political advantage.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains communal violence as a form of communalism.",
+      "marks": 1
+     },
+     {
+      "text": "Explains electoral politics based on religious appeal.",
+      "marks": 1
+     },
+     {
+      "text": "Explains regional/caste/language-based communalism.",
+      "marks": 1
+     },
+     {
+      "text": "Explains another form of communalism.",
+      "marks": 1
+     },
+     {
+      "text": "Provides a complete conclusion that communalism divides society for political gain.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one form of communalism.",
+    "Confusing communalism with secularism or nationalism."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q32",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Necessity of political parties / reforms in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 32,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Describe the necessity of political parties in democratic countries.\nOR\nDescribe the efforts to reform political parties in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Political parties are necessary in democracies because they:\n1. Represent the interests and views of different sections of society.\n2. Give citizens a platform to participate in politics and express opinions.\n3. Help form and run governments.\n4. Provide opposition and keep the government accountable.\n5. Create healthy political competition and offer choices to voters.\n\nOR\nEfforts to reform political parties in India include:\n1. Promoting internal democracy through regular elections and transparency.\n2. Reducing money and muscle power through campaign finance and anti-criminal measures.\n3. Encouraging participation of women and marginalised groups.\n4. Promoting issue-based politics instead of personality-based politics.\n5. Strengthening accountability so parties remain answerable to people.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains parties represent interests of different sections.",
+      "marks": 1
+     },
+     {
+      "text": "Explains participation and expression of public opinion.",
+      "marks": 1
+     },
+     {
+      "text": "Explains formation/running of government and opposition accountability.",
+      "marks": 1
+     },
+     {
+      "text": "Explains competition and choices in democracy.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a concluding point on democratic functioning.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Only describing elections and forgetting representation and accountability.",
+    "For the OR, writing general reforms without naming them."
+   ],
+   "alternative": {
+    "stem": "Describe the efforts to reform political parties in India.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Efforts to reform political parties in India include introducing internal democracy, reducing the role of money and muscle power, encouraging women and marginalised groups, promoting issue-based politics and making parties more accountable to people.",
+    "markingPoints": [
+     {
+      "text": "Internal democracy within parties.",
+      "marks": 1
+     },
+     {
+      "text": "Reduce money and muscle power.",
+      "marks": 1
+     },
+     {
+      "text": "Encourage women and marginalised groups.",
+      "marks": 1
+     },
+     {
+      "text": "Promote issue-based politics.",
+      "marks": 1
+     },
+     {
+      "text": "Make parties accountable to people.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2020-q33",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Uneven impact of globalisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 33,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "“The impact of globalisation has not been uniform.” Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The impact of globalisation has not been uniform.\n1. Developed countries have benefited by expanding markets and accessing cheap labour and resources.\n2. Developing countries have attracted foreign investment and increased exports, but many also face job losses and environmental problems.\n3. Within countries, rich people and large companies benefit more than small workers and farmers.\n4. Globalisation has increased income inequality between and within countries.\n5. It has also influenced culture, sometimes causing cultural homogenisation and weakening of local practices.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains benefits to developed countries.",
+      "marks": 1
+     },
+     {
+      "text": "Explains mixed impact on developing countries.",
+      "marks": 1
+     },
+     {
+      "text": "Explains inequality within countries.",
+      "marks": 1
+     },
+     {
+      "text": "Explains widening income gap between and within countries.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions cultural impact or other valid example of uneven effect.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying globalisation helps everyone equally.",
+    "Giving examples without explaining winners and losers."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q34",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Importance of sustainability",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 34,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Why is sustainability important for development? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Sustainability is important for development because development must meet present needs without harming the ability of future generations to meet their needs. It helps conserve natural resources and prevents environmental degradation. It supports long-term economic prosperity by avoiding overuse of resources. It also promotes social equity by reducing poverty and inequality. In addition, sustainable development preserves cultural heritage and increases resilience to crises such as pandemics and natural disasters.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains environmental conservation and resource protection.",
+      "marks": 1
+     },
+     {
+      "text": "Explains long-term economic prosperity / needs of future generations.",
+      "marks": 1
+     },
+     {
+      "text": "Explains social equity and inclusion.",
+      "marks": 1
+     },
+     {
+      "text": "Explains preservation of cultural heritage.",
+      "marks": 1
+     },
+     {
+      "text": "Explains resilience to global challenges or gives a concluding statement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only environment and ignoring economy and society.",
+    "Confusing sustainability with short-term growth."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2020-q35",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map work: Congress session and Indigo Satyagraha; map locations in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 35,
+    "section": "D"
+   },
+   "type": "map",
+   "marks": 6,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) Two places A and B are marked on the given political outline map of India. Identify them and write their correct names on the lines drawn near them.\n\nA. The place where Indian National Congress Session was held.\nB. The place where Indigo Planters organised Satyagraha.\n\n(b) On the same outline map of India, locate and label any four of the following with appropriate symbols:\n(i) Haldia–Major sea port\n(ii) Mohali–Software technology park\n(iii) Vijayanagar–Iron and Steel Industrial Centre\n(iv) Naraura–Nuclear Power Plant\n(v) Tehri–Dam\n(vi) Thiruvananthapuram–International Airport",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India with two marked points: A in central India near Nagpur, B in north Bihar near Champaran. Four of the following locations may be marked: Haldia on the eastern coast, Mohali in Punjab, Vijayanagar in Karnataka, Naraura in Uttar Pradesh, Tehri in Uttarakhand, Thiruvananthapuram in Kerala.",
+   "modelAnswer": "(a) A = Nagpur\nB = Champaran\n\n(b) Any four of the following may be marked correctly on the map:\n- Haldia\n- Mohali\n- Vijayanagar\n- Naraura\n- Tehri Dam\n- Thiruvananthapuram",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies A as Nagpur.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies B as Champaran.",
+      "marks": 1
+     },
+     {
+      "text": "Locates any four of the given places correctly on the map, 1 mark each.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging Nagpur and Champaran.",
+    "Marking the wrong state or region for the listed locations."
+   ],
+   "alternative": null
+  }
+ ]
+}

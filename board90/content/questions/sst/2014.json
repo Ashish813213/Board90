@@ -1,0 +1,1385 @@
+{
+ "subjectId": "sst",
+ "year": 2014,
+ "title": "CBSE Class 10 Social Science Term-II Solved Paper 2014",
+ "questions": [
+  {
+   "id": "sst-2014-q1",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Conservative regimes in Europe after 1815",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What type of conservative regimes were set up in 1815 in Europe?",
+   "options": [
+    "Autocratic",
+    "Democratic",
+    "Aristocratic",
+    "Dictatorial"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Autocratic.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "The conservative regimes set up in 1815 in Europe were autocratic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing democratic because of the word 'regimes'",
+    "Confusing conservative rule with aristocratic rule"
+   ],
+   "alternative": {
+    "stem": "Who, among the following, was the head of the Revolutionary Society formed by Phan Boi Chau?",
+    "options": [
+     "Prince Cuong De",
+     "Phan Boi Chau",
+     "Phan Chu Trinh",
+     "Liang Qichao"
+    ],
+    "correctOption": null,
+    "modelAnswer": "Out of syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2014-q2",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Purna Swaraj resolution",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In which one of the following Indian National Congress Sessions was the demand of ‘Purna Swaraj’ formalised in December 1929?",
+   "options": [
+    "Madras Session",
+    "Lahore Session",
+    "Calcutta Session",
+    "Nagpur Session"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Lahore Session.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "The demand for ‘Purna Swaraj’ was formalised at the Lahore Session in December 1929.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting Calcutta because of earlier Congress activity",
+    "Confusing the session with the Civil Disobedience Movement launch"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q3",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "National Waterways",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "National Waterway No. 1 is navigable between which of the following places?",
+   "options": [
+    "Sadiya and Dhubri",
+    "Allahabad and Haldia",
+    "Udyogamandal and Champakkara",
+    "Kottapuram and Komman"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Allahabad and Haldia.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "National Waterway No. 1 is the waterway between Allahabad and Haldia.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up the three national waterways",
+    "Selecting the Kerala waterways"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q4",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Bolivia and political change",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following political parties came to power in Bolivia in 2006?",
+   "options": [
+    "The Communist Party",
+    "The Republican Party",
+    "The Socialist Party",
+    "The Conservative Party"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The Socialist Party.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "The Socialist Party came to power in Bolivia in 2006.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing Communist Party due to left-wing politics",
+    "Confusing Bolivia with another Latin American country"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q5",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Most popular form of government",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following is the most popular form of government in the contemporary world?",
+   "options": [
+    "Dictatorship",
+    "Monarchy",
+    "Military Rule",
+    "Democracy"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Democracy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Democracy is the most popular form of government in the contemporary world.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting monarchy due to historical prevalence",
+    "Assuming military rule is common because of power"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q6",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "National political party",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following is a ‘National Political Party’?",
+   "options": [
+    "Samajwadi Party",
+    "Rashtriya Janata Dal",
+    "Rashtriya Lok Dal",
+    "Bahujan Samaj Party"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Bahujan Samaj Party.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Bahujan Samaj Party is a national political party.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating regional parties as national parties",
+    "Confusing BSP with Samajwadi Party"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q7",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "National Consumer's Day",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following day is being observed as ‘National Consumer’s Day’ in India?",
+   "options": [
+    "24 December",
+    "25 December",
+    "10 December",
+    "31 December"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "24 December.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "National Consumer’s Day is observed on 24 December.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing 10 December because of Human Rights Day",
+    "Confusing it with other legal awareness days"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q8",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Right to Information Act",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following laws was enacted by the Government of India in October 2005?",
+   "options": [
+    "The Right to Property Act",
+    "The Right to Education Act",
+    "The Consumer Protection Act",
+    "The Right to Information Act"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The Right to Information Act.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "The Right to Information Act was enacted in October 2005.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing Right to Education Act because it is a similar-sounding right",
+    "Selecting Consumer Protection Act because it relates to consumers"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q9",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Investment",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following refers to investment?",
+   "options": [
+    "The money spent on religious ceremonies",
+    "The money spent on social customs",
+    "The money spent to buy assets such as land",
+    "The money spent on household goods"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The money spent to buy assets such as land.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Investment means money spent to buy assets such as land.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing investment with consumption expenditure",
+    "Selecting household spending as an asset purchase"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q10",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Obstacles to economic exchange in nineteenth-century Europe",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain the conditions that were viewed as obstacles to the economic exchange and growth by the new commercial classes during the nineteenth century in Europe.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The new commercial classes saw several obstacles to economic exchange and growth in nineteenth-century Europe. These were: the state-imposed restrictions on the movement of capital and goods, lack of market freedom, and the existence of different systems of weights, measures and duties in different regions. Since duties on goods were often calculated by weight or measure, trade became slow and complicated.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State-imposed restrictions on flow of capital and goods.",
+      "marks": 1
+     },
+     {
+      "text": "Lack of market freedom.",
+      "marks": 1
+     },
+     {
+      "text": "Different systems of weights and measures / duties causing delay and difficulty in trade.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one obstacle instead of three",
+    "Using vague statements like 'there was no trade'",
+    "Confusing these with political barriers rather than economic ones"
+   ],
+   "alternative": {
+    "stem": "How did students in Vietnam fight against the colonial government’s efforts to prevent Vietnamese from qualifying for ‘white collar jobs’? Explain.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2014-q11",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Rowlatt Act and Gandhi's nationwide Satyagraha",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 11,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why did Gandhiji decide to launch a nationwide Satyagraha against the proposed Rowlatt Act, 1919? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Gandhiji decided to launch a nationwide Satyagraha because the Rowlatt Act was passed by the Imperial Legislative Council despite the unanimous opposition of Indian members. The Act gave the government huge powers to suppress political activity. It also allowed imprisonment of political leaders for two years without trial. Gandhiji considered it a black law and decided to resist it through nationwide protest.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Passed despite unanimous opposition of Indian members.",
+      "marks": 1
+     },
+     {
+      "text": "Gave the government huge powers to suppress political activity.",
+      "marks": 1
+     },
+     {
+      "text": "Allowed detention of political leaders for two years without trial.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only the Jallianwala Bagh incident without linking to the Act",
+    "Writing general reasons like 'British were cruel'",
+    "Confusing the Rowlatt Act with the Salt Law"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q12",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Salt March",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 12,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe the main features of the ‘Salt March’.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Salt March began on 12 March 1930 when Gandhiji started from Sabarmati Ashram with 78 trusted volunteers. They marched about 240 miles to Dandi in coastal Gujarat and reached there in 24 days, covering roughly 10 miles a day. At Dandi, Gandhiji violated the salt law by making salt from seawater. The Salt March became the starting point of the Civil Disobedience Movement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Started on 12 March 1930 from Sabarmati Ashram with 78 volunteers.",
+      "marks": 1
+     },
+     {
+      "text": "Marched 240 miles to Dandi in 24 days.",
+      "marks": 1
+     },
+     {
+      "text": "Gandhiji broke the salt law by making salt from seawater; it launched Civil Disobedience.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting the number of volunteers",
+    "Writing 'Dandi Satyagraha' without features",
+    "Mixing up the march route and duration"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q13",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Sources of electricity: hydropower and thermal power",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 13,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What are the two main ways of generating electricity? How are they different from each other? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A comparison between hydropower and thermal power is required. Hydropower uses water stored in dams; thermal power uses heat and steam generated by burning fossil fuels such as coal and petroleum.",
+   "modelAnswer": "The two main ways of generating electricity are hydropower and thermal power. Hydropower is generated with the help of water stored in dams. The potential energy of water is converted into electrical energy when water is released and rotates turbines. Thermal power is generated with the help of heat and steam. Fossil fuels like coal and petroleum are burned to produce heat, which converts water into steam; the steam then rotates turbines to generate electricity.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Names the two methods: hydropower and thermal power.",
+      "marks": 1
+     },
+     {
+      "text": "Explains hydropower using water stored in dams and turbines.",
+      "marks": 1
+     },
+     {
+      "text": "Explains thermal power using heat/steam from fossil fuels and turbines.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the names without differences",
+    "Mixing hydropower with nuclear power",
+    "Failing to mention turbines/steam process"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q14",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Mica and its uses",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 14,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name the non-metallic mineral which can split easily into thin sheets. Mention its uses.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The non-metallic mineral that can split easily into thin sheets is mica. It is used in the electrical and electronic industries because of its insulating properties, high dielectric strength and resistance to high voltage. It is also used as a pigment extender in paints to brighten coloured pigments.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the mineral as mica.",
+      "marks": 1
+     },
+     {
+      "text": "Used in electrical and electronic industries as an insulator / dielectric material.",
+      "marks": 1
+     },
+     {
+      "text": "Used in paints as a pigment extender / to brighten pigments.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing mica uses but not naming the mineral",
+    "Calling it metallic mineral",
+    "Giving only one use"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q15",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Importance of transport",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 15,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why are efficient means of transport pre-requisites for the fast development of the country? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Efficient means of transport are essential for fast development because goods produced in one place must reach markets elsewhere. Transport helps move goods from areas of supply to areas of demand and supports traders in carrying out business. It also enables movement of goods and people, which is necessary for economic activity and growth in all sectors of the economy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Goods must be transported from supply areas to demand areas.",
+      "marks": 1
+     },
+     {
+      "text": "Transport helps traders move goods to customers.",
+      "marks": 1
+     },
+     {
+      "text": "Movement of goods is necessary for economic activity and development.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that transport is 'important' without explanation",
+    "Giving examples unrelated to development",
+    "Confusing transport with communication"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q16",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "National political parties in chronological order",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 16,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name the six ‘National Political Parties’ in India in a chronological order.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The six national political parties in chronological order are: Indian National Congress (1885), Communist Party of India (1925), Communist Party of India (Marxist) (1964), Bharatiya Janata Party (1980), Bahujan Samaj Party (1984), and Nationalist Congress Party (1999).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Indian National Congress — 1885.",
+      "marks": 0.5
+     },
+     {
+      "text": "Communist Party of India — 1925.",
+      "marks": 0.5
+     },
+     {
+      "text": "Communist Party of India (Marxist) — 1964.",
+      "marks": 0.5
+     },
+     {
+      "text": "Bharatiya Janata Party — 1980.",
+      "marks": 0.5
+     },
+     {
+      "text": "Bahujan Samaj Party — 1984.",
+      "marks": 0.5
+     },
+     {
+      "text": "Nationalist Congress Party — 1999.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the parties in wrong order",
+    "Missing the year of establishment",
+    "Treating regional parties as national parties"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q17",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Lessons from Bolivia's popular struggle",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 17,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "What inspiration do we get from Bolivia’s popular struggle? Explain any three values that we can learn from it.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Bolivia’s popular struggle teaches us the power of unity and mass participation. It shows that popular struggles help democracies evolve because people fight for their rights and expose what is wrong. It also shows that mass mobilisation can help settle disputes in a democracy, especially when government institutions are involved. Finally, it teaches that when political parties, pressure groups and movements support a struggle, it gains strength and becomes more effective.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Popular struggles help democracies evolve and expand participation.",
+      "marks": 1
+     },
+     {
+      "text": "Mass mobilisation can settle disputes in democracies.",
+      "marks": 1
+     },
+     {
+      "text": "Support from parties/pressure groups/movements increases strength of a struggle.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the event summary only, without values",
+    "Mentioning irrelevant moral lessons",
+    "Repeating the same value in different words"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q18",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Responsive government in democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 18,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How is democratic government known as responsive government? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A democratic government is called a responsive government because it is accountable to the people and reacts to their needs and expectations. Representatives chosen by the people discuss public issues, make policies and implement programmes according to public demands. Since people can question and remove them through elections, the government remains answerable and responsive.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Democratic government responds to people's needs and expectations.",
+      "marks": 1
+     },
+     {
+      "text": "Elected representatives discuss issues and make/implement policies accordingly.",
+      "marks": 1
+     },
+     {
+      "text": "People can hold the government accountable through elections.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Defining democracy without showing why it is responsive",
+    "Giving only one example",
+    "Confusing responsive with stable"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q19",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Changes in markets after globalisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 19,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "How have markets been transformed in recent years? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "After globalisation, markets have changed significantly. Products and services are now produced across many countries, so production is organised in more complex ways. Consumers now have a much wider choice of goods and services. The quality of products has improved, and many goods are available at low prices. For example, foreign companies and MNCs bring branded products into Indian markets, increasing competition and choice.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Production of goods and services is spread across countries, making production more complex.",
+      "marks": 1.5
+     },
+     {
+      "text": "Consumers get a wider range of goods and services.",
+      "marks": 1
+     },
+     {
+      "text": "Quality improves and prices often fall due to competition.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying globalisation only affects exports",
+    "Ignoring the role of competition",
+    "Giving examples without explaining market change"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q20",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Consumer movement in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 20,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain any three factors which gave birth to the ‘Consumer Movement’ in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The consumer movement in India grew because consumers were often exploited by traders through hoarding, black marketing, adulteration and underweight measures. Many consumers were unaware of their rights and could not protect themselves against unfair trade practices. False advertisements and the absence of proper consumer awareness also encouraged the need for a movement to protect buyers. Hence, consumer groups and laws emerged to safeguard consumer interests.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Unfair trade practices such as hoarding, black marketing, adulteration and underweight goods.",
+      "marks": 1
+     },
+     {
+      "text": "Consumers were largely unaware of their rights.",
+      "marks": 1
+     },
+     {
+      "text": "False advertisements / lack of protection led to the need for a movement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only 'exploitation' without examples",
+    "Mentioning laws instead of causes",
+    "Confusing consumer movement with consumer rights laws"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q21",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Role of credit in development",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Explain with an example, how credit plays a vital and positive role for development.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Credit is a loan or an agreement that allows a borrower to use money or goods now and repay later. It plays a vital and positive role in development because it helps people start or expand businesses, increase income and meet family needs. For example, Salim took credit for working capital needs in production. With the credit, he met production expenses on time, completed production successfully and increased his income.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines credit as a loan or repayment agreement.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that credit helps in business development and income generation.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a relevant example such as Salim and explains the positive effect.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing credit only as borrowing money without its developmental role",
+    "Not giving an example",
+    "Saying credit is always harmful"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q22",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Spread of revolutionary ideas after 1815",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 22,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "How had revolutionaries spread their ideas in many European States after 1815? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "After 1815, many liberal-nationalists went underground because of repression. To spread their ideas, secret societies were formed in many European states. Revolutionaries opposed the monarchies created by the Vienna Congress and wanted liberty, freedom and nation-states. Giuseppe Mazzini became an important example: after being exiled from Liguria, he joined a secret society and later founded Young Europe in Berne and Young Italy in Marseilles. These organisations attracted young men from Poland, France, Italy and the German states. Through such secret groups and networks, revolutionary ideas spread across Europe.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Secret societies were formed in many European states to share ideas and prepare for revolution.",
+      "marks": 1
+     },
+     {
+      "text": "Revolutionaries opposed the monarchical order established by the Vienna Congress and supported freedom and nation-states.",
+      "marks": 1
+     },
+     {
+      "text": "Giuseppe Mazzini's role and the founding of Young Europe and Young Italy.",
+      "marks": 2
+     },
+     {
+      "text": "These organisations attracted young men from several countries and spread revolutionary ideas.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about Mazzini without explaining the method of spread",
+    "Ignoring the role of secret societies",
+    "Not linking ideas to the demand for nation-states"
+   ],
+   "alternative": {
+    "stem": "Explain, with examples, how religious groups played an important role in the development of anti-colonial feelings in Vietnam.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2014-q23",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Different social groups and the idea of Non-Cooperation",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 23,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "How did different social groups conceive the idea of ‘Non-Cooperation’? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Different social groups understood Non-Cooperation in different ways. In Awadh, peasants led by Baba Ramchandra saw it as a movement against talukdars and landlords who demanded high rents, cesses and forced labour. They attacked landlords' houses and believed that no taxes were to be paid. In Andhra Pradesh, tribal peasants led by Alluri Sitaram Raju interpreted Gandhiji’s message as resistance to forest laws; they depended on forests for food, fuel and grazing and attacked police stations. Plantation workers in Assam thought Swaraj meant freedom to move freely and return to their villages; they left the plantations believing Gandhi Raj would bring land and freedom.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Awadh peasants: opposed talukdars/landlords, high rent, cesses and forced labour.",
+      "marks": 2
+     },
+     {
+      "text": "Tribal peasants of Andhra Pradesh: resisted forest laws and colonial repression.",
+      "marks": 1.5
+     },
+     {
+      "text": "Plantation workers of Assam: wanted freedom of movement and return to villages.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only Gandhiji's view instead of different social groups",
+    "Leaving out examples of peasants/tribals/plantation workers",
+    "Mixing up the regions and leaders"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q24",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Need for renewable energy in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 24,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Why is there a pressing need for using renewable energy sources in India? Explain any five reasons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "India needs renewable energy sources urgently because energy is essential for development in agriculture, industry, transport and domestic use. The country depends heavily on fossil fuels, which are non-renewable and will not last forever. There are growing concerns about future energy security due to rising oil and gas prices and their limited availability. Fossil fuels also cause environmental pollution and degrade air, water and soil. Therefore, India must increase the use of solar, wind, tidal, biomass and waste-to-energy sources, which are sustainable and abundant.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Energy is essential for all sectors of the economy.",
+      "marks": 1
+     },
+     {
+      "text": "Fossil fuels are non-renewable and limited.",
+      "marks": 1
+     },
+     {
+      "text": "Rising prices and limited availability create energy insecurity.",
+      "marks": 1
+     },
+     {
+      "text": "Fossil fuels cause environmental pollution and degradation.",
+      "marks": 1
+     },
+     {
+      "text": "Renewable sources like solar, wind, tidal and biomass are sustainable and abundant.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only one or two reasons",
+    "Writing advantages of renewable energy without explaining the need",
+    "Ignoring the issue of fossil fuel dependence"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q25",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "International trade and prosperity",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 25,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "‘Advancement of international trade of a country is an index to its prosperity.’ Support the statement with suitable examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "International trade is the exchange of goods and services between countries and is a strong indicator of prosperity. No country is self-sufficient in all resources, so trade helps a nation obtain what it lacks. A favourable balance of trade, where exports exceed imports, shows a healthy economy. International trade also strengthens foreign relations, increases foreign exchange earnings and supports the growth of secondary and tertiary sectors. Thus, the level of trade reflects the economic health and development of a country.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "International trade helps countries obtain resources they do not possess.",
+      "marks": 1
+     },
+     {
+      "text": "Favourable balance of trade indicates a healthy economy.",
+      "marks": 1
+     },
+     {
+      "text": "Trade strengthens international relations and brings foreign exchange.",
+      "marks": 1
+     },
+     {
+      "text": "It promotes growth of secondary and tertiary sectors.",
+      "marks": 1
+     },
+     {
+      "text": "Therefore, trade is an index of prosperity / economic health.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Defining trade only, without connecting it to prosperity",
+    "Not mentioning balance of trade",
+    "Leaving out economic sectors or foreign exchange"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q26",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Role and spread of political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 26,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "‘About hundred years ago there were few countries that had hardly any political party. Now there are few countries that do not have political parties.’ Examine this statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The statement is true because political parties have become an essential part of modern democracy. A century ago, many countries had very few or no political parties, but today almost every country has them, except a few. Parties are necessary because elections are central to democracy, and parties contest elections and form governments. Large societies need representative democracy, and parties help gather information about public issues and formulate policies. Their growth is linked with the spread of democracy and the need for organised political participation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Today almost every country has political parties; earlier many had very few or none.",
+      "marks": 1
+     },
+     {
+      "text": "Political parties are necessary for elections and forming governments.",
+      "marks": 1
+     },
+     {
+      "text": "They are linked to the spread of democracy.",
+      "marks": 1
+     },
+     {
+      "text": "They help in gathering information and representing public issues.",
+      "marks": 1
+     },
+     {
+      "text": "They formulate policies and organise political participation in large societies.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Repeating the statement without examining it",
+    "Writing only the definition of a political party",
+    "Ignoring the link between democracy and party growth"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q27",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Popular struggles of Nepal and Bolivia",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Compare the popular struggles of Nepal and Bolivia.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The popular struggles of Nepal and Bolivia both show the power of mass mobilisation in democracy. In Nepal, people rose against monarchy and demanded democracy through mass protests, leading to major political change. In Bolivia, a popular struggle against water privatisation and unfair policies brought people together and led to a change in government policies and the rise of a new political force. In both cases, ordinary people, civil society and political groups played an important role. These struggles show that democracy can be strengthened when people unite to defend their rights.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both were mass struggles involving ordinary people and civil society.",
+      "marks": 1
+     },
+     {
+      "text": "Nepal involved a struggle against monarchy for democracy.",
+      "marks": 1
+     },
+     {
+      "text": "Bolivia involved a struggle against unfair policies / water privatisation and led to policy change.",
+      "marks": 1
+     },
+     {
+      "text": "Political groups and people’s unity were important in both.",
+      "marks": 1
+     },
+     {
+      "text": "Both show the power of popular mobilisation in strengthening democracy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing only one country in detail",
+    "Not comparing the two struggles",
+    "Ignoring the role of mass mobilisation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q28",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Globalisation advantages to consumers and producers",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "‘Globalisation has been advantageous to consumers as well as to producers.’ Support the statement with suitable examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Globalisation has benefited producers by giving them access to international markets, free movement of capital and the opportunity to attract foreign investment and technology through MNCs and FDI. It has benefited consumers by increasing competition, improving product quality and reducing prices. Consumers also enjoy a wider choice of goods and services. For example, foreign companies have entered Indian markets, creating competition and better products at lower prices. Thus, globalisation has advantages for both producers and consumers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Producers get access to international markets and capital/technology/FDI.",
+      "marks": 2
+     },
+     {
+      "text": "Consumers get better quality, lower prices and wider choice because of competition.",
+      "marks": 2
+     },
+     {
+      "text": "Includes a suitable example of MNCs/foreign companies in India.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Discussing only consumers or only producers",
+    "Not giving an example",
+    "Saying globalisation is beneficial without explaining how"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q29",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Need for rules and regulations in the marketplace",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Why are rules and regulations required in the market-place? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Rules and regulations are needed in the market-place to protect consumers from unfair trade practices. Traders may hoard goods, adulterate products, sell underweight items or mislead customers through false advertisements. Many consumers are unaware of their rights and can easily be cheated. Sellers may also shift all blame to consumers when complaints are made. Therefore, laws and regulations are necessary to ensure fairness, safety, transparency and consumer protection in the market.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Protects consumers from unfair trade practices such as hoarding, adulteration and underweight sales.",
+      "marks": 2
+     },
+     {
+      "text": "Needed because consumers may be unaware of their rights and get cheated.",
+      "marks": 1
+     },
+     {
+      "text": "Prevents false claims / blame shifting / artificial scarcity and ensures fairness.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one unfair practice",
+    "Ignoring consumer ignorance and vulnerability",
+    "Failing to mention protection and fairness as the purpose"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2014-q30",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map work: Congress Session and Indigo movement; map location of industries and port",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "map",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) Two features A and B are marked in the political outline map of India. Identify these features with the help of the following information and write their correct names on the lines marked in the map:\n\n(i) The place where the Indian National Congress Session was held in 1927.\n(ii) The place which is associated with the movement of Indigo Planters.\n\n(b) On the same political outline map of India, locate and label the following with appropriate symbols:\n\n(i) Narora — a nuclear power plant\n(ii) Rourkela — an iron and steel plant\n(iii) Kandla — a major sea port",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India with labels: (A) in Tamil Nadu region for Madras; (B) in Bihar region for Champaran; Narora in Uttar Pradesh, Rourkela in Odisha, Kandla in Gujarat.",
+   "modelAnswer": "(a) A — Madras; B — Champaran.\n\n(b) Narora — nuclear power plant in Uttar Pradesh; Rourkela — iron and steel plant in Odisha; Kandla — major sea port in Gujarat.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies A as Madras.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies B as Champaran.",
+      "marks": 1
+     },
+     {
+      "text": "Locates Narora correctly on the map.",
+      "marks": 1
+     },
+     {
+      "text": "Locates Rourkela correctly on the map.",
+      "marks": 1
+     },
+     {
+      "text": "Locates Kandla correctly on the map.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Madras with another Congress session venue",
+    "Marking Champaran in the wrong state",
+    "Mixing up Narora and Rourkela locations"
+   ],
+   "alternative": null
+  }
+ ]
+}

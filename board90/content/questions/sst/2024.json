@@ -1,0 +1,1624 @@
+{
+ "subjectId": "sst",
+ "year": 2024,
+ "title": "CBSE Solved Paper 2024 – Social Science (Class 10)",
+ "questions": [
+  {
+   "id": "sst-2024-q1",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Central bank of India",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following banks in India controls the issuance of currency and regulates the credit system in the country?",
+   "options": [
+    "Punjab National Bank",
+    "Indian Bank",
+    "Reserve Bank of India",
+    "State Bank of India"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The Reserve Bank of India controls the issuance of currency and regulates the credit system in the country.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Reserve Bank of India is the central bank of India and performs both functions.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q2",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Basis of sector classification",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Primary, Secondary and Tertiary sectors are divided in which one of the following basis?",
+   "options": [
+    "Nature of employment",
+    "Nature of activities",
+    "Nature of ownership",
+    "Nature of income"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Primary, secondary and tertiary sectors are classified on the basis of the nature of activities performed in each sector.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Sectors are divided according to the nature of activities.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q3",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Cheque identification",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the image of the cheque. Identify the cheque number from the given options.",
+   "options": [
+    "362255",
+    "110002078",
+    "000313",
+    "16137926023"
+   ],
+   "correctOption": 0,
+   "figure": "A cheque image with the cheque number printed at the bottom; the number visible is 362255.",
+   "modelAnswer": "The cheque number shown in the image is $362255$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cheque number identified correctly as $362255$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": {
+    "stem": "Which of the following is the formal source of loan in India?",
+    "options": [
+     "Friends",
+     "Money-lenders",
+     "Banks",
+     "Relatives"
+    ],
+    "correctOption": 2,
+    "modelAnswer": "Banks are a formal source of loan in India.",
+    "markingPoints": [
+     {
+      "text": "Banks are a formal source of loan.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2024-q4",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Human Development Index and income",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Study the table given below carefully and answer the question that follows. Which of the following country has high Human Development Index Rank in the world?",
+   "options": [
+    "Country A",
+    "Country C",
+    "Country D",
+    "Country E"
+   ],
+   "correctOption": 0,
+   "figure": "A table showing GNI per capita and HDI rank: A(12707,73), B(6681,130), C(4961,148), D(5005,154), E(3457,143), F(4976,134).",
+   "modelAnswer": "Country A has the highest HDI rank among the given countries, with rank $73$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Country A has the highest HDI rank (lowest numerical rank) among the given countries.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q5",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Literacy rate",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following definitions is most suitable for the Literacy Rate?",
+   "options": [
+    "The literate population at the global level",
+    "The proportion of literate population in the seven years and above",
+    "The total number of children attending school in a region",
+    "The average number of schools in a region"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Literacy rate means the proportion of literate people in the population aged $7$ years and above.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct definition of literacy rate given as proportion of literate population aged $7$ years and above.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q6",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Significance of globalisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following is a significant aspect of globalisation?",
+   "options": [
+    "Uniform Culture",
+    "Environmental Support",
+    "Support to Domestic Market",
+    "Access to New Markets"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Access to new markets is a significant aspect of globalisation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Access to new markets is a major aspect of globalisation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q7",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Dispute resolution between Centre and States",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following is responsible for resolving disputes between Centre and States?",
+   "options": [
+    "Finance Commission of India",
+    "Supreme Court of India",
+    "President of India",
+    "Prime Minister of India"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The Supreme Court of India resolves disputes between the Centre and the States.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Supreme Court of India is the constitutional body for resolving such disputes.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q8",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Features of democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the following statements regarding democracy and choose the correct option. I. Promotes equality among citizens II. Government by few individuals III. Protection of human rights IV. Ensures checks and balance system",
+   "options": [
+    "I, II and III",
+    "II, III and IV",
+    "I, III and IV",
+    "I, II and IV"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Statements I, III and IV are correct because democracy promotes equality, protects human rights and ensures checks and balance.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct combination is I, III and IV.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q9",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Accountability of political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How do Political Parties ensure accountability to the public? Choose the most suitable option from the following.",
+   "options": [
+    "Through Press Conferences",
+    "Through Social Media Campaigns",
+    "Through encouraging Partisanship",
+    "Through Elections and Voter Support"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Political parties ensure accountability mainly through elections and voter support, because they must face the electorate.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Elections and voter support ensure public accountability.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q10",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Women empowerment",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following statements best describes women empowerment?",
+   "options": [
+    "Encouraging men to take leadership roles.",
+    "Promoting superiority of women over men.",
+    "Ensuring equal opportunities and rights for women.",
+    "Limiting the rights of men in all spheres."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Women empowerment means ensuring equal opportunities and rights for women.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Equal opportunities and rights for women define women empowerment.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q11",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Constitutional lists",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Match Column-I with Column-II and choose the correct option.\n\nColumn-I: I. Union List II. State List III. Concurrent List IV. Residuary List\nColumn-II: a. Trade Union b. Banking c. Police d. Internet",
+   "options": [
+    "d a c b",
+    "b c a d",
+    "a b d c",
+    "c d b a"
+   ],
+   "correctOption": 1,
+   "figure": "A matching table of Constitutional lists and subjects: Union List, State List, Concurrent List, Residuary List and Trade Union, Banking, Police, Internet.",
+   "modelAnswer": "The correct matching is: Union List – Banking, State List – Police, Concurrent List – Trade Union, Residuary List – Internet. Hence option (b).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct matching is I-b, II-c, III-a, IV-d.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q12",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Major crop identification",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the following informations and identify the crop. It is the staple food crop of majority of people in India. India is the second largest producer of this crop. It is a Kharif crop. It requires high humidity with annual rainfall.",
+   "options": [
+    "Ragi",
+    "Bajra",
+    "Wheat",
+    "Rice"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The crop is rice.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Rice fits all the clues given in the question.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q13",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Irrigation in Meghalaya",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following is the irrigation system in Meghalaya?",
+   "options": [
+    "To irrigate land only during rainy season.",
+    "To use large volumes of water for irrigation.",
+    "To remove water from soil.",
+    "To use bamboo drip irrigation system."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Meghalaya uses the bamboo drip irrigation system.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Bamboo drip irrigation system is used in Meghalaya.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q14",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Chronology of Indian National Movement events",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Arrange the following events of Indian National Movement in chronological order and choose the correct option. I. Formation of Swaraj Party II. Lahore Session of the Indian National Congress III. Gandhi-Irwin Pact IV. Formation of Depressed Class Association",
+   "options": [
+    "II, III, I and IV",
+    "I, II, IV and III",
+    "I, III, II and IV",
+    "IV, III, II and I"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The correct order is Swaraj Party (1923), Lahore Session (1929), Depressed Class Association (1930), Gandhi-Irwin Pact (1931). Hence option (b).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct chronological order is I, II, IV and III.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q15",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Spread of Buddhism",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "‘Buddhism emerged from eastern India and spread in several directions.’ Read the following reasons for its spread and choose the correct option. I. Due to Cultural exchange II. Due to Silk route III. Due to trade & travelers IV. Due to European efforts",
+   "options": [
+    "Only I, II and IV are correct.",
+    "Only II, III and IV are correct.",
+    "Only I, II and III are correct.",
+    "Only I, III and IV are correct."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Buddhism spread through cultural exchange, the Silk Route, and traders and travelers, so I, II and III are correct.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Only I, II and III are correct.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q16",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Indicators of development",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following is a key indicator used to measure a country’s development?",
+   "options": [
+    "Primary Production",
+    "Secondary Production",
+    "Gross Domestic Product",
+    "Net Domestic Product"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Gross Domestic Product is a key indicator used to measure a country’s development.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "GDP is used as an important indicator of development.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q17",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Belgium power sharing",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Identify the primary objective of power sharing arrangements in Belgium from the following options.",
+   "options": [
+    "Establishing a unitary form of government.",
+    "Centralized political control of government.",
+    "Establishing cultural and educational matters of Dutch.",
+    "Accommodating linguistic and regional interest."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The power sharing arrangement in Belgium aimed at accommodating linguistic and regional interests.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Belgium’s power sharing was meant to accommodate linguistic and regional interests.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q18",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Zollverein custom union",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): On Prussian initiative ‘Zollverein’ Custom Union was formed.\nReason (R): It was to create unified economic territory allowing the unhindered movement of goods, people and capital.",
+   "options": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct, but (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is wrong.",
+    "(A) is wrong, but (R) is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Both statements are correct. Zollverein was formed on Prussian initiative to create a unified economic territory with free movement of goods, people and capital. Therefore, the reason correctly explains the assertion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both A and R are correct, and R explains A.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q19",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Classification of minerals",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Match Column-I with Column-II and choose the correct option.\n\nColumn-I: I. Ferrous II. Non-Ferrous III. Non-Metallic IV. Energy\nColumn-II: a. Coal b. Granite c. Bauxite d. Cobalt",
+   "options": [
+    "b d c a",
+    "d c b a",
+    "a b d c",
+    "c d b a"
+   ],
+   "correctOption": 1,
+   "figure": "A matching table of mineral categories and examples: Ferrous, Non-Ferrous, Non-Metallic, Energy; Coal, Granite, Bauxite, Cobalt.",
+   "modelAnswer": "Ferrous – Cobalt, Non-Ferrous – Bauxite, Non-Metallic – Granite, Energy – Coal. Hence option (b).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct matching is I-d, II-c, III-b, IV-a.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q20",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Early newspapers and print culture",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Who among the following published ‘Sambad Kaumudi’?",
+   "options": [
+    "Rashsundari Devi",
+    "Tarabai Shinde",
+    "Raja Rammohan Roy",
+    "Ram Chaddha"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Raja Rammohan Roy published Sambad Kaumudi.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Raja Rammohan Roy published Sambad Kaumudi.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q21",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Trade and cultural exchange",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Trade and Cultural exchange always went hand in hand.” Explain the statement in the context of Pre-Modern world.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "In the pre-modern world, trade routes such as the Silk Route linked distant regions and carried not only goods like silk, spices and precious metals, but also ideas, religions, technologies and cultural practices. Traders, pilgrims and travelers exchanged customs and beliefs along these routes, so trade and cultural exchange developed together.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Trade routes carried goods across regions and continents.",
+      "marks": 1
+     },
+     {
+      "text": "These routes also carried ideas, beliefs and cultural practices, leading to exchange.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about goods and ignoring cultural exchange.",
+    "Mentioning modern globalisation instead of the pre-modern world."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q22",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Women in politics",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Role of women is gradually enhancing in the politics of the country.” Examine the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Women’s role in politics is increasing because more women are now participating in elections, local self-government and public movements. Reservation of seats in local bodies has helped women enter politics and gain leadership experience. This shows progress towards gender equality and greater empowerment of women in public life.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Women’s participation in politics is increasing.",
+      "marks": 1
+     },
+     {
+      "text": "Reserved seats/local bodies or similar efforts have helped women become more active and empowered.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering only about women’s rights in general without relating to politics.",
+    "Not mentioning any example such as reservations or local bodies."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q23",
+   "subjectId": "sst",
+   "chapterId": "g-resources",
+   "inSyllabus": true,
+   "topic": "Land degradation / conservation",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Suggest any two ways to solve the problem of land degradation.\nOR\n(b) Suggest any two ways for the conservation of resources.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Two ways to solve land degradation are: (1) afforestation to prevent soil erosion and restore land health, and (2) proper management of grazing to avoid overuse of land. \n\nOR\n\n(b) Two ways to conserve resources are: (1) judicious and planned use of resources to avoid wastage, and (2) reuse and recycle resources wherever possible.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one valid measure for land degradation/resource conservation.",
+      "marks": 1
+     },
+     {
+      "text": "Any second valid measure for land degradation/resource conservation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving vague answers like 'save land' or 'use resources properly' without explanation.",
+    "Writing only one point."
+   ],
+   "alternative": {
+    "stem": "(b) Suggest any two ways for the conservation of resources.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Two ways to conserve resources are: (1) judicious and planned use of natural resources, and (2) reduce, reuse and recycle to prevent wastage and ensure sustainability.",
+    "markingPoints": [
+     {
+      "text": "Judicious and planned use of resources.",
+      "marks": 1
+     },
+     {
+      "text": "Reduce, reuse and recycle / prevent wastage.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2024-q24",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "UNDP and World Bank criteria",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How does the United Nations Development Program’s (UNDP’s) developmental criterion differ from the World Bank? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "UNDP uses a broader development criterion. It considers income, health and education while measuring development. The World Bank mainly uses per capita income to classify countries and compare development levels. Therefore, UNDP’s approach is more comprehensive than the World Bank’s.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "UNDP uses a broader criterion including income, health and education.",
+      "marks": 1
+     },
+     {
+      "text": "World Bank mainly uses per capita income.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying both use the same criteria.",
+    "Forgetting to mention health and education under UNDP."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q25",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Impact of IT and electronic industry",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 25,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“The development process of India has experienced transformation due to the significant influence of Information Technology (I.T.) and Electronic Industry.” Explain the statement with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Information Technology and the electronic industry have transformed India’s development in many ways. They have created large-scale employment opportunities in software, hardware, BPO and related services. They have also increased India’s exports, especially software exports, and strengthened the economy. In addition, the growth of electronics and IT has improved communication, business efficiency and India’s global image, attracting investment and international collaboration.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Creates employment opportunities in IT/electronics-related sectors.",
+      "marks": 1
+     },
+     {
+      "text": "Boosts exports and contributes to GDP/economic growth.",
+      "marks": 1
+     },
+     {
+      "text": "Improves communication, global image and attracts investment/collaboration.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only one effect of IT development.",
+    "Not mentioning examples such as software exports or job creation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q26",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "German/Italian unification",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 26,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Analyse the process of German Unification.\nOR\n(b) Analyse the process of Italian Unification.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) German unification was led by Prussia under Otto von Bismarck. Prussia used its military strength and diplomacy to defeat Denmark, Austria and France in successive wars. These victories created a sense of national unity among the German states. Finally, in 1871, the German Empire was proclaimed in the Hall of Mirrors at Versailles, with the Prussian king Wilhelm I as emperor.\n\nOR\n\n(b) Italian unification was achieved through the efforts of Mazzini, Cavour and Garibaldi. Cavour used diplomacy and modernisation under the kingdom of Sardinia-Piedmont, while Garibaldi led military campaigns to unite southern Italy. Through wars and political efforts, the various Italian states were united and Italy was proclaimed a unified nation under the king of Piedmont.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions leadership/important leaders (Bismarck for Germany; Mazzini, Cavour, Garibaldi for Italy).",
+      "marks": 1
+     },
+     {
+      "text": "Explains role of wars/diplomacy in unification.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions final proclamation of unified nation/state.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing only one leader or one event.",
+    "Mixing up Germany and Italy in the answer."
+   ],
+   "alternative": {
+    "stem": "(b) Analyse the process of Italian Unification.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Italian unification was led by Mazzini, Cavour and Garibaldi. Cavour used diplomacy and the power of Sardinia-Piedmont, while Garibaldi mobilised the people and fought military campaigns to unite southern Italy. With these efforts, the Italian states were united, and Italy became a single nation under the king of Piedmont.",
+    "markingPoints": [
+     {
+      "text": "Leaders and their roles are explained.",
+      "marks": 1
+     },
+     {
+      "text": "Military and diplomatic steps are mentioned.",
+      "marks": 1
+     },
+     {
+      "text": "Final unification is stated correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2024-q27",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Challenges faced by political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe any three challenges faced by the Political Parties.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Political parties face several challenges. First, there is a lack of internal democracy, because power is concentrated in the hands of a few leaders. Second, many parties suffer from dynastic succession, where family members get preference in leadership and nominations. Third, money and muscle power influence elections, leading to corruption, unfair practices and reduced public trust.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Lack of internal democracy is explained.",
+      "marks": 1
+     },
+     {
+      "text": "Dynastic succession is explained.",
+      "marks": 1
+     },
+     {
+      "text": "Money and muscle power / corruption in elections is explained.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing challenges without explaining them.",
+    "Writing issues like coalition politics that are not clearly explained in the paper’s answer."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q28",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Importance of credit",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Why is cheap and affordable credit important for the country’s development? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Cheap and affordable credit is important because it helps people start or expand businesses, which creates employment and promotes economic growth. It also allows households to meet needs such as education, housing and healthcare, improving living standards. In agriculture, affordable credit helps farmers buy seeds, tools and other inputs, increasing production and income. Thus, credit supports both individual welfare and national development.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Promotes entrepreneurship/business and job creation.",
+      "marks": 1
+     },
+     {
+      "text": "Improves living standards by helping families spend on education, housing and healthcare.",
+      "marks": 1
+     },
+     {
+      "text": "Supports agriculture and increases production/income.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only the loan system without linking it to development.",
+    "Not mentioning farmers or productive use of credit."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q29",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Role of tertiary sector",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Examine the role of Tertiary sector in the development of the country.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The tertiary sector plays a vital role in development. It supports the primary and secondary sectors through services such as transport, banking, communication, storage and insurance. It also provides essential services like education, health care, retail and administration that improve quality of life. Moreover, the expansion of the service sector creates jobs and contributes significantly to national income and economic growth.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Supports primary and secondary sectors through services like transport, banking, communication, storage and insurance.",
+      "marks": 1
+     },
+     {
+      "text": "Provides essential services and improves quality of life.",
+      "marks": 1
+     },
+     {
+      "text": "Contributes to employment and GDP/economic growth.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling the tertiary sector unimportant because it does not produce goods.",
+    "Writing only one function of the service sector."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q30",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Outcomes of democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) “Democracy’s ability to generate its own support is also its outcome and it cannot be ignored.” Explain the statement.\nOR\n(b) “Democratic systems are based on political equality.” Explain the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Democracy is not only a form of government but also a system that creates support for itself. People generally support democracy because it allows them to participate in decision-making, choose their representatives and express dissatisfaction peacefully. Even when people criticize democracy, their demands for reform show that they still believe in it. This continuous support, criticism and reform make democracy stronger and more stable.\n\nOR\n\n(b) Democratic systems are based on political equality because every adult citizen has one vote and one equal value. No citizen is given special political status on the basis of wealth, caste, religion, gender or education. Equality before the law, universal adult franchise and equal political rights are the foundation of democracy. This ensures that all citizens can take part in the political process equally.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Democracy generates support through participation, choice and belief in fairness.",
+      "marks": 2
+     },
+     {
+      "text": "Criticism and demands for reform also strengthen democracy.",
+      "marks": 2
+     },
+     {
+      "text": "Democratic systems rest on political equality / one person one vote one value.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using only general praise of democracy without explaining how support is generated.",
+    "For the OR part, writing social equality instead of political equality."
+   ],
+   "alternative": {
+    "stem": "(b) “Democratic systems are based on political equality.” Explain the statement.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Democratic systems are based on political equality because every citizen has equal political rights. Each adult has one vote and that vote has equal value. No person is given extra political importance due to wealth, caste, religion, gender or education. This makes democracy fair and representative.",
+    "markingPoints": [
+     {
+      "text": "One person, one vote, one value.",
+      "marks": 2
+     },
+     {
+      "text": "No discrimination in political rights on basis of caste, religion, gender, wealth, etc.",
+      "marks": 2
+     },
+     {
+      "text": "Conclusion that democracy is fair/representative.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2024-q31",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Commercial farming",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 31,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Explain the features of Commercial Farming.\nOR\n(b) Explain the features of Primitive Subsistence Farming.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Commercial farming is large-scale farming done mainly for sale in the market. It uses modern inputs such as HYV seeds, fertilizers, irrigation and machinery. It is usually market-oriented and often focuses on one cash crop or a few crops. It requires large capital investment and skilled labour. The aim is high productivity and profit.\n\nOR\n\n(b) Primitive subsistence farming is a traditional form of agriculture done mainly for family consumption. It is usually practiced on small plots with simple tools and family labour. It depends heavily on monsoon and natural fertility of soil. Crop variety is limited and productivity is low. There is little surplus for sale.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines commercial / primitive subsistence farming correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions use of modern inputs or traditional methods and labour.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions market orientation / family consumption and cash crops / low surplus.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions capital intensity or dependence on monsoon/small landholding.",
+      "marks": 1
+     },
+     {
+      "text": "Any additional relevant feature explained clearly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing commercial and subsistence farming features.",
+    "Writing only definition without features."
+   ],
+   "alternative": {
+    "stem": "(b) Explain the features of Primitive Subsistence Farming.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Primitive subsistence farming is practiced mainly to feed the farmer’s family. It is done on small holdings with simple tools and family labour. It depends largely on monsoon and natural soil fertility. Crop yield is low and there is very little surplus for sale. It is mostly found in underdeveloped and isolated regions.",
+    "markingPoints": [
+     {
+      "text": "Family consumption and small holdings.",
+      "marks": 1
+     },
+     {
+      "text": "Simple tools and family labour.",
+      "marks": 1
+     },
+     {
+      "text": "Dependence on monsoon/nature and low productivity.",
+      "marks": 2
+     },
+     {
+      "text": "Very little surplus for sale.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2024-q32",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Social groups in Civil Disobedience Movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 32,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) “There were variety of cultural processes through which Indian Nationalism captured people’s imagination.” Explain the statement with examples.\nOR\n(b) How were the various social groups involved in the Civil Disobedience Movement? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Indian nationalism captured people’s imagination through many cultural processes. National symbols, songs, folklore and literature created a sense of unity. Figures like the Bharat Mata image, patriotic songs and revival of folk traditions inspired people. The use of tricolour and national slogans also spread national consciousness. These cultural expressions connected ordinary people with the idea of the nation.\n\nOR\n\n(b) Different social groups participated in the Civil Disobedience Movement in different ways. Rich peasants like Patidars and Jats joined because they wanted reductions in revenue and relief from economic distress. Poor peasants supported the movement for lower rents and debt relief. Business classes wanted protection from foreign goods. Women took part in protests, picketing and salt satyagraha. Industrial workers participated in limited numbers and mainly followed Gandhian methods.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cultural symbols/processes such as folklore, songs, images, literature or national symbols are explained.",
+      "marks": 2
+     },
+     {
+      "text": "These helped spread nationalism among people.",
+      "marks": 1
+     },
+     {
+      "text": "Different social groups are identified with examples and motives.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing only one cultural example.",
+    "For the OR part, mentioning groups without their reasons for participation."
+   ],
+   "alternative": {
+    "stem": "(b) How were the various social groups involved in the Civil Disobedience Movement? Explain with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Various social groups joined the Civil Disobedience Movement for different reasons. Rich peasants such as Patidars and Jats participated because they wanted revenue reduction. Poor peasants joined hoping for relief from rents and debts. Business classes supported the movement to protect themselves from foreign imports. Women participated in protests, picketing and salt satyagraha, thus widening the base of the movement.",
+    "markingPoints": [
+     {
+      "text": "Rich peasants and their reason for participation.",
+      "marks": 1
+     },
+     {
+      "text": "Poor peasants and their reason for participation.",
+      "marks": 1
+     },
+     {
+      "text": "Business classes and women / any two other groups with examples.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2024-q33",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Liberalisation and globalisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 33,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Analyse the role of Liberalisation in the globalisation.\nOR\n(b) Examine five factors to promote the process of globalisation.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Liberalisation played a major role in globalisation by reducing trade barriers and opening domestic markets to the world. It allowed goods, services and capital to move more freely across countries. It increased competition, which pushed firms to improve quality and efficiency. It also encouraged foreign investment and the entry of multinational companies. As a result, national economies became more closely integrated with the global economy.\n\nOR\n\n(b) Five factors that promote globalisation are: reduction of trade barriers, improvement in transport and communication, growth of multinational corporations, liberalisation of investment policies, and advancement in technology. These factors make the movement of goods, services, people, capital and information easier across countries.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Liberalisation reduces trade barriers and opens markets.",
+      "marks": 1
+     },
+     {
+      "text": "It increases competition and efficiency.",
+      "marks": 1
+     },
+     {
+      "text": "It attracts foreign investment / MNCs.",
+      "marks": 1
+     },
+     {
+      "text": "Explains integration of economies/global markets.",
+      "marks": 1
+     },
+     {
+      "text": "Any additional valid point like technology or freer movement of goods/services.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only a definition of liberalisation.",
+    "Not connecting liberalisation with global trade/investment."
+   ],
+   "alternative": {
+    "stem": "(b) Examine five factors to promote the process of globalisation.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Five factors promoting globalisation are: reduction of trade barriers, liberalisation of foreign investment, growth of multinational corporations, better transport, and improved communication technology. These factors help in the free movement of goods, services, capital and information across countries.",
+    "markingPoints": [
+     {
+      "text": "Reduction of trade barriers.",
+      "marks": 1
+     },
+     {
+      "text": "Liberalisation of foreign investment.",
+      "marks": 1
+     },
+     {
+      "text": "Growth of multinational corporations.",
+      "marks": 1
+     },
+     {
+      "text": "Improved transport and communication.",
+      "marks": 1
+     },
+     {
+      "text": "Free movement/integration of markets through technology or similar valid factor.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2024-q34",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Panchayati Raj and democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 34,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the following source and answer the questions that follow.\n\nPanchayati Raj\n\n“We need to give more power to the panchayats to realise the dream of Mahatma Gandhi and the hopes of the makers of our Constitution, Panchayati Raj establishes true democracy. It restores power to the only place where power belongs in a democracy - in the hands of the people.\n\nGiving power to panchayats is also a way to reduce corruption and increase administrative efficiency. When people participate in the planning and implementation of developmental schemes, they would naturally exercise greater control over these schemes. This would eliminate the corrupt middlemen. Thus, Panchayati Raj will strengthen the foundations of our democracy.”\n\n(i) How does giving power to Panchayats relate to the vision of Mahatma Gandhi?\n(ii) Explain the primary objective of giving power to the Panchayats.\n(iii) How does the establishment of Panchayati Raj contribute to democracy? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Giving power to Panchayats relates to Mahatma Gandhi’s vision because he wanted village republics and decentralised governance, where power remains with the people.\n(ii) The primary objective is to establish true democracy by restoring power to the grassroots and involving people in decision-making.\n(iii) Panchayati Raj contributes to democracy by promoting people’s participation, reducing corruption, improving administrative efficiency and making development schemes more accountable and people-oriented.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Relates to Gandhi’s vision of village republics/decentralisation.",
+      "marks": 1
+     },
+     {
+      "text": "States the objective of true democracy/power to the people.",
+      "marks": 1
+     },
+     {
+      "text": "Explains contribution through people’s participation.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions reduced corruption / greater accountability / efficiency.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering only in general terms about Panchayats without linking to Gandhi.",
+    "Ignoring the role of participation and accountability."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q35",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Newspapers and public opinion",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 35,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the following source and answer the questions that follow.\n\nWhy Newspapers?\n\n‘Krishnaji Trimbuck Ranade inhabitant of Poona intends to publish a Newspaper in the Marathi Language with a view of affording useful information on every topic of local interest. It will be open for free discussion on subjects of general utility, scientific investigation and the speculations connected with the antiquities, statistics, curiosities, history and geography of the country and of the Deccan especially... the patronage and support of all interested in the diffusion of knowledge and welfare of the people is earnestly solicited.’\n\nBombay Telegraph and Courier, 6 January, 1849\n\nThe task of the native newspapers and political associations is identical to the role of the Opposition in the House of Commons in Parliament in England. That is of critically examining government policy to suggest improvements, by removing those parts that will not be to the benefit of the people, and also by ensuring speedy implementation.\n\nThese associations ought to carefully study the particular issues, gather diverse relevant information on the nation as well as on ‘what are the Possible and desirable improvements, and this will surely earn it considerable influence.’\n\nNative Opinion, 3 April, 1870\n\n(i) Analyse the primary objective proposed by Ranade for publishing Marathi Language newspaper.\n(ii) Why did the Bombay Telegraph emphasize the role of newspaper in promoting welfare of Deccan region?\n(iii) What were the key responsibilities attributed to native newspapers? Mention any two.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Ranade wanted to publish the Marathi newspaper to provide useful information on local matters and spread knowledge among people.\n(ii) The Bombay Telegraph highlighted that such a newspaper could discuss subjects of general utility, science, history and geography, thereby improving the welfare and awareness of the people of the Deccan region.\n(iii) Native newspapers were expected to critically examine government policy and suggest improvements. They were also expected to gather information on national issues and help shape informed public opinion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ranade’s objective: useful local information / diffusion of knowledge.",
+      "marks": 1
+     },
+     {
+      "text": "Newspaper as a means to promote welfare through discussion and awareness.",
+      "marks": 1
+     },
+     {
+      "text": "Any two responsibilities: critical examination of government policy, suggesting improvements, gathering relevant information, influencing public opinion.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that newspapers were for entertainment.",
+    "Mentioning one responsibility only."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q36",
+   "subjectId": "sst",
+   "chapterId": "g-forest",
+   "inSyllabus": true,
+   "topic": "Sacred groves and conservation",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 36,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the following source and answer the questions that follow.\n\nSacred Groves - A wealth of diverse and rare species\n\nNature worship is an age old tribal belief based on the premise that all creations of nature have to be protected. Such beliefs have preserved several virgin forests in pristine form called Sacred Groves (the forests of God and Goddesses). These patches of forest or parts of large forests have been left untouched by the local people and any interference with them is banned.\n\nCertain societies revere a particular tree which they have preserved from time immemorial. The Mundas and the Santhal of Chota Nagpur region worship mahua (Bassia latifolia) and kadamba (Anthocephalus cadamba) trees, and the tribals of Odisha and Bihar worship the Tamarind (Tamarindus indica) and Mango (Mangifera indica) trees during weddings. To many of us, peepal and banyan trees are considered sacred.\n\nIndian society comprises several cultures, each with its own set of traditional methods of conserving nature and its creations. Sacred qualities are often ascribed to springs, mountain peaks, plants and animals which are closely protected. You will find troops of macaques and langurs around many temples. They are fed daily and treated as a part of temple devotees. In and around Bishnoi villages in Rajasthan, herds of blackbuck, chinkara, Nilgai and peacocks can be seen as an integral part of the community and nobody harms them.\n\n(i) How does sacred groves relate to the belief in nature worship?\n(ii) How do communities incorporate trees into their cultural practices? Explain with example.\n(iii) Explain the cultural values that contribute to the coexistence of nature.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Sacred groves are protected forest patches left untouched because people believe nature is sacred and must be worshipped and preserved.\n(ii) Communities associate specific trees with rituals and traditions. For example, the Mundas and Santhals worship mahua and kadamba trees, while tribals of Odisha and Bihar worship tamarind and mango trees during weddings.\n(iii) Cultural values such as respect for nature, community-based conservation and sustainable traditions help humans live in harmony with nature. These beliefs protect plants, animals and sacred natural sites, supporting ecological balance.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Sacred groves are conserved due to religious/nature worship beliefs.",
+      "marks": 1
+     },
+     {
+      "text": "Example of community tree worship or cultural practice is given.",
+      "marks": 1
+     },
+     {
+      "text": "Cultural values like respect for nature and conservation are explained.",
+      "marks": 1
+     },
+     {
+      "text": "Explains community sustainability/coexistence with nature.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not linking sacred groves to religious belief.",
+    "Giving an example without explaining the cultural value."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2024-q37",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map work: National movement locations and economic places",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 37,
+    "section": "F"
+   },
+   "type": "map",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) Two places (A) and (B) have been marked on the given political outline map of India. Identify them with the help of the following information and write their correct names on the lines drawn near them:\n(i) The place where Jallianwala Bagh Massacre took place.\n(ii) The place where the session of Indian National Congress was held in 1927.\n\n(b) On the same political outline map of India, locate and label any three of the following with suitable symbols:\n(i) Bhakra Nangal - Dam\n(ii) Noida - Software Technology Park\n(iii) Tarapur - Nuclear Power Plant\n(iv) Haldia - Sea Port",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India with two marked locations: A in the north-west (Amritsar) and B in the south-east coast region (Madras/Chennai). Additional locations to be marked: Bhakra Nangal in Himachal Pradesh, Noida in Uttar Pradesh, Tarapur in Maharashtra, Haldia in West Bengal.",
+   "modelAnswer": "(a) (i) Amritsar\n(ii) Madras (Chennai)\n\n(b) Any three of the following may be marked:\nBhakra Nangal – Himachal Pradesh\nNoida – Uttar Pradesh\nTarapur – Maharashtra\nHaldia – West Bengal",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Amritsar identified correctly for Jallianwala Bagh.",
+      "marks": 1
+     },
+     {
+      "text": "Madras/Chennai identified correctly for INC session of 1927.",
+      "marks": 1
+     },
+     {
+      "text": "Any three correct map locations from the list are marked/identified.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing Lahore instead of Madras/Chennai for the 1927 INC session.",
+    "Confusing Noida, Tarapur or Haldia with other states."
+   ],
+   "alternative": null
+  }
+ ]
+}

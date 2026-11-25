@@ -1,0 +1,37 @@
+{
+ "chapterId": "m-tri",
+ "subjectId": "maths",
+ "sections": [
+  {
+   "kind": "concept",
+   "title": "Key concepts",
+   "body": "- **Similar figures**: figures having the same shape; corresponding angles are equal and corresponding sides are proportional.\n- **Similar triangles**: triangles with equal corresponding angles and proportional corresponding sides.\n- **AA similarity criterion**: if two angles of one triangle are equal to two angles of another triangle, the triangles are similar.\n- **SSS similarity criterion**: if the ratios of corresponding sides of two triangles are equal, the triangles are similar.\n- **SAS similarity criterion**: if one angle is equal and the including sides are proportional, the triangles are similar.\n- If two triangles are similar, then their corresponding angles are equal and corresponding sides are in the same ratio.\n- **Basic Proportionality Theorem**: if a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, it divides the other two sides in the same ratio.\n- **Converse of the Basic Proportionality Theorem**: if a line divides any two sides of a triangle in the same ratio, then it is parallel to the third side.\n- **Area of similar triangles**: the ratio of their areas is equal to the ratio of the squares of their corresponding sides.\n- **Pythagoras theorem**: in a right triangle, the square of the **hypotenuse** is equal to the sum of the squares of the other two sides.\n- **Converse of Pythagoras theorem**: if in a triangle, the square of one side equals the sum of the squares of the other two sides, then the triangle is right-angled opposite that side.\n- Fast exam fact: for similar triangles, the ratio of perimeters = ratio of corresponding sides."
+  },
+  {
+   "kind": "formula",
+   "title": "Formulas & facts",
+   "body": "| Result | Formula / fact |\n|---|---|\n| Similar triangles | If triangles ABC and DEF are similar, then ∠A = ∠D, ∠B = ∠E, ∠C = ∠F |\n| Corresponding sides | AB/DE = BC/EF = CA/FD |\n| Perimeter ratio | Perimeter of ABC / Perimeter of DEF = AB/DE |\n| Area ratio | [ABC]/[DEF] = (AB/DE)^2 |\n| Basic Proportionality Theorem | If DE ∥ BC, then AD/DB = AE/EC |\n| Converse of BPT | If AD/DB = AE/EC, then DE ∥ BC |\n| Pythagoras theorem | (hypotenuse)^2 = (other side)^2 + (other side)^2 |\n| Converse of Pythagoras theorem | If a^2 = b^2 + c^2, the triangle is right-angled opposite side a |\n| Scale factor k | side ratio = k, perimeter ratio = k, area ratio = k^2 |\n| All equiangular triangles | They are similar |"
+  },
+  {
+   "kind": "diagram",
+   "title": "Must-know diagrams",
+   "body": "- **Triangle with a line parallel to one side**: draw triangle ABC with D on AB, E on AC, and DE ∥ BC. Label AD, DB, AE, EC, BC, DE clearly.\n  - Marks: 1 for correct figure, 1 for correct parallel mark, 1–3 for using BPT/converse correctly in the proof or calculation.\n- **Pair of similar triangles**: draw two triangles with matching vertex order, for example triangle ABC and triangle PQR, and mark equal angles at corresponding vertices.\n  - Labels: A↔P, B↔Q, C↔R; show side correspondence in the same order.\n  - Marks: 1 for correspondence, 1 for correct ratio setup, remaining marks for proof/application.\n- **Right triangle for Pythagoras theorem**: draw a right triangle and mark the 90° angle; clearly identify the side opposite it as the hypotenuse.\n  - Labels: right angle at the correct vertex, base and altitude if needed.\n  - Marks: 1 for right-angle marking, 1 for identifying hypotenuse, 1 for correct substitution in the theorem.\n- In proof answers, neat labels and correct correspondence often decide whether you get full method marks."
+  },
+  {
+   "kind": "mistakes",
+   "title": "Common mistakes",
+   "body": "- **Wrong correspondence order**: writing AB/DE = AC/DF with mismatched vertices. Fix: write the similarity statement first, then pair the sides in the same order.\n- **Using BPT without a parallel line**: applying AD/DB = AE/EC even when DE ∥ BC is not given. Fix: check the figure and state the condition before using the theorem.\n- **Assuming similarity from one equal angle only**: one angle is not enough. Fix: use AA, SSS, or SAS only.\n- **Mixing up area ratio and side ratio**: taking [ABC]/[DEF] = AB/DE instead of the square. Fix: remember area ratio is the square of corresponding side ratio.\n- **Forgetting the square in Pythagoras theorem**: writing a + b = c. Fix: always use squares.\n- **Choosing the wrong hypotenuse**: calling any long side the hypotenuse. Fix: the hypotenuse is always opposite the 90° angle.\n- **Wrong use of converse of BPT**: concluding DE ∥ BC without proving equal ratios. Fix: show AD/DB = AE/EC exactly.\n- **Perimeter ratio in non-similar triangles**: perimeter ratio is not general. Fix: use it only after proving triangles are similar."
+  },
+  {
+   "kind": "pyq_hotlist",
+   "title": "PYQ hotlist",
+   "body": "1. **BPT / converse / ratio-finding in a triangle** — 2024 (5m), 2024 (1m), 2023 (1m), 2023 (2m). Approach: identify the matching sides, use AD/DB = AE/EC when DE ∥ BC, or use the converse to prove parallelism.\n2. **Similarity from a figure + side/perimeter ratio** — 2024 (1m). Approach: first state the corresponding vertices, then use the fact that for similar triangles the ratio of perimeters equals the ratio of corresponding sides.\n3. **Area ratio of similar triangles** — 2019 (4m). Approach: prove the triangles similar, then square the side ratio for areas.\n4. **Pythagoras theorem in a right triangle / area from sides** — 2016 (4m), 2014 (1m). Approach: use hypotenuse^2 = sum of squares of the other two sides, then apply area = 1/2 × base × height if needed.\n5. **Equal-ratio questions leading to converse of BPT** — 2023 (2m). Approach: set up the ratio carefully and conclude DE ∥ BC only after the ratios match exactly.\n\nLikely in 2027:\n- **BPT/converse proof or numerical question**: this chapter has repeatedly tested the same core theorem, so this is the safest 2–5 mark area.\n- **Similarity + area/perimeter relation**: very board-friendly because it checks one theorem and one direct formula in a short question.\n- **Pythagoras mixed with similarity**: common for right-triangle applications and one-step proof questions."
+  },
+  {
+   "kind": "last_night",
+   "title": "Last-night revision",
+   "body": "- Learn the **similar triangles** definition: equal corresponding angles + proportional corresponding sides.\n- Memorise the three similarity criteria: **AA**, **SSS**, **SAS**.\n- BPT: if DE ∥ BC, then AD/DB = AE/EC.\n- Converse of BPT: if AD/DB = AE/EC, then DE ∥ BC.\n- For similar triangles: side ratio = perimeter ratio.\n- For similar triangles: area ratio = square of corresponding side ratio.\n- Pythagoras theorem: hypotenuse^2 = sum of squares of the other two sides.\n- Converse of Pythagoras: if one side squared equals sum of the other two squares, the triangle is right-angled.\n- In every proof, write the correspondence first; most mistakes come from wrong matching.\n- In BPT questions, draw and label the parallel line clearly before starting the ratio.\n- In area questions, prove similarity first, then square the side ratio.\n- In right-triangle questions, identify the hypotenuse from the 90° angle before substituting."
+  }
+ ],
+ "pyqCount": 14
+}

@@ -1,0 +1,1253 @@
+{
+ "subjectId": "maths",
+ "year": 2015,
+ "title": "CBSE Class 10 Mathematics Standard Board Paper 2015 (Outside Delhi Term-II)",
+ "questions": [
+  {
+   "id": "maths-2015-q1",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Height and distance: angle of elevation",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In Figure, a tower $AB$ is $20\\,\\text{m}$ high and $BC$, its shadow on the ground, is $20\\sqrt{3}\\,\\text{m}$ long. Find the Sun’s altitude.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A right triangle with vertical tower $AB=20\\,\\text{m}$, horizontal shadow $BC=20\\sqrt{3}\\,\\text{m}$, and angle of elevation of the sun at $C$.",
+   "modelAnswer": "Let the Sun’s altitude be $\\theta$. Then\n$$\\tan\\theta=\\frac{AB}{BC}=\\frac{20}{20\\sqrt{3}}=\\frac{1}{\\sqrt{3}}.$$ \nSo $\\tan\\theta=\\tan 30^\\circ$, hence $\\theta=30^\\circ$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write $\\tan\\theta=\\dfrac{AB}{BC}=\\dfrac{20}{20\\sqrt{3}}=\\dfrac{1}{\\sqrt{3}}$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Conclude $\\theta=30^\\circ$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking shadow ratio as $\\frac{BC}{AB}$ instead of $\\frac{AB}{BC}$.",
+    "Forgetting that $\\tan 30^\\circ=\\frac{1}{\\sqrt{3}}$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q2",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with two dice",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Two different dice are tossed together. Find the probability that the product of the two numbers on the top of the dice is $6$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Total outcomes $=6\\times 6=36$.\nFavourable outcomes for product $6$ are $(1,6),(6,1),(2,3),(3,2)$, so there are $4$.\nTherefore,\n$$P=\\frac{4}{36}=\\frac{1}{9}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Total outcomes $=36$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Favourable outcomes $=4$ and $P=\\frac{4}{36}=\\frac{1}{9}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing one ordered pair such as $(6,1)$ or $(3,2)$.",
+    "Writing $\\frac{4}{12}$ instead of using all $36$ outcomes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q3",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Quadratic equation with equal roots",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If the quadratic equation $px^2-2\\sqrt{5}\\,px+15=0$ has two equal roots, then find the value of $p$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For equal roots, discriminant $D=0$.\nHere $a=p$, $b=-2\\sqrt{5}\\,p$, $c=15$.\nSo,\n$$b^2-4ac=0$$\n$$(-2\\sqrt5\\,p)^2-4(p)(15)=0$$\n$$20p^2-60p=0$$\n$$20p(p-3)=0$$\nHence, $p=0$ or $p=3$. Since it must be a quadratic equation, $p\\neq 0$.\nTherefore, $p=3$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use discriminant $D=0$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain $p=3$ (reject $p=0$ because then equation is not quadratic).",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Leaving the answer as $p=0,3$ without rejecting $0$.",
+    "Expanding $(-2\\sqrt5\\,p)^2$ incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q4",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Angle between tangent and chord",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In Figure, $PQ$ is a chord of a circle with centre $O$ and $PT$ is a tangent. If $\\angle QPT=60^\\circ$, find $\\angle PRQ$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$, chord $PQ$, tangent $PT$ at $P$, point $R$ on the minor arc $PQ$, and $\\angle QPT=60^\\circ$.",
+   "modelAnswer": "Since radius $OP$ is perpendicular to tangent $PT$, $\\angle OPT=90^\\circ$.\nThus,\n$$\\angle QPO=90^\\circ-60^\\circ=30^\\circ.$$ \nIn isosceles triangle $OPQ$, $\\angle OQP=30^\\circ$.\nSo,\n$$\\angle POQ=180^\\circ-(30^\\circ+30^\\circ)=120^\\circ.$$ \nHence the reflex angle $POQ=360^\\circ-120^\\circ=240^\\circ$.\nTherefore,\n$$\\angle PRQ=\\frac12\\times 240^\\circ=120^\\circ.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $\\angle QPO=30^\\circ$ using $OP\\perp PT$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use angle in the opposite arc to get $\\angle PRQ=120^\\circ$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the minor angle $120^\\circ$ instead of the reflex angle.",
+    "Forgetting $OP\\perp PT$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q5",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "AP from sums of terms",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In an AP, if $S_5+S_7=167$ and $S_{10}=235$, then find the AP, where $S_n$ denotes the sum of its first $n$ terms.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let first term be $a$ and common difference be $d$.\n\nNow,\n$$S_5=\\frac52[2a+4d],\\qquad S_7=\\frac72[2a+6d].$$\nSo,\n$$\\frac52[2a+4d]+\\frac72[2a+6d]=167$$\n$$5a+10d+7a+21d=167$$\n$$12a+31d=167 \\quad ...(i)$$\nAlso,\n$$S_{10}=\\frac{10}{2}[2a+9d]=235$$\n$$5(2a+9d)=235$$\n$$2a+9d=47 \\quad ...(ii)$$\nMultiplying (ii) by $6$:\n$$12a+54d=282$$\nSubtracting (i):\n$$23d=115\\Rightarrow d=5.$$ \nFrom (ii),\n$$2a+45=47\\Rightarrow a=1.$$ \nHence the AP is $1,6,11,16,21,\\dots$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form two equations in $a$ and $d$ from $S_5+S_7$ and $S_{10}$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to get $a=1$, $d=5$ and hence the AP.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $S_n=\\frac n2(a+l)$ without the correct last term.",
+    "Making arithmetic errors while eliminating $a$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q6",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Right triangle using coordinate geometry",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The points $A(4,7)$, $B(p,3)$ and $C(7,3)$ are the vertices of a right triangle, right-angled at $B$. Find the value of $p$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Points $A(4,7)$, $B(p,3)$, $C(7,3)$ on the coordinate plane, with right angle at $B$.",
+   "modelAnswer": "Since the triangle is right-angled at $B$,\n$$AB^2+BC^2=AC^2.$$ \nNow,\n$$AB^2=(p-4)^2+(3-7)^2=(p-4)^2+16,$$\n$$BC^2=(7-p)^2+(3-3)^2=(7-p)^2,$$\n$$AC^2=(7-4)^2+(3-7)^2=9+16=25.$$ \nSo,\n$$ (p-4)^2+16+(7-p)^2=25 $$\n$$ p^2-8p+16+16+49-14p=25 $$\n$$2p^2-22p+56=0$$\n$$p^2-11p+28=0$$\n$$ (p-4)(p-7)=0 $$\nHence, $p=4$ or $p=7$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use Pythagoras in coordinate form.",
+      "marks": 1
+     },
+     {
+      "text": "Solve the quadratic to get $p=4,7$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming only one value of $p$ without solving fully.",
+    "Calculating $AC^2$ incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q7",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangents from an external point",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In Figure, two tangents $RQ$ and $RP$ are drawn from an external point $R$ to the circle with centre $O$. If $\\angle PRQ=120^\\circ$, then prove that $OR=PR+RQ$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$ and two tangents from external point $R$ touching the circle at $P$ and $Q$; chord $PR$ and $QR$ are shown, with $\\angle PRQ=120^\\circ$.",
+   "modelAnswer": "Since $RP$ and $RQ$ are tangents from $R$, the line $OR$ bisects the angle between them.\nThus,\n$$\\angle PRO=\\angle ORQ=\\frac{120^\\circ}{2}=60^\\circ.$$ \nAlso, radius is perpendicular to tangent, so\n$$OP\\perp RP,\\quad OQ\\perp RQ.$$ \nIn right triangle $OPR$,\n$$\\cos 60^\\circ=\\frac{PR}{OR}=\\frac12\\Rightarrow OR=2PR.$$ \nIn right triangle $OQR$,\n$$\\cos 60^\\circ=\\frac{RQ}{OR}=\\frac12\\Rightarrow OR=2RQ.$$ \nAdding the two equalities:\n$$OR+OR=2PR+2RQ$$\n$$2OR=2(PR+RQ)$$\n$$OR=PR+RQ.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Show that $\\angle PRO=\\angle ORQ=60^\\circ$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use cosine in the two right triangles and add to obtain $OR=PR+RQ$.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $\\angle PRQ$ as one of the base angles.",
+    "Using sine instead of cosine in the right triangles."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q8",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Triangle circumscribing a circle",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 8,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "In Figure, a triangle $ABC$ is drawn to circumscribe a circle of radius $3\\,\\text{cm}$, such that the segments $BD$ and $DC$ are respectively of lengths $6\\,\\text{cm}$ and $9\\,\\text{cm}$. If the area of $\\triangle ABC$ is $54\\,\\text{cm}^2$, then find the lengths of sides $AB$ and $AC$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Triangle $ABC$ with incircle touching $BC$ at $D$, inradius $3\\,\\text{cm}$, $BD=6\\,\\text{cm}$, $DC=9\\,\\text{cm}$, and area $54\\,\\text{cm}^2$.",
+   "modelAnswer": "Let $AP=AQ=x$ because tangents from the same external point are equal.\nAlso, $BP=BD=6\\,\\text{cm}$ and $CQ=CD=9\\,\\text{cm}$.\nHence,\n$$AB=AP+PB=x+6,$$\n$$AC=AQ+QC=x+9,$$\nand\n$$BC=BD+DC=6+9=15.$$ \nNow, area of triangle with inradius $r$ is\n$$\\Delta = rs.$$ \nSo semiperimeter\n$$s=\\frac{\\Delta}{r}=\\frac{54}{3}=18.$$ \nThus,\n$$s=\\frac{AB+BC+AC}{2}=\\frac{(x+6)+15+(x+9)}{2}=18.$$ \nTherefore,\n$$2x+30=36\\Rightarrow 2x=6\\Rightarrow x=3.$$ \nHence,\n$$AB=3+6=9\\,\\text{cm},\\quad AC=3+9=12\\,\\text{cm}. $$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use equal tangents from $A$: $AP=AQ=x$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use inradius formula $\\Delta=rs$ to get $s=18$ and solve for $x$.",
+      "marks": 1
+     },
+     {
+      "text": "Write the final lengths $AB=9\\,\\text{cm}$ and $AC=12\\,\\text{cm}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $BC$ instead of semiperimeter in the area formula.",
+    "Forgetting that tangents from the same external point are equal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q9",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Collinearity of points",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 9,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the relation between $x$ and $y$ if the points $A(x,y)$, $B(-5,7)$ and $C(-4,5)$ are collinear.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is marked out of syllabus in the provided paper explanation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus as per the provided source.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q10",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Solving quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Solve the following quadratic equation for $x$: $x^2-2ax-(4b^2-a^2)=0$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given\n$$x^2-2ax-(4b^2-a^2)=0.$$ \nUsing the quadratic formula,\n$$x=\\frac{2a\\pm\\sqrt{(-2a)^2-4(1)(-(4b^2-a^2))}}{2}.$$ \nSo,\n$$x=\\frac{2a\\pm\\sqrt{4a^2+16b^2-4a^2}}{2}$$\n$$x=\\frac{2a\\pm 4b}{2}$$\n$$x=a\\pm 2b.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply quadratic formula correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Simplify the discriminant and obtain $x=a\\pm 2b$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing the negative sign before $(4b^2-a^2)$.",
+    "Taking square root of $16b^2$ as $2b$ instead of $4b$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q11",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Surface area of composite solid (tent)",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Due to sudden floods, some welfare associations jointly requested the government to get $100$ tents fixed immediately and offered to contribute $50\\%$ of the cost. If the lower part of each tent is of the form of a cylinder of diameter $4.2\\,\\text{m}$ and height $4\\,\\text{m}$ with the conical upper part of same diameter but of height $2.8\\,\\text{m}$, and the canvas to be used costs $\\₹100$ per sq.m, find the amount the associations will have to pay. What values are shown by these associations? Use $\\pi=\\frac{22}{7}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A tent consisting of a cylinder of diameter $4.2\\,\\text{m}$ and height $4\\,\\text{m}$, topped by a cone of the same diameter and height $2.8\\,\\text{m}$. Only curved surfaces are canvas-covered.",
+   "modelAnswer": "Radius of tent $r=\\frac{4.2}{2}=2.1\\,\\text{m}$.\nFor the cone,\n$$l=\\sqrt{2.8^2+2.1^2}=\\sqrt{12.25}=3.5\\,\\text{m}.$$ \nCanvas area for one tent = curved surface area of cylinder + curved surface area of cone\n$$=2\\pi rh+\\pi rl$$\n$$=2\\cdot\\frac{22}{7}\\cdot2.1\\cdot4+\\frac{22}{7}\\cdot2.1\\cdot3.5$$\n$$=75.9\\,\\text{m}^2.$$ \nCost of one tent\n$$=75.9\\times 100=\\₹7590.$$ \nCost of 100 tents\n$$=7590\\times 100=\\₹759000.$$ \nSince associations will pay $50\\%$,\n$$\\frac{50}{100}\\times 759000=\\₹379500.$$ \nThe values shown are cooperation, social service, and helpfulness toward flood-affected people.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $r=2.1\\,\\text{m}$ and slant height $l=3.5\\,\\text{m}$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate canvas area of one tent as $75.9\\,\\text{m}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Find total contribution $\\₹379500$ and mention humanitarian values.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including the base areas, which are not covered by canvas.",
+    "Using diameter instead of radius in CSA formulas."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q12",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Volume conservation in hemisphere and cylinder",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 12,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "A hemispherical bowl of internal diameter $36\\,\\text{cm}$ contains liquid. This liquid is filled into $72$ cylindrical bottles of diameter $6\\,\\text{cm}$. Find the height of each bottle, if $10\\%$ liquid is wasted in this transfer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A hemispherical bowl of internal diameter $36\\,\\text{cm}$ and $72$ cylindrical bottles each of diameter $6\\,\\text{cm}$.",
+   "modelAnswer": "Radius of hemisphere $R=18\\,\\text{cm}$.\nVolume of liquid in the bowl\n$$=\\frac{2}{3}\\pi R^3=\\frac{2}{3}\\pi(18)^3.$$ \nSince $10\\%$ is wasted, only $90\\%$ is transferred.\nTransferred volume\n$$=\\frac{90}{100}\\cdot\\frac{2}{3}\\pi(18)^3.$$ \nEach bottle has radius $r=3\\,\\text{cm}$ and height $h$.\nVolume of 72 bottles\n$$=72\\pi r^2h=72\\pi(3)^2h.$$ \nSo,\n$$72\\pi\\cdot 9h=\\frac{90}{100}\\cdot\\frac{2}{3}\\pi\\cdot 18^3.$$ \nCancel $\\pi$ and solve:\n$$648h=\\frac{90}{100}\\cdot\\frac{2}{3}\\cdot 5832$$\n$$648h=3499.2$$\n$$h=5.4\\,\\text{cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Set up volume of hemisphere and transferred volume correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Write volume of $72$ cylindrical bottles correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Solve for $h=5.4\\,\\text{cm}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting the $10\\%$ wastage.",
+    "Using diameter $6$ cm as radius."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q13",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Composite solid: cube with hemisphere",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 13,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A cubical block of side $10\\,\\text{cm}$ is surmounted by a hemisphere. What is the largest diameter that the hemisphere can have? Find the cost of painting the total surface area of the solid so formed, at the rate of $\\₹5$ per $100\\,\\text{cm}^2$. Use $\\pi=3.14$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A cube of side $10\\,\\text{cm}$ with a hemisphere placed on its top face; the hemisphere’s base is a circle inscribed in the top square face.",
+   "modelAnswer": "The largest possible hemisphere on the square top face has diameter equal to the side of the cube.\nSo, diameter $=10\\,\\text{cm}$ and radius $r=5\\,\\text{cm}$.\n\nTotal surface area of solid\n$$=$ surface area of cube $-$ area of circular base of hemisphere $+$ curved surface area of hemisphere\n$$=6a^2-\\pi r^2+2\\pi r^2$$\n$$=6(10)^2+3.14(5)^2$$\n$$=600+78.5=678.5\\,\\text{cm}^2.$$ \nCost of painting\n$$=678.5\\times \\frac{5}{100}=\\₹33.925.$$\nSo, the cost is about $\\₹33.93$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Largest diameter $=10\\,\\text{cm}$.",
+      "marks": 1
+     },
+     {
+      "text": "Find total surface area as $678.5\\,\\text{cm}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate painting cost $\\approx \\₹33.93$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $6a^2+2\\pi r^2$ without subtracting the circular base first.",
+    "Taking radius as $10$ cm instead of $5$ cm."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q14",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Cones recast into sphere",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 14,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "$504$ cones, each of diameter $3.5\\,\\text{cm}$ and height $3\\,\\text{cm}$, are melted and recast into a metallic sphere. Find the diameter of the sphere and hence find its surface area. Use $\\pi=\\frac{22}{7}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A cone with diameter $3.5\\,\\text{cm}$ and height $3\\,\\text{cm}$; $504$ such cones are recast into one sphere.",
+   "modelAnswer": "Radius of each cone $r=\\frac{3.5}{2}=1.75\\,\\text{cm}$.\nVolume of one cone\n$$=\\frac13\\pi r^2h.$$ \nVolume of $504$ cones equals volume of sphere:\n$$504\\cdot \\frac13\\pi(1.75)^2\\cdot 3=\\frac43\\pi R^3.$$ \nThus,\n$$504\\cdot (1.75)^2=4R^3.$$ \nSince $1.75=\\frac74$,\n$$504\\cdot\\frac{49}{16}=4R^3$$\n$$R^3=\\frac{504\\cdot49}{64}=\\left(\\frac{21}{2}\\right)^3.$$ \nHence, $R=10.5\\,\\text{cm}$.\nSo diameter of sphere\n$$=21\\,\\text{cm}.$$ \nSurface area of sphere\n$$=4\\pi R^2=4\\cdot\\frac{22}{7}\\cdot (10.5)^2=1386\\,\\text{cm}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Equate volume of $504$ cones to volume of sphere.",
+      "marks": 1
+     },
+     {
+      "text": "Find radius $R=10.5\\,\\text{cm}$ and diameter $21\\,\\text{cm}$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute surface area $1386\\,\\text{cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using cone diameter as radius.",
+    "Equating surface areas instead of volumes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q15",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Factorisation of quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 15,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Solve for $x$: $\\sqrt3x^2-2\\sqrt2x-2\\sqrt3=0$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given\n$$\\sqrt3x^2-2\\sqrt2x-2\\sqrt3=0.$$ \nMultiply by $\\sqrt3$:\n$$3x^2-2\\sqrt6x-6=0.$$ \nFactorise:\n$$3x^2-3\\sqrt6x+\\sqrt6x-6=0$$\n$$3x(x-\\sqrt6)+\\sqrt6(x-\\sqrt6)=0$$\n$$ (x-\\sqrt6)(3x+\\sqrt6)=0.$$ \nSo,\n$$x=\\sqrt6\\quad\\text{or}\\quad x=-\\frac{\\sqrt6}{3}=-\\frac{\\sqrt2}{\\sqrt3}. $$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert equation to a factorable form.",
+      "marks": 1
+     },
+     {
+      "text": "Factorise correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Write both roots.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Multiplying by the wrong irrational factor.",
+    "Missing one of the roots after factorisation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q16",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Height and distance: airplane speed",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 16,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "The angle of elevation of an aeroplane from a point $A$ on the ground is $60^\\circ$. After a flight of $15$ seconds, the angle of elevation changes to $30^\\circ$. If the aeroplane is flying at a constant height of $1500\\sqrt3\\,\\text{m}$, find the speed of the plane in km/hr.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A plane flying horizontally at constant height $1500\\sqrt3\\,\\text{m}$. From point $A$, the angle of elevation changes from $60^\\circ$ to $30^\\circ$ in 15 seconds.",
+   "modelAnswer": "Let the height of the aeroplane be $QT=1500\\sqrt3\\,\\text{m}$.\nLet the horizontal distance from $A$ to the first position be $x$ and the additional distance covered in $15$ s be $y$.\n\nAt first position:\n$$\\tan60^\\circ=\\frac{QT}{PT}=\\frac{1500\\sqrt3}{x}$$\n$$\\sqrt3=\\frac{1500\\sqrt3}{x}\\Rightarrow x=1500\\,\\text{m}.$$ \nAt second position:\n$$\\tan30^\\circ=\\frac{QT}{PT+TS}=\\frac{1500\\sqrt3}{x+y}$$\n$$\\frac1{\\sqrt3}=\\frac{1500\\sqrt3}{x+y}$$\n$$x+y=4500\\,\\text{m}.$$ \nSo,\n$$y=4500-1500=3000\\,\\text{m}.$$ \nSpeed\n$$=\\frac{3000}{15}=200\\,\\text{m/s}.$$ \nConverting to km/hr:\n$$200\\times\\frac{18}{5}=720\\,\\text{km/hr}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find horizontal distances using $\\tan60^\\circ$ and $\\tan30^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain distance travelled in 15 s as $3000$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Convert $200$ m/s to $720$ km/hr.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the height as the distance travelled.",
+    "Forgetting to convert m/s to km/hr."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q17",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of minor and major segment",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 17,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Find the area of the minor segment of a circle of radius $14\\,\\text{cm}$, when its central angle is $60^\\circ$. Also find the area of the corresponding major segment. Use $\\pi=\\frac{22}{7}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle of radius $14\\,\\text{cm}$ with chord subtending a central angle of $60^\\circ$; minor segment is the smaller region cut off by the chord.",
+   "modelAnswer": "Area of minor segment\n= area of sector $- $ area of triangle.\n\nSector area:\n$$\\frac{60}{360}\\pi r^2=\\frac16\\cdot\\frac{22}{7}\\cdot 14^2=\\frac{308}{3}.$$ \nTriangle area:\n$$\\frac12 r^2\\sin60^\\circ=\\frac12\\cdot 14^2\\cdot\\frac{\\sqrt3}{2}=49\\sqrt3.$$ \nTherefore,\n$$\\text{minor segment} = \\frac{308}{3}-49\\sqrt3 \\approx 17.89\\,\\text{cm}^2.$$ \nMajor segment\n$$=\\pi r^2-17.89=\\frac{22}{7}\\cdot 14^2-17.89=616-17.89=598.11\\,\\text{cm}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use sector minus triangle for minor segment.",
+      "marks": 1
+     },
+     {
+      "text": "Find minor segment area $\\approx 17.89\\,\\text{cm}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Find major segment area $\\approx 598.11\\,\\text{cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\cos60^\\circ$ instead of $\\sin60^\\circ$ in triangle area.",
+    "Subtracting from the sector only once and forgetting the major segment is the rest of the circle."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q18",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "AP terms and sum",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 18,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The 13th term of an AP is four times its 3rd term. If its fifth term is 16, then find the sum of its first ten terms.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let first term be $a$ and common difference be $d$.\nGiven\n$$t_{13}=4t_3.$$ \nNow,\n$$a+12d=4(a+2d)$$\n$$a+12d=4a+8d$$\n$$3a=4d \\quad ...(i)$$\nAlso, fifth term is $16$:\n$$a+4d=16.$$ \nUsing $(i)$, $d=\\frac{3a}{4}$.\nSo,\n$$a+4\\left(\\frac{3a}{4}\\right)=16$$\n$$4a=16\\Rightarrow a=4.$$ \nThen\n$$d=\\frac{3\\cdot4}{4}=3.$$ \nSum of first 10 terms:\n$$S_{10}=\\frac{10}{2}[2a+9d]$$\n$$=5[2(4)+9(3)]$$\n$$=5[8+27]=175.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form equations from $t_{13}=4t_3$ and $t_5=16$.",
+      "marks": 1
+     },
+     {
+      "text": "Find $a=4$ and $d=3$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute $S_{10}=175$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $t_n=a+nd$ instead of $a+(n-1)d$.",
+    "Substituting the wrong term numbers in $t_{13}$ and $t_3$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q19",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 19,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the coordinates of a point $P$ on the line segment joining $A(1,2)$ and $B(6,7)$ such that $AP=\\frac25 AB$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A line segment $AB$ with $A(1,2)$ and $B(6,7)$, and point $P$ dividing it internally so that $AP:PB=2:3$.",
+   "modelAnswer": "Given\n$$\\frac{AP}{AB}=\\frac25.$$ \nSo $AP:PB=2:3$.\nUsing section formula, if $P$ divides $AB$ internally in ratio $2:3$, then\n$$P\\left(\\frac{2x_2+3x_1}{2+3},\\frac{2y_2+3y_1}{2+3}\\right).$$ \nHere $A(x_1,y_1)=(1,2)$ and $B(x_2,y_2)=(6,7)$.\nHence,\n$$P=\\left(\\frac{2\\cdot6+3\\cdot1}{5},\\frac{2\\cdot7+3\\cdot2}{5}\\right)=\\left(\\frac{15}{5},\\frac{20}{5}\\right)=(3,4).$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert $AP/AB=2/5$ into ratio $AP:PB=2:3$.",
+      "marks": 1
+     },
+     {
+      "text": "Apply section formula correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain $P(3,4)$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the ratio $2:5$ directly in section formula.",
+    "Interchanging coordinates of $A$ and $B$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q20",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with colored balls",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 20,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A bag contains white, black and red balls only. A ball is drawn at random from the bag. If the probability of getting a white ball is $\\frac{3}{10}$ and that of a black ball is $\\frac25$, then find the probability of getting a red ball. If the bag contains $20$ black balls, then find the total number of balls in the bag.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let $P(W)=\\frac{3}{10}$ and $P(B)=\\frac25=\\frac{4}{10}$.\nSince only three colors are present,\n$$P(R)=1-\\frac{3}{10}-\\frac{4}{10}=\\frac{3}{10}.$$ \nIf $20$ balls are black and black balls are $\\frac25$ of total, then total number of balls is\n$$\\frac25\\times N=20$$\n$$N=20\\times\\frac{5}{2}=50.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $P(R)=1-\\frac{3}{10}-\\frac25=\\frac{3}{10}$.",
+      "marks": 1
+     },
+     {
+      "text": "Use black balls to find total number of balls as $50$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding probabilities instead of subtracting from $1$.",
+    "Using $20\\div \\frac25$ incorrectly without simplifying."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q21",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Height and distance with reflection",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 21,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "At a point $A$, $20$ metres above the level of water in a lake, the angle of elevation of a cloud is $30^\\circ$. The angle of depression of the reflection of the cloud in the lake, at $A$, is $60^\\circ$. Find the distance of the cloud from $A$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Point $A$ is $20\\,\\text{m}$ above water level. The cloud is above the lake and its reflection is below the water surface. From $A$, angle of elevation to the cloud is $30^\\circ$ and angle of depression to its reflection is $60^\\circ$.",
+   "modelAnswer": "Let $P$ be the cloud and $Q$ its reflection. Let $AB=x$ be the horizontal distance from $A$ to the vertical through the cloud, and let the cloud be at height $h$ above the water level.\nSince $A$ is $20\\,\\text{m}$ above water, and the reflection is at the same distance below water, the total vertical distance from $A$ to the reflection is $20+20+h=40+h$.\n\nFrom the angle of elevation,\n$$\\tan30^\\circ=\\frac{h}{x}$$\n$$\\frac1{\\sqrt3}=\\frac{h}{x}\\Rightarrow x=\\sqrt3\\,h \\quad ...(i)$$\nFrom the angle of depression,\n$$\\tan60^\\circ=\\frac{40+h}{x}$$\n$$\\sqrt3=\\frac{40+h}{x} \\quad ...(ii)$$\nSubstituting (i) into (ii):\n$$\\sqrt3=\\frac{40+h}{\\sqrt3h}$$\n$$3h=40+h$$\n$$2h=40\\Rightarrow h=20.$$ \nThen\n$$x=\\sqrt3\\cdot 20=20\\sqrt3.$$ \nDistance of the cloud from $A$:\n$$AP=\\sqrt{x^2+h^2}=\\sqrt{(20\\sqrt3)^2+20^2}=\\sqrt{1200+400}=40\\,\\text{m}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form equations using $\\tan30^\\circ$ and $\\tan60^\\circ$.",
+      "marks": 2
+     },
+     {
+      "text": "Find $h=20$ and $x=20\\sqrt3$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute $AP=40\\,\\text{m}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating the reflection as if it were above water.",
+    "Using $20+h$ instead of $40+h$ for the total vertical distance to the reflection."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q22",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability from a deck of cards",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 22,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A card is drawn at random from a well-shuffled deck of playing cards. Find the probability that the card drawn is: (i) a card of spade or an ace, (ii) a black king, (iii) neither a jack nor a king, (iv) either a king or a queen.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "There are $52$ cards in a deck.\n\n(i) Spade or an ace:\nNumber of spades = $13$\nNumber of aces = $4$\nCommon card (ace of spades) = $1$\nSo favourable cards $=13+4-1=16$.\n$$P=\\frac{16}{52}=\\frac{4}{13}.$$ \n\n(ii) Black king:\nThere are $2$ black kings.\n$$P=\\frac{2}{52}=\\frac{1}{26}.$$ \n\n(iii) Neither a jack nor a king:\nThere are $4$ jacks and $4$ kings, so excluded cards $=8$.\nFavourable cards $=52-8=44$.\n$$P=\\frac{44}{52}=\\frac{11}{13}.$$ \n\n(iv) Either a king or a queen:\nKings = $4$, queens = $4$, and they are distinct.\nFavourable cards $=8$.\n$$P=\\frac{8}{52}=\\frac{2}{13}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Compute probability for spade or ace as $\\frac{4}{13}$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute probability of black king as $\\frac{1}{26}$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute probability of neither jack nor king as $\\frac{11}{13}$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute probability of king or queen as $\\frac{2}{13}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding spades and aces without subtracting the common ace of spades.",
+    "Forgetting that there are two black kings, not four."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q23",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Square lawn and circular flower beds",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 23,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In Figure, $PQRS$ is a square lawn with side $PQ=42\\,\\text{m}$. Two circular flower beds are there on the sides $PS$ and $QR$ with centre at $O$, the intersection of its diagonals. Find the total area of the two flower beds (shaded parts). [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": "A square $PQRS$ of side $42\\,\\text{m}$ with its diagonals intersecting at $O$. Two semicircular flower beds are drawn externally on sides $PS$ and $QR$ with centre $O$ at the diagonal intersection.",
+   "modelAnswer": "This question is marked out of syllabus in the provided source.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus as per the provided source.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q24",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Cylinder scooped into hemispheres and wire",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 24,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "From each end of a solid metal cylinder, metal was scooped out in hemispherical form of same diameter. The height of the cylinder is $10\\,\\text{cm}$ and its base is of radius $4.2\\,\\text{cm}$. The rest of the cylinder is melted and converted into a cylindrical wire of $1.4\\,\\text{cm}$ thickness. Find the length of the wire. Use $\\pi=\\frac{22}{7}$. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": "A cylinder of radius $4.2\\,\\text{cm}$ and height $10\\,\\text{cm}$, with hemispherical hollows scooped from both ends, leaving a solid volume that is recast into a thin cylindrical wire of diameter $1.4\\,\\text{cm}$.",
+   "modelAnswer": "This question is marked out of syllabus in the provided source.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus as per the provided source.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q25",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Rectangle dimensions using diagonal",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 25,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "The diagonal of a rectangular field is $16$ metres more than the shorter side. If the longer side is $14$ metres more than the shorter side, then find the lengths of the sides of the field.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A rectangle with shorter side $x$, longer side $x+14$, and diagonal $x+16$.",
+   "modelAnswer": "Let the shorter side be $x$ m.\nThen longer side $=x+14$ m and diagonal $=x+16$ m.\nBy Pythagoras theorem,\n$$ (x+16)^2=(x+14)^2+x^2.$$ \nExpanding,\n$$x^2+32x+256=x^2+28x+196+x^2$$\n$$x^2-4x-60=0$$\n$$x^2-10x+6x-60=0$$\n$$x(x-10)+6(x-10)=0$$\n$$ (x+6)(x-10)=0.$$ \nSo $x=-6$ or $x=10$.\nSince length cannot be negative, $x=10$ m.\nThus shorter side $=10$ m, longer side $=24$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the equation using Pythagoras theorem.",
+      "marks": 1
+     },
+     {
+      "text": "Factorise correctly and reject the negative value.",
+      "marks": 2
+     },
+     {
+      "text": "State the sides as $10$ m and $24$ m.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Setting diagonal as shorter side instead of shorter side $+16$.",
+    "Stopping at $x=-6,10$ without rejecting the negative value."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q26",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Proof of equal tangents",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 26,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that the lengths of the tangents drawn from an external point to a circle are equal.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$ and an external point $P$ from which tangents $PQ$ and $PR$ touch the circle at $Q$ and $R$.",
+   "modelAnswer": "Let $PQ$ and $PR$ be tangents drawn from external point $P$ to a circle with centre $O$.\nJoin $OP$, $OQ$ and $OR$.\n\nSince a radius is perpendicular to the tangent at the point of contact,\n$$OQ\\perp PQ\\quad\\text{and}\\quad OR\\perp PR.$$ \nNow consider right triangles $\\triangle OPQ$ and $\\triangle OPR$.\nWe have:\n$$OQ=OR$$ \n(radii of the same circle),\n$$OP=OP$$ \n(common), and\n$$\\angle OQP=\\angle ORP=90^\\circ.$$ \nTherefore,\n$$\\triangle OPQ\\cong\\triangle OPR$$ \nby RHS congruence.\nHence, by CPCT,\n$$PQ=PR.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Draw/mention radii to the points of contact and the perpendicular property.",
+      "marks": 1
+     },
+     {
+      "text": "Prove the two right triangles are congruent by RHS.",
+      "marks": 2
+     },
+     {
+      "text": "Conclude $PQ=PR$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using SSA instead of RHS.",
+    "Not stating that radii are equal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q27",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangent parallel to chord theorem",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 27,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Prove that the tangent drawn at the mid-point of an arc of a circle is parallel to the chord joining the end points of the arc.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with chord $AB$ and arc $AB$ having midpoint $D$ on the arc. A tangent $PQ$ is drawn at $D$.",
+   "modelAnswer": "Let $D$ be the midpoint of the arc $AB$ of a circle with centre $O$.\nThen arc $AD=\\text{arc }DB$, so chord $AD=BD$.\nHence, $\\triangle ABD$ is isosceles.\nTherefore, the perpendicular bisector of chord $AB$ passes through $D$.\nAlso, the perpendicular bisector of any chord passes through the centre, so $OD$ is the perpendicular bisector of $AB$.\nThus,\n$$OD\\perp AB.$$ \nSince $PQ$ is tangent at $D$, radius $OD$ is perpendicular to the tangent:\n$$OD\\perp PQ.$$ \nSo both $AB$ and $PQ$ are perpendicular to $OD$.\nTherefore,\n$$AB\\parallel PQ.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Show that $AD=BD$ and hence $\\triangle ABD$ is isosceles.",
+      "marks": 1
+     },
+     {
+      "text": "Establish $OD\\perp AB$ using perpendicular bisector property.",
+      "marks": 1
+     },
+     {
+      "text": "Use $OD\\perp PQ$ and conclude $AB\\parallel PQ$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Claiming $AB$ is a diameter.",
+    "Missing the fact that the centre lies on the perpendicular bisector of a chord."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q28",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Speed-time word problem leading to quadratic",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 28,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A truck covers a distance of $150\\,\\text{km}$ at a certain average speed and then covers another $200\\,\\text{km}$ at an average speed which is $20\\,\\text{km/h}$ more than the first speed. If the truck covers the total distance in $5$ hours, find the first speed of the truck.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the first speed be $x\\,\\text{km/h}$.\nThen second speed $=x+20\\,\\text{km/h}$.\n\nTime taken for first part:\n$$\\frac{150}{x}\\text{ hr}$$\nTime taken for second part:\n$$\\frac{200}{x+20}\\text{ hr}$$\nTotal time is $5$ hours, so\n$$\\frac{150}{x}+\\frac{200}{x+20}=5.$$ \nMultiplying by $x(x+20)$:\n$$150(x+20)+200x=5x(x+20)$$\n$$150x+3000+200x=5x^2+100x$$\n$$350x+3000=5x^2+100x$$\n$$5x^2-250x-3000=0$$\n$$x^2-50x-600=0$$\n$$x^2-60x+10x-600=0$$\n$$x(x-60)+10(x-60)=0$$\n$$ (x+10)(x-60)=0.$$ \nSo $x=-10$ or $x=60$.\nSpeed cannot be negative, therefore first speed is $60\\,\\text{km/h}$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Set up the total time equation.",
+      "marks": 1
+     },
+     {
+      "text": "Convert to quadratic equation correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Reject negative root and conclude $60\\,\\text{km/h}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding speeds instead of times.",
+    "Forgetting to use a common denominator and leading to wrong quadratic."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q29",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Last term and sum of last terms in AP",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 29,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "An arithmetic progression $5,12,19,\\dots$ has $50$ terms. Find its last term. Hence find the sum of its last $15$ terms.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Here $a=5$ and $d=12-5=7$.\nThe $n$th term is\n$$t_n=a+(n-1)d.$$ \nSo last term:\n$$t_{50}=5+(50-1)\\cdot 7=5+343=348.$$ \nThe last 15 terms are from $36$th term to $50$th term.\nSo first of these terms is\n$$t_{36}=5+(36-1)\\cdot 7=5+245=250.$$ \nSum of last 15 terms:\n$$S=\\frac{15}{2}(250+348)=\\frac{15}{2}\\cdot 598=15\\cdot 299=4485.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find last term $t_{50}=348$.",
+      "marks": 1
+     },
+     {
+      "text": "Identify first of the last 15 terms as $t_{36}=250$.",
+      "marks": 1
+     },
+     {
+      "text": "Use arithmetic series sum to get $4485$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the last 15 terms as starting from $35$th term.",
+    "Using the sum formula with the wrong first and last terms."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q30",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Triangle construction and similar triangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Construct a triangle $ABC$ in which $AB=5\\,\\text{cm}$, $BC=6\\,\\text{cm}$ and $\\angle ABC=60^\\circ$. Now construct another triangle whose sides are $\\frac57$ times the corresponding sides of $\\triangle ABC$. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is marked out of syllabus in the provided source.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus as per the provided source.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2015-q31",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Collinearity of three points",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 31,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the values of $k$ for which the points $A(k+1,2k)$, $B(3k,2k+3)$ and $C(5k-1,5k)$ are collinear. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is marked out of syllabus in the provided source.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus as per the provided source.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  }
+ ]
+}

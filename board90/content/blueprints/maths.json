@@ -1,0 +1,86 @@
+{
+ "id": "maths",
+ "title": "Mathematics Standard (041)",
+ "durationMin": 180,
+ "totalMarks": 80,
+ "sections": [
+  {
+   "label": "A",
+   "title": "Multiple choice & Assertion-Reason",
+   "guideMin": 25,
+   "slots": [
+    {
+     "types": [
+      "mcq"
+     ],
+     "marks": 1,
+     "count": 18
+    },
+    {
+     "types": [
+      "assertion_reason"
+     ],
+     "marks": 1,
+     "count": 2
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": "Very short answer",
+   "guideMin": 20,
+   "slots": [
+    {
+     "types": [
+      "vsa"
+     ],
+     "marks": 2,
+     "count": 5
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": "Short answer",
+   "guideMin": 35,
+   "slots": [
+    {
+     "types": [
+      "sa"
+     ],
+     "marks": 3,
+     "count": 6
+    }
+   ]
+  },
+  {
+   "label": "D",
+   "title": "Long answer",
+   "guideMin": 50,
+   "slots": [
+    {
+     "types": [
+      "la"
+     ],
+     "marks": 5,
+     "count": 4
+    }
+   ]
+  },
+  {
+   "label": "E",
+   "title": "Case study",
+   "guideMin": 30,
+   "slots": [
+    {
+     "types": [
+      "case"
+     ],
+     "marks": 4,
+     "count": 3
+    }
+   ]
+  }
+ ],
+ "verifiedFrom": "CBSE 2024 board paper general instructions; re-check against the 2026-27 Sample Question Paper"
+}

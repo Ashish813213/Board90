@@ -1,0 +1,1222 @@
+{
+ "subjectId": "science",
+ "year": 2018,
+ "title": "CBSE Class 10 Science Board Paper 2018 (Delhi/Outside Delhi) — Solved",
+ "questions": [
+  {
+   "id": "science-2018-q1",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Monohybrid cross; dominance of violet flower colour",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A Mendelian experiment consisted of breeding pea plants bearing violet flowers with pea plants bearing white flowers. What will be the result in F1 progeny?",
+   "options": [
+    "All violet-flowered plants",
+    "All white-flowered plants",
+    "Half violet and half white",
+    "All pink-flowered plants"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "In the monohybrid cross $VV \\times vv$, all the F1 offspring will be $Vv$ and will show the dominant violet flower colour.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "F1 progeny all show violet flowers due to dominance of violet allele.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q2",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Energy conversion in hydropower plant",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the energy conversion that takes place in a hydropower plant.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q3",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Dehydration of ethanol to ethene",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A compound $X$ on heating with excess concentrated sulphuric acid at $443\\,K$ gives an unsaturated compound $Y$. $X$ also reacts with sodium metal to evolve a colourless gas $Z$. Identify $X$, $Y$ and $Z$. Write the equation of the chemical reaction of formation of $Y$ and also write the role of sulphuric acid in the reaction.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "$X$ is ethanol, $C_2H_5OH$.\n\n$Y$ is ethene, $CH_2=CH_2$.\n\n$Z$ is hydrogen gas, $H_2$.\n\nThe reaction is:\n$$C_2H_5OH \\xrightarrow[443\\,K]{conc.\\ H_2SO_4} CH_2=CH_2 + H_2O$$\nConcentrated sulphuric acid acts as a dehydrating agent and removes water from ethanol.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify $X$ as ethanol.",
+      "marks": 1
+     },
+     {
+      "text": "Identify $Y$ as ethene and $Z$ as hydrogen; write dehydration equation and role of $H_2SO_4$ as dehydrating agent.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the wrong gas as oxygen instead of hydrogen",
+    "Confusing ethanol with ethanoic acid",
+    "Forgetting that concentrated sulphuric acid removes water"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q4",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Receptors and neuron pathway",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "(a) Name one gustatory receptor and one olfactory receptor present in human beings.\n\n(b) Write a and b in the given flow chart of neuron through which information travels as an electrical impulse.\n\nDendrite → a → b → End point of Neuron",
+   "options": null,
+   "correctOption": null,
+   "figure": "A neuron flow chart showing: Dendrite → a → b → End point of Neuron.",
+   "modelAnswer": "(a) Gustatory receptor: tongue. Olfactory receptor: olfactory epithelium of the nose.\n\n(b) $a =$ cell body and $b =$ axon. The impulse travels from dendrite to cell body and then to axon.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name any correct gustatory receptor and olfactory receptor.",
+      "marks": 1
+     },
+     {
+      "text": "Label $a$ as cell body and $b$ as axon.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing taste buds instead of tongue if the receptor asked is an organ",
+    "Reversing the neuron pathway",
+    "Confusing axon with dendrite"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q5",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex mirror image formation",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If the image formed by a spherical mirror for all positions of the object placed in front of it is always erect and diminished, what type of mirror is it? Draw a labelled ray diagram to support your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A spherical mirror ray diagram is required showing an object in front of a convex mirror, reflected rays diverging, and their backward extensions meeting behind the mirror to form a virtual, erect, diminished image between the pole and focus.",
+   "modelAnswer": "The mirror is a convex mirror.\n\nA convex mirror always forms a virtual, erect and diminished image for any object position. The reflected rays diverge and their backward extensions meet behind the mirror to form the image.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the mirror as convex mirror.",
+      "marks": 1
+     },
+     {
+      "text": "State that it forms an erect, diminished image for all positions; ray diagram supports this.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering concave mirror",
+    "Forgetting the image is virtual and behind the mirror",
+    "Drawing the image in front of the mirror"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q6",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Decomposition reactions by heat, light and electricity",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Decomposition reactions require energy either in the form of heat or light or electricity for breaking down the reactants. Write one equation each for decomposition reactions where energy is supplied in the form of heat, light and electricity.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Examples of decomposition reactions are:\n\nBy electricity:\n$$2H_2O \\xrightarrow{electricity} 2H_2 + O_2$$\n\nBy heat:\n$$CaCO_3 \\xrightarrow{heat} CaO + CO_2$$\n\nBy light:\n$$2AgBr \\xrightarrow{sunlight} 2Ag + Br_2$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "One correct decomposition equation with electricity.",
+      "marks": 1
+     },
+     {
+      "text": "One correct decomposition equation with heat.",
+      "marks": 1
+     },
+     {
+      "text": "One correct decomposition equation with light.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using a combustion reaction instead of decomposition",
+    "Writing photosynthesis as decomposition",
+    "Forgetting to balance equations"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q7",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Amphoteric nature of zinc; hydrogen test",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "$2\\,mL$ of sodium hydroxide solution is added to a few pieces of granulated zinc metal taken in a test tube. When the contents are warmed, a gas evolves which is bubbled through a soap solution before testing. Write the equation of the chemical reaction involved and the test to detect the gas. Name the gas which will be evolved when the same metal reacts with dilute solution of a strong acid.\n\nOR\nThe pH of a salt used to make tasty and crispy pakoras is 14. Identify the salt and write a chemical equation for its formation. List its two uses.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For zinc with sodium hydroxide:\n$$2NaOH + Zn \\rightarrow Na_2ZnO_2 + H_2$$\nThe gas is hydrogen. It is tested by bringing a burning splint near it; it burns with a pop sound.\n\nWhen zinc reacts with a dilute strong acid such as dilute sulphuric acid, hydrogen gas is evolved.\n\nOR\nThe salt is sodium hydrogencarbonate, $NaHCO_3$.\nIts formation:\n$$NaCl + H_2O + CO_2 + NH_3 \\rightarrow NH_4Cl + NaHCO_3$$\nUses: as an antacid and in soda-acid fire extinguishers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write reaction of zinc with sodium hydroxide and identify hydrogen.",
+      "marks": 1
+     },
+     {
+      "text": "Mention pop test for hydrogen.",
+      "marks": 1
+     },
+     {
+      "text": "Name hydrogen as gas evolved with dilute strong acid, or answer the OR with correct salt, formation equation and two uses.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing zinc oxide instead of sodium zincate",
+    "Testing hydrogen with limewater instead of pop sound",
+    "Confusing sodium carbonate with sodium hydrogencarbonate"
+   ],
+   "alternative": {
+    "stem": "The pH of a salt used to make tasty and crispy pakoras is 14. Identify the salt and write a chemical equation for its formation. List its two uses.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The salt is sodium hydrogencarbonate, $NaHCO_3$.\nIts formation:\n$$NaCl + H_2O + CO_2 + NH_3 \\rightarrow NH_4Cl + NaHCO_3$$\nTwo uses are: (i) as an antacid, and (ii) in soda-acid fire extinguishers.",
+    "markingPoints": [
+     {
+      "text": "Identify the salt as sodium hydrogencarbonate, $NaHCO_3$.",
+      "marks": 1
+     },
+     {
+      "text": "Write the formation equation correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Give any two correct uses.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2018-q8",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Conductivity and cycloalkanes",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Why are most carbon compounds poor conductors of electricity?\n\n(b) Write the name and structure of a saturated compound in which the carbon atoms are arranged in a ring. Give the number of single bonds present in this compound.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Most carbon compounds are covalent and do not have free ions or free electrons to conduct electricity.\n\n(b) An example is cyclohexane, $C_6H_{12}$.\nIt is a six-membered carbon ring with single bonds only. It contains 6 carbon-carbon single bonds.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State that carbon compounds are covalent and lack free ions/free electrons.",
+      "marks": 2
+     },
+     {
+      "text": "Name cyclohexane (or another correct saturated cyclic compound) and mention 6 single C–C bonds for cyclohexane.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying carbon compounds never conduct under any condition",
+    "Writing benzene, which is unsaturated",
+    "Counting all bonds incorrectly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q9",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Endocrine glands and hormones",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Name the hormones secreted by the following endocrine glands and specify one function of each:\n\n(a) Thyroid\n(b) Pituitary\n(c) Pancreas",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Thyroid secretes thyroxine. It regulates metabolism of carbohydrates, proteins and fats.\n\n(b) Pituitary secretes growth hormone. It controls growth and development.\n\n(c) Pancreas secretes insulin. It regulates blood sugar level.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Thyroid: thyroxine and one function.",
+      "marks": 1
+     },
+     {
+      "text": "Pituitary: growth hormone and one function.",
+      "marks": 1
+     },
+     {
+      "text": "Pancreas: insulin and one function.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up pituitary and thyroid hormones",
+    "Writing adrenaline for pancreas",
+    "Giving gland functions without naming the hormone"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q10",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Asexual and sexual reproduction",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Write one main difference between asexual and sexual mode of reproduction. Which species is likely to have comparatively better chances of survival– the one reproducing asexually or the one reproducing sexually? Give reason to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Asexual reproduction involves a single parent and produces genetically identical offspring, whereas sexual reproduction involves fusion of gametes from two parents and produces variation.\n\nSpecies reproducing sexually are more likely to survive in a changing environment because genetic variation increases adaptability and chances of survival.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State one correct difference between asexual and sexual reproduction.",
+      "marks": 1
+     },
+     {
+      "text": "Say sexually reproducing species have better chances of survival.",
+      "marks": 1
+     },
+     {
+      "text": "Give reason based on genetic variation and adaptability.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying asexual reproduction always gives better survival",
+    "Not mentioning genetic variation",
+    "Confusing number of parents with number of offspring"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q11",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Laws of refraction; absolute refractive index",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "State the laws of refraction of light. Explain the term ‘absolute refractive index of a medium’ and write an expression to relate it with the speed of light in vacuum.\n\nOR\nWhat is meant by power of a lens? Write its SI unit. A student uses a lens of focal length 40 cm and another of $-20$ cm. Write the nature and power of each lens.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The laws of refraction are:\n1. The incident ray, refracted ray and the normal at the point of incidence lie in the same plane.\n2. For a given pair of media, the ratio $\\dfrac{\\sin i}{\\sin r}$ is constant.\n\nThe absolute refractive index of a medium is the ratio of speed of light in vacuum to the speed of light in that medium. Hence,\n$$n=\\frac{c}{v}$$\nwhere $c$ is the speed of light in vacuum and $v$ is the speed in the medium.\n\nOR\nPower of a lens is the measure of its ability to converge or diverge light. SI unit is dioptre $D$.\nFor $f=40\\,cm=0.4\\,m$, power $P=\\frac{1}{0.4}=+2.5\\,D$, so it is a convex lens.\nFor $f=-20\\,cm=-0.2\\,m$, power $P=\\frac{1}{-0.2}=-5\\,D$, so it is a concave lens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State both laws of refraction correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Define absolute refractive index and write $n=\\frac{c}{v}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the wrong ratio in Snell's law",
+    "Writing $n=\\frac{v}{c}$",
+    "Forgetting unit conversion from cm to m in the OR part"
+   ],
+   "alternative": {
+    "stem": "What is meant by power of a lens? Write its SI unit. A student uses a lens of focal length 40 cm and another of $-20$ cm. Write the nature and power of each lens.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Power of a lens is the reciprocal of its focal length in metres. Its SI unit is dioptre $D$.\n\nFor $f=40\\,cm=0.4\\,m$:\n$$P=\\frac{1}{0.4}=+2.5\\,D$$\nThis is a convex lens.\n\nFor $f=-20\\,cm=-0.2\\,m$:\n$$P=\\frac{1}{-0.2}=-5\\,D$$\nThis is a concave lens.",
+    "markingPoints": [
+     {
+      "text": "Define power and state unit dioptre.",
+      "marks": 1
+     },
+     {
+      "text": "Find power and nature of first lens correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Find power and nature of second lens correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2018-q12",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Combination of resistors; equivalent resistance",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Show how would you join three resistors, each of resistance $9\\,\\Omega$ so that the equivalent resistance of the combination is (i) $13.5\\,\\Omega$, (ii) $6\\,\\Omega$?\n\nOR\n(a) Write Joule’s law of heating.\n(b) Two lamps, one rated 100 W; 220 V, and the other 60 W; 220 V, are connected in parallel to electric mains supply. Find the current drawn by two bulbs from the line, if the supply voltage is 220 V.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Connect two $9\\,\\Omega$ resistors in parallel. Their equivalent is $\\frac{9\\times 9}{9+9}=4.5\\,\\Omega$. Then connect the third $9\\,\\Omega$ resistor in series. Total resistance $=4.5+9=13.5\\,\\Omega$.\n\n(ii) Connect two $9\\,\\Omega$ resistors in series to get $18\\,\\Omega$, and then connect this combination in parallel with the third $9\\,\\Omega$ resistor. Then\n$$\\frac{1}{R}=\\frac{1}{18}+\\frac{1}{9}=\\frac{3}{18}=\\frac{1}{6}$$\nSo $R=6\\,\\Omega$.\n\nOR\nJoule’s law of heating: heat produced in a conductor is directly proportional to $I^2$, $R$ and $t$.\n$$H=I^2Rt$$\nFor lamps in parallel,\n$$I_1=\\frac{100}{220}=\\frac{5}{11}\\,A,\\quad I_2=\\frac{60}{220}=\\frac{3}{11}\\,A$$\nTotal current\n$$I=\\frac{5}{11}+\\frac{3}{11}=\\frac{8}{11}\\,A\\approx0.73\\,A$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct arrangement for $13.5\\,\\Omega$ with equivalent resistance shown.",
+      "marks": 1
+     },
+     {
+      "text": "Correct arrangement for $6\\,\\Omega$ with equivalent resistance shown.",
+      "marks": 1
+     },
+     {
+      "text": "For OR: correct heating law or lamp current calculation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding resistors wrongly in series/parallel",
+    "Using $R=\\frac{R_1+R_2}{2}$ for parallel",
+    "For lamp current, adding power instead of current"
+   ],
+   "alternative": {
+    "stem": "(a) Write Joule’s law of heating.\n(b) Two lamps, one rated 100 W; 220 V, and the other 60 W; 220 V, are connected in parallel to electric mains supply. Find the current drawn by two bulbs from the line, if the supply voltage is 220 V.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Joule’s law of heating: $H=I^2Rt$.\n\nFor the two lamps in parallel:\n$$I_1=\\frac{100}{220}=\\frac{5}{11}\\,A,\\quad I_2=\\frac{60}{220}=\\frac{3}{11}\\,A$$\nSo total current:\n$$I=\\frac{5}{11}+\\frac{3}{11}=\\frac{8}{11}\\,A\\approx0.73\\,A$$",
+    "markingPoints": [
+     {
+      "text": "State Joule’s law correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Compute current of 100 W lamp correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Compute current of 60 W lamp and total current correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2018-q13",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Resistance of a wire; conduction; alloys in heating devices",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) List the factors on which the resistance of a conductor in the shape of a wire depends.\n(b) Why are metals good conductors of electricity whereas glass is a bad conductor of electricity? Give reason.\n(c) Why are alloys commonly used in electrical heating devices? Give reason.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Resistance depends on length of the wire, area of cross-section, nature of material (resistivity), and temperature.\n\n(b) Metals are good conductors because they have many free electrons. Glass is a bad conductor because it has almost no free charge carriers.\n\n(c) Alloys are used in heating devices because they have high resistivity and high melting point, so they can produce more heat without melting easily.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any correct factors affecting resistance.",
+      "marks": 1
+     },
+     {
+      "text": "Explain why metals conduct and glass does not.",
+      "marks": 1
+     },
+     {
+      "text": "Explain use of alloys in heating devices.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Omitting cross-sectional area or temperature",
+    "Saying glass has free electrons but fewer than metals",
+    "Giving only one reason for alloys"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q14",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Garbage management and individual responsibility",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Students in a school listened to the news read in the morning assembly that the mountain of garbage in Delhi, suddenly exploded and various vehicles got buried under it. Several people were also injured and there was traffic jam all around. In the brain storming session the teacher also discussed this issue and asked the students to find out a solution to the problem of garbage. Finally they arrived at two main points – one is self management of the garbage we produce and the second is to generate less garbage at individual level.\n\n(a) Suggest two measures to manage the garbage we produce.\n(b) As an individual, what can we do to generate the least garbage? Give two points.\n(c) List two values the teacher instilled in his students in this episode.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q15",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Large dams and related problems",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is a dam? Why do we seek to build large dams? While building large dams, which three main problems should particularly be addressed to maintain peace among local people? Mention them.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q16",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Extraction and refining of metals",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Write the steps involved in the extraction of pure metals in the middle of the activity series from their carbonate ores.\n(b) How is copper extracted from its sulphide ore? Explain the various steps supported by chemical equations. Draw labelled diagram for the electrolytic refining of copper.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Electrolytic refining of copper with anode impure copper, cathode thin sheet of pure copper, acidified copper sulphate solution, and anode mud.",
+   "modelAnswer": "(a) For carbonate ores of metals in the middle of the activity series:\n1. Concentration of ore.\n2. Calcination: convert carbonate ore into oxide by heating in absence of air.\n3. Reduction: metal oxide is reduced using carbon/coke.\nFor example:\n$$ZnCO_3 \\xrightarrow{heat} ZnO + CO_2$$\n$$ZnO + C \\rightarrow Zn + CO$$\n\n(b) Copper is extracted from its sulphide ore by roasting followed by reduction.\nFirst, roasting:\n$$2Cu_2S + 3O_2 \\xrightarrow{heat} 2Cu_2O + 2SO_2$$\nThen self-reduction:\n$$2Cu_2O + Cu_2S \\xrightarrow{heat} 6Cu + 2SO_2$$\nElectrolytic refining of copper:\n- Anode: impure copper\n- Cathode: thin sheet of pure copper\n- Electrolyte: acidified copper sulphate solution\nCopper from anode dissolves as $Cu^{2+}$ and pure copper gets deposited on cathode. Impurities settle as anode mud.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Describe calcination and reduction steps for carbonate ores of middle-activity metals.",
+      "marks": 2
+     },
+     {
+      "text": "Write correct equations for extraction from carbonate ore.",
+      "marks": 1
+     },
+     {
+      "text": "Explain copper extraction from sulphide ore with correct equations.",
+      "marks": 1
+     },
+     {
+      "text": "Describe electrolytic refining with labelled components/working.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling calcination roasting",
+    "Writing reduction of copper sulphide directly with carbon",
+    "Mixing anode and cathode roles in refining"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q17",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Development of periodic table",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) The modern periodic table has been evolved through the early attempts of Dobereiner, Newland and Mendeleev. List one advantage and one limitation of all the three attempts.\n(b) Name the scientist who first of all showed that atomic number of an element is a more fundamental property than its atomic mass.\n(c) State Modern periodic law.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q18",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Blood, circulation and excretion",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Mention any two components of blood.\n(b) Trace the movement of oxygenated blood in the body.\n(c) Write the function of valves present in between atria and ventricles.\n(d) Write one structural difference between the composition of artery and veins.\n\nOR\n(a) Define excretion.\n(b) Name the basic filtration unit present in the kidney.\n(c) Draw excretory system in human beings and label the following organs of excretory system which perform following functions:\n(i) form urine.\n(ii) is a long tube which collects urine from kidney.\n(iii) store urine until it is passed out.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Human excretory system showing kidneys, ureters and urinary bladder.",
+   "modelAnswer": "(a) Two components of blood are plasma and blood cells.\n\n(b) Oxygenated blood from lungs enters the left atrium through pulmonary veins, goes to left ventricle, and is pumped through the aorta to the whole body.\n\n(c) Valves between atria and ventricles prevent backflow of blood and ensure one-way flow.\n\n(d) Arteries have thick, elastic walls and narrow lumen, while veins have thinner walls and wider lumen.\n\nOR\nExcretion is the process of removing metabolic waste from the body.\nThe basic filtration unit of kidney is nephron.\nIn the excretory system: kidneys form urine, ureters collect urine from kidneys, and urinary bladder stores urine until it is expelled.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any two components of blood.",
+      "marks": 1
+     },
+     {
+      "text": "Trace oxygenated blood correctly.",
+      "marks": 1
+     },
+     {
+      "text": "State the function of atrioventricular valves.",
+      "marks": 1
+     },
+     {
+      "text": "Give one structural difference between artery and vein.",
+      "marks": 1
+     },
+     {
+      "text": "For OR: define excretion, name nephron, and label kidney/ureter/bladder correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing pulmonary artery with pulmonary vein",
+    "Saying valves are only for controlling pressure",
+    "Confusing ureter with urethra"
+   ],
+   "alternative": {
+    "stem": "(a) Define excretion.\n(b) Name the basic filtration unit present in the kidney.\n(c) Draw excretory system in human beings and label the following organs of excretory system which perform following functions:\n(i) form urine.\n(ii) is a long tube which collects urine from kidney.\n(iii) store urine until it is passed out.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Excretion is the removal of metabolic wastes from the body.\n\nThe basic filtration unit in the kidney is the nephron.\n\nLabels in the excretory system:\n(i) Kidneys form urine.\n(ii) Ureters are the long tubes that collect urine from kidneys.\n(iii) Urinary bladder stores urine until it is passed out.",
+    "markingPoints": [
+     {
+      "text": "Define excretion correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Name nephron as basic filtration unit.",
+      "marks": 1
+     },
+     {
+      "text": "Label kidney, ureter and urinary bladder correctly.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2018-q19",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Female reproductive system and placenta",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Write the function of following parts in human female reproductive system:\n(i) Ovary\t(ii) Oviduct\n(iii) Uterus\n(b) Describe in brief the structure and function of placenta.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Ovary: produces ova and secretes female hormones such as estrogen and progesterone.\n(ii) Oviduct: transports the ovum from ovary to uterus; fertilization usually occurs here.\n(iii) Uterus: receives the fertilized egg, supports implantation and development of embryo/foetus.\n\n(b) Placenta is a disc-shaped temporary organ formed in the uterus during pregnancy. It connects mother and foetus through blood vessels without mixing blood directly. It supplies oxygen and nutrients to the foetus and removes carbon dioxide and wastes. It also secretes hormones that help maintain pregnancy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State function of ovary.",
+      "marks": 1
+     },
+     {
+      "text": "State function of oviduct.",
+      "marks": 1
+     },
+     {
+      "text": "State function of uterus.",
+      "marks": 1
+     },
+     {
+      "text": "Describe structure of placenta briefly.",
+      "marks": 1
+     },
+     {
+      "text": "State functions of placenta.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying fertilization occurs in uterus",
+    "Confusing oviduct with ovary",
+    "Not mentioning waste removal by placenta"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q20",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Myopia and twinkling of stars",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) A student is unable to see clearly the words written on the black board placed at a distance of approximately $3\\,m$ from him. Name the defect of vision the boy is suffering from. State the possible causes of this defect and explain the method of correcting it.\n(b) Why do stars twinkle? Explain.\n\nOR\n(a) Write the function of each of the following parts of human eye:\n(i) Cornea\t(ii) Iris\n(iii) Crystalline lens\t(iv) Ciliary muscles\n(b) Why does the sun appear reddish early in the morning? Will this phenomenon be observed by an astronaut on the Moon? Give reason to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The defect is myopia (near-sightedness). It may be caused by an elongated eyeball or excessive curvature of the cornea, due to which the image forms in front of the retina. It is corrected by using a concave lens of suitable power.\n\n(b) Stars twinkle because their light passes through layers of the Earth's atmosphere of varying density, causing repeated refraction. This makes the apparent position and brightness of the star fluctuate.\n\nOR\n(i) Cornea: refracts light entering the eye.\n(ii) Iris: controls the size of the pupil and amount of light entering.\n(iii) Crystalline lens: focuses light on the retina.\n(iv) Ciliary muscles: change the curvature/focal length of the lens.\n\nThe Sun appears reddish at sunrise due to scattering of shorter wavelengths by the atmosphere; red light scatters least. This will not be observed on the Moon because there is no atmosphere.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the defect as myopia and give causes/correction.",
+      "marks": 3
+     },
+     {
+      "text": "Explain twinkling of stars by atmospheric refraction.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing hypermetropia instead of myopia",
+    "Saying stars twinkle because they move",
+    "For the OR part, confusing cornea and lens functions"
+   ],
+   "alternative": {
+    "stem": "(a) Write the function of each of the following parts of human eye:\n(i) Cornea\t(ii) Iris\n(iii) Crystalline lens\t(iv) Ciliary muscles\n(b) Why does the sun appear reddish early in the morning? Will this phenomenon be observed by an astronaut on the Moon? Give reason to justify your answer.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(a)\n(i) Cornea: refracts most of the incoming light.\n(ii) Iris: controls pupil size and hence the amount of light entering the eye.\n(iii) Crystalline lens: focuses light on the retina.\n(iv) Ciliary muscles: change the focal length of the lens by changing its shape.\n\n(b) The Sun appears reddish early in the morning because sunlight travels a long path through the atmosphere and shorter wavelengths are scattered away more strongly; red light reaches the eye. This phenomenon will not be seen on the Moon because the Moon has no atmosphere for scattering.",
+    "markingPoints": [
+     {
+      "text": "State correct function of cornea and iris.",
+      "marks": 1
+     },
+     {
+      "text": "State correct function of crystalline lens and ciliary muscles.",
+      "marks": 1
+     },
+     {
+      "text": "Explain reddening of the Sun and mention no atmosphere on Moon.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2018-q21",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Fleming’s left hand rule and electric motor",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 21,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) State Fleming’s left hand rule.\n(b) Write the principle of working of an electric motor.\n(c) Explain the function of the following parts of an electric motor:\n(i) Armature\t(ii) Brushes\n(iii) Split ring",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) If the thumb, forefinger and middle finger of the left hand are held mutually perpendicular, the forefinger shows the magnetic field, the middle finger shows the current, and the thumb shows the direction of force or motion.\n\n(b) An electric motor works on the principle that a current-carrying conductor placed in a magnetic field experiences a force.\n\n(c)\n(i) Armature: rectangular coil that rotates in the magnetic field.\n(ii) Brushes: provide electrical contact between the external circuit and the rotating split ring.\n(iii) Split ring: reverses the current direction in the coil after every half rotation to keep the coil rotating in the same direction.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State Fleming’s left hand rule correctly.",
+      "marks": 1
+     },
+     {
+      "text": "State the working principle of electric motor.",
+      "marks": 1
+     },
+     {
+      "text": "Explain the function of armature, brushes and split ring.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up Fleming's left and right hand rules",
+    "Saying motor works on electromagnetic induction",
+    "Confusing split ring with slip ring"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q22",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Displacement reaction and reactivity series",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A student added few pieces of aluminium metal to two test tubes A and B containing aqueous solutions of iron sulphate and copper sulphate. In the second part of her experiment, she added iron metal to another test tubes C and D containing aqueous solutions of aluminium sulphate and copper sulphate. \nIn which test tube or test tubes will she observe colour change? On the basis of this experiment, state which one is the most reactive metal and why.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Colour change will be observed in test tubes A, B and D.\n\nAluminium is the most reactive metal among aluminium, iron and copper because it displaces both iron and copper from their salt solutions, whereas iron cannot displace aluminium from aluminium sulphate.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify test tubes A, B and D as showing colour change.",
+      "marks": 1
+     },
+     {
+      "text": "State that aluminium is the most reactive and justify by displacement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing test tube D",
+    "Thinking iron is more reactive than aluminium because it reacts with copper sulphate",
+    "Not linking colour change to displacement"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q23",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Precipitation reaction",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is observed when a solution of sodium sulphate is added to a solution of barium chloride taken in a test tube? Write equation for the chemical reaction involved and name the type of reaction in this case.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A white insoluble precipitate of barium sulphate is formed.\n\n$$BaCl_2 + Na_2SO_4 \\rightarrow 2NaCl + BaSO_4\\downarrow$$\n\nIt is a double displacement reaction.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State the observation of white precipitate of $BaSO_4$.",
+      "marks": 1
+     },
+     {
+      "text": "Write balanced equation and name the reaction as double displacement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing sodium chloride as precipitate",
+    "Calling it a displacement reaction only",
+    "Not balancing the equation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q24",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Temporary mount of leaf peel to observe stomata",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "List the steps of preparation of temporary mount of a leaf peel to observe stomata.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Take a fresh leaf and peel a small piece of its epidermis. Place the peel on a clean slide, add a drop of water, and gently place a cover slip avoiding air bubbles. Observe the mount under the microscope, preferably focusing on the lower epidermis where stomata are present.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Prepare a thin leaf peel and place it on a slide with water.",
+      "marks": 1
+     },
+     {
+      "text": "Cover with cover slip and observe under microscope for stomata.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the whole leaf instead of peel",
+    "Not adding water or cover slip",
+    "Forgetting to observe the lower epidermis"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q25",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Asexual reproduction in Amoeba; budding in yeast",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name the process by which an Amoeba reproduces. Draw the various stages of its reproduction in a proper sequence.\n\nOR\nA student is viewing under a microscope a permanent slide showing various stages of asexual reproduction by budding in yeast. Draw diagrams of what he observes. (in proper sequence).",
+   "options": null,
+   "correctOption": null,
+   "figure": "Sequence of binary fission in Amoeba, or budding stages in yeast if the OR is chosen.",
+   "modelAnswer": "Amoeba reproduces by binary fission. The nucleus divides first, then the cytoplasm divides, forming two daughter amoebae.\n\nOR\nYeast reproduces by budding. A small bud appears on the parent cell, the nucleus divides, one nucleus moves into the bud, and the bud separates as a daughter yeast cell.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name binary fission in Amoeba.",
+      "marks": 1
+     },
+     {
+      "text": "Show the stages in correct sequence, or show budding in yeast in proper sequence for the OR.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing multiple fission",
+    "Mixing up Amoeba and yeast reproduction",
+    "Not showing sequence"
+   ],
+   "alternative": {
+    "stem": "A student is viewing under a microscope a permanent slide showing various stages of asexual reproduction by budding in yeast. Draw diagrams of what he observes. (in proper sequence).",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "In yeast budding, a bud forms on the parent cell, the nucleus divides, one daughter nucleus enters the bud, and the bud grows and detaches as a new yeast cell.",
+    "markingPoints": [
+     {
+      "text": "Show bud formation on parent yeast cell.",
+      "marks": 1
+     },
+     {
+      "text": "Show nuclear division and separation of daughter cell in proper sequence.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2018-q26",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Image formation by convex lens",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "An object of height $4.0\\,cm$ is placed at a distance of $30\\,cm$ from the optical centre ‘O’ of a convex lens of focal length $20\\,cm$. Draw a ray diagram to find the position and size of the image formed. Mark optical centre ‘O’ and principal focus ‘F’ on the diagram. Also find the approximate ratio of size of the image to the size of the object.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Convex lens with object placed at 30 cm on the left, focal length 20 cm, image formed on the right at 60 cm, inverted and enlarged to 8 cm.",
+   "modelAnswer": "Given $u=-30\\,cm$, $f=+20\\,cm$.\nUsing lens formula,\n$$\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}$$\n$$\\frac{1}{20}=\\frac{1}{v}-\\frac{1}{(-30)}=\\frac{1}{v}+\\frac{1}{30}$$\n$$\\frac{1}{v}=\\frac{1}{20}-\\frac{1}{30}=\\frac{1}{60}$$\nSo, $v=60\\,cm$.\n\nMagnification,\n$$m=\\frac{v}{u}=\\frac{60}{-30}=-2$$\nSo the image is inverted and twice the size of the object.\nImage height $=2\\times 4.0=8.0\\,cm$.\nRatio of image size to object size $=2:1$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply lens formula correctly and get image distance $60\\,cm$.",
+      "marks": 1
+     },
+     {
+      "text": "Find magnification and image height correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using sign convention incorrectly",
+    "Forgetting that image is inverted",
+    "Calculating magnification as $u/v$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2018-q27",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Ohm's law and resistance from V-I graph",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 27,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "The values of current ($I$) flowing through a given resistor of resistance ($R$), for the corresponding values of potential difference ($V$) across the resistor are as given below:\n\n$V$ (volts): $0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0$\n\n$I$ (amperes): $0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1.0$\n\nPlot a graph between current ($I$) and potential difference ($V$) and determine the resistance ($R$) of the resistor.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A straight-line V-I graph passing through the origin with points such as (0.1, 0.5), (0.2, 1.0), ... , (1.0, 5.0). The slope of V vs I is 5.",
+   "modelAnswer": "The $V$-$I$ graph is a straight line passing through the origin, showing that $V\\propto I$.\n\nUsing Ohm’s law,\n$$R=\\frac{V}{I}$$\nTaking any point, for example $V=5.0\\,V$ and $I=1.0\\,A$:\n$$R=\\frac{5.0}{1.0}=5\\,\\Omega$$\nSo, the resistance of the resistor is $5\\,\\Omega$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Plot a straight-line V-I graph through the origin.",
+      "marks": 1
+     },
+     {
+      "text": "Determine resistance correctly as $5\\,\\Omega$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking slope as $I/V$ instead of $V/I$",
+    "Not drawing a straight line through the origin",
+    "Using inconsistent points from the table"
+   ],
+   "alternative": null
+  }
+ ]
+}

@@ -1,0 +1,618 @@
+{
+ "subjectId": "english",
+ "year": 2020,
+ "title": "CBSE 2020 Outside Delhi Solved Paper – English Language & Literature",
+ "questions": [
+  {
+   "id": "english-2020-q1",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Unseen passage (refer to previous paper)",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 0,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Refer to the preceding CBSE Solved Paper, 2020 Delhi, Q. 1.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Refer to the preceding CBSE Solved Paper, 2020 Delhi, Q. 1.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Answer not reproduced in this paper; refer to the preceding solved paper.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating this as a new question instead of noting that it is referenced from the previous paper."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2020-q2",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Unseen passage (refer to previous paper)",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 0,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Refer to the preceding CBSE Solved Paper, 2020 Delhi, Q. 2.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Refer to the preceding CBSE Solved Paper, 2020 Delhi, Q. 2.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Answer not reproduced in this paper; refer to the preceding solved paper.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating this as a new question instead of noting that it is referenced from the previous paper."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2020-q3",
+   "subjectId": "english",
+   "chapterId": "en-letter",
+   "inSyllabus": true,
+   "topic": "Formal letter: replacement of damaged items",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "You are Sonia/Sunil of M-3, Ashok Vihar, New Delhi. You placed an order with Messrs Bright Publishers, Darya Ganj, Delhi for the supply of some books and stationery items. When you checked the received parcel, you found that it contained some damaged items. Write a letter to the publishers to replace the defective items at their cost. (100-150 words)\n\nOR\n\nChildren are the future of the nation. Schools play an important role in shaping a child’s personality. Taking help from the hints given below, write an article for your school magazine on the topic, ‘Role of School in a Child’s Life’, in 100-150 words. You are Sujal/Sujata.\n\nHints:\n- shaping of physical and mental health\n- development of right attitude to life\n- character building\n- providing opportunities to develop talents in each child\n- opportunity to meet, mix and work with others",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**Formal letter**\n\nM-3, Ashok Vihar,\nNew Delhi\n18 March 2020\n\nMessrs Bright Publishers,\nDarya Ganj,\nDelhi\n\nSubject: Replacement of damaged items in received parcel\n\nDear Sir/Madam,\n\nI am writing to inform you that I had ordered books and stationery items from your firm, but on checking the parcel I found that some items were damaged. Since the goods were received in defective condition, I request you to replace the damaged items at your cost.\n\nThe damaged articles include the pen holders, binder clips, file folders and scissors. I had expected the items to be delivered in proper condition, but the parcel received was unsatisfactory. I therefore request you to arrange for an immediate replacement of the defective goods and take back the damaged ones.\n\nKindly look into the matter at the earliest and ensure that the replacement is sent soon.\n\nYours sincerely,\nSonia",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Proper format: sender’s address, date, receiver’s address, subject, salutation and closing.",
+      "marks": 1
+     },
+     {
+      "text": "Clear mention of damaged items and the order placed.",
+      "marks": 2
+     },
+     {
+      "text": "Polite request for replacement at the publisher’s cost.",
+      "marks": 2
+     },
+     {
+      "text": "Correct language, coherence and word limit adherence.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting the subject line or address format.",
+    "Not mentioning that replacement should be at the publisher’s cost.",
+    "Writing an informal note instead of a formal complaint letter."
+   ],
+   "alternative": {
+    "stem": "Children are the future of the nation. Schools play an important role in shaping a child’s personality. Taking help from the hints given below, write an article for your school magazine on the topic, ‘Role of School in a Child’s Life’, in 100-150 words. You are Sujal/Sujata.\n\nHints:\n- shaping of physical and mental health\n- development of right attitude to life\n- character building\n- providing opportunities to develop talents in each child\n- opportunity to meet, mix and work with others",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "**Role of School in a Child’s Life**\n\nBy Sujal\n\nChildren are the future of a nation, and schools play a vital role in shaping their personalities. A school contributes greatly to a child’s physical and mental health by encouraging sports, discipline and a healthy routine. It also helps children develop the right attitude towards life by teaching values like respect, honesty, responsibility and cooperation.\n\nSchool is also the foundation of character building. It teaches children to be disciplined, confident and caring. Besides studies, schools provide opportunities to discover and develop hidden talents through sports, arts, debates and other activities. They also help children meet, mix and work with others, which improves social skills and teamwork.\n\nThus, school is not just a place of learning, but a place where a child grows into a responsible and well-rounded individual.",
+    "markingPoints": [
+     {
+      "text": "Introduces the importance of school in a child’s life.",
+      "marks": 1
+     },
+     {
+      "text": "Explains physical and mental development, attitude and character building.",
+      "marks": 3
+     },
+     {
+      "text": "Mentions talent development and social interaction.",
+      "marks": 2
+     },
+     {
+      "text": "Maintains article format, language and word limit.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2020-q4",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Story writing: rescue from a shop",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Complete the following story in 150-200 words:\n\nWhile walking back from school, Arun heard a moaning sound coming from behind the closed shutters of a shop. He went close to the shop and ............\n\nOR\n\nTaking help from the cues given below, develop a story in 150-200 words:\n\nA stag admires his horns – hates his ugly, long legs – once chased by hunters and dogs – his horns got caught in a bush – his legs helped him to escape – thanked his ugly legs.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**Story 1**\n\nWhile walking back from school, Arun heard a moaning sound coming from behind the closed shutters of a shop. He went close to the shop and cautiously peered through a crack to investigate the source of the sound. To his surprise, he saw a stray dog trapped inside, whimpering in pain. Arun’s heart filled with empathy and he knew he had to help.\n\nWithout wasting a moment, Arun looked around for assistance. He spotted a group of people nearby and quickly approached them, explaining the situation. Together, they managed to find the owner of the shop and informed him about the distressed dog. The owner hurriedly opened the shop and with the collective effort of Arun, the group and the owner, they rescued the dog.\n\nRelieved and grateful, the dog wagged its tail. Arun gently petted it, feeling happy that he had been able to help a helpless animal. He understood the importance of compassion and kindness towards all living beings.\n\n**OR**\n\n**Story 2**\n\nIn a dense forest, there lived a majestic stag. He proudly admired his beautiful horns, but he always hated his long, thin legs, considering them ugly and useless.\n\nOne day, while grazing near the edge of the forest, he heard hunters and dogs chasing him. He ran for his life, but his horns got caught in a bush. He struggled desperately to free himself. At that moment, he realised that it was his legs that were helping him survive. He used his strong legs to kick free and escaped from the hunters.\n\nAfter reaching safety, the stag thanked his legs. He understood that the things we dislike may sometimes be the most useful. He learned never to judge anything only by appearance.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Develops the given situation into a coherent narrative with a clear beginning, middle and end.",
+      "marks": 4
+     },
+     {
+      "text": "Uses relevant details and logical sequence of events.",
+      "marks": 3
+     },
+     {
+      "text": "Creates a meaningful conclusion or moral.",
+      "marks": 2
+     },
+     {
+      "text": "Language, expression, and word-limit control.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ignoring the given cues in the second option.",
+    "Ending abruptly without resolution.",
+    "Writing a description instead of a story with sequence of events."
+   ],
+   "alternative": {
+    "stem": "Taking help from the cues given below, develop a story in 150-200 words:\n\nA stag admires his horns – hates his ugly, long legs – once chased by hunters and dogs – his horns got caught in a bush – his legs helped him to escape – thanked his ugly legs.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "In a dense forest, there lived a majestic stag. He proudly admired his beautiful horns, but he always hated his long, thin legs, considering them ugly and useless.\n\nOne day, while grazing near the edge of the forest, he heard hunters and dogs chasing him. He ran for his life, but his horns got caught in a bush. He struggled desperately to free himself. At that moment, he realised that it was his legs that were helping him survive. He used his strong legs to kick free and escaped from the hunters.\n\nAfter reaching safety, the stag thanked his legs. He understood that the things we dislike may sometimes be the most useful. He learned never to judge anything only by appearance.",
+    "markingPoints": [
+     {
+      "text": "Narrates the events in the correct order using all the cues.",
+      "marks": 4
+     },
+     {
+      "text": "Shows the stag’s realisation and gratitude.",
+      "marks": 3
+     },
+     {
+      "text": "Provides a moral ending.",
+      "marks": 2
+     },
+     {
+      "text": "Clear expression and proper language.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2020-q5",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Gap filling: prepositions and verb forms",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the paragraph given below and fill in the blanks by choosing the most appropriate words from the given options:\n\nA great advantage ___(a)___ early rising is the good start it gives us to our day’s work. An early riser has done a large amount of hard work ___(b)___ other men have got out of their beds. In the early morning, the mind is fresh and there ___(c)___ few noises or other distractions, so that the work done ___(d)___ that time is generally well done.\n\n(a) (i) and (ii) of (iii) but (iv) from\n(b) (i) at (ii) or (iii) upon (iv) before\n(c) (i) are (ii) is (iii) will (iv) was\n(d) (i) at (ii) for (iii) from (iv) on",
+   "options": [
+    "of",
+    "before",
+    "are",
+    "at"
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The correct answers are: (a) **of**, (b) **before**, (c) **are**, (d) **at**.\n\nCompleted paragraph:\nA great advantage **of** early rising is the good start it gives us to our day’s work. An early riser has done a large amount of hard work **before** other men have got out of their beds. In the early morning, the mind is fresh and there **are** few noises or other distractions, so that the work done **at** that time is generally well done.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) of",
+      "marks": 1
+     },
+     {
+      "text": "(b) before",
+      "marks": 1
+     },
+     {
+      "text": "(c) are",
+      "marks": 1
+     },
+     {
+      "text": "(d) at",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing 'from' instead of 'of' in the first blank.",
+    "Writing 'is' instead of 'are' with 'few noises'.",
+    "Using 'on' instead of 'at' in the last blank."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2020-q6",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Error correction",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The following paragraph has not been edited. There is one error in each line. Write the error and the correction in your answer-book against the correct blank number.\n\nThe city police have decide\n(a) ____ ____\nto taking stern action against\n(b) ____ ____\ndrivers which attempt to\n(c) ____ ____\novertake in the left side\n(d) ____ ____\non city roads.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "\n(a) **decide** → **decided**\n\n(b) **taking** → **take**\n\n(c) **which** → **who**\n\n(d) **in** → **from**\n\nCorrected paragraph:\nThe city police have decided to take stern action against drivers who attempt to overtake from the left side on city roads.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Corrects the verb form in line (a).",
+      "marks": 1
+     },
+     {
+      "text": "Corrects the infinitive form in line (b).",
+      "marks": 1
+     },
+     {
+      "text": "Corrects the relative pronoun in line (c).",
+      "marks": 1
+     },
+     {
+      "text": "Corrects the preposition in line (d).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the correction without the error.",
+    "Using 'whom' instead of 'who'.",
+    "Missing one of the four required corrections."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2020-q7",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Sentence reordering",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Rearrange the following words and phrases to form meaningful sentences.\n\n(a) wear / these / people / a majority / of / days / a watch\n(b) time / it / in / measures / seconds / and / hours / minutes\n(c) shapes / different / a wristwatch / sizes / and / is / available / in\n(d) like / digital / while / prefer / wristwatches / mechanical ones / others / some people",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) A majority of people wear a watch these days.\n\n(b) It measures time in hours, minutes and seconds.\n\n(c) A wristwatch is available in different shapes and sizes.\n\n(d) Some people prefer wristwatches while others like mechanical ones.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct sentence (a).",
+      "marks": 1
+     },
+     {
+      "text": "Correct sentence (b).",
+      "marks": 1
+     },
+     {
+      "text": "Correct sentence (c).",
+      "marks": 1
+     },
+     {
+      "text": "Correct sentence (d).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Keeping the original word order without adjusting articles and prepositions.",
+    "Forgetting to place 'while' correctly in sentence (d).",
+    "Using plural/singular forms incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2020-q8",
+   "subjectId": "english",
+   "chapterId": "po-the-trees",
+   "inSyllabus": true,
+   "topic": "Poetry extract: The Trees",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the extract given below and answer the questions that follow:\n\nThe trees inside are moving out into the forest,\nthe forest that was empty all these days\nwhere no bird could sit\nno insect hide\nno sun bury its feet in shadow\nthe forest that was empty all these nights\nwill be full of trees by morning.\n\n(a) What are the trees trying to do?\n(b) Why was the forest empty?\n(c) All these days, the forest referred to here was ________.\n\n(i) filled  (ii) empty  (iii) hidden  (iv) separated\n(d) The figure of speech used in these lines is ________.\n\n(i) Simile  (ii) Alliteration  (iii) Personification  (iv) Metonymy",
+   "options": [
+    "filled",
+    "empty",
+    "hidden",
+    "separated"
+   ],
+   "correctOption": 1,
+   "figure": "Poetry extract from 'The Trees': lines about trees moving out into the forest; no numerical data. The question asks about the forest being empty and the figure of speech in the lines.",
+   "modelAnswer": "(a) The trees are trying to move out of the house and return to the forest, i.e., back to their natural place.\n\n(b) The forest was empty because humans had cut down the trees and kept them away from nature.\n\n(c) **empty**\n\n(d) **Personification**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that the trees are moving out towards the forest/nature.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that the forest was empty because humans had removed the trees.",
+      "marks": 1
+     },
+     {
+      "text": "Selects the correct option: empty.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies personification as the figure of speech.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering literally that trees can walk without explaining the poetic idea.",
+    "Choosing simile because of the word 'like' being absent.",
+    "Not linking the emptiness to human interference."
+   ],
+   "alternative": {
+    "stem": "Ausable was, for one thing, fat. Very fat. And then there was his accent. Though he spoke French and German passably, he had never altogether lost the American accent he had brought to Paris from Boston twenty years ago.\n\n“You are disappointed,” Ausable said wheezily over his shoulder.\n\n(a) Who is ‘you’ here?\n(b) Ausable was a native of _________.\n(c) ‘You’ believed that Ausable was a _________.\n(d) He spoke French like an _________.",
+    "options": [
+     "Fowler",
+     "Ausable",
+     "Waiter",
+     "Max"
+    ],
+    "correctOption": 0,
+    "modelAnswer": "(a) ‘You’ here refers to **Fowler**.\n\n(b) Ausable was a native of **the U.S.**\n\n(c) ‘You’ believed that Ausable was a **secret agent**.\n\n(d) He spoke French like an **American / Anglophone**.",
+    "markingPoints": [
+     {
+      "text": "Identifies Fowler as 'you'.",
+      "marks": 1
+     },
+     {
+      "text": "States that Ausable was from the U.S.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions that Fowler thought Ausable was a secret agent.",
+      "marks": 1
+     },
+     {
+      "text": "Describes his accent correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2020-q9",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Short answer set: First Flight and Footprints",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer any five of the following questions in 30-40 words each:\n\n(a) Why did Lencho’s happy mood change into concern?\n(b) What did Nelson Mandela remember on the day of the inaugural ceremony?\n(c) What vices in human beings does Whitman notice? (Animals) [OS]\n(d) Why did Bholi dislike Bishamber?\n(e) How did Richard Ebright’s mother help him?\n(f) In which queer way did Anil make a living?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Lencho’s happy mood changed into concern when the rain turned into a destructive hailstorm. The storm damaged his crops and ruined the harvest he had been hoping for.\n\n(b) On the day of the inaugural ceremony, Nelson Mandela remembered the long struggle against apartheid, the sacrifices of freedom fighters, and the importance of freedom in his own life and in the lives of his people.\n\n(c) Out of syllabus.\n\n(d) Bholi disliked Bishamber because he was older, lame and greedy, and also demanded a dowry of five thousand rupees. She felt humiliated and refused to marry him.\n\n(e) Richard Ebright’s mother encouraged his curiosity by taking him on trips, buying him books and scientific equipment, and supporting his learning from childhood.\n\n(f) Anil made a living in a queer way by writing for magazines and selling his books to publishers, while his income was irregular and uncertain.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any correct answer for each attempted sub-part, 2 marks each; any five = 10 marks total.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing answers for all six but exceeding the word limit.",
+    "Missing the specific reason for Lencho’s concern.",
+    "Confusing Bholi’s objection to age, disability and dowry demand."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2020-q10",
+   "subjectId": "english",
+   "chapterId": "ff-the-sermon-at-benares",
+   "inSyllabus": true,
+   "topic": "Buddha’s teaching on death and suffering / OR Valli’s determination",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What lesson on death and suffering did the Buddha teach Kisa Gotami in the chapter, ‘The Sermon at Benares’? (100-150 words)\n\nOR\n\nWhenever we want to achieve something, difficulties always come in our way. What did Valli have to do to go and ride in a bus? (Madam Rides the Bus) (100-150 words)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**Answer 1: The Sermon at Benares**\n\nBuddha taught Kisa Gotami that death is inevitable and no one can escape it. He explained that life and death are natural laws, just as ripe fruits fall from trees when their time comes. He told her that grief and lamentation cannot bring back the dead. Wise people understand this truth and do not waste themselves in sorrow. Instead, they accept death calmly and try to live peacefully. The Buddha’s lesson was that suffering is a part of life, but one can overcome it by understanding the universal truth of mortality and by not clinging to what cannot be changed.\n\n**OR**\n\n**Answer 2: Madam Rides the Bus**\n\nValli had to plan carefully to ride in a bus. She needed to save money from her pocket money and avoid spending it on small pleasures. She also had to collect information about the bus timings, the fare and the distance to the town. To go alone, she had to overcome her own fears and the danger of travelling without elders. During the journey, she had to behave confidently before the conductor and other passengers. Her determination helped her fulfil her desire to ride the bus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains the Buddha’s teaching that death is inevitable.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions that grief and lamentation cannot restore the dead.",
+      "marks": 2
+     },
+     {
+      "text": "Adds the idea of accepting suffering calmly / natural law of death.",
+      "marks": 2
+     },
+     {
+      "text": "Uses relevant textual details, coherence and proper length.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying Buddha encouraged sorrow instead of detachment.",
+    "Missing the comparison with ripe fruits/ natural law.",
+    "Writing Valli’s answer without covering her planning and determination."
+   ],
+   "alternative": {
+    "stem": "Whenever we want to achieve something, difficulties always come in our way. What did Valli have to do to go and ride in a bus? (Madam Rides the Bus) (100-150 words)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Valli had to do several things to go and ride in a bus. First, she carefully planned the journey and gathered information about the bus fare, the route and the timings. She saved money from her pocket money so that she could afford the ticket. She also had to wait patiently for the bus and travel alone without telling anyone. While inside the bus, she had to remain confident and act like a grown-up passenger. She controlled her excitement and did not allow fear to stop her. Even when the conductor teased her, she answered boldly. Thus, by being determined, observant and courageous, Valli was able to fulfil her wish of riding in a bus.",
+    "markingPoints": [
+     {
+      "text": "Describes her planning and saving money.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions her courage in travelling alone and handling the conductor.",
+      "marks": 2
+     },
+     {
+      "text": "Connects the answer to determination and overcoming difficulties.",
+      "marks": 2
+     },
+     {
+      "text": "Relevant textual support and expression.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2020-q11",
+   "subjectId": "english",
+   "chapterId": "fp-the-necklace",
+   "inSyllabus": true,
+   "topic": "Contentment and vanity in The Necklace / OR Griffin’s misuse of science",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "We should be happy with what we have and should not crave for what we don’t have. Matilda suffered in her life because she was not contented. Comment. (The Necklace) (100-150 words)\n\nOR\n\nA brilliant scientist though he was, Griffin misused his scientific discovery. Illustrate this point by giving any two examples from the story. (Footprints without Feet) (100-150 words)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**Answer 1: The Necklace**\n\nMatilda suffered because she was never content with her life and always wanted more than what she had. Though she was married to a simple clerk, she dreamed of luxury, wealth and glamour. She borrowed a necklace to appear rich at the party and was delighted by the admiration she received. However, her vanity led to disaster when she lost the necklace. To replace it, she and her husband spent many years repaying a huge debt. In the end, Matilda realised that her desire for false pride and material display had caused her misery. The story teaches us that contentment is a great virtue and that one should value honesty, simplicity and whatever one has.\n\n**OR**\n\n**Answer 2: Footprints Without Feet**\n\nGriffin was a brilliant scientist, but he misused his discovery for selfish and cruel purposes. First, after his landlord tried to evict him, Griffin set the house on fire to take revenge. Because he had taken drugs that made him invisible, he escaped after committing the crime. Second, when he was in London, he tried to rob a storekeeper by becoming invisible and attacking him. These incidents show that instead of using science for the good of humanity, Griffin used it for revenge, theft and violence. His actions prove that scientific knowledge without morality can become dangerous.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains Matilda’s lack of contentment and her desire for luxury.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions the lost necklace and the resulting hardship/debt.",
+      "marks": 2
+     },
+     {
+      "text": "Concludes with the moral of contentment and simplicity.",
+      "marks": 2
+     },
+     {
+      "text": "Relevant examples, coherence and expression.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Blaming only the necklace and not Matilda’s vanity.",
+    "Forgetting the long years of repayment.",
+    "In the Griffin answer, not giving two distinct examples of misuse.",
+    "Mixing up invisibility with invisibility caused by magic rather than science."
+   ],
+   "alternative": {
+    "stem": "A brilliant scientist though he was, Griffin misused his scientific discovery. Illustrate this point by giving any two examples from the story. (Footprints without Feet) (100-150 words)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Griffin was an extremely talented scientist, but he used his discovery in a criminal and selfish way. One example is that after being evicted by his landlord, he set the house on fire to take revenge. Since he had made himself invisible, he could commit the crime without being seen. Another example is his attempt to rob a storekeeper in London. He used his invisible state to attack the man and steal from him. These incidents clearly show that Griffin misused science for destruction, theft and revenge instead of using it for the benefit of mankind. His behaviour makes it clear that scientific discovery without responsibility can be dangerous.",
+    "markingPoints": [
+     {
+      "text": "Gives one valid example of misuse.",
+      "marks": 4
+     },
+     {
+      "text": "Gives a second valid example of misuse.",
+      "marks": 4
+     }
+    ]
+   }
+  }
+ ]
+}

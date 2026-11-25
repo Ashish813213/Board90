@@ -1,0 +1,37 @@
+{
+ "chapterId": "en-paragraph",
+ "subjectId": "english",
+ "sections": [
+  {
+   "kind": "concept",
+   "title": "Key concepts",
+   "body": "- **Analytical paragraph**: a short, objective paragraph that **analyses** given **data**, **graph**, **chart** or **table** and presents the main **trends**, **comparisons** and **inferences**.\n- Purpose: to turn visual information into a clear written summary with a **logical order**.\n- Core rule: do not merely describe; **interpret** the information.\n- Must include:\n  - **Introduction** to the topic/source of data\n  - **Overall trend/overview**\n  - **Key comparisons** using numbers/percentages\n  - **Conclusion** or **possible solution** if the prompt asks\n- Examiner rewards:\n  - correct **selection of relevant data**\n  - clear **comparison** between categories\n  - accurate use of **percentages**, **figures**, **highest/lowest**, **increase/decrease**\n  - **cohesion** through linking words\n  - neat **organisation** in one paragraph\n- Language expectations:\n  - mostly **present tense** for static graphs; use past tense only if the data is from a past period\n  - **formal**, **objective** tone; no personal story-telling\n  - use words like **rise, fall, fluctuate, remain stable, dominate, account for, peak, lowest, marginally, sharply**\n- Content rule: mention only the **most important data**; do not list every single value.\n- For solution-based prompts (common in boards): include 1–2 practical suggestions in the end, supported by the data.\n- NCERT-style focus: **interpretation**, **comparison**, **trend**, **conclusion**."
+  },
+  {
+   "kind": "formula",
+   "title": "Key facts, dates & terms",
+   "body": "| Item | Exam use |\n|---|---|\n| **Word limit** | Usually **100–120 words** (follow the paper instruction) |\n| **Format** | One paragraph; no headings needed unless asked |\n| **Opening line** | 1 sentence introducing the graph/table and topic |\n| **Body** | 2–4 sentences with key data and comparisons |\n| **Closing** | 1 sentence with overall inference / suggestion |\n| **Best verbs** | **increased, decreased, rose, fell, peaked, dipped, remained stable, accounted for, led, lagged** |\n| **Best linkers** | **however, whereas, in contrast, similarly, overall, consequently, therefore** |\n| **Data words** | **percentage, proportion, number, share, trend, pattern, category** |\n| **Style** | **objective**, **concise**, **data-based** |\n| **Avoid** | opinions, repetition, random detail, story-like narration |\n\nQuick micro-rule: **Intro + Overview + 2 key comparisons + Conclusion/Suggestion**."
+  },
+  {
+   "kind": "diagram",
+   "title": "Answer frameworks",
+   "body": "### 5-mark analytical paragraph framework\n1. **Intro**: State what the graph/chart/table shows.\n2. **Overview**: Mention the biggest trend at a glance.\n3. **Comparison 1**: Compare the highest and lowest values.\n4. **Comparison 2**: Show change over time or between groups.\n5. **Conclusion/Suggestion**: Sum up the pattern; add a solution if asked.\n\n### 3-mark mini-framework\n- 1 line: topic + source of data\n- 2 lines: main trend + one comparison\n- 1 line: conclusion\n\n### Safe sentence starters\n- **The given graph shows...**\n- **It is evident that...**\n- **A sharp rise/fall is seen in...**\n- **In contrast, ...**\n- **Overall, the data suggests...**\n\n### How marks are usually awarded\n- **Content**: correct selection and interpretation of data\n- **Organisation**: clear flow and logical sequence\n- **Language**: grammar, vocabulary, punctuation, formal style\n\n### 1-line model structure\n**Introduction → trend → comparison → inference/suggestion**."
+  },
+  {
+   "kind": "mistakes",
+   "title": "Common mistakes",
+   "body": "- **Copying the graph** sentence by sentence → Fix: summarise only the major trends.\n- **No overview** → Fix: always add one sentence on the overall pattern.\n- **Too many numbers** → Fix: include only the most relevant figures.\n- **No comparison words** → Fix: use **higher than, lower than, whereas, however**.\n- **Mixing opinions with data** → Fix: stay objective unless the prompt asks for suggestions.\n- **Wrong tense** → Fix: use the tense that matches the data period; avoid switching tenses.\n- **Weak conclusion** → Fix: end with a clear inference or practical solution.\n- **Exceeding word limit** → Fix: keep it around **100–120 words** unless the paper says otherwise.\n- **Listing points instead of writing one paragraph** → Fix: maintain paragraph form.\n- **Using vague words** like “many”, “some”, “good” → Fix: use precise terms like **percentage, majority, marginally, sharply**.\n- **Missing the question’s focus** (e.g., solutions asked) → Fix: if the prompt says suggest possible solutions, add 1–2 realistic ones."
+  },
+  {
+   "kind": "pyq_hotlist",
+   "title": "PYQ hotlist",
+   "body": "### Ranked patterns from board evidence\n1. **Graph/table-based analytical paragraph on a social or health issue**\n   - Years: **2024**\n   - Approach: introduce the issue, identify the highest/lowest data, explain the trend, and end with a solution.\n\n2. **Bar graph showing comparison between two groups over time**\n   - Years: **2023**\n   - Approach: compare the groups across the time period, point out the changing gap, and write the overall trend.\n\n3. **Data interpretation with percentage-based analysis**\n   - Years: **2024, 2023**\n   - Approach: focus on percentages, not all raw figures; use comparison words and a short inference.\n\n### What the board is really testing\n- Can you **read data correctly**?\n- Can you **compare** categories?\n- Can you write a short, **formal**, **coherent** paragraph?\n- Can you give a sensible **conclusion/suggestion**?\n\n### Likely in 2027\n- **Health/social awareness data** (e.g., lifestyle, pollution, screen time, nutrition) — board often prefers current, relatable themes.\n- **Two-group comparison over time** (e.g., male/female, urban/rural, age groups) — this is a recurring pattern in analytical writing.\n- **Trend + solution prompt** — because recent papers often ask for analysis plus practical suggestions, not just description.\n\n### One-line strategy for any PYQ\n**Read title → note highest/lowest → compare major categories → mention trend → conclude in one sentence.**"
+  },
+  {
+   "kind": "last_night",
+   "title": "Last-night revision",
+   "body": "- Write **one paragraph only**.\n- Begin with **The given graph/chart/table shows...**\n- Mention the **overall trend** early.\n- Use **highest, lowest, increase, decrease, comparison**.\n- Include only **2–4 key data points**.\n- Use **formal, objective** language.\n- Add **however/whereas/in contrast/overall** for flow.\n- If asked, give **1–2 solutions** at the end.\n- Avoid personal views and story-like writing.\n- Keep it around **100–120 words**.\n- Check grammar, spelling, and punctuation.\n- End with a clear **inference**: what the data suggests overall."
+  }
+ ],
+ "pyqCount": 10
+}

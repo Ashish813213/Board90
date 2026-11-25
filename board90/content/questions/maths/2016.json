@@ -1,0 +1,1323 @@
+{
+ "subjectId": "maths",
+ "year": 2016,
+ "title": "CBSE Class 10 Mathematics Standard (Delhi Term-II) Board Paper 2016 — Solved",
+ "questions": [
+  {
+   "id": "maths-2016-q1",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability of drawing a perfect square card",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Cards marked with number $3,4,5,\\dots,50$ are placed in a box and mixed thoroughly. A card is drawn at random from the box. Find the probability that the selected card bears a perfect square number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Numbers from $3$ to $50$ inclusive are $48$ in total.\n\nPerfect squares in this range are $4,9,16,25,36,49$.\n\nSo, favourable outcomes $=6$.\n\nTherefore,\n$$P=\\frac{6}{48}=\\frac18.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Total number of cards $=48$; perfect squares $=6$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Probability $=\\frac{6}{48}=\\frac18$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting $1$ or $0$ as perfect squares though they are not in the set.",
+    "Forgetting that both endpoints $3$ and $50$ are included.",
+    "Using total outcomes as $50$ instead of $48$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q2",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Height and distance in a right triangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the figure, $AB$ is a $6$ m high pole and $CD$ is a ladder inclined at an angle of $60^\\circ$ to the horizontal and reaches up to a point $D$ of the pole. If $AD=2.54$ m, find the length of the ladder. (Use $\\sqrt3=1.73$)",
+   "options": null,
+   "correctOption": null,
+   "figure": "A vertical pole $AB=6$ m; a ladder $CD$ meets the pole at $D$. The top segment on the pole from $A$ down to $D$ is $2.54$ m, so $BD=6-2.54=3.46$ m. The ladder makes $60^\\circ$ with the horizontal at $C$ and $BC$ is horizontal.",
+   "modelAnswer": "Let the length of the ladder be $l$ m.\n\nIn right triangle $DBC$,\n$$\\sin 60^\\circ=\\frac{BD}{DC}.$$\nNow $BD=6-2.54=3.46$ m and $DC=l$.\nSo,\n$$\\frac{\\sqrt3}{2}=\\frac{3.46}{l}.$$\nUsing $\\sqrt3=1.73$,\n$$l=\\frac{2\\times 3.46}{1.73}=4.$$\n\nHence, the length of the ladder is $4$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $BD=6-2.54=3.46$ m and write $\\sin 60^\\circ=\\frac{BD}{DC}$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain $l=4$ m.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $AD$ instead of $BD$ in the right triangle.",
+    "Using the wrong trigonometric ratio.",
+    "Forgetting to subtract $2.54$ from $6$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q3",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Nth term from the end of an arithmetic progression",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Find the $9$th term from the end (towards the first term) of the A.P. $5,9,13,\\dots,185$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For the A.P. $5,9,13,\\dots,185$,\n\nTo find the $9$th term from the end, reverse the A.P.:\n$$185,181,177,\\dots,5.$$ \nHere $a=185$ and $d=-4$.\n\nThe $9$th term is\n$$t_9=a+(9-1)d=185+8(-4)=153.$$\n\nHence, the $9$th term from the end is $153$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Reverse the A.P. and identify $a=185$, $d=-4$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Calculate $t_9=185+8(-4)=153$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the original order and taking the $9$th term from the start.",
+    "Using $d=+4$ after reversing.",
+    "Adding $9d$ instead of $(9-1)d$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q4",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Angle subtended by chord with tangents",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "From an external point $P$, tangents $PA$ and $PB$ are drawn to a circle with centre $O$. If $\\angle PAB=50^\\circ$, then find $\\angle AOB$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$; from external point $P$, tangents touch the circle at $A$ and $B$. Chord $AB$ is drawn. Angle $\\angle PAB=50^\\circ$ is marked inside triangle $PAB$.",
+   "modelAnswer": "Since tangents from an external point are equal, $PA=PB$.\nSo, in $\\triangle PAB$,\n$$\\angle PBA=\\angle PAB=50^\\circ.$$\nThus,\n$$\\angle APB=180^\\circ-50^\\circ-50^\\circ=80^\\circ.$$\nAlso, $OA\\perp PA$ and $OB\\perp PB$, so quadrilateral $OAPB$ is cyclic and\n$$\\angle AOB+\\angle APB=180^\\circ.$$\nHence,\n$$\\angle AOB=180^\\circ-80^\\circ=100^\\circ.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $PA=PB$ to get $\\angle PBA=50^\\circ$ and $\\angle APB=80^\\circ$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use supplementary angles to get $\\angle AOB=100^\\circ$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming $\\angle AOB=2\\angle PAB$ directly.",
+    "Forgetting that tangent is perpendicular to radius.",
+    "Taking $\\angle APB=100^\\circ$ instead of $80^\\circ$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q5",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Point equidistant from two points with a ratio condition",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The $x$-coordinate of a point $P$ is twice its $y$-coordinate. If $P$ is equidistant from $Q(2,-5)$ and $R(-3,6)$, find the coordinates of $P$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let $P=(x,y)$. Given $x=2y$.\n\nSince $P$ is equidistant from $Q$ and $R$,\n$$PQ=PR.$$\nSo,\n$$\\sqrt{(x-2)^2+(y+5)^2}=\\sqrt{(x+3)^2+(y-6)^2}.$$ \nSquaring both sides,\n$$(x-2)^2+(y+5)^2=(x+3)^2+(y-6)^2.$$\nExpanding,\n$$x^2-4x+4+y^2+10y+25=x^2+6x+9+y^2-12y+36,$$\n$$10x-22y+16=0.$$\nUsing $x=2y$,\n$$10(2y)-22y+16=0\\Rightarrow -2y=-16\\Rightarrow y=8.$$\nHence $x=16$.\n\nTherefore, the coordinates of $P$ are $(16,8)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Set up $PQ=PR$ and obtain $10x-22y+16=0$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $x=2y$ to find $y=8$ and $x=16$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not squaring the distance equation correctly.",
+    "Using the wrong sign in $(y+5)^2$ or $(y-6)^2$.",
+    "Forgetting to use the condition $x=2y$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q6",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Lengths of tangents from vertices of a triangle with incircle",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the figure, a circle is inscribed in $\\triangle ABC$ such that it touches the sides $AB$, $BC$ and $CA$ at points $D$, $E$ and $F$ respectively. If $AB=12$ cm, $BC=8$ cm and $CA=10$ cm, find the lengths of $AD$, $BE$ and $CF$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Triangle $ABC$ with incircle touching $AB$ at $D$, $BC$ at $E$, and $CA$ at $F$. Tangent segments from the same external point are equal, so $AD=AF$, $BD=BE$, $CF=CE$. Side lengths are $AB=12$, $BC=8$, $CA=10$ cm.",
+   "modelAnswer": "Let $AD=AF=x$, $BD=BE=y$ and $CF=CE=z$.\n\nThen,\n$$AB=AD+DB=x+y=12,$$\n$$BC=BE+EC=y+z=8,$$\n$$CA=AF+FC=x+z=10.$$\nAdding these three equations,\n$$2(x+y+z)=30\\Rightarrow x+y+z=15.$$\nFrom $x+y=12$, we get $z=3$.\nThen from $x+z=10$,\n$$x=7.$$\nNow from $x+y=12$,\n$$y=5.$$\nHence,\n$$AD=7\\text{ cm},\\; BE=5\\text{ cm},\\; CF=3\\text{ cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use equal tangents from a point to write $x+y=12$, $y+z=8$, $x+z=10$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to get $x=7$, $y=5$, $z=3$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming $AD$, $BE$, $CF$ are all equal.",
+    "Writing the side-sum equations incorrectly.",
+    "Not using the tangent property from a common external point."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q7",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Chord length in a circle from tangents",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the figure, $AP$ and $BP$ are tangents to a circle with centre $O$, such that $AP=5$ cm and $\\angle APB=60^\\circ$. Find the length of chord $AB$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two tangents from external point $P$ touch the circle at $A$ and $B$. The angle between tangents $\\angle APB=60^\\circ$ and $AP=5$ cm. Chord $AB$ is the base of triangle $APB$.",
+   "modelAnswer": "Since tangents from an external point are equal,\n$$AP=BP=5\\text{ cm}.$$\nThus, in $\\triangle APB$,\n$$\\angle BAP=\\angle ABP.$$\nAlso,\n$$\\angle BAP+\\angle ABP+\\angle APB=180^\\circ.$$\nSo,\n$$2\\angle BAP+60^\\circ=180^\\circ\\Rightarrow \\angle BAP=60^\\circ.$$\nHence $\\triangle APB$ is equilateral, so\n$$AB=AP=5\\text{ cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $AP=BP$ and angle sum in $\\triangle APB$.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude $\\triangle APB$ is equilateral and $AB=5$ cm.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the tangent-chord theorem incorrectly.",
+    "Assuming $AB=2AP\\sin 60^\\circ$ without justification.",
+    "Forgetting that $AP=BP$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q8",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Finding coefficients from roots of a quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 8,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $x=\\frac23$ and $x=-3$ are roots of the quadratic equation $ax^2+7x+b=0$, find the values of $a$ and $b$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Since $\\frac23$ and $-3$ are roots, they satisfy $ax^2+7x+b=0$.\n\nFor $x=\\frac23$:\n$$a\\left(\\frac23\\right)^2+7\\left(\\frac23\\right)+b=0$$\n$$\\frac{4a}{9}+\\frac{14}{3}+b=0$$\n$$4a+42+9b=0. \\quad (1)\n$$\nFor $x=-3$:\n$$9a-21+b=0$$\n$$9a+b=21. \\quad (2)\n$$\nSubstituting $b=21-9a$ in (1),\n$$4a+42+9(21-9a)=0$$\n$$4a+42+189-81a=0$$\n$$77a=231$$\n$$a=3.$$\nThen from (2),\n$$b=21-9(3)=-6.$$ \n\nHence, $a=3$ and $b=-6$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Substitute $x=\\frac23$ and $x=-3$ to form two equations in $a,b$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to get $a=3$ and $b=-6$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using Vieta’s formula with the wrong signs.",
+    "Squaring $\\frac23$ incorrectly.",
+    "Forgetting to substitute both roots into the equation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q9",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula and ratio in which y-axis divides a line segment",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 9,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the ratio in which the y-axis divides the line segment joining the points $A(5,-6)$ and $B(-1,-4)$. Also find the coordinates of the point of division.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the y-axis divide $AB$ internally in the ratio $k:1$.\n\nIf the point of division is $(0,y)$, then by section formula,\n$$0=\\frac{k(-1)+1(5)}{k+1}.$$\nSo,\n$$-k+5=0\\Rightarrow k=5.$$\nHence the ratio is $5:1$.\n\nNow the $y$-coordinate is\n$$y=\\frac{k(-4)+1(-6)}{k+1}=\\frac{-20-6}{6}=-\\frac{13}{3}.$$\nTherefore, the point of division is\n$$\\left(0,-\\frac{13}{3}\\right).$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use section formula and obtain $k=5$.",
+      "marks": 1
+     },
+     {
+      "text": "Find the point as $\\left(0,-\\frac{13}{3}\\right)$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the ratio as $1:5$ instead of $5:1$.",
+    "Using external division instead of internal division.",
+    "Mixing up $x$ and $y$ coordinates in section formula."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q10",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Number of terms in an A.P. given sum zero",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How many terms of the A.P. $27,24,21,\\dots$ should be taken so that their sum is zero?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For the A.P., $a=27$ and $d=-3$.\n\nWe need $S_n=0$.\nUsing\n$$S_n=\\frac n2\\left[2a+(n-1)d\\right],$$\nwe get\n$$0=\\frac n2\\left[2(27)+(n-1)(-3)\\right].$$\nSo,\n$$0=n(54-3n+3)=n(57-3n).$$\nSince $n\\neq 0$,\n$$57-3n=0\\Rightarrow n=19.$$\n\nHence, $19$ terms should be taken.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $S_n=\\frac n2[2a+(n-1)d]$ with $a=27$, $d=-3$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve $n(57-3n)=0$ to get $n=19$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Setting $S_n$ equal to 0 and then dividing by $n$ without noting $n\\neq 0$.",
+    "Using $d=+3$ instead of $-3$.",
+    "Taking the first term as $24$ instead of $27$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q11",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Finding the nth term sum formula from two sums of an A.P.",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the sum of first $7$ terms of an A.P. is $49$ and that of its first $17$ terms is $289$, find the sum of first $n$ terms of the A.P.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the first term be $a$ and common difference be $d$.\n\nUsing\n$$S_n=\\frac n2[2a+(n-1)d],$$\nfor $n=7$,\n$$49=\\frac72[2a+6d]$$\n$$2a+6d=14$$\n$$a+3d=7. \\quad (1)\n$$\nFor $n=17$,\n$$289=\\frac{17}{2}[2a+16d]$$\n$$2a+16d=34$$\n$$a+8d=17. \\quad (2)\n$$\nSubtracting (1) from (2),\n$$5d=10\\Rightarrow d=2.$$\nFrom (1),\n$$a+3(2)=7\\Rightarrow a=1.$$\nTherefore,\n$$S_n=\\frac n2[2(1)+(n-1)2]=\\frac n2[2+2n-2]=\\frac n2(2n)=n^2.$$ \nHence, the sum of first $n$ terms is\n$$S_n=n^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form two equations from $S_7=49$ and $S_{17}=289$.",
+      "marks": 1
+     },
+     {
+      "text": "Find $d=2$ and $a=1$.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain $S_n=n^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the wrong sum formula for an A.P.",
+    "Solving the two equations incorrectly.",
+    "Forgetting to substitute both $a$ and $d$ in $S_n$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q12",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Height of an embankment from volume conservation",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 12,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A well of diameter $4$ m is dug $21$ m deep. The earth taken out of it has been spread evenly all around it in the shape of a circular ring of width $3$ m to form an embankment. Find the height of the embankment.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The well is a cylinder of radius $2$ m and depth $21$ m.\n\nVolume of earth dug out:\n$$V=\\pi r^2 h=\\pi(2)^2(21)=84\\pi\\,\\text{m}^3.$$ \n\nThe embankment forms a circular ring of inner radius $2$ m and outer radius $5$ m, with height $x$ m.\nIts volume is\n$$V=\\pi(5^2-2^2)x=\\pi(25-4)x=21\\pi x.$$ \n\nEquating volumes,\n$$21\\pi x=84\\pi\\Rightarrow x=4.$$ \n\nHence, the height of the embankment is $4$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Volume of the well $=84\\pi$ m$^3$.",
+      "marks": 1
+     },
+     {
+      "text": "Volume of ring-shaped embankment $=21\\pi x$.",
+      "marks": 1
+     },
+     {
+      "text": "Equate and get $x=4$ m.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using diameter $4$ m as radius.",
+    "Taking the embankment as a full cylinder instead of a ring.",
+    "Forgetting to equate the two volumes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q13",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of shaded region with semicircles on the sides of a square",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 13,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the figure, $ABCD$ is a square of side $14$ cm. Semi-circles are drawn with each side of square as diameter. Find the area of the shaded region. Use $\\pi=\\frac{22}{7}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A square $ABCD$ of side $14$ cm with a semicircle drawn outward on each side as diameter. The shaded region is the part of the square not covered by the four overlapping circular lenses formed inside the square.",
+   "modelAnswer": "Side of the square $=14$ cm, so radius of each semicircle is $7$ cm.\n\nArea of the square:\n$$14\\times 14=196\\text{ cm}^2.$$ \n\nThe four semicircles together have area equal to two full circles of radius $7$ cm:\n$$2\\pi r^2=2\\times \\frac{22}{7}\\times 7\\times 7=308\\text{ cm}^2.$$ \n\nHowever, within the square, the combined overlapping lens regions exactly cover the four corner regions symmetrically, and the shaded central region is the area of the square minus the four quarter-circular parts, i.e. minus one full circle of radius $7$ cm:\n$$196-\\pi(7)^2=196-154=42\\text{ cm}^2.$$ \n\nHence, the area of the shaded region is $42\\text{ cm}^2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find area of square $=196\\text{ cm}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Find area of the four quadrant parts / equivalent circular subtraction correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain shaded area $=42\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding semicircle areas without accounting for overlap.",
+    "Using radius $14$ instead of $7$.",
+    "Not applying the given value of $\\pi=\\frac{22}{7}$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q14",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Total surface area of a cube with a hemisphere on top",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 14,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A decorative block is made up of two solids: a cube and a hemisphere. The base of the block is a cube of side $6$ cm and the hemisphere fixed on the top has a diameter of $3.5$ cm. Find the total surface area of the block. Use $\\pi=\\frac{22}{7}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A cube of side $6$ cm with a hemisphere placed on the top face. The hemisphere has diameter $3.5$ cm, so radius $1.75$ cm.",
+   "modelAnswer": "Surface area of cube:\n$$6a^2=6\\times 6^2=216\\text{ cm}^2.$$ \n\nThe hemisphere covers a circular base of radius $r=\\frac{3.5}{2}=1.75$ cm.\n\nArea of the circular part covered on the top face:\n$$\\pi r^2=\\frac{22}{7}\\times 1.75\\times 1.75=\\frac{77}{8}\\text{ cm}^2.$$ \n\nCurved surface area of hemisphere:\n$$2\\pi r^2=2\\times \\frac{77}{8}=\\frac{77}{4}\\text{ cm}^2.$$ \n\nTotal surface area of the block:\n$$216-\\frac{77}{8}+\\frac{77}{4}=216+\\frac{77}{8}=225.625\\text{ cm}^2.$$ \n\nHence, the total surface area is $225.625\\text{ cm}^2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Surface area of cube $=216\\text{ cm}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Subtract covered circular area and add curved area of hemisphere correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Final answer $225.625\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using diameter instead of radius for the hemisphere.",
+    "Adding the full top face area instead of subtracting the covered part.",
+    "Forgetting to add the curved surface area of the hemisphere."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q15",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Area of triangles using coordinates and midpoints",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 15,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the figure, $ABC$ is a triangle whose vertex $A$ is $(0,-1)$. $D$ and $E$ are the mid-points of sides $AB$ and $AC$ and their coordinates are $(1,0)$ and $(0,1)$ respectively. If $F$ is the mid-point of $BC$, find the areas of $\\triangle ABC$ and $\\triangle DEF$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Triangle $ABC$ with $A(0,-1)$, midpoint $D(1,0)$ on $AB$, midpoint $E(0,1)$ on $AC$, and midpoint $F$ on $BC$.",
+   "modelAnswer": "Since $D(1,0)$ is midpoint of $AB$ and $A(0,-1)$,\nlet $B=(x,y)$. Then\n$$\\left(\\frac{x}{2},\\frac{y-1}{2}\\right)=(1,0).$$\nSo $x=2$, $y=1$, hence $B=(2,1)$.\n\nSimilarly, since $E(0,1)$ is midpoint of $AC$ and $A(0,-1)$,\nlet $C=(x,y)$. Then\n$$\\left(\\frac{x}{2},\\frac{y-1}{2}\\right)=(0,1).$$\nSo $C=(0,3)$.\n\nArea of $\\triangle ABC$:\n$$\\frac12\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|$$\n$$=\\frac12\\left|0(1-3)+2(3+1)+0(-1-1)\\right|=\\frac12(8)=4\\text{ sq units}.$$ \n\nSince $D,E,F$ are the midpoints of the sides of $\\triangle ABC$, $\\triangle DEF$ is similar to $\\triangle ABC$ with scale factor $\\frac12$.\nSo area scale factor is $\\left(\\frac12\\right)^2=\\frac14$.\nHence,\n$$[\\triangle DEF]=\\frac14\\times 4=1\\text{ sq unit}.$$ \n\nTherefore, $[\\triangle ABC]=4$ sq units and $[\\triangle DEF]=1$ sq unit.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find coordinates of $B$ and $C$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute area of $\\triangle ABC=4$ sq units.",
+      "marks": 1
+     },
+     {
+      "text": "Use midpoint triangle similarity to get area of $\\triangle DEF=1$ sq unit.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking midpoint coordinates incorrectly.",
+    "Using the wrong area formula/signs.",
+    "Missing the fact that the medial triangle has one-fourth the area."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q16",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Area of shaded region between a semicircle and an arc",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 16,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the figure, two arcs $PAQ$ and $PBQ$ are shown. Arc $PAQ$ is part of a circle with centre $O$ and radius $OP$ while arc $PBQ$ is a semi-circle drawn on $PQ$ as diameter with centre $M$. If $OP=PQ=10$ cm, show that area of the shaded region is $25\\left(\\sqrt3-\\frac{\\pi}{6}\\right)\\,\\text{cm}^2$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle sector-like figure with $OP=OQ=10$ cm. $PQ$ is a vertical diameter of a semicircle of radius $5$ cm with centre $M$, and the shaded region lies between the semicircle arc $PBQ$ and the inner arc $PAQ$ of the circle centred at $O$.",
+   "modelAnswer": "Since $PQ=10$ cm, the radius of the semicircle on $PQ$ is $5$ cm.\nAlso, $OP=OQ=10$ cm.\nLet $\\angle POQ=2\\theta$.\n\nIn right triangle formed by $OP$ and the radius to the chord midpoint, \n$$\\cos\\theta=\\frac{5}{10}=\\frac12,$$\nso\n$$\\theta=60^\\circ$$\nand thus\n$$\\angle POQ=120^\\circ.$$ \n\nArea of the semicircle on $PQ$:\n$$\\frac12\\pi(5)^2=\\frac{25\\pi}{2}.$$ \n\nArea of $\\triangle POQ$:\n$$\\frac12\\times OP\\times OQ\\times\\sin 120^\\circ\n=\\frac12\\times 10\\times 10\\times \\frac{\\sqrt3}{2}=25\\sqrt3.$$ \n\nArea of the minor sector $POQ$:\n$$\\frac{120^\\circ}{360^\\circ}\\pi(10)^2=\\frac{100\\pi}{3}.$$ \n\nHence, shaded area = area of semicircle $-$ area of circular segment inside it:\n$$=\\frac{25\\pi}{2}-\\left(\\frac{100\\pi}{3}-25\\sqrt3\\right)$$\n$$=25\\sqrt3-\\frac{25\\pi}{6}$$\n$$=25\\left(\\sqrt3-\\frac{\\pi}{6}\\right)\\text{ cm}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $\\angle POQ=120^\\circ$ using $\\cos\\theta=\\frac12$.",
+      "marks": 1
+     },
+     {
+      "text": "Find the needed sector/triangle areas correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain shaded area $25\\left(\\sqrt3-\\frac{\\pi}{6}\\right)\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\theta=30^\\circ$ instead of $60^\\circ$.",
+    "Taking the semicircle radius as $10$ cm instead of $5$ cm.",
+    "Subtracting the wrong sector/triangle combination."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q17",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Heights and distances using angles of depression",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 17,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The angles of depression of the top and bottom of a $50$ m high building from the top of a tower are $45^\\circ$ and $60^\\circ$ respectively. Find the height of the tower and the horizontal distance between the tower and the building. Use $\\sqrt3=1.73$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A tower stands vertically on level ground to height $h$. A building of height $50$ m stands at horizontal distance $x$ from the tower. From the top of the tower, the angle of depression to the top of the building is $45^\\circ$ and to the bottom is $60^\\circ$.",
+   "modelAnswer": "Let the height of the tower be $h$ m and the horizontal distance between the tower and the building be $x$ m.\n\nFrom the angle of depression to the top of the building,\n$$\\tan 45^\\circ=\\frac{h-50}{x}=1,$$\nso\n$$x=h-50. \\quad (1)\n$$\nFrom the angle of depression to the bottom of the building,\n$$\\tan 60^\\circ=\\frac{h}{x}=\\sqrt3,$$\nso\n$$x=\\frac{h}{\\sqrt3}. \\quad (2)\n$$\nEquating (1) and (2),\n$$h-50=\\frac{h}{\\sqrt3}.$$\nThus,\n$$h\\left(1-\\frac1{\\sqrt3}\\right)=50$$\n$$h=\\frac{50\\sqrt3}{\\sqrt3-1}.$$\nUsing $\\sqrt3=1.73$,\n$$h\\approx 118.25\\text{ m}.$$ \nThen from (2),\n$$x=\\frac{118.25}{1.73}\\approx 68.25\\text{ m}.$$ \n\nHence, the height of the tower is $118.25$ m and the horizontal distance is $68.25$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form equations from $\\tan45^\\circ$ and $\\tan60^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve for height of tower $h$.",
+      "marks": 1
+     },
+     {
+      "text": "Find horizontal distance $x=68.25$ m.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up angle of depression with angle of elevation.",
+    "Using $50$ m as the tower height instead of the building height.",
+    "Setting the wrong difference as $h+50$ instead of $h-50$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q18",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Solving an algebraic equation with fractions",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 18,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Solve for $x$: $$\\frac{x+1}{x-1}+\\frac{x-2}{x+2}=4-\\frac{2x+3}{x-2},\\qquad x\\neq 1,-2,2.$$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given\n$$\\frac{x+1}{x-1}+\\frac{x-2}{x+2}=4-\\frac{2x+3}{x-2}.$$ \nTaking LCM on the left side,\n$$\\frac{(x+1)(x+2)+(x-2)(x-1)}{(x-1)(x+2)}=4-\\frac{2x+3}{x-2}.$$ \nSimplifying numerator,\n$$x^2+3x+2+x^2-3x+2=2x^2+4.$$ \nSo,\n$$\\frac{2x^2+4}{x^2+x-2}=4-\\frac{2x+3}{x-2}.$$ \nNow,\n$$4-\\frac{2x+3}{x-2}=\\frac{4x-8-(2x+3)}{x-2}=\\frac{2x-11}{x-2}.$$ \nHence,\n$$\\frac{2x^2+4}{x^2+x-2}=\\frac{2x-11}{x-2}.$$ \nCross-multiplying,\n$$(2x^2+4)(x-2)=(2x-11)(x^2+x-2).$$ \nExpanding,\n$$2x^3-4x^2+4x-8=2x^3+2x^2-4x-11x^2-11x+22.$$ \nSo,\n$$5x^2+19x-30=0.$$ \nFactorising,\n$$5x^2+25x-6x-30=0$$\n$$5x(x+5)-6(x+5)=0$$\n$$(5x-6)(x+5)=0.$$ \nTherefore,\n$$x=\\frac65\\quad \\text{or}\\quad x=-5.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert the equation to a single rational equation correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Cross-multiply and simplify to $5x^2+19x-30=0$.",
+      "marks": 1
+     },
+     {
+      "text": "Factorise to get $x=-5$ and $x=\\frac65$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Dropping the denominator restrictions.",
+    "Expanding $(x-2)(x-1)$ incorrectly.",
+    "Missing one of the roots after factorisation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q19",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with two dice",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 19,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Two different dice are thrown together. Find the probability of: (i) getting a number greater than $3$ on each die (ii) getting a total of $6$ or $7$ of the numbers on two dice.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "When two dice are thrown, total outcomes $=6\\times 6=36$.\n\n(i) Numbers greater than $3$ are $4,5,6$.\nFavourable outcomes:\n$$(4,4),(4,5),(4,6),(5,4),(5,5),(5,6),(6,4),(6,5),(6,6).$$\nSo, favourable outcomes $=9$.\nHence,\n$$P=\\frac{9}{36}=\\frac14.$$ \n\n(ii) Sum $6$ or $7$.\nFor sum $6$: $(1,5),(2,4),(3,3),(4,2),(5,1)$.\nFor sum $7$: $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$.\nTotal favourable outcomes $=5+6=11$.\nTherefore,\n$$P=\\frac{11}{36}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State total outcomes $=36$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Probability of getting numbers greater than $3$ on both dice $=\\frac14$.",
+      "marks": 1
+     },
+     {
+      "text": "Probability of total $6$ or $7$ $=\\frac{11}{36}$.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting $(3,4)$ as sum $6$ instead of $7$.",
+    "Forgetting that the dice are different, so ordered pairs matter.",
+    "Using $\\frac{5}{36}$ for sum $7$ and missing $(2,5)$ or $(5,2)$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q20",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Volume of a cone from curved surface area",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 20,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A right circular cone of radius $3$ cm has a curved surface area of $47.1\\text{ cm}^2$. Find the volume of the cone. Use $\\pi=3.14$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Curved surface area of a cone is\n$$\\pi rl.$$ \nGiven $r=3$ cm and CSA $=47.1\\text{ cm}^2$,\n$$47.1=3.14\\times 3\\times l,$$\nso\n$$l=5\\text{ cm}.$$ \nNow, using $l^2=r^2+h^2$,\n$$5^2=3^2+h^2$$\n$$h^2=25-9=16,$$\nso\n$$h=4\\text{ cm}.$$ \nVolume of the cone:\n$$V=\\frac13\\pi r^2h=\\frac13\\times 3.14\\times 3^2\\times 4=37.68\\text{ cm}^3.$$ \nHence, the volume is $37.68\\text{ cm}^3$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find slant height $l=5$ cm using CSA formula.",
+      "marks": 1
+     },
+     {
+      "text": "Find height $h=4$ cm using Pythagoras theorem.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate volume $=37.68\\text{ cm}^3$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using lateral area formula as $2\\pi rl$.",
+    "Taking slant height as the radius.",
+    "Forgetting to use $\\pi=3.14$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q21",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Speed, time and distance with quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 21,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A passenger, while boarding the plane, slipped from the stairs and got hurt. The pilot took the passenger in the emergency clinic at the airport for treatment. Due to this, the plane got delayed by half an hour. To reach the destination $1500$ km away in time, so that the passengers could catch the connecting flight, the speed of the plane was increased by $250$ km/hour than the usual speed. Find the usual speed of the plane. What value is depicted in this question?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the usual speed of the plane be $S$ km/h.\nThen the usual time taken is\n$$t=\\frac{1500}{S}\\text{ h}.$$ \nBecause of the delay, the available time becomes $t-\\frac12$ h.\nIf the speed is increased by $250$ km/h, new speed is $S+250$ km/h.\nSo,\n$$(S+250)\\left(t-\\frac12\\right)=1500.$$\nSubstituting $t=\\frac{1500}{S}$,\n$$(S+250)\\left(\\frac{1500}{S}-\\frac12\\right)=1500.$$ \nMultiplying by $2S$,\n$$(S+250)(3000-S)=3000S.$$ \nExpanding,\n$$3000S-S^2+750000-250S=3000S,$$\n$$S^2+250S-750000=0.$$ \nFactorising,\n$$(S+1000)(S-750)=0.$$\nSo, $S=750$ km/h (rejecting negative speed).\n\nHence, the usual speed of the plane is $750$ km/h.\n\nThe value depicted is human kindness / helping an injured passenger and showing compassion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the time equation using the delay and increased speed.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain the quadratic equation in $S$.",
+      "marks": 1.5
+     },
+     {
+      "text": "Find $S=750$ km/h and mention the value depicted.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $1500/S$ and $1500/(S+250)$ without the half-hour delay adjustment.",
+    "Making an algebraic error while expanding $(S+250)(3000-S)$.",
+    "Forgetting to answer the value-based part."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q22",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangent lengths and chord length from an external point",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 22,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "In the figure, $O$ is the centre of a circle of radius $5$ cm. $T$ is a point such that $OT=13$ cm and $OT$ intersects the circle at $E$. If $AB$ is a tangent to the circle at $E$, find the length of $AB$, where $TP$ and $TQ$ are two tangents to the circle.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$ and radius $5$ cm. A point $T$ lies outside the circle with $OT=13$ cm. The line $OT$ cuts the circle at $E$. Tangents from $T$ touch the circle at $P$ and $Q$. A tangent at $E$ meets the two tangents $TP$ and $TQ$ at points $A$ and $B$ respectively, forming segment $AB$ on the tangent at $E$.",
+   "modelAnswer": "Given $OP=OQ=5$ cm and $OT=13$ cm.\n\nSince $TP$ and $TQ$ are tangents from the same external point,\n$$TP=TQ.$$ \nIn right triangle $OPT$,\n$$OT^2=OP^2+PT^2$$\n$$13^2=5^2+PT^2$$\n$$PT=12\\text{ cm}.$$ \nHence, $TQ=12$ cm.\n\nNow, let $AE=BE=x$.\nSince tangents from an external point are equal,\n$$AP=AE=x$$\nand\n$$BT=BE=x.$$ \nTherefore,\n$$AT=PT-AP=12-x,$$\n$$ET=OT-OE=13-5=8.$$\nIn right triangle $AET$,\n$$AT^2=AE^2+ET^2$$\n$$(12-x)^2=x^2+8^2.$$ \nSo,\n$$144-24x+x^2=x^2+64$$\n$$24x=80$$\n$$x=\\frac{10}{3}\\text{ cm}.$$ \nThus,\n$$AB=AE+EB=\\frac{10}{3}+\\frac{10}{3}=\\frac{20}{3}\\text{ cm}.$$ \nHence, $AB=\\frac{20}{3}$ cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use right triangle $OPT$ to find $PT=12$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Set up $AT^2=AE^2+ET^2$ and find $AE=\\frac{10}{3}$ cm.",
+      "marks": 1.5
+     },
+     {
+      "text": "Add $AE$ and $EB$ to get $AB=\\frac{20}{3}$ cm.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $OT$ as the radius.",
+    "Using $AB=PT$ directly.",
+    "Forgetting that $OE=5$ cm, so $ET=8$ cm."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q23",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Proof: tangents from an external point are equal",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 23,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that the lengths of tangents drawn from an external point to a circle are equal.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$ and an external point $K$. Tangents from $K$ touch the circle at points $S$ and $R$. Radii $OS$ and $OR$ are drawn.",
+   "modelAnswer": "Let $KS$ and $KR$ be tangents drawn from an external point $K$ to a circle with centre $O$.\nJoin $OS$, $OR$ and $OK$.\n\nSince radius is perpendicular to the tangent at the point of contact,\n$$\\angle OSK=\\angle ORK=90^\\circ.$$ \nAlso, $OS=OR$ as radii of the same circle.\n\nIn right triangles $\\triangle OSK$ and $\\triangle ORK$,\n$$OK^2=OS^2+SK^2 \\quad (1)$$\nand\n$$OK^2=OR^2+RK^2 \\quad (2).$$\nFrom (1) and (2),\n$$OS^2+SK^2=OR^2+RK^2.$$ \nSince $OS=OR$,\n$$SK^2=RK^2$$\n$$\\Rightarrow SK=RK.$$ \nHence, tangents drawn from an external point to a circle are equal.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State that radii to the points of contact are perpendicular to tangents.",
+      "marks": 1
+     },
+     {
+      "text": "Use right triangles and Pythagoras theorem.",
+      "marks": 1.5
+     },
+     {
+      "text": "Conclude $SK=RK$.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming the result without proof.",
+    "Not using the right triangles.",
+    "Forgetting $OS=OR$ because both are radii."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q24",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Area of triangle independent of parameter",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 24,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Prove that the area of a triangle with vertices $(t,t-2)$, $(t+2,t+2)$ and $(t+3,t)$ is independent of $t$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the vertices be\n$$A(t,t-2),\\; B(t+2,t+2),\\; C(t+3,t).$$\n\nArea of triangle is\n$$\\frac12\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|.$$ \nSo,\n$$[\\triangle ABC]=\\frac12\\left|t\\big((t+2)-t\\big)+(t+2)\\big(t-(t-2)\\big)+(t+3)\\big((t-2)-(t+2)\\big)\\right|$$\n$$=\\frac12\\left|t(2)+(t+2)(2)+(t+3)(-4)\\right|$$\n$$=\\frac12\\left|2t+2t+4-4t-12\\right|$$\n$$=\\frac12|{-8}|=4.$$ \nThus, the area is $4$ square units, which is independent of $t$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply the area formula correctly to the three points.",
+      "marks": 2
+     },
+     {
+      "text": "Show that the expression simplifies to a constant.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude area $=4$ square units, independent of $t$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Expanding the determinant incorrectly.",
+    "Dropping the modulus sign.",
+    "Concluding the area depends on $t$ after incomplete simplification."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q25",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability on equally likely spinner outcomes",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 25,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A game of chance consists of spinning an arrow on a circular board divided into $8$ equal parts, which comes to rest pointing at one of the numbers $1,2,3,\\dots,8$, which are equally likely outcomes. What is the probability that the arrow will point at: (i) an odd number (ii) a number greater than $3$ (iii) a number less than $9$?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circular spinner divided into 8 equal sectors labelled $1,2,3,4,5,6,7,8$ around the circle.",
+   "modelAnswer": "Sample space is\n$$S=\\{1,2,3,4,5,6,7,8\\},\\quad n(S)=8.$$ \n\n(i) Odd numbers are $\\{1,3,5,7\\}$.\nSo,\n$$P=\\frac{4}{8}=\\frac12.$$ \n\n(ii) Numbers greater than $3$ are $\\{4,5,6,7,8\\}$.\nSo,\n$$P=\\frac{5}{8}.$$ \n\n(iii) Numbers less than $9$ are all the outcomes in $S$.\nSo,\n$$P=\\frac{8}{8}=1.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write sample space of 8 equally likely outcomes.",
+      "marks": 1
+     },
+     {
+      "text": "Find probability of an odd number as $\\frac12$.",
+      "marks": 1
+     },
+     {
+      "text": "Find probability of number greater than $3$ as $\\frac58$ and less than $9$ as $1$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting the wrong numbers in the odd/even set.",
+    "Forgetting that all outcomes are less than $9$.",
+    "Using 7 instead of 8 as total outcomes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q26",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Elastic belt around a pulley",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 26,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "An elastic belt is placed around the rim of a pulley of radius $5$ cm. From one point $C$ on the belt, the elastic belt is pulled directly away from the centre $O$ of the pulley until it is at $P$, $10$ cm from the point $O$. Find the length of the belt that is still in contact with the pulley. Also find the shaded area. Use $\\pi=3.14$ and $\\sqrt3=1.73$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A pulley of radius $5$ cm with centre $O$. External point $P$ lies on the extension of a radius at distance $OP=10$ cm. Tangents from $P$ touch the pulley at $A$ and $B$. The belt in contact with the pulley is the major arc $ADB$, and the shaded region is the area between the two tangents and the relevant circular part.",
+   "modelAnswer": "Since $OP=10$ cm and radius $OA=5$ cm, in right triangle $OAP$,\n$$\\cos\\theta=\\frac{OA}{OP}=\\frac{5}{10}=\\frac12,$$\nso\n$$\\theta=60^\\circ.$$ \nHence,\n$$\\angle AOB=60^\\circ+60^\\circ=120^\\circ,$$\nso the reflex angle subtending the major arc is\n$$360^\\circ-120^\\circ=240^\\circ.$$ \n\nLength of belt in contact with the pulley = length of major arc $ADB$:\n$$\\frac{240^\\circ}{360^\\circ}\\times 2\\pi r\n=\\frac{2}{3}\\times 2\\times 3.14\\times 5=20.93\\text{ cm}. $$ \n\nNow, in $\\triangle OAP$,\n$$\\sin 60^\\circ=\\frac{AP}{OP}$$\n$$\\Rightarrow AP=10\\cdot \\frac{\\sqrt3}{2}=5\\sqrt3\\text{ cm}.$$ \nArea of $\\triangle OAP$:\n$$\\frac12\\times OA\\times AP=\\frac12\\times 5\\times 5\\sqrt3=\\frac{25\\sqrt3}{2}.$$ \nArea of minor sector $AOB$:\n$$\\frac{120^\\circ}{360^\\circ}\\times \\pi r^2\n=\\frac13\\times 3.14\\times 25=26.17\\text{ cm}^2.$$ \nTherefore, shaded area\n$$=2\\left(\\frac{25\\sqrt3}{2}\\right)-26.17=25\\sqrt3-26.17\\approx 17.08\\text{ cm}^2.$$ \nHence, the belt in contact with the pulley is $20.93$ cm and the shaded area is about $17.08\\text{ cm}^2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $\\theta=60^\\circ$ and hence the major arc angle $240^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate belt length in contact as $20.93$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Find shaded area as about $17.08\\text{ cm}^2$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the minor arc instead of the major arc.",
+    "Taking $OP$ as the radius of the pulley.",
+    "Forgetting to use $\\sqrt3=1.73$ in the final numerical value."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q27",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Frustum of a cone: height and surface area",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 27,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "A bucket open at the top is in the form of a frustum of a cone with a capacity of $12308.8\\text{ cm}^3$. The radii of the top and bottom circular ends are $20$ cm and $12$ cm respectively. Find the height of the bucket and the area of metal sheet used in making the bucket. Use $\\pi=3.14$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the height of the frustum be $h$ cm, top radius $R=20$ cm and bottom radius $r=12$ cm.\n\nVolume of frustum:\n$$V=\\frac13\\pi h(R^2+r^2+Rr).$$ \nGiven $V=12308.8\\text{ cm}^3$,\n$$12308.8=\\frac13\\times 3.14\\times h(20^2+12^2+20\\times 12).$$ \nNow,\n$$20^2+12^2+240=400+144+240=784.$$ \nSo,\n$$12308.8=\\frac{3.14\\times 784}{3}h=820.586\\ldots\\,h.$$ \nHence,\n$$h=15\\text{ cm}.$$ \n\nSlant height:\n$$l=\\sqrt{h^2+(R-r)^2}=\\sqrt{15^2+8^2}=17\\text{ cm}.$$ \n\nArea of metal sheet used = curved surface area + base area (top open, so only one circular base) + bottom rim? For a bucket open at the top, metal sheet area is CSA + bottom base area.\n\nCurved surface area:\n$$\\pi(R+r)l=3.14\\times 32\\times 17=1708.16\\text{ cm}^2.$$ \nArea of bottom base:\n$$\\pi r^2=3.14\\times 12^2=452.16\\text{ cm}^2.$$ \nTotal metal sheet area:\n$$1708.16+452.16=2160.32\\text{ cm}^2.$$ \nHence, the height is $15$ cm and the area of metal sheet used is $2160.32\\text{ cm}^2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use frustum volume formula and obtain height $h=15$ cm.",
+      "marks": 2
+     },
+     {
+      "text": "Find slant height $l=17$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Compute total metal sheet area $=2160.32\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $R-r$ incorrectly in the volume formula instead of the slant height formula.",
+    "Forgetting that the bucket is open at the top, so only one circular base is included.",
+    "Arithmetic errors in evaluating the volume equation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q28",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Height of tower from two angles of elevation",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 28,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "The angles of elevation of the top of a tower from two points at a distance of $4$ m and $9$ m from the base of the tower and in the same straight line with it are $60^\\circ$ and $30^\\circ$ respectively. Find the height of the tower.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A tower stands at $A$ vertically on the ground at base $B$. Two points $C$ and $D$ lie on the same straight line with $B$, with $CB=4$ m and $DB=9$ m. The angle of elevation of $A$ from $C$ is $60^\\circ$ and from $D$ is $30^\\circ$.",
+   "modelAnswer": "Let the height of the tower be $h$ m.\n\nLet $BC=4$ m and $BD=9$ m.\nFrom point $C$,\n$$\\tan 60^\\circ=\\frac{h}{4}$$\n$$\\Rightarrow h=4\\sqrt3.$$ \nFrom point $D$,\n$$\\tan 30^\\circ=\\frac{h}{9}$$\n$$\\Rightarrow h=\\frac{9}{\\sqrt3}=3\\sqrt3.$$ \nThese two values are not equal, so the given data are inconsistent and do not lead to a unique solution.\n\nHence, the question contains surplus/inconsistent data and does not determine a unique height.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the two tangent equations from the given angles.",
+      "marks": 2
+     },
+     {
+      "text": "Show that the two resulting heights differ, so the data are inconsistent.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming both distances can be used together without checking consistency.",
+    "Taking the nearer point as $9$ m and the farther point as $4$ m.",
+    "Forgetting to note that the question is inconsistent."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q29",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Construction of triangles and similar triangles",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 29,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Construct a triangle $ABC$ in which $BC=6$ cm, $AB=5$ cm and $\\angle ABC=60^\\circ$. Then construct another triangle whose sides are $\\tfrac34$ times the corresponding sides of $\\triangle ABC$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Construction of $\\triangle ABC$:\n1. Draw $BC=6$ cm.\n2. At $B$, construct $\\angle ABC=60^\\circ$.\n3. On the ray from $B$, cut off $BA=5$ cm.\n4. Join $AC$ to get $\\triangle ABC$.\n\nTo construct a triangle whose sides are $\\tfrac34$ times the corresponding sides of $\\triangle ABC$:\n1. From vertex $B$, draw a ray making an acute angle with $BC$.\n2. Mark four equal points $B_1,B_2,B_3,B_4$ on the ray.\n3. Join $B_4C$.\n4. Through $B_3$, draw a line parallel to $B_4C$ meeting $BC$ at $C'$. Then $BC'=\\tfrac34 BC$.\n5. Through $C'$, draw a line parallel to $CA$ meeting $BA$ at $A'$. Then $A'B$ and $A'C'$ give the required triangle similar to $\\triangle ABC$ with scale factor $\\tfrac34$.\n\nThus, the required triangle is constructed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Construct $\\triangle ABC$ correctly from the given measurements.",
+      "marks": 2
+     },
+     {
+      "text": "Use the standard proportional division method to obtain scale factor $\\tfrac34$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing the triangle without using the $60^\\circ$ angle at $B$.",
+    "Using the wrong proportionality factor in the similarity construction.",
+    "Not keeping the corresponding vertices in the same order."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q30",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Right triangle using perimeter and hypotenuse",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "The perimeter of a right triangle is $60$ cm. Its hypotenuse is $25$ cm. Find the area of the triangle.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the perpendicular sides be $a$ cm and $b$ cm.\n\nGiven hypotenuse $=25$ cm and perimeter $=60$ cm,\n$$a+b+25=60\\Rightarrow a+b=35. \\quad (1)$$\nAlso, since it is a right triangle,\n$$a^2+b^2=25^2=625. \\quad (2)$$\nUsing\n$$(a+b)^2=a^2+b^2+2ab,$$\nwe get\n$$35^2=625+2ab$$\n$$1225=625+2ab$$\n$$2ab=600$$\n$$ab=300.$$ \nArea of the triangle:\n$$\\frac12ab=\\frac12\\times 300=150\\text{ cm}^2.$$ \nHence, the area is $150\\text{ cm}^2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use perimeter to get $a+b=35$.",
+      "marks": 1
+     },
+     {
+      "text": "Use Pythagoras theorem and $(a+b)^2$ relation to find $ab=300$.",
+      "marks": 2
+     },
+     {
+      "text": "Area $=150\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $a+b=25$ instead of $35$.",
+    "Solving for sides individually unnecessarily and making arithmetic errors.",
+    "Forgetting that area of a right triangle is $\\frac12ab$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2016-q31",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Relative motion with arithmetic progression",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 31,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A thief, after committing a theft, runs at a uniform speed of $50$ m/minute. After $2$ minutes, a policeman runs to catch him. He goes $60$ m in first minute and increases his speed by $5$ m/minute every succeeding minute. After how many minutes, the policeman will catch the thief?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The thief gets a head start of $2$ minutes.\nSo in $2$ minutes, he covers\n$$50\\times 2=100\\text{ m}.$$ \nLet the policeman catch the thief in $t$ minutes after he starts.\nThen thief’s total distance from the starting point is\n$$100+50t.$$ \nThe policeman’s speeds form an A.P.:\n$$60,65,70,\\dots$$\nwith $a=60$, $d=5$ and $n=t$.\nSo distance covered by policeman in $t$ minutes is\n$$S_t=\\frac t2[2a+(t-1)d].$$ \nThus,\n$$\\frac t2[2(60)+(t-1)5]=100+50t.$$ \nSimplifying,\n$$\\frac t2(120+5t-5)=100+50t$$\n$$\\frac t2(5t+115)=100+50t$$\n$$5t^2+115t=200+100t$$\n$$5t^2+15t-200=0$$\n$$t^2+3t-40=0.$$ \nFactorising,\n$$(t+8)(t-5)=0.$$ \nSo $t=5$ (reject $-8$).\n\nHence, the policeman will catch the thief after $5$ minutes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Calculate the thief’s head start as $100$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Write policeman’s distance as an A.P. sum.",
+      "marks": 1
+     },
+     {
+      "text": "Form and solve the quadratic to get $t=5$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting the initial 2-minute head start.",
+    "Using simple average speed instead of sum of A.P. speeds.",
+    "Taking the negative root of the quadratic as the answer."
+   ],
+   "alternative": null
+  }
+ ]
+}

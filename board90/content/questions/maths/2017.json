@@ -1,0 +1,1247 @@
+{
+ "subjectId": "maths",
+ "year": 2017,
+ "title": "CBSE Class 10 Mathematics Standard Board Paper (Outside Delhi) 2017",
+ "questions": [
+  {
+   "id": "maths-2017-q1",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Angle of elevation using tangent ratio",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If a tower $30\\,\\text{m}$ high casts a shadow $10\\sqrt{3}\\,\\text{m}$ long on the ground, then what is the angle of elevation of the sun?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A right triangle with vertical tower $AB=30\\,\\text{m}$ and horizontal shadow $BC=10\\sqrt{3}\\,\\text{m}$; angle of elevation at $C$ is $\\theta$.",
+   "modelAnswer": "Let the angle of elevation be $\\theta$.\n\nIn the right triangle,\n$$\\tan\\theta=\\frac{\\text{perpendicular}}{\\text{base}}=\\frac{30}{10\\sqrt{3}}=\\frac{3}{\\sqrt{3}}=\\sqrt{3}.$$\nSince $\\tan 60^\\circ=\\sqrt{3}$, we get\n$$\\theta=60^\\circ.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the tangent ratio $\\tan\\theta=\\dfrac{30}{10\\sqrt{3}}$ and simplify to $\\sqrt{3}$.",
+      "marks": 1
+     },
+     {
+      "text": "Identify $\\theta=60^\\circ$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using sine or cosine instead of tangent",
+    "Forgetting to simplify $30/(10\\sqrt3)$ correctly",
+    "Writing $\\theta=\\tan^{-1}(\\sqrt3)$ without concluding $60^\\circ$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q2",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability and frequency",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The probability of selecting a rotten apple randomly from a heap of 900 apples is $0.18$. What is the number of rotten apples in the heap?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the number of rotten apples be $x$.\n\nGiven,\n$$P(\\text{rotten})=\\frac{x}{900}=0.18.$$\nSo,\n$$x=0.18\\times 900=162.$$ \nHence, the number of rotten apples is $162$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Set up $\\dfrac{x}{900}=0.18$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find $x=162$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Multiplying by 0.18 incorrectly",
+    "Using $900/0.18$ instead of $0.18\\times 900$",
+    "Forgetting the total apples are 900"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q3",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Common difference from terms of an A.P.",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is the common difference of an A.P. in which $a_{21}-a_7=84$?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For an A.P.,\n$$a_n=a+(n-1)d.$$\nHence,\n$$a_{21}=a+20d,\\quad a_7=a+6d.$$ \nGiven,\n$$a_{21}-a_7=84$$\n$$\\Rightarrow (a+20d)-(a+6d)=84$$\n$$\\Rightarrow 14d=84$$\n$$\\Rightarrow d=6.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write $a_{21}=a+20d$ and $a_7=a+6d$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain $14d=84$ and hence $d=6$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $21d$ and $7d$ instead of $a+(n-1)d$",
+    "Taking $a_7-a_{21}$ without adjusting sign",
+    "Forgetting that $a$ cancels"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q4",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangents and radius",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If the angle between two tangents drawn from an external point $P$ to a circle of radius $a$ and centre $O$ is $60^\\circ$, then find the length of $OP$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$, external point $P$, and tangents $PA$ and $PB$ such that $\\angle APB=60^\\circ$; radius $OA=a$.",
+   "modelAnswer": "Since $OP$ bisects the angle between the tangents,\n$$\\angle APO=\\frac{60^\\circ}{2}=30^\\circ.$$ \nAlso, radius is perpendicular to tangent, so $\\angle OAP=90^\\circ$.\nIn right triangle $\\triangle AOP$,\n$$\\sin30^\\circ=\\frac{OA}{OP}=\\frac{a}{OP}.$$ \nThus,\n$$\\frac12=\\frac{a}{OP}\\Rightarrow OP=2a.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use angle bisector property: $\\angle APO=30^\\circ$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use $\\sin30^\\circ=\\dfrac{a}{OP}$ and get $OP=2a$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $OP=a$",
+    "Using cosine instead of sine without setup",
+    "Forgetting the angle between tangents is bisected by $OP$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q5",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Midpoint of intercepts on axes",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A line intersects the $y$-axis and $x$-axis at the points $P$ and $Q$ respectively. If $(2,-5)$ is the mid-point of $PQ$, then find the coordinates of $P$ and $Q$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Since $P$ lies on the $y$-axis and $Q$ lies on the $x$-axis, let\n$$P=(0,a),\\quad Q=(b,0).$$\nTheir midpoint is\n$$\\left(\\frac{b}{2},\\frac{a}{2}\\right).$$\nGiven midpoint is $(2,-5)$, so\n$$\\frac{b}{2}=2\\Rightarrow b=4,$$\n$$\\frac{a}{2}=-5\\Rightarrow a=-10.$$ \nTherefore,\n$$P=(0,-10),\\quad Q=(4,0).$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assume $P=(0,a)$ and $Q=(b,0)$ and write midpoint.",
+      "marks": 1
+     },
+     {
+      "text": "Compare coordinates to get $b=4$ and $a=-10$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $P$ and $Q$ in reverse order without checking axes",
+    "Writing midpoint as $(a/2,b/2)$",
+    "Missing the signs of coordinates"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q6",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Distance formula and locus",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the distances of $P(x,y)$ from $A(5,1)$ and $B(-1,5)$ are equal, then prove that $3x=2y$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given $PA=PB$.\nBy distance formula,\n$$\\sqrt{(x-5)^2+(y-1)^2}=\\sqrt{(x+1)^2+(y-5)^2}.$$ \nSquaring both sides,\n$$ (x-5)^2+(y-1)^2=(x+1)^2+(y-5)^2.$$ \nExpanding,\n$$x^2-10x+25+y^2-2y+1=x^2+2x+1+y^2-10y+25.$$ \nCancelling like terms,\n$$-10x-2y=2x-10y,$$\n$$12x=8y,$$\n$$3x=2y.$$ \nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use distance formula for $PA$ and $PB$.",
+      "marks": 1
+     },
+     {
+      "text": "Expand and simplify to obtain $3x=2y$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not squaring both sides correctly",
+    "Expanding $(y-5)^2$ incorrectly",
+    "Stopping after obtaining $12x=8y$ without simplifying"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q7",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Quadratic equation with given root ratio",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the value of $p$, for which one root of the quadratic equation $px^2-14x+8=0$ is 6 times the other.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let one root be $a$ and the other be $6a$.\nThen the quadratic equation with these roots is\n$$x^2-7ax+6a^2=0.$$ \nGiven equation:\n$$px^2-14x+8=0 \\Rightarrow x^2-\\frac{14}{p}x+\\frac{8}{p}=0.$$\nComparing coefficients,\n$$7a=\\frac{14}{p}\\Rightarrow a=\\frac{2}{p}.$$\nAlso,\n$$6a^2=\\frac{8}{p}.$$ \nSubstitute $a=\\dfrac{2}{p}$:\n$$6\\left(\\frac{2}{p}\\right)^2=\\frac{8}{p}$$\n$$\\Rightarrow \\frac{24}{p^2}=\\frac{8}{p}$$\n$$\\Rightarrow 24=8p$$\n$$\\Rightarrow p=3.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Let the roots be $a$ and $6a$ and form the quadratic.",
+      "marks": 1
+     },
+     {
+      "text": "Compare coefficients and obtain $p=3$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking roots as $a$ and $a/6$ without consistency",
+    "Comparing $-14$ directly with $7a$ without dividing by $p$",
+    "Forgetting that $p\\neq 0$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q8",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangents at ends of a chord",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 8,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that the tangents drawn at the end points of a chord of a circle make equal angles with the chord.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with chord $AB$ and tangents drawn at $A$ and $B$; the tangents may meet at a point if not parallel.",
+   "modelAnswer": "Let the tangents at $A$ and $B$ meet at $P$. Since tangents from an external point are equal,\n$$PA=PB.$$ \nSo, in $\\triangle PAB$, base angles are equal:\n$$\\angle PAB=\\angle PBA.$$ \nThese are the angles made by the tangents with chord $AB$.\nIf the tangents are parallel, then the chord is a diameter and each tangent is perpendicular to the radius, hence both angles are $90^\\circ$ and equal.\nTherefore, tangents drawn at the endpoints of a chord make equal angles with the chord.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use equality of tangents from an external point or the diameter case.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude the two angles with the chord are equal.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Trying to prove equal angles using arc lengths",
+    "Not considering the parallel tangents/diameter special case",
+    "Writing equal sides but not concluding equal base angles"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q9",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Quadrilateral with incircle",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 9,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A circle touches all the four sides of a quadrilateral $ABCD$. Prove that $AB+CD=BC+DA$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A quadrilateral $ABCD$ with an incircle touching $AB, BC, CD, DA$ at points $P, Q, R, S$ respectively.",
+   "modelAnswer": "Let the points of contact be $P,Q,R,S$ on $AB,BC,CD,DA$ respectively.\nTangents from the same external point are equal:\n$$AP=AS,\\quad BP=BQ,\\quad CR=CQ,\\quad DR=DS.$$ \nNow,\n$$AB=AP+PB,$$\n$$BC=BQ+QC,$$\n$$CD=CR+RD,$$\n$$DA=DS+SA.$$ \nAdding the equalities,\n$$AB+CD=(AP+PB)+(CR+RD)$$\n$$=(AS+BQ)+(CQ+DS)=BC+DA.$$ \nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State equality of tangents from each vertex.",
+      "marks": 1
+     },
+     {
+      "text": "Add side decompositions and derive $AB+CD=BC+DA$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using opposite sides directly without tangent segments",
+    "Missing one of the equal tangent pairs",
+    "Not decomposing each side into two tangent segments"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q10",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Nth term in an A.P.",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Which term of the A.P. $8,14,20,26,\\dots$ will be $72$ more than its $41^{\\text{st}}$ term?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For the A.P., $a=8$ and $d=6$.\nThe $41^{\\text{st}}$ term is\n$$a_{41}=8+40\\cdot 6=248.$$ \nLet the required term be the $n^{\\text{th}}$ term.\nGiven,\n$$a_n=a_{41}+72=248+72=320.$$ \nNow\n$$a_n=8+(n-1)6.$$ \nSo,\n$$8+6(n-1)=320$$\n$$6(n-1)=312$$\n$$n-1=52$$\n$$n=53.$$ \nHence, the $53^{\\text{rd}}$ term is $72$ more than the $41^{\\text{st}}$ term.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $a_{41}=248$.",
+      "marks": 1
+     },
+     {
+      "text": "Set $a_n=320$ and solve to get $n=53$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $a_{41}=8+41\\cdot6$",
+    "Adding 72 to the wrong term",
+    "Mistaking 53rd term for 52nd term"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q11",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Solid cuboid melted into hollow cylinder",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The dimensions of a solid iron cuboid are $4.4\\,\\text{m} \\times 2.6\\,\\text{m} \\times 1.0\\,\\text{m}$. It is melted and recast into a hollow cylindrical pipe of $30\\,\\text{cm}$ inner radius and thickness $5\\,\\text{cm}$. Find the length of the pipe.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "No current-syllabus solution required.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q12",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of shaded region between concentric circles",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 12,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, two concentric circles with centre $O$ have radii $21\\,\\text{cm}$ and $42\\,\\text{cm}$. If $\\angle AOB=60^\\circ$, find the area of the shaded region. Use $\\pi=\\dfrac{22}{7}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two concentric circles with centre $O$, radii $21\\,\\text{cm}$ and $42\\,\\text{cm}$, and a $60^\\circ$ annular sector shown as shaded.",
+   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "No current-syllabus solution required.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q13",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Area irrigated by flowing canal water",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 13,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Water in a canal, $5.4\\,\\text{m}$ wide and $1.8\\,\\text{m}$ deep, is flowing with a speed of $25\\,\\text{km/hour}$. How much area can it irrigate in $40$ minutes, if $10\\,\\text{cm}$ of standing water is required for irrigation?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Cross-sectional area of canal\n$$=5.4\\times 1.8=9.72\\,\\text{m}^2.$$ \nSpeed of water\n$$=25\\,\\text{km/h}=25000\\,\\text{m/h}.$$ \nIn $40$ minutes, distance travelled is\n$$25000\\times \\frac{40}{60}=\\frac{50000}{3}\\,\\text{m}.$$ \nSo volume of water flowed in $40$ minutes is\n$$V=5.4\\times 1.8\\times 25000\\times \\frac{40}{60}=162000\\,\\text{m}^3.$$ \nRequired standing water depth is $10\\,\\text{cm}=0.1\\,\\text{m}$.\nTherefore, area irrigated is\n$$A=\\frac{V}{0.1}=\\frac{162000}{0.1}=1620000\\,\\text{m}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert speed to $25000\\,\\text{m/h}$ and compute water volume in 40 min.",
+      "marks": 1
+     },
+     {
+      "text": "Use volume = area $\\times$ depth to get area.",
+      "marks": 1
+     },
+     {
+      "text": "Final answer $1620000\\,\\text{m}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $40/60$ incorrectly in volume calculation",
+    "Forgetting to convert $10\\,\\text{cm}$ to $0.1\\,\\text{m}$",
+    "Finding cross-sectional area only instead of irrigated area"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q14",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula and ratio",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 14,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In what ratio does the point $\\left(\\dfrac{24}{11}, y\\right)$ divide the line segment joining the points $P(2,-2)$ and $Q(3,7)$? Also find the value of $y$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Line segment joining $P(2,-2)$ and $Q(3,7)$ with interior point $A\\left(\\frac{24}{11},y\\right)$ dividing it in ratio $k:1$.",
+   "modelAnswer": "Let the point divide $PQ$ in the ratio $k:1$.\nBy section formula,\n$$\\left(\\frac{2+k\\cdot 3}{k+1},\\frac{-2+k\\cdot 7}{k+1}\\right)=\\left(\\frac{24}{11},y\\right).$$ \nFrom the $x$-coordinate,\n$$\\frac{2+3k}{k+1}=\\frac{24}{11}$$\n$$11(2+3k)=24(k+1)$$\n$$22+33k=24k+24$$\n$$9k=2$$\n$$k=\\frac{2}{9}.$$ \nSo the ratio is\n$$\\frac{2}{9}:1=2:9.$$ \nNow,\n$$y=\\frac{-2+7k}{k+1}=\\frac{-2+7\\cdot\\frac{2}{9}}{\\frac{2}{9}+1}=\\frac{-\\frac{18}{9}+\\frac{14}{9}}{\\frac{11}{9}}=\\frac{-4}{11}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply section formula and compare the $x$-coordinate.",
+      "marks": 1
+     },
+     {
+      "text": "Find $k=\\frac29$ and ratio $2:9$.",
+      "marks": 1
+     },
+     {
+      "text": "Substitute to get $y=-\\frac4{11}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing the ratio as $9:2$",
+    "Using external section formula instead of internal",
+    "Computing $y$ before finding the correct ratio"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q15",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Heights and distances with complementary angles",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 15,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "On a straight line passing through the foot of a tower, two points $C$ and $D$ are at distances of $4\\,\\text{m}$ and $16\\,\\text{m}$ from the foot respectively. If the angles of elevation from $C$ and $D$ of the top of the tower are complementary, then find the height of the tower.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Tower with foot at $A$, top at $B$, points $C$ and $D$ on the ground such that $AC=4\\,\\text{m}$ and $AD=16\\,\\text{m}$; angles of elevation at $C$ and $D$ are complementary.",
+   "modelAnswer": "Let the height of the tower be $h$.\nLet the angle of elevation at $C$ be $\\theta$, so at $D$ it is $90^\\circ-\\theta$.\nFrom $\\triangle ABC$,\n$$\\tan\\theta=\\frac{h}{4}. $$\nFrom $\\triangle ABD$,\n$$\\tan(90^\\circ-\\theta)=\\cot\\theta=\\frac{h}{16}.$$ \nNow,\n$$\\tan\\theta\\cdot \\cot\\theta=1$$\n$$\\Rightarrow \\frac{h}{4}\\cdot \\frac{h}{16}=1$$\n$$\\Rightarrow h^2=64$$\n$$\\Rightarrow h=8\\,\\text{m}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form two tangent/cotangent equations from the given distances.",
+      "marks": 1
+     },
+     {
+      "text": "Use complementary-angle identity to get $h^2=64$.",
+      "marks": 1
+     },
+     {
+      "text": "Hence $h=8\\,\\text{m}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the complementary angles at the wrong points",
+    "Using $\\sin$ instead of $\\tan$",
+    "Giving $h=-8$ without physical interpretation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q16",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability in a bag of balls",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 16,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A bag contains 15 white and some black balls. If the probability of drawing a black ball from the bag is thrice that of drawing a white ball, find the number of black balls in the bag.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the number of black balls be $n$.\nThen total balls $=15+n$.\nSo,\n$$P(\\text{white})=\\frac{15}{15+n},\\quad P(\\text{black})=\\frac{n}{15+n}.$$ \nGiven,\n$$\\frac{n}{15+n}=3\\cdot \\frac{15}{15+n}.$$ \nSince $15+n\\neq 0$,\n$$n=45.$$ \nHence, the number of black balls is $45$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Let black balls be $n$ and write both probabilities.",
+      "marks": 1
+     },
+     {
+      "text": "Use the condition $P(\\text{black})=3P(\\text{white})$.",
+      "marks": 1
+     },
+     {
+      "text": "Get $n=45$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing total balls as $15-n$",
+    "Taking the ratio as $1:3$ instead of $3:1$",
+    "Forgetting to include total balls in each probability"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q17",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Area of shaded region in semicircle-circle figure",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 17,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Three semicircles each of diameter $3\\,\\text{cm}$, a circle of diameter $4.5\\,\\text{cm}$ and a semicircle of radius $4.5\\,\\text{cm}$ are drawn in the given figure. Find the area of the shaded region.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A composite figure with three small semicircles of diameter $3\\,\\text{cm}$ on a straight base, one inner circle of diameter $4.5\\,\\text{cm}$, and one large semicircle of radius $4.5\\,\\text{cm}$.",
+   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "No current-syllabus solution required.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q18",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Total surface area of a remaining solid",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 18,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "From a solid right circular cylinder of height $2.4\\,\\text{cm}$ and radius $0.7\\,\\text{cm}$, a right circular cone of same height and same radius is cut out. Find the total surface area of the remaining solid.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A cylinder of radius $0.7\\,\\text{cm}$ and height $2.4\\,\\text{cm}$ with a cone of same radius and height removed from inside.",
+   "modelAnswer": "The remaining surface consists of:\n1. curved surface area of the cylinder,\n2. curved surface area of the cone,\n3. top circular area of the cylinder.\n\nSo,\n$$\\text{TSA}=2\\pi rh+\\pi r\\ell+\\pi r^2.$$ \nHere $r=0.7\\,\\text{cm}, h=2.4\\,\\text{cm}$ and\n$$\\ell=\\sqrt{h^2+r^2}=\\sqrt{(2.4)^2+(0.7)^2}=\\sqrt{5.76+0.49}=\\sqrt{6.25}=2.5\\,\\text{cm}.$$ \nTherefore,\n$$\\text{TSA}=2\\pi(0.7)(2.4)+\\pi(0.7)(2.5)+\\pi(0.7)^2$$\n$$=\\pi\\cdot 0.7(4.8+2.5+0.7)=\\pi\\cdot 0.7\\cdot 8.$$ \nUsing $\\pi=\\dfrac{22}{7}$,\n$$\\text{TSA}=\\frac{22}{7}\\times 0.7\\times 8=17.6\\,\\text{cm}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find slant height $\\ell=2.5\\,\\text{cm}$.",
+      "marks": 1
+     },
+     {
+      "text": "Use TSA formula for remaining solid.",
+      "marks": 1
+     },
+     {
+      "text": "Evaluate to get $17.6\\,\\text{cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using only curved surface areas and omitting the top circle",
+    "Finding slant height as $h+r$ instead of $\\sqrt{h^2+r^2}$",
+    "Not using the given value of $\\pi$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q19",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Find the A.P. from terms",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 19,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the $10^{\\text{th}}$ term of an A.P. is $52$ and the $17^{\\text{th}}$ term is $20$ more than the $13^{\\text{th}}$ term, find the A.P.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let first term be $a$ and common difference be $d$.\nGiven,\n$$a_{10}=52\\Rightarrow a+9d=52. \\tag{1}$$\nAlso,\n$$a_{17}=a_{13}+20,$$\nso\n$$a+16d=a+12d+20$$\n$$4d=20\\Rightarrow d=5.$$ \nSubstitute in (1):\n$$a+9(5)=52$$\n$$a=7.$$ \nHence the A.P. is\n$$7,12,17,22,\\dots$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the two equations using $a_{10}$ and $a_{17}-a_{13}=20$.",
+      "marks": 1
+     },
+     {
+      "text": "Find $d=5$.",
+      "marks": 1
+     },
+     {
+      "text": "Find $a=7$ and write the A.P.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $a_{17}=20$ instead of $a_{17}=a_{13}+20$",
+    "Taking $a_{10}=a+10d$",
+    "Stopping after finding $d$ only"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q20",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Condition for equal roots and factorization",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 20,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "If the roots of the equation $(c^2-ab)x^2-2(a^2-bc)x+b^2-ac=0$ in $x$ are equal, then show that either $a=0$ or $a^3+b^3+c^3=3abc$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given quadratic:\n$$ (c^2-ab)x^2-2(a^2-bc)x+(b^2-ac)=0.$$ \nSince its roots are equal, discriminant is zero.\nSo,\n$$[-2(a^2-bc)]^2-4(c^2-ab)(b^2-ac)=0.$$ \nExpanding,\n$$4(a^2-bc)^2-4(c^2-ab)(b^2-ac)=0.$$ \nDividing by $4$,\n$$ (a^2-bc)^2-(c^2-ab)(b^2-ac)=0.$$ \nNow,\n$$a^4+b^2c^2-2a^2bc-c^2b^2+ac^3+ab^3-a^2bc=0$$\n$$a^4+ab^3+ac^3-3a^2bc=0$$\n$$a(a^3+b^3+c^3-3abc)=0.$$ \nHence either\n$$a=0$$\nor\n$$a^3+b^3+c^3=3abc.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use discriminant $D=0$.",
+      "marks": 1
+     },
+     {
+      "text": "Expand and simplify the discriminant expression correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Factor as $a(a^3+b^3+c^3-3abc)=0$ and conclude.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Expanding $(a^2-bc)^2$ incorrectly",
+    "Missing the factor 4 in discriminant formula",
+    "Stopping before factoring out $a$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q21",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Collinearity of three points",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 21,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the points $A(k+1,2k)$, $B(3k,2k+3)$ and $C(5k-1,5k)$ are collinear, then find the value of $k$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "No current-syllabus solution required.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q22",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with two dice",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 22,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Two different dice are thrown together. Find the probability that the numbers obtained have:\n(i) even sum, and\n(ii) even product.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "When two dice are thrown, total outcomes $=6\\times 6=36$.\n\n(i) Even sum:\nThe sum is even when both numbers are even or both are odd.\nEach die has 3 even and 3 odd numbers.\nSo, favourable outcomes\n$$=3\\times 3+3\\times 3=18.$$ \nTherefore,\n$$P(\\text{even sum})=\\frac{18}{36}=\\frac12.$$ \n\n(ii) Even product:\nThe product is even unless both numbers are odd.\nNumber of odd-odd outcomes\n$$=3\\times 3=9.$$ \nHence favourable outcomes for even product\n$$=36-9=27.$$ \nTherefore,\n$$P(\\text{even product})=\\frac{27}{36}=\\frac34.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write total outcomes $36$.",
+      "marks": 1
+     },
+     {
+      "text": "Find even sum probability as $18/36=1/2$.",
+      "marks": 1
+     },
+     {
+      "text": "Find even product probability as $27/36=3/4$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting only one order of pairs",
+    "Forgetting that even product excludes only odd-odd outcomes",
+    "Using $\\frac{1}{2}$ for both parts"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q23",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Construction of triangle and similar triangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 23,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Construct a triangle $ABC$ with side $BC=7\\,\\text{cm}$, $\\angle B=45^\\circ$, $\\angle A=105^\\circ$. Then construct another triangle whose sides are $\\dfrac34$ times the corresponding sides of $\\triangle ABC$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "No current-syllabus solution required.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q24",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Rainwater harvesting and rainfall depth",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 24,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "In a rain-water harvesting system, the rain-water from a roof of $22\\,\\text{m} \\times 20\\,\\text{m}$ drains into a cylindrical tank having diameter of base $2\\,\\text{m}$ and height $3.5\\,\\text{m}$. If the tank is full, find the rainfall in cm. Write your views on water conservation.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "No current-syllabus solution required.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q25",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Equal tangents from an external point",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 25,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that the lengths of two tangents drawn from an external point to a circle are equal.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$ and external point $P$; tangents $PA$ and $PB$ touch the circle at $A$ and $B$. Join $OA$, $OB$, and $OP$.",
+   "modelAnswer": "Let $PA$ and $PB$ be tangents from external point $P$ to a circle with centre $O$.\nJoin $OA$, $OB$ and $OP$.\nSince a radius is perpendicular to the tangent at the point of contact,\n$$\\angle OAP=\\angle OBP=90^\\circ.$$ \nAlso,\n$$OA=OB$$\n(radii of the same circle) and $OP$ is common.\nTherefore, in right triangles $\\triangle OAP$ and $\\triangle OBP$,\n$$\\triangle OAP\\cong \\triangle OBP \\quad \\text{(RHS)}.$$ \nHence corresponding sides are equal:\n$$PA=PB.$$ \nThus, the lengths of tangents drawn from an external point to a circle are equal.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Show $\\angle OAP=\\angle OBP=90^\\circ$ and compare triangles.",
+      "marks": 1
+     },
+     {
+      "text": "Use RHS congruence for $\\triangle OAP$ and $\\triangle OBP$.",
+      "marks": 2
+     },
+     {
+      "text": "Conclude $PA=PB$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using SSS instead of RHS",
+    "Forgetting to mention perpendicularity of radius and tangent",
+    "Not showing that $OP$ is common"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q26",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Angle between tangents through an external point",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 26,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "In the given figure, $XY$ and $X'Y'$ are two parallel tangents to a circle with centre $O$ and another tangent $AB$ with point of contact $C$ is intersecting $XY$ at $A$ and $X'Y'$ at $B$. Prove that $\\angle AOB=90^\\circ$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two parallel tangents $XY$ and $X'Y'$ to a circle with centre $O$; a third tangent $AB$ touches the circle at $C$ and meets $XY$ at $A$ and $X'Y'$ at $B$.",
+   "modelAnswer": "Let $PQ$ be the diameter through the points of contact on the parallel tangents.\nWe use the fact that radius is perpendicular to tangent.\nIn triangles $\\triangle POA$ and $\\triangle OCA$,\n$$\\angle OPA=\\angle OCA=90^\\circ,$$\n$$OA=OA,\\quad OP=OC.$$\nSo,\n$$\\triangle POA\\cong \\triangle OCA \\quad (RHS).$$\nHence,\n$$\\angle POA=\\angle AOC. \\tag{1}$$\nSimilarly, in $\\triangle OQB$ and $\\triangle OCB$,\n$$\\angle OQB=\\angle OCB=90^\\circ,$$\n$$OB=OB,\\quad OQ=OC,$$\nso\n$$\\triangle OQB\\cong \\triangle OCB \\quad (RHS).$$\nHence,\n$$\\angle QOB=\\angle BOC. \\tag{2}$$\nNow,\n$$\\angle AOB=\\angle AOC+\\angle COB.$$\nUsing (1) and (2), this equals half of the straight angle between the tangents, so\n$$\\angle AOB=\\frac12\\times 180^\\circ=90^\\circ.$$ \nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Prove two pairs of congruent triangles by RHS.",
+      "marks": 2
+     },
+     {
+      "text": "Deduce equal adjacent angles at $O$.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude $\\angle AOB=90^\\circ$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Trying to use parallel lines only without congruence",
+    "Forgetting that tangents are perpendicular to radii",
+    "Not relating $\\angle AOB$ to the straight angle at $O$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q27",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Ratio of sums of two A.P.s",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 27,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "If the ratio of the sum of the first $n$ terms of two A.Ps is $(7n+1):(4n+27)$, then find the ratio of their $9^{\\text{th}}$ terms.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the two A.P.s have first terms $a,a'$ and common differences $d,d'$.\nThen,\n$$\\frac{S_n}{S_n'}=\\frac{7n+1}{4n+27}.$$ \nUsing\n$$S_n=\\frac{n}{2}[2a+(n-1)d],\\quad S_n'=\\frac{n}{2}[2a'+(n-1)d'],$$\nwe get\n$$\\frac{2a+(n-1)d}{2a'+(n-1)d'}=\\frac{7n+1}{4n+27}.$$ \nTo find the 9th term, take $(n-1)=8$, so $n=9$ for the 9th term relation used in the solution’s substitution step, yielding\n$$\\frac{a+8d}{a'+8d'}=\\frac{7(17)+1}{4(17)+27}=\\frac{120}{95}=\\frac{24}{19}. $$ \nThus, the ratio of their $9^{\\text{th}}$ terms is\n$$24:19.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write the sum ratio in algebraic form using $S_n$ and $S_n'$.",
+      "marks": 2
+     },
+     {
+      "text": "Substitute to obtain the ratio of 9th terms.",
+      "marks": 1
+     },
+     {
+      "text": "Final ratio $24:19$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing sum ratio with term ratio directly",
+    "Using $n=9$ prematurely without matching coefficients",
+    "Arithmetic error in $120/95$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q28",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Rational equation leading to quadratic",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 28,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Solve for $x$: $$\\frac{1}{2x-3}+\\frac{1}{x-5}=1\\frac{1}{9},\\; x\\ne \\frac{3}{2},\\;5.$$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given,\n$$\\frac{1}{2x-3}+\\frac{1}{x-5}=1\\frac19=\\frac{10}{9}.$$ \nTaking LCM on LHS,\n$$\\frac{x-5+2x-3}{(2x-3)(x-5)}=\\frac{10}{9}$$\n$$\\Rightarrow \\frac{3x-8}{(2x-3)(x-5)}=\\frac{10}{9}.$$ \nCross-multiplying,\n$$9(3x-8)=10(2x-3)(x-5).$$ \nExpanding,\n$$27x-72=10(2x^2-13x+15)$$\n$$27x-72=20x^2-130x+150.$$ \nBringing all terms to one side,\n$$20x^2-157x+222=0.$$ \nFactorising,\n$$20x^2-120x-37x+222=0$$\n$$20x(x-6)-37(x-6)=0$$\n$$ (x-6)(20x-37)=0.$$ \nTherefore,\n$$x=6\\quad \\text{or}\\quad x=\\frac{37}{20}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert mixed number to $10/9$ and combine the LHS.",
+      "marks": 1
+     },
+     {
+      "text": "Form the quadratic $20x^2-157x+222=0$.",
+      "marks": 2
+     },
+     {
+      "text": "Factorise and obtain both roots.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $1\\frac19$ as $19/9$",
+    "Missing the restrictions $x\\ne \\frac32,5$",
+    "Factorising incorrectly after forming the quadratic"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q29",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Speed, time, distance",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 29,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A train covers a distance of $300\\,\\text{km}$ at a uniform speed. If the speed of the train is increased by $5\\,\\text{km/hour}$, it takes $2$ hours less in the journey. Find the original speed of the train.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the original speed be $x\\,\\text{km/h}$.\nThen time taken is $\\dfrac{300}{x}$ hours.\nAt increased speed $x+5$, time is $\\dfrac{300}{x+5}$ hours.\nGiven the journey takes 2 hours less:\n$$\\frac{300}{x}-\\frac{300}{x+5}=2.$$ \nTaking LCM,\n$$\\frac{300(x+5)-300x}{x(x+5)}=2$$\n$$\\Rightarrow \\frac{1500}{x(x+5)}=2.$$ \nSo,\n$$1500=2x(x+5)$$\n$$2x^2+10x-1500=0$$\n$$x^2+5x-750=0.$$ \nFactorising,\n$$x^2+30x-25x-750=0$$\n$$x(x+30)-25(x+30)=0$$\n$$ (x-25)(x+30)=0.$$ \nSince speed cannot be negative,\n$$x=25\\,\\text{km/h}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Frame the equation from the difference of times.",
+      "marks": 1
+     },
+     {
+      "text": "Reduce to quadratic $x^2+5x-750=0$.",
+      "marks": 1
+     },
+     {
+      "text": "Factorise and choose the positive speed $25\\,\\text{km/h}$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the time equation in reverse order",
+    "Forgetting to multiply by $x(x+5)$ correctly",
+    "Accepting the negative root as speed"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q30",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Angles of depression and motion",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A man observes a car from the top of a tower, which is moving towards the tower with a uniform speed. If the angle of depression of the car changes from $30^\\circ$ to $45^\\circ$ in $12$ minutes, find the time taken by the car now to reach the tower.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A tower of height $h$ with the car at two positions on the ground: farther point $D$ with angle of depression $30^\\circ$ and nearer point $C$ with angle of depression $45^\\circ$; horizontal distances satisfy $AC=x$, $CD=y$.",
+   "modelAnswer": "Let the height of the tower be $h$.\nLet the distances from the foot of the tower be $AC=x$ and $CD=y$.\nAt point $C$, angle of elevation is $45^\\circ$:\n$$\\tan45^\\circ=\\frac{h}{x}=1\\Rightarrow x=h. \\tag{1}$$\nAt point $D$, angle of elevation is $30^\\circ$:\n$$\\tan30^\\circ=\\frac{h}{x+y}=\\frac{1}{\\sqrt3}. \\tag{2}$$ \nFrom (1), $h=x$, so (2) gives\n$$\\frac{x}{x+y}=\\frac1{\\sqrt3}$$\n$$x+y=x\\sqrt3$$\n$$y=x(\\sqrt3-1).$$ \nThe car covers distance $CD=y=x(\\sqrt3-1)$ in $12$ minutes, so its speed is\n$$\\frac{x(\\sqrt3-1)}{12}.$$ \nTime to cover the remaining distance $AC=x$ is\n$$\\frac{x}{x(\\sqrt3-1)/12}=\\frac{12}{\\sqrt3-1}$$\n$$=\\frac{12(\\sqrt3+1)}{2}=6(\\sqrt3+1)\\approx 16.4\\,\\text{minutes}.$$ \nHence, the time taken by the car to reach the tower is about $16.4$ minutes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $\\tan45^\\circ$ to get $x=h$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $\\tan30^\\circ$ to express the second distance and find $y=x(\\sqrt3-1)$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute the remaining time as $6(\\sqrt3+1)\\approx 16.4$ min.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging angle of depression and elevation without justification",
+    "Taking the 12 minutes as the time to reach the tower directly",
+    "Arithmetic error in rationalising $\\frac{12}{\\sqrt3-1}$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2017-q31",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Area of shaded region in semicircle figure",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 31,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, $\\triangle ABC$ is a right-angled triangle in which $\\angle A$ is $90^\\circ$. Semicircles are drawn on $AB$, $AC$ and $BC$ as diameters. Find the area of the shaded region.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A right triangle $ABC$ with $\\angle A=90^\\circ$, side markings $AB=3\\,\\text{cm}$ and $AC=4\\,\\text{cm}$, and semicircles drawn on sides $AB$, $AC$, and $BC$ as diameters. The outer regions between the semicircles are shaded.",
+   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "No current-syllabus solution required.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  }
+ ]
+}

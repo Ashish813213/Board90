@@ -1,0 +1,58 @@
+# ---------- Secrets: never commit ----------
+.env
+.env.*
+!.env.example
+# Android release keystore + passwords (back this up privately)
+signing/
+*.jks
+*.keystore
+keystore.properties
+
+# ---------- Dependencies ----------
+node_modules/
+
+# ---------- Build output ----------
+# web / desktop build
+dist/
+# Android web bundle (contains the scrambled OpenAI key)
+dist-android/
+# installers and APKs
+release/
+*.tsbuildinfo
+coverage/
+
+# ---------- Android (Capacitor) ----------
+android/.gradle/
+android/build/
+android/app/build/
+android/app/release/
+android/local.properties
+android/.idea/
+android/captures/
+# copied from dist-android by `cap sync`
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/capacitor-cordova-android-plugins/build/
+*.apk
+*.aab
+*.iml
+
+# ---------- Content pipeline ----------
+scripts/.cache/
+__pycache__/
+*.py[cod]
+
+# ---------- Logs ----------
+*.log
+npm-debug.log*
+logs/
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp

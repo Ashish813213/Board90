@@ -1,0 +1,150 @@
+{
+ "subject": {
+  "id": "science",
+  "name": "Science",
+  "code": "086",
+  "blueprintId": "science",
+  "internal": 20,
+  "units": [
+   {
+    "name": "Chemical Substances",
+    "marks": 25
+   },
+   {
+    "name": "World of Living",
+    "marks": 25
+   },
+   {
+    "name": "Natural Phenomena",
+    "marks": 12
+   },
+   {
+    "name": "Effects of Current",
+    "marks": 13
+   },
+   {
+    "name": "Natural Resources",
+    "marks": 5
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "s-chem",
+   "subjectId": "science",
+   "unit": "Chemical Substances",
+   "number": 1,
+   "title": "Chemical Reactions and Equations",
+   "weightage": 6.2,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-acid",
+   "subjectId": "science",
+   "unit": "Chemical Substances",
+   "number": 2,
+   "title": "Acids, Bases and Salts",
+   "weightage": 6.2,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-metal",
+   "subjectId": "science",
+   "unit": "Chemical Substances",
+   "number": 3,
+   "title": "Metals and Non-metals",
+   "weightage": 6.2,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-carbon",
+   "subjectId": "science",
+   "unit": "Chemical Substances",
+   "number": 4,
+   "title": "Carbon and its Compounds",
+   "weightage": 6.2,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-life",
+   "subjectId": "science",
+   "unit": "World of Living",
+   "number": 5,
+   "title": "Life Processes",
+   "weightage": 6.2,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-control",
+   "subjectId": "science",
+   "unit": "World of Living",
+   "number": 6,
+   "title": "Control and Coordination",
+   "weightage": 6.2,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-repro",
+   "subjectId": "science",
+   "unit": "World of Living",
+   "number": 7,
+   "title": "How do Organisms Reproduce?",
+   "weightage": 6.2,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-hered",
+   "subjectId": "science",
+   "unit": "World of Living",
+   "number": 8,
+   "title": "Heredity",
+   "weightage": 6.2,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-light",
+   "subjectId": "science",
+   "unit": "Natural Phenomena",
+   "number": 9,
+   "title": "Light – Reflection and Refraction",
+   "weightage": 6.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-eye",
+   "subjectId": "science",
+   "unit": "Natural Phenomena",
+   "number": 10,
+   "title": "The Human Eye and the Colourful World",
+   "weightage": 6.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-elec",
+   "subjectId": "science",
+   "unit": "Effects of Current",
+   "number": 11,
+   "title": "Electricity",
+   "weightage": 6.5,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-magnet",
+   "subjectId": "science",
+   "unit": "Effects of Current",
+   "number": 12,
+   "title": "Magnetic Effects of Electric Current",
+   "weightage": 6.5,
+   "inSyllabus": true
+  },
+  {
+   "id": "s-env",
+   "subjectId": "science",
+   "unit": "Natural Resources",
+   "number": 13,
+   "title": "Our Environment",
+   "weightage": 5.0,
+   "inSyllabus": true
+  }
+ ]
+}

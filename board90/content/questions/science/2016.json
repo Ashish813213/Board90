@@ -1,0 +1,1521 @@
+{
+ "subjectId": "science",
+ "year": 2016,
+ "title": "CBSE Science Class 10 Delhi Term-II 2016",
+ "questions": [
+  {
+   "id": "science-2016-q1",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Homologous series",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the next homologue of each of the following:\n\n(i) $C_2H_4$\n\n(ii) $C_4H_6$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The next homologue differs by one $-CH_2-$ unit.\n\n(i) $C_2H_4 \\to C_3H_6$\n\n(ii) $C_4H_6 \\to C_5H_8$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Next homologue of $C_2H_4$ is $C_3H_6$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Next homologue of $C_4H_6$ is $C_5H_8$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the previous homologue instead of the next one",
+    "Adding or removing the wrong number of hydrogen atoms"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q2",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Vegetative propagation in Bryophyllum",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name the part of Bryophyllum where the buds are produced for vegetative propagation.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The buds are produced on the margins of the leaf of Bryophyllum.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Bud-bearing part is the leaf margin.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing stem instead of leaf",
+    "Saying buds form on roots"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q3",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Natural ecosystems",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "List two natural ecosystems.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two natural ecosystems are forest and river.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one correct natural ecosystem.",
+      "marks": 0.5
+     },
+     {
+      "text": "Any second correct natural ecosystem.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving artificial ecosystems like aquarium or crop field",
+    "Naming only one ecosystem"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q4",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Concave mirror magnified image positions and nature",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "State two positions in which a concave mirror produces a magnified image of a given object. List two differences between the two images.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A concave mirror produces a magnified image when the object is placed:\n\n1. Between the pole $P$ and focus $F$.\n2. Between the focus $F$ and centre of curvature $C$.\n\nDifferences between the two images:\n- For object between $P$ and $F$, the image is formed behind the mirror and is virtual and erect.\n- For object between $F$ and $C$, the image is formed beyond $C$ and is real and inverted.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Object between pole and focus gives magnified image.",
+      "marks": 0.5
+     },
+     {
+      "text": "Object between focus and centre of curvature gives magnified image.",
+      "marks": 0.5
+     },
+     {
+      "text": "Image in first case is virtual and erect, behind the mirror.",
+      "marks": 0.5
+     },
+     {
+      "text": "Image in second case is real and inverted, beyond the centre of curvature.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing the two object positions",
+    "Interchanging real/virtual nature of the images"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q5",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Watershed management",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "List four advantages of properly managed watershed management.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the present syllabus. A proper watershed management programme generally helps in soil conservation, groundwater recharge, flood control and improved agricultural productivity.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus in current CBSE syllabus context.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Attempting to write unrelated forestry points",
+    "Confusing watershed management with irrigation alone"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q6",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Forest management by local people",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Explain giving example where active involvement of local people led to efficient management of forest.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the present syllabus. In general, local people can participate in protecting forests by preventing illegal cutting, controlling grazing and helping in regeneration, for example through community-based forest management.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus in current CBSE syllabus context.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only general environmental slogans",
+    "Not providing any example"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q7",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Covalent compounds and their properties",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What are covalent compounds? Why are they different from ionic compounds? List their three characteristic properties.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Covalent compounds are compounds formed by sharing of electrons between atoms.\n\nThey differ from ionic compounds because ionic compounds are formed by complete transfer of electrons from a metal to a non-metal, whereas covalent compounds are formed by sharing of electrons.\n\nThree characteristics of covalent compounds are:\n1. They generally have low melting and boiling points because intermolecular forces are weak.\n2. They are poor conductors of electricity and heat.\n3. They are generally insoluble or less soluble in water but soluble in organic solvents.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines covalent compounds correctly.",
+      "marks": 0.5
+     },
+     {
+      "text": "States difference from ionic compounds in terms of electron transfer vs sharing.",
+      "marks": 0.5
+     },
+     {
+      "text": "Low melting/boiling point due to weak intermolecular forces.",
+      "marks": 1
+     },
+     {
+      "text": "Poor conductors of heat and electricity.",
+      "marks": 0.5
+     },
+     {
+      "text": "Generally insoluble in water but soluble in organic solvents.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one difference from ionic compounds",
+    "Stating that all covalent compounds are insoluble in water"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q8",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Esterification reaction",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "When ethanol reacts with ethanoic acid in the presence of conc. $H_2SO_4$, a substance with fruity smell is produced. Answer the following:\n\n(i) State the class of compounds to which the fruity smelling compounds belong. Write the chemical equation for the reaction and write the chemical name of the product formed.\n\n(ii) State the role of conc. $H_2SO_4$ in this reaction.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The fruity smelling compounds belong to the class of esters.\n\nThe reaction is:\n$$C_2H_5OH + CH_3COOH \\xrightarrow{conc.\\ H_2SO_4} CH_3COOC_2H_5 + H_2O$$\n\nThe product formed is ethyl ethanoate.\n\n(ii) Concentrated $H_2SO_4$ acts as a dehydrating agent and removes water, helping the esterification reaction to proceed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the product class as esters.",
+      "marks": 1
+     },
+     {
+      "text": "Writes correct chemical equation for esterification.",
+      "marks": 1
+     },
+     {
+      "text": "Names the ester as ethyl ethanoate.",
+      "marks": 0.5
+     },
+     {
+      "text": "States the role of conc. $H_2SO_4$ as dehydrating agent.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the product as ethanoic acid or ethanol",
+    "Forgetting water among the products",
+    "Stating that $H_2SO_4$ is a catalyst only"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q9",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Calcium: metal nature, atomic radius, oxide formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Calcium is an element with atomic number 20. Stating reason answer each of the following questions:\n\n(i) Is calcium a metal or non-metal?\n\n(ii) Will its atomic radius be larger or smaller than that of potassium with atomic number 19?\n\n(iii) Write the formula of its oxide.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the present syllabus.\n\n(i) Calcium is a metal.\n(ii) Its atomic radius is smaller than that of potassium because both are in the same period and atomic size decreases from left to right.\n(iii) The oxide of calcium is $CaO$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus in current CBSE syllabus context.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying calcium is a non-metal",
+    "Writing oxide as $Ca_2O$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q10",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Valency, formulae, group and period in periodic table",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "An element ‘M’ with electronic configuration $(2, 8, 2)$ combines separately with $(NO_3)^-$, $(SO_4)^{2-}$ and $(PO_4)^{3-}$ radicals. Write the formula of the three compounds so formed. To which group and period of the Modern Periodic Table does the element ‘M’ belong? Will ‘M’ form covalent or ionic compounds? Give reason to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the present syllabus.\n\nElement $M$ has electronic configuration $(2,8,2)$, so its valency is 2.\n- With nitrate ion: $M(NO_3)_2$\n- With sulfate ion: $MSO_4$\n- With phosphate ion: $M_3(PO_4)_2$\n\nIt belongs to group 2 and period 3 of the periodic table.\nIt forms ionic compounds because it has two electrons in the outermost shell and tends to lose them to form a stable cation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus in current CBSE syllabus context.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing incorrect ionic formulas by not balancing charges",
+    "Misidentifying group as 1 because it has 2 valence electrons"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q11",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Chromosome number maintenance in reproduction",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How do organisms, whether reproduced asexually or sexually maintain a constant chromosome number through several generations? Explain with the help of suitable example.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "In asexual reproduction, only mitotic divisions take place. The DNA is copied and distributed equally to the daughter cells, so the chromosome number remains unchanged.\n\nIn sexual reproduction, meiosis produces gametes with half the chromosome number. During fertilisation, two gametes fuse and restore the original chromosome number in the zygote.\n\nFor example, in humans, somatic cells have 46 chromosomes, sperm and egg have 23 each, and after fertilisation the zygote again has 46 chromosomes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Asexual reproduction maintains chromosome number by mitosis.",
+      "marks": 1
+     },
+     {
+      "text": "Sexual reproduction maintains chromosome number by meiosis followed by fertilisation.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a suitable example such as humans showing reduction and restoration of chromosome number.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying chromosome number changes randomly in every generation",
+    "Confusing mitosis with meiosis"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q12",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Parts of flower and functions",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Name the parts A, B and C shown in the following diagram and state one function of each.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A labelled flower diagram with three pointers. A points to the anther at the tip of a stamen, B points to the style in the central pistil, and C points to the ovary at the base of the pistil.",
+   "modelAnswer": "A is anther, B is style and C is ovary.\n\n- Anther: produces pollen grains.\n- Style: provides the pathway for the pollen tube to grow towards the ovary.\n- Ovary: contains ovules; after fertilisation it develops into a fruit.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies A as anther and states one function.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies B as style and states one function.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies C as ovary and states one function.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Labeling B as stigma",
+    "Confusing ovary with ovule"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q13",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Contraception methods",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Suggest three contraceptive methods to control the size of human population which is essential for the health and prosperity of a country. State the basic principle involved in each.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Three contraceptive methods are:\n\n1. Barrier method, such as condoms or diaphragms. Principle: they prevent sperm from reaching the egg by forming a physical barrier.\n2. Chemical method, such as oral contraceptive pills. Principle: they alter hormonal balance and prevent ovulation.\n3. Surgical method, such as vasectomy in males and tubectomy in females. Principle: they block the transport of sperm or egg and prevent fertilisation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States one barrier method and its principle.",
+      "marks": 1
+     },
+     {
+      "text": "States one chemical method and its principle.",
+      "marks": 1
+     },
+     {
+      "text": "States one surgical method and its principle.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing methods without explaining the principle",
+    "Mentioning abortion as a routine contraceptive method"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q14",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Mendel’s monohybrid cross and inheritance",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In one of his experiments with pea plants Mendel observed that when a pure tall pea plant is crossed with a pure dwarf pea plant, in the first generation, $F_1$ only tall plants appear.\n\n(a) What happens to the traits of the dwarf plants in this case?\n\n(b) When the $F_1$ generation plants were self-fertilised, he observed that in the plants of second generation, $F_2$ both tall plants and dwarf plants were present. Why it happened? Explain briefly.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The trait of dwarfness is not seen in the $F_1$ generation because tallness is dominant and masks the recessive dwarf trait.\n\n(b) In the $F_2$ generation, both tall and dwarf plants appear due to the law of segregation. The alleles separate during gamete formation, so the recessive dwarf trait reappears when two recessive alleles come together in some offspring. The phenotypic ratio is $3:1$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that dwarf trait is masked by dominant tall trait in $F_1$.",
+      "marks": 1
+     },
+     {
+      "text": "Explains reappearance in $F_2$ due to segregation of alleles during gamete formation.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions that dwarf trait reappears because it is recessive, with a $3:1$ phenotypic ratio or equivalent explanation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking dwarfness disappears permanently",
+    "Not mentioning segregation of alleles"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q15",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Acquired traits vs inherited traits",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "List three distinguishing features, in tabular form, between acquired traits and the inherited traits.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the present syllabus.\n\nGenerally, acquired traits are developed during an organism’s lifetime due to environment or use and disuse, while inherited traits are passed from parents to offspring through genes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus in current CBSE syllabus context.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing examples of acquired and inherited traits",
+    "Writing only definitions without comparison"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q16",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Reflection from concave and convex mirrors",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Draw the following diagram, in which a ray of light is incident on a concave/convex mirror, on your answer sheet. Show the path of this ray, after reflection, in each case.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Three ray diagrams are implied: one concave mirror with an incident ray parallel to the principal axis passing through focus after reflection; one convex mirror with a similar incident ray reflecting as if from the focus behind the mirror; and one concave mirror with an incident ray passing through the focus reflecting parallel to the principal axis.",
+   "modelAnswer": "For a concave mirror:\n- A ray parallel to the principal axis passes through the focus after reflection.\n- A ray passing through the focus reflects parallel to the principal axis.\n\nFor a convex mirror:\n- A ray parallel to the principal axis reflects and appears to diverge from the focus behind the mirror.\n\nThe reflected rays should be drawn according to these standard rules of reflection from spherical mirrors.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct reflected ray for concave mirror, parallel to principal axis passes through focus.",
+      "marks": 1
+     },
+     {
+      "text": "Correct reflected ray for concave mirror, ray through focus reflects parallel to principal axis.",
+      "marks": 1
+     },
+     {
+      "text": "Correct reflected ray for convex mirror, ray reflects as if from focus behind mirror.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing reflected ray on the wrong side of the principal axis",
+    "Treating the convex mirror focus as real"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q17",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Scattering of sunlight and reddish sunrise",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why does the sun appear reddish early in the morning? Will this phenomenon be observed by an observer on the moon? Justify your answer with a reason.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the present syllabus.\n\nThe sun appears reddish early in the morning because sunlight travels a longer path through the atmosphere and shorter wavelengths are scattered away more strongly, leaving mostly red light.\n\nThis will not be observed on the Moon because the Moon has no atmosphere, so there is no significant scattering of light.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains reddish appearance due to scattering of shorter wavelengths over a long atmospheric path.",
+      "marks": 1.5
+     },
+     {
+      "text": "States that it will not be observed on the Moon because the Moon has no atmosphere.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying red light is scattered the most",
+    "Claiming the Moon has the same atmosphere as Earth"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q18",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Decomposers and energy flow",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Give reason to justify the following:\n\n(a) The existence of decomposers is essential in a biosphere.\n\n(b) Flow of energy in a food chain is unidirectional.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Decomposers are essential because they break down dead organic matter into simpler inorganic substances, returning nutrients to the soil and keeping the ecosystem balanced.\n\n(b) Energy flow is unidirectional because energy passes from producers to consumers and is lost as heat at each trophic level; it does not flow back to earlier levels.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Decomposers recycle nutrients by breaking down dead organic matter.",
+      "marks": 1.5
+     },
+     {
+      "text": "Energy flow is one-way because energy is lost as heat at each trophic level and does not return.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that decomposers ‘clean the environment’",
+    "Saying energy cycles in a food chain"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q19",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Hydrocarbons: test, combustion, substitution",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Give a chemical test to distinguish between saturated and unsaturated hydrocarbon.\n\n(b) Name the products formed when ethane burns in air. Write the balanced chemical equation for the reaction showing the types of energies liberated.\n\n(c) Why is reaction between methane and chlorine in the presence of sunlight considered a substitution reaction?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Bromine water test is used. Unsaturated hydrocarbons decolourise bromine water due to addition reaction, whereas saturated hydrocarbons do not.\n\n(b) When ethane burns in air, carbon dioxide and water are formed, along with heat and light.\n$$2C_2H_6 + 7O_2 \\rightarrow 4CO_2 + 6H_2O + \\text{heat} + \\text{light}$$\n\n(c) The reaction of methane with chlorine in sunlight is a substitution reaction because a hydrogen atom of methane is replaced by a chlorine atom.\n$$CH_4 + Cl_2 \\rightarrow CH_3Cl + HCl$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct chemical test: bromine water test and decolourisation by unsaturated hydrocarbon.",
+      "marks": 2
+     },
+     {
+      "text": "Correct products and balanced equation for combustion of ethane with heat and light.",
+      "marks": 2
+     },
+     {
+      "text": "Explains substitution as replacement of hydrogen by chlorine in methane.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using bromine water for saturated hydrocarbons as a positive test",
+    "Writing incomplete combustion products only",
+    "Calling the reaction addition instead of substitution"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q20",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Female reproductive system and placenta",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Write the functions of the following parts in human female reproductive system:\n\n(i) Ovary\n\n(ii) Oviduct\n\n(iii) Uterus\n\n(b) Describe the structure and function of placenta.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Ovary produces ova (eggs) and secretes female hormones like estrogen and progesterone.\n(ii) Oviduct or fallopian tube receives the ovum, is the site of fertilisation, and transports the fertilised egg to the uterus.\n(iii) Uterus provides the site for implantation and supports development of the embryo/foetus.\n\n(b) Placenta is a disc-like structure embedded in the uterine wall and connected to the embryo. It has villi on the embryo side and blood spaces on the mother’s side. Its function is exchange of nutrients, oxygen and glucose from mother to foetus and removal of wastes from foetus to mother.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States function of ovary correctly.",
+      "marks": 1
+     },
+     {
+      "text": "States function of oviduct correctly.",
+      "marks": 1
+     },
+     {
+      "text": "States function of uterus correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Describes placenta as a disc-like structure with villi and blood spaces.",
+      "marks": 1
+     },
+     {
+      "text": "States exchange function of placenta.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying fertilisation occurs in the uterus",
+    "Confusing placenta with umbilical cord"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q21",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Speciation and factors leading to it",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 21,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is meant by speciation? List four factors that could lead to speciation. Which of these cannot be a major factor in the speciation of a self-pollinating plant species. Give reason to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of the present syllabus.\n\nSpeciation is the formation of new species from existing ones.\n\nFactors that can lead to speciation include geographic isolation, reproductive isolation, genetic drift, and natural selection.\n\nIn a self-pollinating plant species, geographic isolation is generally not a major factor because pollination occurs within the same flower or plant, so isolation by distance plays a smaller role in preventing gene flow.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus in current CBSE syllabus context.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing speciation with variation",
+    "Not explaining why a factor is not major in self-pollinating plants"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q22",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Spherical mirrors definitions and ray diagrams",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 22,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Define the following terms in the context of spherical mirrors:\n\n(i) Pole\n\n(ii) Centre of curvature\n\n(iii) Principal axis\n\n(iv) Principal focus\n\n(b) Draw ray diagrams to show the principal focus of a:\n\n(i) Concave mirror\n\n(ii) Convex mirror\n\n(c) Consider the following diagram in which M is a mirror and P is an object and Q is its magnified image formed by the mirror. State the type of the mirror M and one characteristic property of the image Q.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Part (c) shows a mirror M placed vertically on the principal axis. Object P is between the centre of curvature C and focus F on the left of the mirror; image Q is formed on the right side of the mirror, enlarged. The mirror is concave.",
+   "modelAnswer": "(a)\n(i) Pole: the midpoint of the reflecting surface of a mirror.\n(ii) Centre of curvature: the centre of the sphere of which the mirror forms a part.\n(iii) Principal axis: the straight line passing through the pole and the centre of curvature.\n(iv) Principal focus: the point on the principal axis where rays parallel to the principal axis converge after reflection in a concave mirror, or appear to diverge from in a convex mirror.\n\n(b) For a concave mirror, rays parallel to the principal axis meet at the focus in front of the mirror.\nFor a convex mirror, rays parallel to the principal axis appear to diverge from the focus behind the mirror.\n\n(c) M is a concave mirror. The image Q is virtual, erect and magnified.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines pole correctly.",
+      "marks": 0.5
+     },
+     {
+      "text": "Defines centre of curvature correctly.",
+      "marks": 0.5
+     },
+     {
+      "text": "Defines principal axis correctly.",
+      "marks": 0.5
+     },
+     {
+      "text": "Defines principal focus correctly.",
+      "marks": 0.5
+     },
+     {
+      "text": "Ray diagram for concave mirror focus is correct.",
+      "marks": 1
+     },
+     {
+      "text": "Ray diagram for convex mirror focus is correct.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies mirror as concave and image as virtual/erect/magnified.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up focus of concave and convex mirrors",
+    "Calling the magnified image in part (c) real"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q23",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Image formation by convex lens, sign convention, power of lens",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 23,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Draw a ray diagram to show the formation of image by a convex lens when an object is placed in front of the lens between its optical centre and principal focus.\n\n(b) In the above ray diagram mark the object-distance $(u)$ and the image-distance $(v)$ with their proper signs ($+$ve or $-$ve as per the new Cartesian sign convention) and state how these distances are related to the focal length $(f)$ of the convex lens in this case.\n\n(c) Find the power of a convex lens which forms a real, and inverted image of magnification $-1$ of an object placed at a distance of 20 cm from its optical centre.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A convex lens with object between optical centre P and focus F on the left side. The image is virtual, erect and magnified on the same side as the object. The conventional diagram labels object $AB$, image $A'B'$, optical centre $P$, foci $F$ and $2F$.",
+   "modelAnswer": "(a) When the object is placed between the optical centre and principal focus of a convex lens, the image is virtual, erect and magnified, formed on the same side of the lens as the object.\n\n(b) By the new Cartesian sign convention, both object distance and image distance are negative in this case because they lie on the left side of the lens.\nSo $u<0$ and $v<0$.\nThe lens formula is\n$$\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}$$\n\n(c) Given magnification $m=-1$ and $u=-20\\,\\text{cm}$.\nSince for a lens\n$$m=\\frac{v}{u}$$\ntherefore\n$$v=mu=(-1)(-20)=20\\,\\text{cm}$$\nNow,\n$$\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}=\\frac{1}{20}-\\left(-\\frac{1}{20}\\right)=\\frac{1}{10}$$\nSo,\n$$f=10\\,\\text{cm}$$\nPower,\n$$P=\\frac{1}{f(\\text{in metres})}=\\frac{1}{0.10}=10\\,\\text{D}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct ray diagram for object between optical centre and focus of convex lens.",
+      "marks": 1.5
+     },
+     {
+      "text": "Marks $u$ and $v$ with correct negative signs and states the lens formula relation.",
+      "marks": 1.5
+     },
+     {
+      "text": "Calculates $v$ correctly using magnification.",
+      "marks": 1
+     },
+     {
+      "text": "Finds focal length correctly as $10\\,\\text{cm}$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Finds power as $10\\,\\text{D}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using mirror formula instead of lens formula",
+    "Taking $u$ as positive in Cartesian sign convention",
+    "Forgetting that a virtual image on the same side has negative $v$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q24",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Human eye and eye donation campaign",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 24,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) Write the function of each of the following parts of human eye:\n\nCornea; iris; crystalline lens; ciliary muscles\n\n(b) Millions of people of the developing countries of world are suffering from corneal blindness. These persons can be cured by replacing the defective cornea with the cornea of a donated eye. A charitable society of your city has organised a campaign in your neighbourhood in order to create awareness about this fact. If you are asked to participate in this mission how would you contribute in this noble cause?\n\n(i) State the objective of organising such campaigns.\n\n(ii) List two arguments which you would give to motivate the people to donate their eyes after death.\n\n(iii) List two values which are developed in the persons who actively participate and contribute in such programmes.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n- Cornea: transparent dome-shaped front part that refracts light and helps focus it.\n- Iris: coloured part that controls the size of the pupil and the amount of light entering the eye.\n- Crystalline lens: transparent biconvex lens that focuses light on the retina.\n- Ciliary muscles: change the curvature of the lens and help in accommodation.\n\n(b)\n(i) The objective is to create awareness about eye donation and motivate people to donate their eyes after death for the treatment of corneal blindness.\n(ii) Two arguments are:\n- Eye donation is a noble act that can give sight to someone.\n- It is painless and does not disfigure the body.\n(iii) Two values developed are:\n- Empathy\n- Social responsibility",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States function of cornea.",
+      "marks": 0.5
+     },
+     {
+      "text": "States function of iris.",
+      "marks": 0.5
+     },
+     {
+      "text": "States function of crystalline lens.",
+      "marks": 0.5
+     },
+     {
+      "text": "States function of ciliary muscles.",
+      "marks": 0.5
+     },
+     {
+      "text": "States objective of the campaign.",
+      "marks": 1
+     },
+     {
+      "text": "Gives two convincing arguments for eye donation.",
+      "marks": 1
+     },
+     {
+      "text": "Gives two values developed through participation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying cornea and lens perform the same role without distinction",
+    "Writing only one argument or one value"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q25",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Saponification",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following sets of materials can be used for conducting a saponification reaction for the preparation of soap?",
+   "options": [
+    "$Ca(OH)_2$ and neem oil",
+    "NaOH and neem oil",
+    "NaOH and mineral oil",
+    "$Ca(OH)_2$ and mineral oil"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Soap is prepared by saponification of an oil/fat with a strong base such as NaOH. Neem oil is suitable; mineral oil is not. Hence the correct set is NaOH and neem oil.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option is NaOH and neem oil.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing mineral oil, which does not undergo saponification",
+    "Choosing $Ca(OH)_2$ instead of NaOH"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q26",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Hardness of water and soap lather",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student takes four test tubes marked P, Q, R and S of 25 mL capacity and fills 10 mL of distilled water in each. He dissolves one spoon full of four different salts in each as: KCl in P, NaCl in Q, CaCl2 in R and MgCl2 in S. He then adds about 2 mL of a sample of soap solution to each of the above test tubes. On shaking the contents of each of the test tubes, he is likely to observe a good amount of lather (foam) in the test tubes marked:",
+   "options": [
+    "P and Q",
+    "R and S",
+    "P, Q and R",
+    "P, Q and S"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Soap gives good lather in soft water. KCl and NaCl do not contain hardness-causing $Ca^{2+}$ or $Mg^{2+}$ ions, so P and Q will show good lather.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option is P and Q.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting salts containing calcium and magnesium",
+    "Not relating lather formation to hard water ions"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q27",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Saponification reaction statements",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 27,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Consider the following comments about saponification reactions:\n\n(I) Heat is evolved in these reactions\n(II) For quick precipitation of soap sodium chloride is added to the reaction mixture\n(III) Saponification reactions are special kind of neutralisation reactions\n(IV) Soaps are basic salts of long chain fatty acids\n\nThe correct comments are:",
+   "options": [
+    "I, II and III",
+    "II, III and IV",
+    "I, II and IV",
+    "Only I and IV"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The correct statements are I, II and IV. Saponification is hydrolysis of ester in alkaline medium, not a neutralisation reaction.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option is I, II and IV.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling saponification a neutralisation reaction",
+    "Forgetting that soaps are basic salts"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q28",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Dicot seed embryo parts",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 28,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student has to perform the experiment “To identify the different parts of an embryo of a dicot seed.” Select from the following an appropriate group of seeds:",
+   "options": [
+    "pea, gram, wheat",
+    "red kidney bean, maize, gram",
+    "maize, wheat, red kidney bean",
+    "red kidney bean, pea, gram"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Dicot seeds include red kidney bean, pea and gram. Wheat and maize are monocots. Therefore the correct group is red kidney bean, pea and gram.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option is red kidney bean, pea and gram.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including wheat or maize as dicot seeds",
+    "Not knowing common examples of dicot seeds"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q29",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Homologous organs",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 29,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following is a correct set of homologous organs?",
+   "options": [
+    "Forelimbs of frog, bird and lizard",
+    "Spine of cactus and thorn of Bougainvillea",
+    "Wings of bat and wings of butterfly",
+    "Wings of a bird and wings of a bat"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "This question is out of the present syllabus. The forelimbs of frog, bird and lizard are homologous organs.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus in current CBSE syllabus context.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing analogous structures such as wings of bat and butterfly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q30",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Determination of focal length of a concave mirror",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 30,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student obtained a sharp image of a candle flame placed at the distant end of the laboratory table on a screen using a concave mirror to determine its focal length. The teacher suggested him to focus a distant building about 1 km far from the laboratory, for getting more correct value of the focal length. In order to focus the distant building on the same screen the student should slightly move the:",
+   "options": [
+    "mirror away from the screen",
+    "screen away from the mirror",
+    "screen towards the mirror",
+    "screen towards the building"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "For a more distant object, the image forms closer to the focus. So the screen should be moved slightly towards the mirror to obtain a sharp image.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option is screen towards the mirror.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Moving the mirror instead of the screen",
+    "Thinking the screen should move away for a more distant object"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q31",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Image by convex lens of distant object",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 31,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "To determine the approximate focal length of the given convex lens by focussing a distant object (say, a sign board), you try to focus the image of the object on a screen. The image you obtain on the screen is always:",
+   "options": [
+    "erect and laterally inverted",
+    "erect and diminished",
+    "inverted and diminished",
+    "virtual, inverted and diminished"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "A distant object forms an image at the focus of a convex lens. The image is real, inverted and diminished.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option is inverted and diminished.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing erect image for a screen image",
+    "Calling it virtual"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q32",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Glass slab ray tracing setup",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 32,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Select from the following the best experimental set-up for tracing the path of a ray of light passing through a rectangular glass slab:",
+   "options": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "correctOption": 1,
+   "figure": "Four set-ups P, Q, R and S are shown. The correct one has the incident ray, emergent ray and the normal placed appropriately for tracing through a rectangular glass slab; option Q is the suitable arrangement.",
+   "modelAnswer": "The best set-up is Q, as it provides the correct arrangement for tracing the incident and emergent rays through a rectangular glass slab.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option is Q.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting a set-up with incorrect normal or ray placement"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q33",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Prism ray diagram angles",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 33,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Study the following figure in which a student has marked the angle of incidence $(\\angle i)$, angle of refraction $(\\angle r)$, angle of emergence $(\\angle e)$, angle of prism $(\\angle A)$ and the angle of deviation $(\\angle D)$. The correctly marked angles are:",
+   "options": [
+    "$\\angle A$ and $\\angle i$",
+    "$\\angle A$, $\\angle i$ and $\\angle r$",
+    "$\\angle A$, $\\angle i$, $\\angle e$ and $\\angle D$",
+    "$\\angle A$, $\\angle i$, $\\angle r$ and $\\angle D$"
+   ],
+   "correctOption": 0,
+   "figure": "A prism is shown with a ray entering the left face and emerging from the right face. In the figure, only the prism angle $A$ and angle of incidence $i$ are correctly marked; other labels are placed incorrectly.",
+   "modelAnswer": "Only $\\angle A$ and $\\angle i$ are correctly marked.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option is $\\angle A$ and $\\angle i$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming all marked angles are correct",
+    "Confusing angle of deviation with angle of emergence"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q34",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Acetic acid observations with indicators and bicarbonate",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 34,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What do you observe when you drop a few drops of acetic acid to a test tube containing:\n\n(i) phenolphthalein\n\n(ii) distilled water\n\n(iii) universal indicator\n\n(iv) sodium hydrogen carbonate powder",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) With phenolphthalein, acetic acid remains colourless.\n(ii) In distilled water, it forms a clear solution.\n(iii) With universal indicator, it turns orange.\n(iv) With sodium hydrogen carbonate powder, brisk effervescence is observed due to evolution of $CO_2$ gas.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Phenolphthalein remains colourless.",
+      "marks": 0.5
+     },
+     {
+      "text": "Forms a clear solution in distilled water.",
+      "marks": 0.5
+     },
+     {
+      "text": "Universal indicator shows orange colour.",
+      "marks": 0.5
+     },
+     {
+      "text": "Effervescence occurs with sodium hydrogen carbonate due to $CO_2$ evolution.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying phenolphthalein turns pink in acid",
+    "Missing the gas evolved with sodium hydrogen carbonate"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q35",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Binary fission in Amoeba",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 35,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Draw a labelled diagram to show that particular stage of binary fission in Amoeba in which its nucleus elongates and divide into two and a constriction appears in its cell membrane.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Amoeba undergoing binary fission with elongated nucleus, constriction in the cell membrane, cytoplasm, and two forming daughter cells should be shown and labelled.",
+   "modelAnswer": "The diagram should show an Amoeba with:\n- elongated nucleus dividing into two,\n- constriction in the cell membrane,\n- cytoplasm,\n- labels for cell membrane, nucleus and constriction.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Draws the Amoeba at the correct stage with elongated dividing nucleus.",
+      "marks": 1
+     },
+     {
+      "text": "Shows constriction in the cell membrane and labels the diagram properly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing a budding yeast cell instead of Amoeba",
+    "Not showing the constriction or nuclear division"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2016-q36",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex lens image changes with object distance",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 36,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A student focuses the image of a well illuminated distant object on a screen using a convex lens. After that he gradually moves the object towards the lens and each time focuses its image on the screen by adjusting the lens.\n\n(i) In which direction—towards the screen or away from the screen—does he move the lens?\n\n(ii) What happens to the size of the image—does it decrease or increase?\n\n(iii) What happens to the image on the screen when he moves the object very close to the lens?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The lens is moved away from the screen.\n(ii) The size of the image increases.\n(iii) When the object is brought very close to the lens, no image is formed on the screen because the image becomes virtual.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Lens is moved away from the screen as object comes closer.",
+      "marks": 0.5
+     },
+     {
+      "text": "Image size increases.",
+      "marks": 0.5
+     },
+     {
+      "text": "No image is obtained on the screen when the object is very close to the lens because the image becomes virtual.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the lens must move towards the screen",
+    "Claiming the image still remains on the screen when object is within focal length"
+   ],
+   "alternative": null
+  }
+ ]
+}

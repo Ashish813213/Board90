@@ -1,0 +1,20 @@
+# Workspace root. The app itself has its own rules in board90/.gitignore.
+
+# ---------- Secrets: never commit ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Source PDFs (large, 110+ MB; the extracted content is committed in board90/content) ----------
+CBSE_PYQs/
+CBSE_Resources/
+
+# ---------- Generated documents ----------
+*.pptx
+~$*
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/

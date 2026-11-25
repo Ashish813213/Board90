@@ -1,0 +1,1441 @@
+{
+ "subjectId": "science",
+ "year": 2017,
+ "title": "CBSE Science Outside Delhi 2017 Solved Paper",
+ "questions": [
+  {
+   "id": "science-2017-q1",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Homologous series of alkanes",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the molecular formula of the 2nd and the 3rd member of the homologous series whose first member is methane.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The first member is methane, $CH_4$. The homologous series of alkanes increases by one $-CH_2-$ unit.\n\nSo, the 2nd member is ethane: $C_2H_6$\n\nThe 3rd member is propane: $C_3H_8$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "2nd member: $C_2H_6$",
+      "marks": 0.5
+     },
+     {
+      "text": "3rd member: $C_3H_8$",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the names only instead of molecular formulae",
+    "Adding $CH_2$ incorrectly to methane to get $C_2H_4$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q2",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "DNA replication during cell division",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "When a cell reproduces, what happens to its DNA?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "During reproduction, the DNA is copied first and then passed on to the daughter cells. This copying is called DNA replication.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "DNA is copied during cell reproduction and passed to new cells",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying DNA disappears and is newly formed",
+    "Writing only that chromosomes divide without mentioning DNA copying"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q3",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Energy flow in a food chain",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the following food chain, 100 J of energy is available to the lion. How much energy was available to the producer?\n\nPlants $\\rightarrow$ Deer $\\rightarrow$ Lion",
+   "options": null,
+   "correctOption": null,
+   "figure": "Food chain: Plants → Deer → Lion; energy at lion trophic level is 100 J.",
+   "modelAnswer": "By the $10\\%$ law, only $10\\%$ energy is transferred from one trophic level to the next.\n\nIf lion gets $100\\,J$, then deer had $1000\\,J$, and plants (producer) had $10000\\,J$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply $10\\%$ law correctly",
+      "marks": 0.5
+     },
+     {
+      "text": "Energy available to producer = $10000\\,J$",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Multiplying only once to get $1000\\,J$",
+    "Using $90\\%$ transfer instead of $10\\%$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q4",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Image formation by concave lens",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "An object is placed at a distance of 30 cm from a concave lens of focal length 15 cm. List four characteristics (nature, position, etc.) of the image formed by the lens.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For a concave lens, $u=-30\\,\\text{cm}$ and $f=-15\\,\\text{cm}$.\n\nUsing the lens formula,\n$$\\frac{1}{v}-\\frac{1}{u}=\\frac{1}{f}$$\n$$\\frac{1}{v}-\\frac{1}{(-30)}=\\frac{1}{(-15)}$$\n$$\\frac{1}{v}+\\frac{1}{30}=-\\frac{1}{15}$$\n$$\\frac{1}{v}=-\\frac{1}{15}-\\frac{1}{30}=-\\frac{1}{10}$$\nSo, $v=-10\\,\\text{cm}$.\n\nHence the image is virtual, erect, diminished and formed on the same side of the lens as the object, at a distance of $10\\,\\text{cm}$ from the lens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Image is virtual and erect",
+      "marks": 0.5
+     },
+     {
+      "text": "Image is diminished",
+      "marks": 0.5
+     },
+     {
+      "text": "Image is formed on the same side of the lens as the object",
+      "marks": 0.5
+     },
+     {
+      "text": "Image distance is $10\\,\\text{cm}$ from the lens",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using positive sign for focal length of concave lens",
+    "Saying the image is real"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q5",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Conservation of forests and wildlife",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "State two advantages of conserving (i) forests, and (ii) wild-life.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q6",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Community-level water harvesting",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Explain two main advantages associated with water harvesting at the community level.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q7",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Ethanol dehydration and role of concentrated sulfuric acid",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Write the structural formula of ethanol. What happens when it is heated with excess of conc. $H_2SO_4$ at 443 K? Write the chemical equation for the reaction stating the role of conc. $H_2SO_4$ in this reaction.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The structural formula of ethanol is $CH_3-CH_2-OH$.\n\nOn heating ethanol with excess concentrated sulfuric acid at $443\\,K$, ethanol gets dehydrated to form ethene.\n\n$$CH_3CH_2OH \\xrightarrow[443\\,K]{\\text{conc. }H_2SO_4} CH_2=CH_2+H_2O$$\n\nConcentrated $H_2SO_4$ acts as a dehydrating agent, i.e. it removes water from ethanol.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct structural formula of ethanol",
+      "marks": 1
+     },
+     {
+      "text": "Equation for dehydration to ethene",
+      "marks": 1.5
+     },
+     {
+      "text": "Role of conc. $H_2SO_4$ as dehydrating agent",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing combustion instead of dehydration",
+    "Forgetting the role of concentrated sulfuric acid"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q8",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Esterification and saponification",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Distinguish between esterification and saponification reactions with the help of the chemical equations for each. State one use of each (i) esters, and (ii) saponification process.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Esterification is the reaction between a carboxylic acid and an alcohol in presence of an acid catalyst to form an ester and water.\n\n$$CH_3COOH + C_2H_5OH \\xrightarrow{\\text{acid}} CH_3COOC_2H_5 + H_2O$$\n\nSaponification is the hydrolysis of an ester with alkali to give alcohol and the salt of carboxylic acid.\n\n$$CH_3COOC_2H_5 + NaOH \\rightarrow C_2H_5OH + CH_3COONa$$\n\nUse of esters: in perfumes and flavouring agents.\n\nUse of saponification process: in soap preparation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct meaning/equation of esterification",
+      "marks": 1
+     },
+     {
+      "text": "Correct meaning/equation of saponification",
+      "marks": 1
+     },
+     {
+      "text": "One use of esters and one use of saponification process",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing esterification and saponification",
+    "Writing incorrect products in the equations"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q9",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Modern periodic table",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the number of periods and groups in the Modern Periodic Table. How does the metallic character of elements vary on moving (i) from left to right in a period, and (ii) down a group? Give reason to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q10",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Trends across a period",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Na, Mg and Al are the elements of the 3rd period of the Modern Periodic Table having group number 1, 2 and 13 respectively. Which one of these elements has the (a) highest valency, (b) largest atomic radius, and (c) maximum chemical reactivity? Justify your answer stating the reason for each.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q11",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Importance of reproduction",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Reproduction is one of the most important characteristics of living beings. Give three reasons in support of the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Reproduction is important because:\n1. It ensures continuity of a species.\n2. It creates genetic variations in offspring.\n3. It is the basis of evolution and helps in the formation of new species over time.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ensures continuity/survival of species",
+      "marks": 1
+     },
+     {
+      "text": "Generates genetic variation",
+      "marks": 1
+     },
+     {
+      "text": "Helps in evolution/new species formation",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing growth or nutrition instead of reproduction advantages",
+    "Giving only one point in different words"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q12",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Vegetative propagation",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is vegetative propagation? State two advantages and two disadvantages of this method.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Vegetative propagation is an asexual method of reproduction in plants in which new plants develop from vegetative parts such as root, stem or leaf instead of seeds.\n\nAdvantages:\n1. The offspring are genetically identical to the parent and preserve desirable traits.\n2. It is a quick method and plants reach maturity faster.\n\nDisadvantages:\n1. There is no variation, so the plants may be vulnerable to diseases or environmental changes.\n2. If the parent plant has a defect or disease, it can be passed to all offspring.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Definition of vegetative propagation",
+      "marks": 1
+     },
+     {
+      "text": "Any two advantages",
+      "marks": 1
+     },
+     {
+      "text": "Any two disadvantages",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it sexual reproduction",
+    "Writing only one advantage and one disadvantage"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q13",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Methods to prevent pregnancy",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "List three techniques that have been developed to prevent pregnancy. Which one of these techniques is not meant for males? How does the use of these techniques have a direct impact on the health and prosperity of a family?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Three techniques to prevent pregnancy are condom, sterilisation, and intrauterine devices (IUDs).\n\nIUDs are not meant for males; they are used in females and are inserted into the uterus.\n\nThese methods help in family planning by preventing unwanted pregnancies. This allows families to have planned children, reduces economic burden, and improves the health and well-being of mother and children.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any three birth control methods",
+      "marks": 1
+     },
+     {
+      "text": "IUDs are not meant for males",
+      "marks": 1
+     },
+     {
+      "text": "Impact on family health and prosperity via planned family size/unwanted pregnancy prevention",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning the wrong method as female-specific",
+    "Not relating contraception to family planning"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q14",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Inherited but not expressed traits",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How did Mendel explain that it is possible that a trait is inherited but not expressed in an organism?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Mendel explained this using a monohybrid cross in pea plants. He crossed a tall plant with a dwarf plant. In the $F_1$ generation, all plants were tall, so the dwarf trait did not express itself. But when the $F_1$ plants were self-pollinated, the dwarf trait reappeared in the $F_2$ generation. This showed that the dwarf trait was inherited but remained hidden by the dominant tall trait in the $F_1$ generation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions Mendel’s monohybrid cross",
+      "marks": 1
+     },
+     {
+      "text": "Shows dominant trait masks recessive trait in $F_1$",
+      "marks": 1
+     },
+     {
+      "text": "Reappearance in $F_2$ proves inheritance without expression",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the trait is lost permanently",
+    "Confusing dominant and recessive traits"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q15",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Evolution and classification",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "‘Evolution and classification of organisms are interlinked.’ Give reasons to justify this statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q16",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Concave lens and power",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the image formed by a lens for all positions of an object placed in front of it is always erect and diminished, what is the nature of this lens? Draw a ray diagram to justify your answer. If the numerical value of the power of this lens is 10 D, what is its focal length in the Cartesian system?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A lens forming a virtual, erect, diminished image for all object positions; ray diagram of a concave lens. Power given as $10\\,D$.",
+   "modelAnswer": "The lens is a concave lens because it always forms a virtual, erect and diminished image for any object position.\n\nFor power:\n$$P=\\frac{1}{f}$$\nGiven $P=10\\,D$,\n$$f=\\frac{1}{10}=0.1\\,\\text{m}=10\\,\\text{cm}$$\nSince the lens is concave, focal length in Cartesian sign convention is negative.\n\nSo, $f=-10\\,\\text{cm}$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the lens as concave lens",
+      "marks": 1
+     },
+     {
+      "text": "States image is virtual, erect and diminished",
+      "marks": 1
+     },
+     {
+      "text": "Calculates focal length as $-10\\,\\text{cm}$",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating the lens as convex",
+    "Ignoring the negative sign for concave lens focal length"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q17",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Dispersion of white light",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "State the cause of dispersion of white light by a glass prism. How did Newton, using two identical glass prisms, show that white light is made of seven colours? Draw a ray diagram to show the path of a narrow beam of white light, through a combination of two identical prisms arranged together in inverted position with respect to each other, when it is allowed to fall obliquely on one of the faces of the first prism of the combination.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two identical glass prisms placed in inverted positions; white light enters the first prism obliquely and emerges as white light after recombination by the second prism.",
+   "modelAnswer": "Dispersion occurs because the refractive index of glass varies with wavelength. Different colours of white light travel with different speeds in glass and deviate by different amounts.\n\nNewton used two identical prisms placed inverted with respect to each other. The first prism dispersed white light into seven colours, and the second prism recombined these colours to form white light again. This proved that white light is composed of seven colours.\n\nA ray diagram should show a narrow white beam entering the first prism, splitting into VIBGYOR, and then the second inverted prism recombining it into a white beam.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cause: refractive index depends on wavelength",
+      "marks": 1
+     },
+     {
+      "text": "Newton’s two-prism experiment shows white light has seven colours",
+      "marks": 1
+     },
+     {
+      "text": "Correct ray path described through inverted prisms",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying colours separate because of different intensity",
+    "Forgetting recombination in the second prism"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q18",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Water conservation",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) Water is an elixir of life, a very important natural resource. Your Science teacher wants you to prepare a plan for a formative assessment activity, ‘How to save water, the vital natural resource’. Write any two ways that you will suggest to bring awareness in your neighbourhood, on ‘how to save water’.\n\n(b) Name and explain any one way by which the underground water table does not go down further.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q19",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Hydrocarbons and homologous series",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Why are certain compounds called hydrocarbons? Write the general formula for homologous series of alkanes, alkenes and alkynes and also draw the structure of the first member of each series. Write the name of the reaction that converts alkenes into alkanes and also write a chemical equation to show the necessary conditions for the reaction to occur.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Compounds containing only carbon and hydrogen are called hydrocarbons.\n\nGeneral formulae:\n- Alkanes: $C_nH_{2n+2}$\n- Alkenes: $C_nH_{2n}$\n- Alkynes: $C_nH_{2n-2}$\n\nFirst members:\n- Alkane: methane, $CH_4$\n- Alkene: ethene, $C_2H_4$\n- Alkyne: ethyne, $C_2H_2$\n\nThe reaction that converts an alkene into an alkane is hydrogenation.\n\nExample:\n$$CH_2=CH_2 + H_2 \\xrightarrow{Ni} CH_3-CH_3$$\n\nThe reaction is carried out in presence of a nickel catalyst.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines hydrocarbons correctly",
+      "marks": 1
+     },
+     {
+      "text": "Writes correct general formulae for alkane, alkene and alkyne",
+      "marks": 1.5
+     },
+     {
+      "text": "Writes structures/first members correctly",
+      "marks": 1.5
+     },
+     {
+      "text": "Names hydrogenation and gives equation with catalyst",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging alkanes and alkenes formulae",
+    "Writing the wrong first member of alkyne"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q20",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Female reproductive system and placenta",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Write the functions of each of the following parts in a human female reproductive system:\n\n(i) Ovary\n(ii) Uterus\n(iii) Fallopian tube\n\n(b) Write the structure and functions of placenta in a human female.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Ovary: Produces ova and secretes female hormones such as oestrogen and progesterone.\n(ii) Uterus: It is the site where the embryo implants and develops into a foetus.\n(iii) Fallopian tube: It carries the ovum from ovary to uterus and is the site of fertilisation.\n\n(b) Placenta is a disc-like structure developed in the uterus during pregnancy. It is attached to the uterine wall and has villi on the foetal side.\n\nFunctions of placenta:\n- It supplies nutrients and oxygen from mother to embryo.\n- It removes carbon dioxide and other wastes from the embryo.\n- It acts as a barrier and protects the embryo.\n- It also secretes hormones that support pregnancy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Functions of ovary, uterus and fallopian tube",
+      "marks": 3
+     },
+     {
+      "text": "Structure of placenta",
+      "marks": 1
+     },
+     {
+      "text": "Functions of placenta",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up uterus and fallopian tube functions",
+    "Forgetting that placenta also removes wastes"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q21",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Acquired and inherited traits",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 21,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "With the help of one example for each, distinguish between the acquired traits and the inherited traits. Why are the traits/experiences acquired during the entire lifetime of an individual not inherited in the next generation? Explain the reason of this fact with an example.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q22",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Numerical and graphical analysis of convex lens data",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 22,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Analyse the following observation table showing variation of image-distance ($v$) with object-distance ($u$) in case of a convex lens and answer the questions that follow without doing any calculations:\n\nS.No. | Object-Distance $u$ (cm) | Image-Distance $v$ (cm)\n1 | $-100$ | $+25$\n2 | $-60$ | $+30$\n3 | $-40$ | $+40$\n4 | $-30$ | $+60$\n5 | $-25$ | $+100$\n6 | $-15$ | $+120$\n\n(a) What is the focal length of the convex lens? Give reason to justify your answer.\n(b) Write the serial number of the observation which is not correct. On what basis have you arrived at this conclusion?\n(c) Select an appropriate scale and draw a ray diagram for the observation at S.No.2. Also find the approximate value of magnification.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Observation table for a convex lens with values of $u$ and $v$ as listed; graph/ray diagram to be drawn for observation 2: $u=-60\\,\\text{cm}$, $v=+30\\,\\text{cm}$.",
+   "modelAnswer": "(a) The focal length is $20\\,\\text{cm}$. This is because at S.No. 3, $u=-40\\,\\text{cm}$ and $v=+40\\,\\text{cm}$, so the object is at $2f$ and the image is also at $2f$. Hence $2f=40\\,\\text{cm}$, giving $f=20\\,\\text{cm}$.\n\n(b) S.No. 6 is incorrect. For an object placed between the focus and the optical centre of a convex lens, the image should be virtual and on the same side of the lens, but here $v$ is positive, so the observation is wrong.\n\n(c) For S.No. 2, draw the object at $u=-60\\,\\text{cm}$ and the image at $v=+30\\,\\text{cm}$. The image is real, inverted and diminished.\n\nMagnification:\n$$m=\\frac{v}{u}=\\frac{30}{-60}=-\\frac{1}{2}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies focal length as $20\\,\\text{cm}$ with reason",
+      "marks": 2
+     },
+     {
+      "text": "Identifies S.No. 6 as incorrect with basis",
+      "marks": 1
+     },
+     {
+      "text": "Correct ray diagram description for S.No. 2",
+      "marks": 1
+     },
+     {
+      "text": "Magnification $m=-\\frac{1}{2}$",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using S.No. 1 or 2 to infer the focal length",
+    "Saying the image in S.No. 6 is real and positive without justification"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q23",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex mirror and spherical mirror radius of curvature",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 23,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) If the image formed by a mirror for all positions of the object placed in front of it is always diminished, erect and virtual, state the type of the mirror and also draw a ray diagram to justify your answer. Write one use such mirrors are put to and why.\n\n(b) Define the radius of curvature of spherical mirrors. Find the nature and focal length of a spherical mirror whose radius of curvature is $+24$ cm.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Ray diagram of a convex mirror showing a virtual, erect and diminished image behind the mirror; spherical mirror with radius of curvature $+24\\,\\text{cm}$.",
+   "modelAnswer": "(a) The mirror is a convex mirror.\n\nIn a convex mirror, reflected rays diverge and the backward extensions meet behind the mirror, so the image is always virtual, erect and diminished.\n\nUse: Convex mirrors are used as rear-view mirrors in vehicles because they provide a wider field of view.\n\n(b) The radius of curvature of a spherical mirror is the radius of the sphere of which the mirror is a part.\n\nIf $R=+24\\,\\text{cm}$, the mirror is concave, since positive radius of curvature corresponds to a concave mirror in the Cartesian sign convention.\n\nThe focal length is:\n$$f=\\frac{R}{2}=\\frac{24}{2}=12\\,\\text{cm}$$\nSo, $f=+12\\,\\text{cm}$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies mirror as convex mirror and explains image nature",
+      "marks": 2
+     },
+     {
+      "text": "Gives one use with reason",
+      "marks": 1
+     },
+     {
+      "text": "Defines radius of curvature",
+      "marks": 1
+     },
+     {
+      "text": "Finds nature and focal length as concave mirror, $+12\\,\\text{cm}$",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing convex mirror with concave mirror",
+    "Forgetting the sign of focal length"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q24",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Myopia and corrective lens",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 24,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) A student suffering from myopia is not able to see distinctly the objects placed beyond 5 m. List two possible reasons due to which this defect of vision may have arisen. With the help of ray diagrams, explain\n\n(i) why the student is unable to see distinctly the objects placed beyond 5 m from his eyes.\n(ii) the type of the corrective lens used to restore proper vision and how this defect is corrected by the use of this lens.\n\n(b) If, in this case, the numerical value of the focal length of the corrective lens is 5 m, find the power of the lens as per the new Cartesian sign convention.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Myopic eye diagram showing image of distant object forming in front of retina; correction with concave lens in front of the eye.",
+   "modelAnswer": "(a) Two possible reasons for myopia are:\n1. The eyeball is elongated.\n2. The eye lens has too much curvature or excessive converging power.\n\n(i) The student cannot see objects beyond 5 m clearly because rays from distant objects are focused in front of the retina instead of on it.\n\n(ii) The defect is corrected by using a concave lens. It diverges the incoming rays so that after refraction by the eye lens, the image forms on the retina.\n\n(b) For the corrective lens, $f=-5\\,\\text{m}$.\n\nPower:\n$$P=\\frac{1}{f}=\\frac{1}{-5}=-0.2\\,D$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any two reasons for myopia",
+      "marks": 1
+     },
+     {
+      "text": "Explains image formation in front of retina",
+      "marks": 1.5
+     },
+     {
+      "text": "Concave lens and correction principle",
+      "marks": 1.5
+     },
+     {
+      "text": "Power $=-0.2\\,D$",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing convex lens as corrective lens for myopia",
+    "Using positive focal length instead of negative"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q25",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Reaction of acetic acid with sodium bicarbonate",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "When you add a few drops of acetic acid to a test-tube containing sodium bicarbonate powder, which one of the following is your observation?",
+   "options": [
+    "No reaction takes place",
+    "A colourless gas with pungent smell is released with brisk effervescence",
+    "A brown coloured gas is released with brisk effervescence",
+    "Formation of bubbles of a colourless and odourless gas"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Acetic acid reacts with sodium bicarbonate to produce carbon dioxide, which is colourless and odourless, so bubbles are seen due to brisk effervescence.\n\n$$CH_3COOH + NaHCO_3 \\rightarrow CH_3COONa + H_2O + CO_2$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Formation of bubbles of a colourless and odourless gas",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q26",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Saponification reaction observation",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "While studying the saponification reaction, what do you observe when you mix an equal amount of colourless vegetable oil and 20% aqueous solution of NaOH in a beaker?",
+   "options": [
+    "The colour of the mixture has become dark brown",
+    "A brisk effervescence is taking place in the beaker",
+    "The outer surface of the beaker has become hot",
+    "The outer surface of the beaker has become cold"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Saponification is an exothermic reaction, so the beaker becomes hot.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "The outer surface of the beaker has become hot",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing effervescence instead of heat change",
+    "Confusing with endothermic reaction"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q27",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Salts that make water hard",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 27,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student requires hard water for an experiment in his laboratory which is not available in the neighbouring area. In the laboratory there are some salts, which when dissolved in distilled water can convert it into hard water. Select from the following groups of salts, a group, each salt of which when dissolved in distilled water will make it hard.",
+   "options": [
+    "Sodium chloride, Potassium chloride",
+    "Sodium sulphate, Potassium sulphate",
+    "Sodium sulphate, Calcium sulphate",
+    "Calcium sulphate, Calcium chloride"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Hardness of water is caused by calcium or magnesium salts. Therefore, calcium sulphate and calcium chloride will make distilled water hard.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Calcium sulphate and calcium chloride",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting sodium or potassium salts",
+    "Thinking all salts make water hard"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q28",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Dicot seeds",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 28,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "To perform an experiment to identify the different parts of an embryo of a dicot seed, first of all you require a dicot seed. Select dicot seeds from the following group: Wheat, Gram, Maize, Pea, Barley, Ground-nut",
+   "options": [
+    "Wheat, Gram and Pea",
+    "Gram, Pea and Ground-nut",
+    "Maize, Pea and Barley",
+    "Gram, Maize and Ground-nut"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Gram, pea and ground-nut are dicot seeds. Wheat, maize and barley are monocot seeds.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Gram, Pea and Ground-nut",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including wheat or maize as dicots",
+    "Selecting only one dicot and two monocots"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q29",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Homologous structures in plants",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 29,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The following vegetables are kept in a basket: Potato, Tomato, Radish, Brinjal, Carrot, Bottle-gourd. Which two of these vegetables correctly represent the homologous structures?",
+   "options": [
+    "Carrot and Tomato",
+    "Potato and Brinjal",
+    "Radish and Carrot",
+    "Radish and Bottle-gourd"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q30",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Identification of optical devices from ray diagrams",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 30,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Study the given ray diagrams and select the correct statement from the following:",
+   "options": [
+    "Device X is a concave mirror and device Y is a convex lens, whose focal lengths are 20 cm and 25 cm respectively.",
+    "Device X is a convex lens and device Y is a concave mirror, whose focal lengths are 10 cm and 25 cm respectively.",
+    "Device X is a concave lens and device Y is a convex mirror, whose focal lengths are 20 cm and 25 cm respectively.",
+    "Device X is a convex lens and device Y is a concave mirror, whose focal lengths are 20 cm and 25 cm respectively."
+   ],
+   "correctOption": 3,
+   "figure": "Diagram X shows a converging lens forming an image on a screen at 20 cm; diagram Y shows a concave mirror forming an image on a screen at 25 cm.",
+   "modelAnswer": "Device X is a convex lens and device Y is a concave mirror, with focal lengths $20\\,\\text{cm}$ and $25\\,\\text{cm}$ respectively.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option identified",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing lens with mirror",
+    "Using screen distance directly as focal length without relation to the diagram"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q31",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Focusing image with a convex lens",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 31,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "A student obtains a blurred image of a distant object on a screen using a convex lens. To obtain a distinct image on the screen he should move the lens",
+   "options": [
+    "away from the screen",
+    "towards the screen",
+    "to a position very far away from the screen",
+    "either towards or away from the screen depending upon the position of the object"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "He should move the lens towards the screen to get the image sharply focused.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Towards the screen",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Moving the lens away from the screen",
+    "Thinking the lens position does not matter"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q32",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Refraction through glass slab",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 32,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student very cautiously traces the path of a ray through a glass slab for different values of the angle of incidence ($\\angle i$). He then measures the corresponding values of the angle of refraction ($\\angle r$) and the angle of emergence ($\\angle e$) for every value of the angle of incidence. On analysing these measurements of angles, his conclusion would be",
+   "options": [
+    "$\\angle i > \\angle r > \\angle e$",
+    "$\\angle i = \\angle e > \\angle r$",
+    "$\\angle i < \\angle r < \\angle e$",
+    "$\\angle i = \\angle e < \\angle r$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "In a glass slab, the emergent ray is parallel to the incident ray, so $\\angle i = \\angle e$. Also, since glass is denser than air, $\\angle r$ is smaller than $\\angle i$.\n\nHence, $\\angle i = \\angle e > \\angle r$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct relation: $\\angle i = \\angle e > \\angle r$",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying all three angles are equal",
+    "Reversing refraction relation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q33",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Angles in prism ray diagram",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 33,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Study the following ray diagram: In this diagram, the angle of incidence, the angle of emergence and the angle of deviation respectively have been represented by",
+   "options": [
+    "$p, y, z$",
+    "$x, q, z$",
+    "$p, y, z$",
+    "$p, z, y$"
+   ],
+   "correctOption": 2,
+   "figure": "Prism ray diagram with labelled angles $p$, $q$, $x$, $y$, $z$ around incident ray, emergent ray, and deviation.",
+   "modelAnswer": "The angle of incidence is the angle between the incident ray and the normal, which is $p$.\nThe angle of emergence is the angle between the emergent ray and the normal, which is $y$.\nThe angle of deviation is the angle between the incident ray and the emergent ray, which is $z$.\nSo the sequence is $p, y, z$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct identification of incidence, emergence and deviation angles",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up emergence and deviation",
+    "Identifying the wrong labels from the diagram"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q34",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Soap preparation and test for alkaline nature",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 34,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Mention the essential material (chemicals) to prepare soap in the laboratory. Describe in brief the test of determining the nature (acidic/alkaline) of the reaction mixture of saponification reaction.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The essential materials are edible oil (vegetable or animal), sodium hydroxide or potassium hydroxide, and common salt.\n\nTo test the nature of the reaction mixture, add red litmus paper or a few drops of red litmus solution. Since the mixture is alkaline, red litmus turns blue.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Names essential chemicals for soap preparation",
+      "marks": 1
+     },
+     {
+      "text": "Mentions litmus test and alkaline nature",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting common salt",
+    "Using blue litmus and writing it turns red"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q35",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Binary fission in Amoeba",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 35,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Draw in sequence (showing the four stages), the process of binary fission in Amoeba.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Four-stage sequence of binary fission in Amoeba: parent amoeba, nucleus elongates, nucleus divides with cytoplasm constriction, two daughter cells formed.",
+   "modelAnswer": "Binary fission in Amoeba occurs in four stages: parent Amoeba, elongation of nucleus, division of nucleus with cytoplasmic constriction, and formation of two daughter Amoebae.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Shows four sequential stages of binary fission",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing budding instead of binary fission",
+    "Omitting division of nucleus before cytoplasm"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2017-q36",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Image formation by convex lens as object approaches lens",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 36,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A student focuses the image of a candle flame, placed at about 2 m from a convex lens of focal length 10 cm, on a screen. After that he moves gradually the flame towards the lens and each time focuses its image on the screen.\n\n(a) In which direction does he move the lens to focus the flame on the screen?\n(b) What happens to the size of the image of the flame formed on the screen?\n(c) What difference is seen in the intensity (brightness) of the image of the flame on the screen?\n(d) What is seen on the screen when the flame is very close (at about 5 cm) to the lens?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) He moves the lens away from the screen.\n(b) The size of the image increases.\n(c) The brightness of the image decreases.\n(d) When the flame is very close to the lens, the image becomes blurred and cannot be obtained clearly on the screen.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Lens moved away from the screen",
+      "marks": 0.5
+     },
+     {
+      "text": "Image size increases",
+      "marks": 0.5
+     },
+     {
+      "text": "Brightness decreases",
+      "marks": 0.5
+     },
+     {
+      "text": "Image becomes blurred/invalid on screen when object is very close",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the lens should be moved towards the screen",
+    "Claiming the image gets brighter as object approaches"
+   ],
+   "alternative": null
+  }
+ ]
+}

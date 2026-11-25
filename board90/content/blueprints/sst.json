@@ -1,0 +1,94 @@
+{
+ "id": "sst",
+ "title": "Social Science (087)",
+ "durationMin": 180,
+ "totalMarks": 80,
+ "sections": [
+  {
+   "label": "A",
+   "title": "Multiple choice",
+   "guideMin": 25,
+   "slots": [
+    {
+     "types": [
+      "mcq",
+      "assertion_reason"
+     ],
+     "marks": 1,
+     "count": 20
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "title": "Very short answer",
+   "guideMin": 15,
+   "slots": [
+    {
+     "types": [
+      "vsa"
+     ],
+     "marks": 2,
+     "count": 4
+    }
+   ]
+  },
+  {
+   "label": "C",
+   "title": "Short answer",
+   "guideMin": 30,
+   "slots": [
+    {
+     "types": [
+      "sa"
+     ],
+     "marks": 3,
+     "count": 5
+    }
+   ]
+  },
+  {
+   "label": "D",
+   "title": "Long answer",
+   "guideMin": 50,
+   "slots": [
+    {
+     "types": [
+      "la"
+     ],
+     "marks": 5,
+     "count": 4
+    }
+   ]
+  },
+  {
+   "label": "E",
+   "title": "Case / source based",
+   "guideMin": 30,
+   "slots": [
+    {
+     "types": [
+      "case"
+     ],
+     "marks": 4,
+     "count": 3
+    }
+   ]
+  },
+  {
+   "label": "F",
+   "title": "Map work",
+   "guideMin": 10,
+   "slots": [
+    {
+     "types": [
+      "map"
+     ],
+     "marks": 5,
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "verifiedFrom": "CBSE 2024 board paper general instructions; re-check against the 2026-27 Sample Question Paper"
+}

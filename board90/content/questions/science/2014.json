@@ -1,0 +1,1651 @@
+{
+ "subjectId": "science",
+ "year": 2014,
+ "title": "CBSE Class 10 Science Term-II Solved Paper 2014",
+ "questions": [
+  {
+   "id": "science-2014-q1",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Properties of first group elements of modern periodic table",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "List any two properties of the elements belonging to the first group of the modern periodic table.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q2",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Gene",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is a gene?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A gene is a hereditary unit responsible for the transmission of traits from parents to offspring.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines gene as a hereditary unit that transmits traits from parents to offspring.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that a gene is a segment of DNA without mentioning heredity/traits.",
+    "Confusing gene with chromosome."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q3",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Reuse and recycle of domestic waste",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Give one example each from your daily life where the domestic waste can be effectively reused and recycled.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q4",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Difference between sperms and eggs; importance of the difference",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is the main difference between sperms and eggs of humans? Write the importance of this difference.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The main difference is that sperms are small and motile, whereas eggs are large and non-motile. This is important because it helps the sperm and egg fuse during fertilisation, which is the first step in the formation of a new individual.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Sperms are small and motile; eggs are large and non-motile.",
+      "marks": 1
+     },
+     {
+      "text": "This difference helps in fusion during fertilisation and development of a new individual.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the size difference and not motility.",
+    "Not stating the importance in fertilisation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q5",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Magnified images by concave mirror",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "List two possible ways in which a concave mirror can produce a magnified image of an object placed in front of it. State the difference, if any, between these two images.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A concave mirror produces a magnified image in two cases: (i) when the object is placed beyond the focal point, a real, inverted and magnified image is formed; (ii) when the object is placed between the focus and the mirror, a virtual, erect and magnified image is formed. The difference between these two images is that one is real and inverted while the other is virtual and erect. Also, the real image can be obtained on a screen, whereas the virtual image cannot be projected on a screen.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Beyond focus: real, inverted, magnified image.",
+      "marks": 1
+     },
+     {
+      "text": "Between focus and mirror: virtual, erect, magnified image; difference stated.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up real/virtual cases.",
+    "Forgetting that only the real image can be obtained on a screen."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q6",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Decomposers and their role",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What are decomposers? List two important roles they play in the environment.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Decomposers are organisms such as bacteria and fungi that break down dead organic matter into simpler substances. They help in recycling nutrients back into the environment and keep the surroundings clean by decomposing dead plants and animals.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines decomposers as organisms that break down dead organic matter.",
+      "marks": 1
+     },
+     {
+      "text": "Any two roles: nutrient recycling, cleaning/decomposition of dead matter.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including producers or consumers as decomposers.",
+    "Not mentioning the recycling role."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q7",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Sustainable management of natural resources; reuse vs recycle",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Why is sustainable management of natural resources necessary? Out of the two methods – reuse and recycle – which one would you suggest to practise and why?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q8",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Homologous series; aldehydes",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What are homologous series of carbon compounds? Write the molecular formula of two consecutive members of homologous series of aldehydes. State which part of these compounds determines their (i) physical and (ii) chemical properties.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A homologous series is a series of carbon compounds having the same functional group and similar chemical properties, in which successive members differ by a $-CH_2-$ unit. Two consecutive members of the aldehyde homologous series are $CH_3CHO$ and $CH_3CH_2CHO$. The functional group $-CHO$ determines the chemical properties, while the carbon chain part determines the physical properties.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines homologous series and $-CH_2-$ difference.",
+      "marks": 1
+     },
+     {
+      "text": "Writes two consecutive aldehydes correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Functional group determines chemical properties; carbon chain determines physical properties.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing alcohols instead of aldehydes.",
+    "Saying chain length determines chemical properties."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q9",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Esterification; oxidation of alcohol",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A carboxylic acid (molecular formula $C_2H_4O_2$) reacts with an alcohol in the presence of an acid catalyst to form a compound ‘X’. The alcohol on oxidation with alkaline $KMnO_4$ followed by acidification gives the same carboxylic acid $C_2H_4O_2$. Write the name and structure of (i) carboxylic acid, (ii) alcohol and (iii) the compound ‘X’.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The carboxylic acid is ethanoic acid, $CH_3COOH$. The alcohol is ethanol, $CH_3CH_2OH$, because on oxidation it gives ethanoic acid. On esterification of ethanoic acid with ethanol, the compound X formed is ethyl ethanoate, $CH_3COOCH_2CH_3$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies carboxylic acid as ethanoic acid and gives structure $CH_3COOH$.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies alcohol as ethanol and gives structure $CH_3CH_2OH$.",
+      "marks": 1
+     },
+     {
+      "text": "Names ester as ethyl ethanoate and gives structure $CH_3COOCH_2CH_3$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing methanoic acid or propanoic acid.",
+    "Naming the ester as ethyl acetate without correct formula."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q10",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Electronic configuration and periodic table position",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The electrons in the atoms of four elements A, B, C and D are distributed in three shells having 1, 3, 5 and 7 electrons in the outermost shell respectively. State the period in which these elements can be placed in the modern periodic table. Write the electronic configuration of the atoms of A and D and the molecular formula of the compound formed when A and D combine.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q11",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Position of elements in modern periodic table from given table",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Study the following table in which positions of six elements A, B, C, D, E and F are shown as they are in the modern periodic table. On the basis of the above table, answer the following questions:\n\n(i) Name the element which forms only covalent compounds.\n(ii) Name the element which is a metal with valency three.\n(iii) Name the element which is a non-metal with valency three.\n(iv) Out of D and E, which is bigger in size and why?\n(v) Write the common name for the family to which the elements C and F belong.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A periodic table fragment is shown with groups 1, 2, 3-12, 13, 14, 15, 16, 17, 18 and periods 2 and 3. In period 2, A is in group 1, B in group 13, C in group 18. In period 3, D is in group 13, E in group 14, F in group 18.",
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q12",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Regeneration in Planaria",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain the process of regeneration in Planaria. How is this process different from reproduction?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Regeneration is the ability of an organism to give rise to new individuals from its body parts. In Planaria, if the body gets cut into any number of pieces, each piece can regenerate into a complete Planaria by growing all the missing parts. Regeneration is different from reproduction because organisms do not normally depend on being cut up to reproduce; reproduction is a regular biological process, while regeneration is mainly a repair and regrowth process.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines regeneration correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Explains regeneration in Planaria from body pieces.",
+      "marks": 1
+     },
+     {
+      "text": "States difference from reproduction.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying regeneration is only asexual reproduction.",
+    "Not mentioning that missing parts are grown back."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q13",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Placenta and its functions",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is placenta? State its function in human female.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Placenta is an organ that develops during pregnancy and connects the developing foetus to the uterine wall of the mother. It helps in the exchange of nutrients, oxygen and carbon dioxide between mother and foetus, removes foetal wastes, and also produces hormones that help maintain pregnancy. It also acts as a protective barrier.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines placenta and its connection between foetus and uterine wall.",
+      "marks": 1
+     },
+     {
+      "text": "States exchange of nutrients, gases and removal of wastes.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions hormone production/protection/maintenance of pregnancy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing placenta as a temporary tissue only without function.",
+    "Missing exchange of materials between mother and foetus."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q14",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Non-heritable traits",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "With the help of suitable examples, explain why certain traits cannot be passed on to the next generation. What are such traits called?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q15",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Trait inherited but not expressed",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "‘A trait may be inherited, but may not be expressed.’ Justify this statement with the help of a suitable example.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A trait may be inherited but not expressed because the presence of a gene does not always result in its visible expression. Expression can be influenced by other genes or environmental factors. For example, a person may inherit a gene for blue eyes, but if a dominant gene for brown eyes is present, blue eyes will not be expressed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains that inherited gene may not be expressed due to dominance or other factors.",
+      "marks": 2
+     },
+     {
+      "text": "Gives a suitable example such as blue eye gene masked by brown eye gene.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing inheritance with expression.",
+    "Using an example that does not involve dominance."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q16",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Image formation by concave mirror",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A student wants to project the image of a candle flame on a screen 60 cm in front of a mirror by keeping the flame at a distance of 15 cm from its pole. (a) Write the type of mirror he should use. (b) Find the linear magnification of the image produced. (c) What is the distance between the object and its image? (d) Draw a ray diagram to show the image formation in this case.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The mirror should be a concave mirror.\n\n(b) Given: $u=-15\\,\\text{cm}$ and $v=-60\\,\\text{cm}$.\nThe magnification is\n$$m=-\\frac{v}{u}=-\\frac{-60}{-15}=-4.$$\nSo, the linear magnification is $-4$.\n\n(c) The object is 15 cm in front of the mirror and the image is 60 cm in front of the mirror, so the distance between the object and image is $60-15=45\\,\\text{cm}$.\n\n(d) The image is real, inverted, magnified and formed beyond $2f$ in front of the mirror.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies concave mirror.",
+      "marks": 1
+     },
+     {
+      "text": "Calculates magnification as $-4$.",
+      "marks": 1
+     },
+     {
+      "text": "Finds object-image distance as $45\\,\\text{cm}$ / ray diagram described correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using positive signs for object and image distances.",
+    "Writing magnification as $4$ instead of $-4$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q17",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Refraction through concave lens",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Draw a ray diagram to show the path of the refracted ray in each of the following cases: A ray of light incident on a concave lens is (i) passing through its optical centre. (ii) parallel to its principal axis. (iii) directed towards its principal focus.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Three ray cases for a concave lens: (i) ray through optical centre passes undeviated, (ii) ray parallel to principal axis diverges as if from focus on same side, (iii) ray directed towards principal focus emerges parallel to principal axis.",
+   "modelAnswer": "For a concave lens: (i) a ray passing through the optical centre emerges undeviated; (ii) a ray parallel to the principal axis diverges after refraction as if it came from the principal focus on the same side; (iii) a ray directed towards the principal focus emerges parallel to the principal axis.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ray through optical centre is undeviated.",
+      "marks": 1
+     },
+     {
+      "text": "Ray parallel to principal axis diverges as if from focus.",
+      "marks": 1
+     },
+     {
+      "text": "Ray directed to principal focus emerges parallel to principal axis.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing converging rays for a concave lens.",
+    "Taking the focus on the opposite side instead of the same side for the diverging case."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q18",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Dispersion of white light through prism",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A narrow beam PQ of white light is passing through a glass prism ABC as shown in the diagram. Trace it on your answer sheet and show the path of the emergent beam as observed on the screen DE.\n\n(i) Write the name and cause of the phenomenon observed.\n(ii) Where else in nature is this phenomenon observed?\n(iii) Based on this observation, state the conclusion which can be drawn about the constituents of white light.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A triangular glass prism ABC with base BC horizontal, apex A upward. A narrow white beam PQ enters the left face and emerges as a spectrum on screen DE placed to the right, with red least deviated and violet most deviated.",
+   "modelAnswer": "The emergent beam forms a spectrum of seven colours on the screen, with red deviating the least and violet the most. The phenomenon is dispersion of light, caused because different colours have different refractive indices in glass and hence deviate by different amounts. In nature, this is seen in a rainbow. This shows that white light is composed of seven colours.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Names the phenomenon as dispersion of light.",
+      "marks": 1
+     },
+     {
+      "text": "States the cause and mentions rainbow/natural example.",
+      "marks": 1
+     },
+     {
+      "text": "Concludes that white light consists of seven colours.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it reflection instead of dispersion.",
+    "Not stating that violet deviates more than red."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q19",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Unidirectional energy flow; biomagnification",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "‘Energy flow in a food chain is unidirectional.’ Justify this statement. Explain how the pesticides enter a food chain and subsequently get into our body.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Energy flow in a food chain is unidirectional because energy passes from producers to herbivores and then to carnivores, and it does not return to the previous trophic level. At each transfer, some energy is lost as heat. Pesticides sprayed on crops are absorbed by plants, then passed to herbivores and further to carnivores. Their concentration increases at successive trophic levels by biomagnification, and they finally enter the human body when we consume contaminated food.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains unidirectional flow from producers to consumers with loss of energy at each level.",
+      "marks": 2
+     },
+     {
+      "text": "Explains entry of pesticides and biomagnification into human body.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying energy cycles in food chain.",
+    "Not mentioning biomagnification."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q20",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Why carbon forms covalent compounds; bond type and conductivity",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Elements forming ionic compounds attain noble gas configuration by either gaining or losing electrons from their outermost shells. Give reason to explain why carbon cannot attain noble gas configuration in this manner to form its compounds. Name the type of bonds formed in ionic compounds and in the compounds formed by carbon. Also give reason why carbon compounds are generally poor conductors of electricity.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Carbon has four valence electrons. If it gains four electrons, it will form $C^{4-}$, but a nucleus with only six protons cannot hold ten electrons easily due to strong electron-electron repulsion. If carbon loses four electrons, it would form $C^{4+}$, but removing four electrons requires an extremely large amount of energy. Hence carbon does not form ions easily and instead shares electrons to complete its octet, forming covalent compounds. Ionic compounds have ionic bonds, while carbon compounds generally have covalent bonds. Carbon compounds are poor conductors of electricity because they do not contain free ions or free electrons to carry current.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains why carbon cannot gain or lose 4 electrons easily.",
+      "marks": 2
+     },
+     {
+      "text": "States ionic bonds in ionic compounds and covalent bonds in carbon compounds.",
+      "marks": 2
+     },
+     {
+      "text": "Gives reason for poor conductivity: absence of free ions/electrons.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying carbon forms ionic compounds commonly.",
+    "Not explaining the energy required for electron loss."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q21",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Female reproductive system and changes in uterus",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 21,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Draw a sectional view of human female reproductive system and label the part where (i) eggs develop, (ii) fertilisation take place, (iii) fertilised egg gets implanted.\n(b) Describe, in brief, the changes the uterus undergoes (i) to receive the zygote, (ii) if zygote is not formed.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Sectional view of human female reproductive system with ovary, fallopian tube (oviduct), uterus (womb), cervix, and vagina. Labels required: ovary for egg development, fallopian tube for fertilisation, uterus for implantation.",
+   "modelAnswer": "(a) Eggs develop in the ovary, fertilisation takes place in the fallopian tube (oviduct), and the fertilised egg gets implanted in the uterus.\n\n(b) (i) To receive the zygote, the endometrium of the uterus thickens and becomes richly supplied with blood vessels under the influence of progesterone.\n(ii) If the zygote is not formed, the uterine lining breaks down and is shed from the body through the vagina as menstrual flow.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Labels ovary, fallopian tube and uterus correctly.",
+      "marks": 3
+     },
+     {
+      "text": "Uterus thickens and becomes vascular to receive zygote.",
+      "marks": 1
+     },
+     {
+      "text": "If no zygote, endometrium sheds as menstruation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing fertilisation in uterus instead of fallopian tube.",
+    "Confusing implantation with fertilisation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q22",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Pollination, fertilisation and flower parts",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 22,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Name the parts labelled as A, B, C and D in the diagram given below.\n(b) What is pollination? State its significance.\n(c) How does fertilisation occur in flowers? Name the parts of the flower that develop into (i) seed, and (ii) fruit after fertilisation.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Longitudinal diagram of a flower showing pollen grain at the top, pollen tube growing down the style, ovary at the base, and egg cell inside the ovule. Labels: A pollen grain, B pollen tube, C ovary, D egg cell.",
+   "modelAnswer": "(a) A = pollen grain, B = pollen tube, C = ovary, D = egg cell.\n\n(b) Pollination is the transfer of pollen grains from the anther to the stigma of the same flower or another flower of the same species. Its significance is that it makes fertilisation possible and leads to the formation of seeds and fruits.\n\n(c) Fertilisation occurs when the male gamete from the pollen grain fuses with the female gamete in the embryo sac. After fertilisation, the ovule develops into the seed and the ovary develops into the fruit.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies A, B, C and D correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Defines pollination and states its significance.",
+      "marks": 1
+     },
+     {
+      "text": "Explains fertilisation and states ovule→seed, ovary→fruit.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging ovule and ovary.",
+    "Defining pollination as transfer of pollen from anther to ovary."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q23",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Terms related to spherical lenses and lens formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 23,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Explain the following terms related to spherical lenses: (i) optical centre (ii) centres of curvature (iii) principal axis (iv) aperture (v) principal focus (vi) focal length.\n(b) A converging lens has focal length of 12 cm. Calculate at what distance should the object be placed from the lens so that it forms an image at 48 cm on the other side of the lens.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Optical centre: the central point of a lens through which a ray passes undeviated. Centres of curvature: the centres of the spheres from which the lens surfaces are formed. Principal axis: the line passing through the optical centre and the centres of curvature. Aperture: the effective diameter of the lens through which light passes. Principal focus: the point on the principal axis where rays parallel to the principal axis meet or appear to meet after refraction. Focal length: the distance between the optical centre and the principal focus.\n\n(b) Given $f=+12\\,\\text{cm}$ and $v=+48\\,\\text{cm}$.\nUsing lens formula,\n$$\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}$$\n$$\\frac{1}{12}=\\frac{1}{48}-\\frac{1}{u}$$\n$$\\frac{1}{u}=\\frac{1}{48}-\\frac{1}{12}=\\frac{1-4}{48}=-\\frac{3}{48}=-\\frac{1}{16}$$\nSo, $u=-16\\,\\text{cm}$.\nTherefore, the object should be placed 16 cm in front of the lens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines the six lens terms correctly.",
+      "marks": 3
+     },
+     {
+      "text": "Applies lens formula correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Gets $u=-16\\,\\text{cm}$ or states object distance as 16 cm in front of lens.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using mirror formula instead of lens formula.",
+    "Taking object distance as positive in sign convention."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q24",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Control of light entering the eye; retina; eye donation",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 24,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) List the parts of the human eye that control the amount of light entering into it. Explain how they perform this function.\n(b) Write the function of retina in human eye.\n(c) Do you know that the corneal-impairment can be cured by replacing the defective cornea with the cornea of the donated eye? How and why should we organise groups to motivate the community members to donate their eyes after death?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The iris controls the amount of light entering the eye by changing the size of the pupil. In bright light, the iris contracts and the pupil becomes smaller; in dim light, the iris relaxes and the pupil becomes larger. The ciliary muscles help in focusing by changing the curvature of the lens.\n\n(b) The retina is the light-sensitive layer of the eye that receives the image and converts it into nerve impulses, which are sent to the brain through the optic nerve.\n\n(c) Yes, corneal impairment can be cured by corneal transplantation. To motivate eye donation, groups should organise awareness campaigns, talks, posters and community meetings to remove myths and fears about eye donation, explain its usefulness, and encourage people to pledge their eyes after death. This increases the availability of corneas for transplant and helps restore vision to blind people.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Names iris/pupil and explains control of light; may mention ciliary muscles for focusing.",
+      "marks": 2
+     },
+     {
+      "text": "States function of retina as light-sensitive layer converting light into nerve impulses.",
+      "marks": 1
+     },
+     {
+      "text": "Explains eye donation awareness and its importance for corneal transplantation.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying pupil controls light instead of iris.",
+    "Writing that retina focuses light."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q25",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Miscibility of ethanoic acid in water",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In an experiment to study the properties of ethanoic acid, a student takes about 3 mL of ethanoic acid in a dry test tube. He adds an equal amount of distilled water to it and shakes the test tube well. After some time he is likely to observe that",
+   "options": [
+    "a colloid is formed in the test tube.",
+    "the ethanoic acid dissolves readily in water.",
+    "the solution becomes light orange.",
+    "water floats over the surface of ethanoic acid."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Ethanoic acid is completely miscible with water, so it dissolves readily in water.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ethanoic acid dissolves readily in water.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q26",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Reaction of ethanoic acid with sodium hydrogen carbonate",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student takes about 2 mL ethanoic acid in a dry test tube and adds a pinch of sodium hydrogen carbonate to it. He reports the following observations: (i) Immediately a colourless and odourless gas evolves with a brisk effervescence. (ii) The gas turns lime water milky when passed through it. (iii) The gas burns with an explosion when a burning splinter is brought near it. (iv) The gas extinguishes the burning splinter that is brought near it. The correct observations are",
+   "options": [
+    "I, II and III",
+    "II, III and IV",
+    "III, IV and I",
+    "I, II and IV"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The gas evolved is carbon dioxide. It is colourless and odourless, turns lime water milky, and extinguishes a burning splinter.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: I, II and IV.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q27",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Appearance of solid sodium hydroxide",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 27,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "We need 20% aqueous solution of sodium hydroxide for the study of saponification reaction. When we open the lid of the bottle containing solid sodium hydroxide we observe it in which form?",
+   "options": [
+    "Colourless transparent beads",
+    "Small white beads",
+    "White pellets/flakes",
+    "Fine white powder"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Solid sodium hydroxide is observed as white pellets/flakes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: white pellets/flakes.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q28",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Saponification reaction nature and temperature change",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 28,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "While studying saponification reaction, a student measures the temperature of the reaction mixture and also finds its nature using blue/red litmus paper. On the basis of his observations the correct conclusion would be",
+   "options": [
+    "the reaction is exothermic and the reaction mixture is acidic.",
+    "the reaction is endothermic and the reaction mixture is acidic.",
+    "the reaction is endothermic and the reaction mixture is basic.",
+    "the reaction is exothermic and the reaction mixture is basic."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Saponification is exothermic and the reaction mixture becomes basic.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: exothermic and basic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q29",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Salts used to prepare hard water",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 29,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "In a locality, hard water, required for an experiment, is not available. However, the following salts are available in the school laboratory: 1. Sodium sulphate 2. Calcium sulphate 3. Magnesium chloride 4. Sodium chloride 5. Calcium chloride 6. Potassium sulphate. Which of the above salts may be dissolved in water to obtain hard water for the experiment?",
+   "options": [
+    "2, 3 and 5",
+    "1, 2 and 5",
+    "1, 2, 4 and 6",
+    "3 and 5 only"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Hard water contains dissolved salts of calcium and magnesium such as chlorides and sulphates. Therefore, calcium sulphate, magnesium chloride and calcium chloride can be used.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects salts containing calcium/magnesium ions: 2, 3 and 5.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including sodium or potassium salts.",
+    "Thinking all sulphates make water hard."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q30",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Concave mirrors and focal length comparison",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 30,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A student has obtained an image of a well-illuminated distant object on a screen to determine the focal length, $F_1$, of the given spherical mirror. The teacher then gave him another mirror of focal length, $F_2$ and asked him to obtain a focussed image of the same object on the same screen. The student found that in order to focus the same object using the second mirror, he has to move the mirror away from the screen. From this observation it may be concluded that both the spherical mirrors given to the student were (select the correct option)",
+   "options": [
+    "Concave and $F_1<F_2$",
+    "Concave and $F_1>F_2$",
+    "Convex and $F_1<F_2$",
+    "Convex and $F_1>F_2$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "For a distant object, only a concave mirror can form an image on a screen. If the mirror has to be moved away from the screen, the second mirror has a longer focal length. So both mirrors are concave and $F_1<F_2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both mirrors are concave.",
+      "marks": 1
+     },
+     {
+      "text": "Second mirror has greater focal length, so $F_1<F_2$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing convex mirror.",
+    "Reversing the focal-length comparison."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q31",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex lens and focal length from Sun rays",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 31,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A student focussed the Sun rays using an optical device ‘X’ on a screen S as shown. From this it may be concluded that the device ‘X’ is a (select the correct option)",
+   "options": [
+    "Convex lens of focal length 10 cm.",
+    "Convex lens of radius of curvature 20 cm.",
+    "Convex lens of focal length 20 cm.",
+    "Concave mirror of focal length 20 cm."
+   ],
+   "correctOption": 2,
+   "figure": "An optical device X focuses parallel sun rays onto a screen placed 20 cm away from X, so the focal length equals 20 cm. Device X is a convex lens.",
+   "modelAnswer": "Sun rays are parallel rays from a distant object. If they focus on a screen 20 cm from the device, then the device is a convex lens and its focal length is 20 cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: convex lens of focal length 20 cm.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing radius of curvature instead of focal length.",
+    "Selecting concave mirror because it focuses rays."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q32",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Glass slab observations",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 32,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "After tracing the path of a ray of light passing through a rectangular glass slab for four different values of the angle of incidence, a student reported his observations in tabular form as given below:\n\nS.No.  ∠i  ∠r  ∠e\nI 30° 19° 29°\nII 40° 28° 40°\nIII 50° 36° 50°\nIV 60° 40° 59°\n\nThe best observation is",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "correctOption": 3,
+   "figure": "Table of observed angles for refraction through a rectangular glass slab; correct observation should have angle of emergence equal to angle of incidence and angle of refraction less than angle of incidence.",
+   "modelAnswer": "The best observation is IV because the angle of emergence is nearly equal to the angle of incidence, which is expected in a rectangular glass slab.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: IV.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing a row where e is not approximately equal to i.",
+    "Ignoring the rule that $\\angle e \\approx \\angle i$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q33",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Angles in glass slab ray diagram",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 33,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A student traces the path of a ray of light passing through a rectangular glass slab and marks the angle of incidence i, angle of refraction r and angle of emergence e, as shown. The correctly marked angle(s) is/are",
+   "options": [
+    "$\\angle i$ only",
+    "$\\angle e$ only",
+    "$\\angle r$ only",
+    "$\\angle i$ and $\\angle e$"
+   ],
+   "correctOption": 2,
+   "figure": "Ray passing through a rectangular glass slab with i, r and e marked; only angle of refraction is shown correctly with respect to the normal.",
+   "modelAnswer": "Only the angle of refraction is marked correctly with respect to the normal.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: $\\angle r$ only.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Measuring angles from the surface instead of the normal.",
+    "Marking the emergent angle at the wrong face."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q34",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Ray path through prism",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 34,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Study the following diagrams in which the path of a ray of light passing through a glass prism as traced by four students P, Q, R and S is shown. The student who has traced the path correctly is",
+   "options": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "correctOption": 1,
+   "figure": "Four prism ray-tracing diagrams labeled P, Q, R, S; the correct one shows refraction towards the base on entering the prism and away from the normal on leaving, with overall deviation towards the base.",
+   "modelAnswer": "Student Q has traced the path correctly because the ray bends towards the normal while entering the prism and away from the normal while emerging.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: Q.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting a ray that goes straight through the prism.",
+    "Not applying refraction rules at both faces."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q35",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Angle of incidence, emergence and deviation in prism",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 35,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "In the following diagram, the path of a ray of light passing through a glass prism is shown. In this diagram the angle of incidence, the angle of emergence and the angle of deviation respectively are (select the correct option):",
+   "options": [
+    "$X, R$ and $T$",
+    "$Y, Q$ and $T$",
+    "$X, Q$ and $P$",
+    "$Y, Q$ and $P$"
+   ],
+   "correctOption": 3,
+   "figure": "Prism diagram with marked angles X, Y, P, Q, R, T; incidence at first face, emergence at second face, deviation between incident and emergent rays.",
+   "modelAnswer": "The angle of incidence is $Y$, the angle of emergence is $Q$, and the angle of deviation is $P$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: $Y, Q$ and $P$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the deviation angle as an internal angle of the prism.",
+    "Confusing angle of incidence with angle at the prism face."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q36",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Image formation by convex lens at 2F",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 36,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A student is using a convex lens of focal length 10 cm to study the image formation by a convex lens for the various positions of the object. In one of his observations, he may observe that when the object is placed at a distance of 20 cm from the lens, its image is formed at (select the correct option)",
+   "options": [
+    "20 cm on the other side of the lens and is of the same size, real and erect.",
+    "40 cm on the other side of the lens and is magnified, real and inverted.",
+    "20 cm on the other side of the lens and is of the same size, real and inverted.",
+    "20 cm on the other side of the lens and is of the same size, virtual and erect."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "When the object is at $2f$ of a convex lens, the image is formed at $2f$ on the other side, of the same size, real and inverted.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: 20 cm on the other side, same size, real and inverted.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing virtual and erect image at $2f$.",
+    "Thinking image distance becomes 40 cm for object at 20 cm."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q37",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Ray diagram using three rays for convex lens",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 37,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A student is using a convex lens of focal length 18 cm to study the image formation by it for the various positions of the object. He observes that when he places the object at 27 cm, the location of the image is at 54 cm on the other side of the lens. Identify from the following diagram the three rays that are obeying the laws of refraction and may be used to draw the corresponding ray diagram.",
+   "options": [
+    "1, 2 and 4",
+    "1, 3 and 5",
+    "2, 4 and 5",
+    "2, 3 and 4"
+   ],
+   "correctOption": 3,
+   "figure": "Convex lens ray diagram with numbered rays 1 to 5 from object to image; correct rays are those obeying standard refraction rules for convex lens.",
+   "modelAnswer": "Rays 2, 3 and 4 obey the laws of refraction and can be used to draw the ray diagram.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: 2, 3 and 4.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting a ray that does not pass through the optical centre correctly.",
+    "Choosing a ray that does not follow the principal focus rule."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q38",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Microscope operation",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 38,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student has to focus his compound microscope to observe a prepared slide showing different stages of binary fission in Amoeba. The steps he is likely to follow are listed below in a haphazard manner:\n(i) Adjust the diaphragm and the mirror of the microscope so that sufficient light may enter to illuminate the slide.\n(ii) Fix the slide on the stage carefully.\n(iii) Adjust the microscope to high power and focus.\n(iv) Adjust the microscope to low power and focus.\nThe correct sequence of the above steps to observe the slide under the microscope is",
+   "options": [
+    "(i), (ii), (iv), (iii)",
+    "(ii), (i), (iv), (iii)",
+    "(ii), (iv), (i), (iii)",
+    "(i), (iv), (ii), (iii)"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The correct sequence is: fix the slide, adjust light, focus under low power, then shift to high power.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: (ii), (i), (iv), (iii).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Starting with high power first.",
+    "Forgetting to adjust light before focusing."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q39",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Budding in yeast sequence",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 39,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "When you study a slide showing different stages of budding in yeast, you observe the following stages:\n(i) The bud may get separated from the parent body and develop into a new individual.\n(ii) The body of the bud develops and gives rise to another baby bud.\n(iii) A bud comes out in any direction from the body of the parent cell.\n(iv) Thus they may form a colony.\nThe proper sequence of the above stages is",
+   "options": [
+    "(ii), (i), (iii), (iv)",
+    "(ii), (iii), (i), (iv)",
+    "(iii), (ii), (i), (iv)",
+    "(iii), (i), (ii), (iv)"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The correct sequence is $(iii), (i), (ii), (iv)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: $(iii), (i), (ii), (iv)$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Starting with bud development instead of bud formation.",
+    "Putting colony formation before separation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q40",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Homologous and analogous organs",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 40,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Study the following statements: (i) Wings of birds and wings of bats are homologous organs. (ii) Wings of birds and wings of insects are modified forelimbs. (iii) Wings of birds and wings of insects are analogous organs. (iv) Wings of birds and forelimbs of horse are homologous organs. The correct statements are",
+   "options": [
+    "(i) and (ii)",
+    "(ii) and (iii)",
+    "(iii) and (iv)",
+    "(i) and (iv)"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q41",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Homologous structures among vegetables",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 41,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following pairs of two vegetables represents the correct homologous structures?",
+   "options": [
+    "Sweet potato and potato",
+    "Sweet potato and tomato",
+    "Carrot and potato",
+    "Radish and carrot"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2014-q42",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Parts of dicot embryo",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 42,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the following diagram showing the structure of embryo of a dicot seed, what are the parts marked (i), (ii) and (iii) sequentially?",
+   "options": [
+    "Plumule, Cotyledon, Radicle",
+    "Plumule, Radicle, Cotyledon",
+    "Cotyledon, Plumule, Radicle",
+    "Radicle, Plumule, Cotyledon"
+   ],
+   "correctOption": 0,
+   "figure": "Dicot embryo with two cotyledons and embryonic axis; labels (i), (ii), (iii) point respectively to plumule, cotyledon and radicle.",
+   "modelAnswer": "The parts marked $(i)$, $(ii)$ and $(iii)$ are plumule, cotyledon and radicle respectively.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: Plumule, Cotyledon, Radicle.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging plumule and radicle.",
+    "Thinking cotyledon is the embryonic root."
+   ],
+   "alternative": null
+  }
+ ]
+}

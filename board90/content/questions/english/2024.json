@@ -1,0 +1,658 @@
+{
+ "subjectId": "english",
+ "year": 2024,
+ "title": "CBSE Solved Paper 2024 – Class 10 English Language & Literature",
+ "questions": [
+  {
+   "id": "english-2024-q1",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: alternative energy and renewable energy",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the passage carefully and answer the following:\n\n(i) Which statement best describes the difference between renewable energy sources and alternate energy sources?\n(ii) What is the tone of the writer in the lines from para (4)? Rationalise your response in about 40 words.\n(iii) Complete the sentence appropriately: In the past, alternative energy sources were not used much by the consumers because ________.\n(iv) Identify two sets of antonyms from the given options.\n(v) Who is the leader of renewable energy pack and why?\n(vi) Examine, in about 40 words, the difference between geothermal electricity and hydroelectricity.\n(vii) What is the message conveyed by the passage?\n(viii) State whether the statement is True or False: Hydroelectricity as a renewable energy source is used for residential as well as commercial purposes.",
+   "options": [
+    "Renewable energy sources are inexhaustible whereas alternate energy sources could be exhaustible.",
+    "Alternative energy sources are more expensive than renewable energy sources.",
+    "Alternative energy sources are as renewable as renewable energy sources.",
+    "Renewable energy sources are exhaustible but alternative energy sources are inexhaustible."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "(i) **Renewable energy sources are inexhaustible whereas alternate energy sources could be exhaustible.**\n\n(ii) The tone is **optimistic**. The writer shows that alternative energy has become more practical and affordable due to rising demand, better technology, and improved supply chains. This creates a positive and hopeful mood about the future of clean energy.\n\n(iii) In the past, alternative energy sources were not used much by consumers because **the equipment required was too expensive and not practical for consumer use**.\n\n(iv) The two sets of antonyms are **(b) exhaustible and inexhaustible** and **(e) sustainable and exhaustible**.\n\n(v) **Wind energy** is the leader of the renewable energy pack because it is highly efficient and versatile. It can serve both individuals and communities, and can be produced on a small scale as well as on a large scale.\n\n(vi) Geothermal electricity is produced by tapping underground reservoirs of hot water and steam, and it can directly heat and cool buildings. Hydroelectricity is produced by moving water behind a dam, which turns turbines to generate electricity for homes.\n\n(vii) **There are plenty of renewable energy sources that can be used to replace traditional energy sources.**\n\n(viii) **True.** Hydroelectricity is used to power homes, and therefore it can be used for residential as well as commercial purposes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Correct option selected.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Tone identified as optimistic/positive; rationale based on improved feasibility of alternative energy.",
+      "marks": 2
+     },
+     {
+      "text": "(iii) Expensive equipment/not practical for consumer use.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Any two correct antonym pairs identified.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Wind energy named and reason explained.",
+      "marks": 1
+     },
+     {
+      "text": "(vi) Clear distinction between geothermal and hydroelectricity with both processes mentioned.",
+      "marks": 2
+     },
+     {
+      "text": "(vii) Correct takeaway selected.",
+      "marks": 1
+     },
+     {
+      "text": "(viii) Statement judged correctly with reference.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing fossil fuels instead of alternative energy in the comparison.",
+    "Calling alternative energy and renewable energy exactly the same.",
+    "Missing the specific reason for the tone in para (4)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2024-q2",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: mango production and export from India",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the passage carefully and answer the following:\n\n(i) Complete the analogy based on para (1).\n(ii) Fill in the blanks with the appropriate option from those given in brackets based on para (2).\n(iii) Justify in about 40 words: India being the major shareholder in terms of mango production exports only 0.52% of its total production.\n(iv) Based on the table, which three countries were at par with each other in terms of mango import from India in 2019-20?\n(v) The top mango importing country is the U.S.A. State any one inference that can be drawn from this.\n(vi) Select the option that correctly replaces the underlined word, with its most likely antonym: 'bigger challenges'.\n(vii) Why is India described as the largest producer of mangoes in the world? Answer in about 40 words.\n(viii) Which of the following is the main takeaway from the study mentioned in the passage?",
+   "options": [
+    "India needs to produce more mangoes so that more can be exported.",
+    "The UAE imported most mangoes from India in 2019-20.",
+    "India is the largest producer of mangoes and by putting in more efforts, has the potential to be the largest exporter too.",
+    "More study is needed to find ways to increase the export of mangoes from India."
+   ],
+   "correctOption": 2,
+   "figure": "Table of major export destinations of Indian mangoes in 2019-20: U.S.A. 2%, Kuwait 2%, Saudi Arabia 3%, Qatar 6%, Bangladesh 6%, Oman 7%, U.K. 9%, Nepal 24%, United Arab Emirates 33%, Bahrain 2%, Others 6%.",
+   "modelAnswer": "(i) Mango is known as the king of fruits because **of its exceptional taste, cultural significance and numerous good qualities**.\n\n(ii) The statement is a **fact** because it is an **objective detail**.\n\n(iii) India exports only 0.52% of its total mango production because of low export efficiency, high transportation cost, limited shelf life, and strong competition from other mango-producing countries.\n\n(iv) **U.S.A., Kuwait and Bahrain** were at par with each other, each importing **2%** of Indian mango exports.\n\n(v) One inference is that **transportation cost and limited shelf life are major obstacles in exporting mangoes to the U.S.A.**\n\n(vi) **(B) solutions**\n\n(vii) India is described as the largest producer of mangoes because it contributes **46.02% of the total world area** and **45.88% of the total world production** of mangoes.\n\n(viii) **India is the largest producer of mangoes and by putting in more efforts, has the potential to be the largest exporter too.**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Appropriate analogy completed from para 1.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Correct identification of fact and objective detail.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) One or more valid reasons given from the passage.",
+      "marks": 2
+     },
+     {
+      "text": "(iv) Any three countries with 2% share identified correctly.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Any one valid inference based on the passage.",
+      "marks": 1
+     },
+     {
+      "text": "(vi) Correct antonym option chosen.",
+      "marks": 1
+     },
+     {
+      "text": "(vii) Correct explanation using world area and production share.",
+      "marks": 2
+     },
+     {
+      "text": "(viii) Correct main takeaway selected.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing the largest producer with the largest exporter.",
+    "Mentioning only one of the two key figures in part (vii).",
+    "Selecting 'enigmas' instead of 'solutions' for the antonym question."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2024-q3",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Grammar: gap fill, error correction, reported speech, modals and verbs",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Complete any ten of the following twelve tasks, as directed.\n\n(i) Fill in the blank with the correct form of the word in brackets: keep _______ us.\n(ii) Identify the error and supply the correction: 'These ought begin...' \n(iii) Report Amit’s question: 'Will you be going with your family?'\n(iv) Complete the reported speech of Parvaiz’s reply about extra classes.\n(v) Choose the correct adverb: The Servicing Branch ______ sends maturity claim intimations two months in advance.\n(vi) Identify the error and supply correction: 'delay redressal'.\n(vii) Choose the correct option for the error in the line about groundwater.\n(viii) Complete the sentence: The doctor spent months on ______ her until she was finally cured.\n(ix) Report Priyanka’s reply about water and the body.\n(x) Choose the correct option for 'Any person ______ in relation to this publication...'.\n(xi) Complete the slogan: So Let’s ______ A Better Place.\n(xii) Identify the error and supply correction: 'Reproducing, adaptation or translation...'",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **surprising**\n\n(ii) Error: **ought**  Correction: **ought to**\n\n(iii) Amit asked Tanu if/whether she would be going with her family.\n\n(iv) He further added that **they had extra classes during their winter vacation**.\n\n(v) **usually**\n\n(vi) Error: **delay**  Correction: **delayed**\n\n(vii) **(B) continues → continued**\n\n(viii) **(D) treating**\n\n(ix) Priyanka answered in the affirmative and explained that **water is essential for digestion and regulates body temperature**.\n\n(x) **(C) who does any unauthorized act**\n\n(xi) **(C) Make It**\n\n(xii) Error: **adaptation**  Correction: **adapting**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any ten correct answers out of twelve, each carrying 1 mark.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using base form after 'keep' instead of present participle.",
+    "Reporting 'will' without backshifting to 'would'.",
+    "Choosing 'likely' for the insurance claim sentence instead of 'usually'."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2024-q4",
+   "subjectId": "english",
+   "chapterId": "en-letter",
+   "inSyllabus": true,
+   "topic": "Formal letter writing: complaint/request for regular drinking water supply / letter to editor on public park misuse",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) As Sharman Singh of 776, Hemkunt Apartments, Arampur, write a letter to the Director of Jal Board about the acute shortage of clean drinking water and request necessary action.\n\nOR\n\n(b) As Sonam Mehta of 14, Sunrise Apartment, Udaipur, write a letter to the editor of a local daily about the misuse and poor maintenance of the public park in your society, its inconvenience, importance, and suggestions for upkeep.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a) Letter to the Director of Jal Board**\n\n776, Hemkunt Apartments  \nArampur  \n25 February 2024  \nThe Director  \nJal Board  \n[City]\n\n**Subject: Request for regular supply of clean drinking water**\n\nSir/Madam,\n\nI am a resident of Hemkunt Apartments and wish to draw your attention to the irregular and inadequate supply of clean drinking water in our locality. Despite paying taxes regularly, residents are forced to face severe hardship due to sudden disruption in supply without notice.\n\nThe shortage has caused great inconvenience to families, school-going children, and senior citizens. It has also made it difficult to maintain hygiene and carry out daily household work. We request you to take immediate steps to ensure regular, uninterrupted supply of safe drinking water.\n\nKindly look into the matter at the earliest and direct the concerned officials to resolve it.\n\nYours faithfully,  \nSharman Singh\n\n**OR**\n\n**(b) Letter to the Editor**\n\n14, Sunrise Apartment  \nUdaipur  \n25 February 2024  \nThe Editor  \n[Local Daily]  \n[City]\n\n**Subject: Misuse and poor maintenance of the public park**\n\nSir/Madam,\n\nThrough your esteemed newspaper, I wish to highlight the poor condition of the public park in our society. The park is littered, benches are broken, and people misuse the place by damaging plants and creating noise. This has made it unpleasant and unsafe for children and senior citizens.\n\nPublic parks are essential for fresh air, exercise and recreation. The authorities should ensure regular cleaning, fencing, better lighting, proper maintenance, and deployment of a caretaker or security guard.\n\nI hope the concerned officials will take prompt action.\n\nYours truly,  \nSonam Mehta",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format: sender's address, date, receiver, subject, salutation, and closing.",
+      "marks": 1
+     },
+     {
+      "text": "Clear mention of the problem and its impact on residents/public.",
+      "marks": 2
+     },
+     {
+      "text": "Appropriate request/suggestions for action and improvement.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting the subject line and proper formal letter format.",
+    "Writing a complaint without specific consequences for residents.",
+    "Not matching the tone of a formal civic complaint/request."
+   ],
+   "alternative": {
+    "stem": "As Sonam Mehta, write a letter to the editor highlighting the condition of the public park, inconvenience to residents, importance of parks, and measures for upkeep.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See main answer above.",
+    "markingPoints": [
+     {
+      "text": "Appropriate letter format and address.",
+      "marks": 1
+     },
+     {
+      "text": "Problem stated with supporting details.",
+      "marks": 2
+     },
+     {
+      "text": "Importance of public parks and practical suggestions given.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2024-q5",
+   "subjectId": "english",
+   "chapterId": "en-paragraph",
+   "inSyllabus": true,
+   "topic": "Analytical paragraph on obesity trends or life expectancy trends",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) Based on the graph given below, write an analytical paragraph, in about 120 words, analysing the percentage of overweight Indians and suggesting possible solutions.\n\nOR\n\n(b) Based on the data given below, write an analytical paragraph, in about 120 words, analysing the projected life expectancy of men and women over a period of time and assessing the possible causes.",
+   "options": null,
+   "correctOption": null,
+   "figure": "For option (a): Bar graph/table showing percentage of overweight people. Children: 2.1 (2015-17) to 3.4 (2019-21); Men: 18.9 to 22.9; Women: 20.6 to 24. For option (b): Projected Life Expectancy 2001-2025 table. Men: 63.8, 65.8, 67.8, 68.8, 69.8. Women: 66.1, 68.1, 69.8, 71.1, 72.3.",
+   "modelAnswer": "**(a) Analytical paragraph on obesity**\n\nThe graph shows a worrying rise in overweight cases among Indians from 2015-17 to 2019-21. Among children, the percentage increased from 2.1% to 3.4%, indicating an early threat of obesity. The figure for men rose from 18.9% to 22.9%, while women showed a similar increase from 20.6% to 24%, making women the most affected group in both periods. This steady rise suggests unhealthy eating habits, sedentary lifestyles and low physical activity. Fast food consumption, screen time and stress may also contribute to this trend. To control obesity, people should follow a balanced diet, exercise regularly, reduce junk food intake and adopt healthier routines. Awareness programmes and school-level fitness activities can also help.\n\n**OR**\n\n**(b) Analytical paragraph on life expectancy**\n\nThe data shows a steady improvement in the projected life expectancy of both men and women from 2001-2005 to 2021-2025. Men’s life expectancy rises from 63.8 years to 69.8 years, while women’s increases from 66.1 years to 72.3 years. Women consistently outlive men in every period, and the gap remains visible throughout. This upward trend suggests better healthcare, improved nutrition, sanitation, awareness and living conditions. The rise may also be linked to declining mortality rates and medical advances. However, the comparatively lower life expectancy of men may be due to stress, hard physical work, unhealthy habits or riskier lifestyles. Overall, the data reflects positive socio-economic development.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Clear introduction identifying the trend in the data.",
+      "marks": 1
+     },
+     {
+      "text": "Accurate comparison of figures from both time periods or across genders.",
+      "marks": 2
+     },
+     {
+      "text": "Logical causes/interpretation and sensible suggestions or assessment.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing the graph without comparing the years or groups.",
+    "Missing the specific numerical trend shown in the data.",
+    "Writing a purely suggestive paragraph without analysis."
+   ],
+   "alternative": {
+    "stem": "Analytical paragraph on projected life expectancy of men and women over time and possible causes.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See main answer above.",
+    "markingPoints": [
+     {
+      "text": "Trend clearly described with correct figures.",
+      "marks": 2
+     },
+     {
+      "text": "Comparison between men and women made accurately.",
+      "marks": 2
+     },
+     {
+      "text": "Possible causes of the trend assessed logically.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2024-q6",
+   "subjectId": "english",
+   "chapterId": "ff-glimpses-of-india",
+   "inSyllabus": true,
+   "topic": "Literature extract: 'Glimpses of India' (Tea from Assam) OR 'The Thief's Story'",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 6,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the given extract and answer the questions for any one of the two:\n\n(a) From *Glimpses of India – Tea from Assam*: Rajvir admires the scenery as the train leaves the station and the tea gardens spread across the landscape.\n\n(i) State any one inference about Rajvir from the given context.\n(ii) State True or False: The reason Rajvir was interested in the beautiful scenery was that the detective book he was reading was not interesting.\n(iii) Elaborate in about 40 words why people from big cities are fascinated by natural beauty and greenery, with reference to the extract.\n(iv) Which phrase would correctly substitute 'doll-like figures'?\n\nOR\n\n(b) From *The Thief’s Story*: Hari Singh reflects on the theft and on losing the chance to learn from Anil.\n\n(i) Which option is NOT a reason why Hari Singh thinks he would not be able to write whole sentences?\n(ii) Why is Hari Singh’s tone filled with remorse and regret? Answer in about 40 words.\n(iii) What do you infer about Hari Singh from the statement: 'Whole sentences, I knew, could one day bring me more than a few hundred rupees.'\n(iv) State True or False: The reason Hari Singh was filled with guilt was because Anil trusted him.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a) Tea from Assam**\n\n(i) Rajvir appears to be observant and appreciative of nature. He is curious and enjoys scenic beauty.\n\n(ii) **False**.\n\n(iii) People living in big cities are often drawn to greenery because their surroundings are usually crowded and polluted. Natural beauty provides peace, freshness and relief from the stress of urban life.\n\n(iv) The phrase could be replaced by **small figures** / **tiny workers** / **miniature figures**.\n\n**OR**\n\n**(b) The Thief's Story**\n\n(i) **(D) He had no money to take admission in school.**\n\n(ii) Hari Singh feels remorseful because he realises he has lost a chance to improve his life. He no longer has Anil’s guidance, food, shelter, or the opportunity to learn to read and write properly.\n\n(iii) The statement shows that Hari Singh is intelligent and ambitious. He understands the value of education and knows that learning can change his life more than stealing small amounts of money.\n\n(iv) **True**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one correct inference from the chosen extract.",
+      "marks": 1
+     },
+     {
+      "text": "One true/false response or MCQ response correct.",
+      "marks": 1
+     },
+     {
+      "text": "One explanatory answer in 40 words with textual reference.",
+      "marks": 2
+     },
+     {
+      "text": "Appropriate phrase/substitution or inference identified.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up the two extract options.",
+    "Giving a vague inference without tying it to the extract.",
+    "For the Thief's Story, saying Hari Singh regrets only the stolen money rather than the loss of education and guidance."
+   ],
+   "alternative": {
+    "stem": "OR extract from The Thief's Story with its sub-questions.",
+    "options": [
+     "Anil would not be there to teach him.",
+     "He had robbed Anil and left.",
+     "He would not go back to Anil to learn.",
+     "He had no money to take admission in school."
+    ],
+    "correctOption": 3,
+    "modelAnswer": "See main answer above.",
+    "markingPoints": [
+     {
+      "text": "Correct option selected.",
+      "marks": 1
+     },
+     {
+      "text": "Explanation of remorse/regret based on loss of education and trust.",
+      "marks": 2
+     },
+     {
+      "text": "Inference and true/false answered correctly.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2024-q7",
+   "subjectId": "english",
+   "chapterId": "po-how-to-tell-wild-animals",
+   "inSyllabus": true,
+   "topic": "Literature extract: How to Tell Wild Animals OR The Trees",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 7,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the given extract and answer the questions for any one of the two:\n\n(a) From *How to Tell Wild Animals*:\n\nThe true Chameleon is small, a lizard sort of thing...\n\n(i) Fill in the blank with one word: the speaker refers to _______ as the characteristic trait of a true Chameleon.\n(ii) What does the speaker mean when he says, 'A lizard sort of thing'?\n(iii) Which option best describes the speaker's disposition while describing the Chameleon?\n(iv) Comment on the poet’s use of language in these lines. Answer in about 40 words.\n\nOR\n\n(b) From *The Trees*:\n\n'My head is full of whispers / Which tomorrow will be silent. / Listen. The glass is breaking...'\n\n(i) Identify the figure of speech used in the line: 'The Trees are stumbling forward into the night'.\n(ii) Explain the significance of the line: 'The moon is broken like a mirror, its pieces flash now in the crown of the tallest Oak.' Answer in about 40 words.\n(iii) Complete the sentence with the appropriate option. In the third line, the word 'Listen' is used to _______.\n(iv) What does the line 'My head is full of whispers which tomorrow will be silent' tell us about the poet’s state of mind?",
+   "options": [
+    "indifferent",
+    "playful",
+    "dismissive",
+    "respectful"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "**(a) How to Tell Wild Animals**\n\n(i) **invisibility**\n\n(ii) The speaker means that the chameleon resembles a lizard in appearance and body shape.\n\n(iii) **(B) playful**\n\n(iv) The poet uses humorous, simple and playful language. The lines create a light-hearted picture of the chameleon and make the description amusing for the reader.\n\n**OR**\n\n**(b) The Trees**\n\n(i) **Personification**\n\n(ii) The line symbolises the breaking of barriers and the beginning of freedom. The moon’s broken image suggests change, while the light on the oak shows nature moving into a new, liberated state.\n\n(iii) **(C) emphasize listening carefully as a change is about to take place.**\n\n(iv) The line shows that the poet is in a restless, anxious and thoughtful state. Her mind is full of suppressed thoughts that will disappear by tomorrow.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "One one-word answer correct.",
+      "marks": 1
+     },
+     {
+      "text": "One explanation of the poetic phrase correct.",
+      "marks": 1
+     },
+     {
+      "text": "MCQ option correct or figure of speech correct.",
+      "marks": 1
+     },
+     {
+      "text": "One interpretive response about language or poet’s state of mind.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating 'invisibility' as a general feature rather than the chameleon’s trait in the poem.",
+    "Identifying 'Listen' as merely filler instead of a signal of change.",
+    "Missing personification in 'The Trees are stumbling forward'."
+   ],
+   "alternative": {
+    "stem": "OR extract from The Trees with its sub-questions.",
+    "options": [
+     "serve no purpose but to complete the sentence.",
+     "emphasize listening carefully to the sound of glass breaking.",
+     "emphasize listening carefully as a change is about to take place.",
+     "make the reader more attentive."
+    ],
+    "correctOption": 2,
+    "modelAnswer": "See main answer above.",
+    "markingPoints": [
+     {
+      "text": "Figure of speech identified correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Significance explained clearly.",
+      "marks": 2
+     },
+     {
+      "text": "Correct option chosen and poet’s state of mind interpreted.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2024-q8",
+   "subjectId": "english",
+   "chapterId": "po-amanda",
+   "inSyllabus": true,
+   "topic": "Short answers from prose and poetry (answer any four of five)",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 12,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer any four of the following five questions in 40-50 words each:\n\n(i) What idea does the Postmaster come up with? What did he do to stick to his resolution? (A Letter to God)\n(ii) Briefly bring out the contrast between the young seagull’s initial attempts to fly and his first successful flight. (His First Flight)\n(iii) Explain why Amanda wants to be an orphan. Refer to the given lines from the poem. (Amanda!)\n(iv) The most laid back individuals become converts to the life of high-energy adventure. Elaborate with reference to Coorg. (Glimpses of India)\n(v) Bring out the central idea of the poem, ‘The Tale of Custard the Dragon’.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The Postmaster decides to collect money to help Lencho, so that his faith in God is not shaken. He contributes some of his own money and asks his colleagues and friends to donate. They manage to send Lencho a small amount in an envelope.\n\n(ii) Initially, the young seagull is afraid to fly and does not trust his wings. He keeps crying and remains on the ledge. In his first successful flight, hunger forces him to leap, and once airborne, fear turns into excitement and joy.\n\n(iii) Amanda wants to be an orphan because she longs for peace, freedom and silence. She wants to roam the streets alone, enjoy soft dust under her feet and escape constant instructions and restrictions from adults.\n\n(iv) Coorg’s natural beauty and adventurous activities can inspire even calm people. The place offers river rafting, trekking, rock climbing and many other exciting experiences amid lush greenery, making visitors feel energetic and adventurous.\n\n(v) The central idea of the poem is that real courage does not depend on appearance. Custard seems timid, but he proves brave in danger. The poem also satirises boastfulness and praises humility and true heroism.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Relevant answer with textual support for each chosen sub-question.",
+      "marks": 3
+     },
+     {
+      "text": "Any four well-written responses; each response carries equal credit.",
+      "marks": 12
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing answers outside the 40-50 word limit by making them too brief or too long.",
+    "Confusing the Postmaster’s role with Lencho’s actions.",
+    "Stating only the plot of 'The Tale of Custard the Dragon' without the central message."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2024-q9",
+   "subjectId": "english",
+   "chapterId": "fp-the-book-that-saved-the-eart",
+   "inSyllabus": true,
+   "topic": "Short answers: A Triumph of Surgery / The Making of a Scientist / The Book That Saved the Earth",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 6,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer any two out of the three questions in 40-50 words each:\n\n(i) What does Mr. Herriot mean by 'happy period' for himself and his partners? Explain. (A Triumph of Surgery)\n(ii) Justify how Ebright’s mother played an important part in his becoming a scientist. (The Making of a Scientist)\n(iii) A well known book of nursery rhymes saved the world from a Martian invasion. Comment with reference to ‘The Book that Saved the Earth’.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) By the 'happy period', Mr. Herriot means the time when Tricki stayed at the surgery and recovered. During that period, the staff enjoyed caring for him, and the dog gradually became healthy through discipline, exercise and proper diet.\n\n(ii) Ebright’s mother encouraged his scientific growth by buying him telescopes, microscopes and other equipment. She also took him on trips and helped him learn. Her support, interest and encouragement played a major role in shaping his curiosity and scientific temperament.\n\n(iii) In the play, the Martians mistake the book of nursery rhymes, *Mother Goose*, for a serious guide to Earth. Their misunderstanding of the harmless rhymes leads them to draw false conclusions, and this confusion helps prevent their invasion of Earth.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any two answers attempted with relevant content from the text.",
+      "marks": 6
+     },
+     {
+      "text": "Each answer should show understanding, not just summary.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering all three briefly instead of any two with sufficient depth.",
+    "Forgetting that 'happy period' refers to Tricki’s stay at the surgery.",
+    "Saying the nursery rhyme book literally defended Earth instead of explaining the Martians' misunderstanding."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2024-q10",
+   "subjectId": "english",
+   "chapterId": "ff-the-sermon-at-benares",
+   "inSyllabus": true,
+   "topic": "Long answer: compare Valli's desire and Mandela's vision or speech on dealing with loss",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 6,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Answer any one of the following two questions in 100-120 words:\n\n(a) A desire is more personal whereas a vision has broader connotations. Compare Valli’s desire and Mandela’s vision and how they are respectively fulfilled.\n\nOR\n\n(b) Prepare a speech on 'How to Deal with Loss - Personal or Material', with reference to the common themes in John Berryman’s 'The Ball Poem' and 'A Sermon at Benaras'.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a) Comparison of Valli and Mandela**\n\nValli’s desire is simple, personal and rooted in curiosity. She wants to ride the bus and experience the world beyond her narrow surroundings. She plans carefully, saves money and achieves her wish through determination and courage. Mandela’s vision, however, is larger and collective. He dreams of freedom, equality and the end of apartheid for his nation. Unlike Valli’s individual goal, Mandela’s vision involves sacrifice, struggle and leadership for the welfare of all. Both characters are determined, but their aims differ in scale. Valli fulfils her desire through self-reliance, while Mandela fulfils his vision through years of struggle and commitment to justice.\n\n**OR**\n\n**Speech on dealing with loss**\n\nGood morning everyone. Today, I’d like to discuss how literature teaches us to deal with loss, whether personal or material. In *The Ball Poem*, the boy learns that material loss, though painful, is a part of growing up, and one must develop emotional strength to move on. In *A Sermon at Benaras*, the Buddha teaches that grief is natural, but suffering can be overcome by understanding the truth of life and accepting that death is universal. Both texts remind us that loss is unavoidable, but acceptance, wisdom and courage help us heal. To conclude, I’d like to say that loss should make us stronger and more compassionate. Thank you.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Clear comparison of personal desire and broader vision.",
+      "marks": 2
+     },
+     {
+      "text": "Relevant reference to both texts and their fulfilment.",
+      "marks": 2
+     },
+     {
+      "text": "Well-structured response with conclusion and expression.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating Mandela’s vision as a personal goal rather than a national struggle.",
+    "Ignoring the theme of self-reliance in Valli’s story.",
+    "In the speech option, discussing only one text instead of both."
+   ],
+   "alternative": {
+    "stem": "Speech on how to deal with loss with reference to The Ball Poem and A Sermon at Benaras.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See main answer above.",
+    "markingPoints": [
+     {
+      "text": "Opening, thematic comparison, and concluding statement included.",
+      "marks": 2
+     },
+     {
+      "text": "Both texts discussed accurately.",
+      "marks": 2
+     },
+     {
+      "text": "Clear speech format and tone.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2024-q11",
+   "subjectId": "english",
+   "chapterId": "fp-the-necklace",
+   "inSyllabus": true,
+   "topic": "Long answer: diary entry as Griffin / character arc of Matilda",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 6,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Answer any one of the following two questions in 100-120 words:\n\n(a) Imagine Griffin’s conscience pricks him and he decides to write a diary entry about misusing science and endangering society, in the context of his own experience.\n\nOR\n\n(b) Trace the character arc of Matilda in Guy De Maupassant’s ‘The Necklace’, in about 120 words.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a) Diary entry as Griffin**\n\nToday, a heavy burden rests on my conscience. My scientific knowledge, which should have benefited humanity, became a tool for selfishness and chaos. In my pursuit of invisibility, I disregarded ethics and placed society at risk. I used science not to serve mankind, but to satisfy my own ambition and escape consequences. My experiments created fear and disorder, proving that knowledge without responsibility can turn destructive. I now realise that science is a powerful force, and if misused, it can endanger others as well as the one who wields it. I must remember that discovery and morality must walk together. I hope this lesson serves as a warning to me and to all who value scientific progress.\n\n**OR**\n\n**(b) Character arc of Matilda**\n\nMatilda begins as an unhappy woman who feels trapped by her modest life and dreams of wealth, luxury and admiration. Her vanity and dissatisfaction lead her to borrow a necklace to appear rich at a ball. When she loses it, her life changes drastically. She and her husband suffer years of hardship to repay the debt. Through this ordeal, Matilda matures from a proud, beautiful but restless woman into someone hardened by responsibility and sacrifice. Ironically, the final revelation that the necklace was fake exposes the waste caused by her pride. Her character arc shows the devastating cost of vanity and the painful journey from illusion to reality.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "If diary entry is chosen: clear first-person voice, confession, and moral reflection.",
+      "marks": 3
+     },
+     {
+      "text": "If character arc is chosen: beginning, turning point, hardship, and transformation explained.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing a summary instead of a diary entry in first person.",
+    "Forgetting Matilda’s vanity as the starting point of her arc.",
+    "Not linking Griffin’s scientific power to ethical responsibility."
+   ],
+   "alternative": {
+    "stem": "Trace the character arc of Matilda in The Necklace.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See main answer above.",
+    "markingPoints": [
+     {
+      "text": "Matilda’s dissatisfaction and vanity described.",
+      "marks": 2
+     },
+     {
+      "text": "The loss of the necklace and years of suffering explained.",
+      "marks": 2
+     },
+     {
+      "text": "Transformation and irony of the ending highlighted.",
+      "marks": 2
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1294 @@
+{
+ "subjectId": "sst",
+ "year": 2017,
+ "title": "CBSE Social Science Solved Paper 2017 (Outside Delhi)",
+ "questions": [
+  {
+   "id": "sst-2017-q1",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Meaning of begar",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is the meaning of ‘Begar’?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "‘Begar’ refers to forced labour done without any payment or compensation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines begar as forced labour without payment/compensation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing it as a tax or rent",
+    "Confusing it with bonded labour in a general sense without mentioning unpaid labour"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q2",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Best variety of iron ore",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name the best variety of iron-ore found in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Magnetite is the best variety of iron ore found in India.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States magnetite as the best variety of iron ore.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering hematite",
+    "Writing only ‘iron ore’ without the variety"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q3",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Support for democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why is there an overwhelming support to democracy all over the world? Explain one reason.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "There is overwhelming support for democracy because it provides a platform for the peaceful resolution of conflicts and protects the rights and freedoms of individuals.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions peaceful resolution of conflicts / protection of rights and freedoms as a reason for support to democracy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving features of democracy instead of the reason for support",
+    "Writing more than one reason but not explaining any one clearly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q4",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Money as medium of exchange",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How does the use of money make it easier to exchange things? Give an example.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Money makes exchange easier because it acts as a medium of exchange. For example, if a person wants to buy a pen, they can pay money instead of exchanging another item for it.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that money acts as a medium of exchange.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only barter system",
+    "Not giving an example"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q5",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Maximum retail price on packets",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How is the maximum retail price printed on packets beneficial for you?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Question is out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q6",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Violation of consumer’s right to choose",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Give an example of violation of consumer’s right to choose.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Question is out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q7",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Meaning of democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Explain the meaning of democracy.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Democracy is a form of government in which power is vested in the hands of the people, and citizens participate in decision-making.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines democracy as rule by the people / power vested in the people.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that democracy has elections",
+    "Confusing democracy with republic or monarchy"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q8",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Political party growing out of a movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name any one political party of India which grew out of a movement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Question is out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q9",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Pressure groups and movements",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How do pressure groups and movements strengthen democracy? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Question is out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q10",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Loan activities of banks",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain any three loan activities of banks in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Banks in India undertake several loan activities to meet the financial needs of different sectors:\n\n1. Agricultural loans: Banks provide loans to farmers for agricultural purposes, such as buying seeds, fertilisers and machinery.\n2. Educational loans: Banks give loans to students for pursuing higher education, which can be repaid after they start earning.\n3. Home loans: Banks provide loans for purchasing or constructing houses, generally repaid through EMIs.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one valid loan activity explained.",
+      "marks": 1
+     },
+     {
+      "text": "Any second valid loan activity explained.",
+      "marks": 1
+     },
+     {
+      "text": "Any third valid loan activity explained.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving deposit activities instead of loan activities",
+    "Listing loans without explanation",
+    "Repeating the same type of loan in different words"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q11",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "COPRA redressal machinery",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Analyse the importance of the three-tier judicial machinery under Consumer Protection Act (COPRA), 1986 for redressal of consumer disputes.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Question is out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q12",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "MNCs and interlinking of production",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How do Multi-National Corporations (MNCs) interlink production across countries? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "MNCs interlink production across countries in the following ways:\n\n1. They establish global supply chains by sourcing raw materials, components and services from different countries.\n2. They set up subsidiaries or branches in different countries to carry out various stages of production and distribution.\n3. For example, Apple sources memory chips, screens and batteries from countries like China and South Korea, manufactures in countries like China and India, and sells its products worldwide.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains global supply chain / sourcing from different countries.",
+      "marks": 1
+     },
+     {
+      "text": "Explains subsidiaries/branches across countries.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a suitable example such as Apple.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that MNCs operate in many countries",
+    "Giving an irrelevant example",
+    "Not explaining the link between production stages across countries"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q13",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Problems in iron and steel production",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why are we not able to perform to our full potential in the production of iron and steel in India? Explain any three reasons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Question is out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q14",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Growth of tourism industry",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "‘Tourism industry in India has grown substantially over the last three decades.’ Support the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The tourism industry in India has grown substantially due to:\n\n1. Government promotion of India as a tourist destination through campaigns like ‘Incredible India.’\n2. Growth of the middle class and increased disposable income, which has increased domestic tourism.\n3. Development of infrastructure such as airports, highways and hotels, which has supported tourism growth.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions government promotion/campaigns.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions rise in middle-class income or domestic tourism.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions infrastructure development.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing general benefits of tourism instead of reasons for growth",
+    "Mentioning only foreign tourists",
+    "Not linking tourism growth to infrastructure"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q15",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Social diversity in democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How is social diversity accommodated in democracy? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Social diversity is accommodated in democracy through:\n\n1. Equality and non-discrimination: Democracy ensures that all individuals are treated equally before the law.\n2. Representation of diverse groups: Political parties and leaders represent different social groups and work for their welfare.\n3. Respect for pluralism: Democracies make space for different castes, religions and linguistic groups, as seen in India’s diverse political representation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions equality and non-discrimination.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions equal treatment before law.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions representation/respect for diverse groups with an example.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about reservation without explaining democracy",
+    "Using vague terms like ‘unity’ without showing how diversity is accommodated"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q16",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Durg-Bastar-Chandrapur iron ore belt",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe any three characteristics of the Durg-Bastar-Chandrapur Iron-ore belt in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Durg-Bastar-Chandrapur iron-ore belt has the following characteristics:\n\n1. The range of hills comprises 14 deposits of super high-grade hematite iron ore.\n2. It has the best physical properties needed for steel making.\n3. The iron ore from these mines is exported to Japan and South Korea via Vishakhapatnam port.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that the belt has 14 deposits of super high-grade hematite ore.",
+      "marks": 1
+     },
+     {
+      "text": "States that it has good physical properties for steel making.",
+      "marks": 1
+     },
+     {
+      "text": "States export through Vishakhapatnam port / any other valid characteristic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing this belt with another iron ore belt",
+    "Writing location without characteristics",
+    "Spelling Vishakhapatnam incorrectly is acceptable if otherwise clear"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q17",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Values expected from democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "On the basis of which values will it be a fair expectation that democracy should produce a harmonious social life? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "It is fair to expect democracy to produce a harmonious social life on the basis of:\n\n1. Equality: Everyone is treated with equal rights and opportunities, which creates unity.\n2. Justice: Fair and equitable application of laws helps resolve conflicts peacefully.\n3. Respect for diversity: Democracy values different religions, castes, genders and social backgrounds, creating inclusivity and harmony.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains equality as a democratic value leading to harmony.",
+      "marks": 1
+     },
+     {
+      "text": "Explains justice/fairness as a democratic value leading to harmony.",
+      "marks": 1
+     },
+     {
+      "text": "Explains respect for diversity as a democratic value leading to harmony.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing features of democracy instead of values",
+    "Not explaining the link between value and harmony"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q18",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Role of business classes in Civil Disobedience Movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Evaluate the role of business classes in the ‘Civil Disobedience Movement’.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The business classes played an important role in the Civil Disobedience Movement. They supported the boycott of foreign goods and promoted swadeshi products. They also provided financial support and participated in protests and demonstrations. However, some business groups were critical of the movement and continued to support the British government.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States support for boycott of foreign goods / promotion of swadeshi.",
+      "marks": 1
+     },
+     {
+      "text": "States financial support or active participation in protests.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions that some business classes were critical / not fully supportive.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying all business classes fully supported the movement",
+    "Confusing Civil Disobedience Movement with Non-Cooperation Movement",
+    "Ignoring the mixed response of business groups"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q19",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Withdrawal of Non-Cooperation Movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why did Gandhiji decide to withdraw the ‘Non-Cooperation Movement’ in February, 1922? Explain any three reasons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Gandhiji withdrew the Non-Cooperation Movement in February 1922 because:\n\n1. The Chauri Chaura incident turned violent and a police station was set on fire, leading to the death of policemen.\n2. Many Congress members felt the movement was tiresome and unnecessary, as they wanted to contest elections.\n3. Gandhiji felt the movement needed to be reorganised and strengthened before it could continue.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions Chauri Chaura violence as a reason.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions dissatisfaction of some Congress members / election issue.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions need to reorganise/strengthen the movement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying it was stopped because it had achieved independence",
+    "Writing the Rowlatt Act as the reason for withdrawal",
+    "Missing the violent incident entirely"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q20",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Economic hardships in Europe in the 1830s",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe any three economic hardships faced by Europe in the 1830s.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Europe faced several economic hardships in the 1830s, such as:\n\n1. Unemployment, migration and price rise.\n2. The impact of the Industrial Revolution, which displaced workers and weakened traditional industries.\n3. The failure of banks and financial institutions, which caused a credit crunch and decline in investment.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions unemployment, migration or price rise.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions impact of Industrial Revolution / displacement of workers / decline of traditional industries.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions bank failures / credit crunch / decline in investment.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing political problems instead of economic hardships",
+    "Giving the same point in different words",
+    "Not restricting the answer to the 1830s"
+   ],
+   "alternative": {
+    "stem": "Describe any three problems faced by the French in the sphere of education in Vietnam.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the syllabus.",
+    "markingPoints": [
+     {
+      "text": "Question is out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2017-q21",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Positive effects of globalisation on India",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Analyse any five positive effects of globalisation on the Indian economy.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Globalisation has had several positive effects on the Indian economy:\n\n1. Increased foreign investment has boosted economic growth.\n2. Greater competition among Indian companies has improved efficiency and productivity.\n3. Indian companies have gained access to new markets, increasing exports and foreign exchange earnings.\n4. Technology transfer from developed countries has improved the quality of Indian products.\n5. New jobs have been created in sectors like IT, BPO and manufacturing, reducing unemployment.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Increased foreign investment boosts growth.",
+      "marks": 1
+     },
+     {
+      "text": "Greater competition improves efficiency and productivity.",
+      "marks": 1
+     },
+     {
+      "text": "Access to new markets increases exports/foreign exchange.",
+      "marks": 1
+     },
+     {
+      "text": "Technology transfer improves quality.",
+      "marks": 1
+     },
+     {
+      "text": "Job creation in IT/BPO/manufacturing reduces unemployment.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing only negative effects of globalisation",
+    "Writing points not linked to India",
+    "Not explaining the effect on the economy"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q22",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Collective belonging in the freedom movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How was the sense of collective belonging developed during the freedom movement? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The sense of collective belonging was developed during the freedom movement in several ways:\n\n1. Nationalist leaders like Gandhi, Nehru and Subhas Chandra Bose united people from different regions and backgrounds for independence.\n2. Mass movements such as the Non-Cooperation Movement, Salt March and Quit India Movement brought people together against colonial rule.\n3. National symbols and slogans like the tricolour and ‘Vande Mataram’ created pride and unity.\n4. Literature, speeches and patriotic songs inspired shared emotions and national consciousness.\n5. Participation of students, workers, peasants and women created a common identity in the struggle.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions nationalist leaders creating unity.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions mass movements creating shared struggle.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions national symbols and slogans.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions literature/speeches/songs inspiring unity.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions participation of different sections of society.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing events without explaining how they created belonging",
+    "Using only one example",
+    "Confusing national unity with political organisation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q23",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "International trade and economic development",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“The advancement of international trade of a country is an index of its economic development.’’ Justify the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The statement is justified because advancement in international trade reflects a country’s economic progress:\n\n1. International trade opens larger markets for goods and services, leading to higher production, employment and income.\n2. It integrates the country with the global market and encourages new technologies, ideas and better practices.\n3. It promotes diversification of industries and a more balanced economy by reducing dependence on a few sectors.\n4. It brings foreign exchange earnings through exports, which help finance imports and development projects.\n\nHowever, trade alone cannot fully measure development; income distribution, social indicators and sustainability must also be considered.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "International trade expands market and increases production/employment/income.",
+      "marks": 1
+     },
+     {
+      "text": "Global market integration brings technology/ideas and improves competitiveness.",
+      "marks": 1
+     },
+     {
+      "text": "Trade promotes diversification and balanced growth.",
+      "marks": 1
+     },
+     {
+      "text": "Exports earn foreign exchange for development.",
+      "marks": 1
+     },
+     {
+      "text": "Adds that trade alone is not a complete index of development.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only advantages of trade without linking to development",
+    "Ignoring the qualifier that trade alone is not sufficient",
+    "Confusing internal trade with international trade"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q24",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "French Revolution and nationalism",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "“The first clear expression of nationalism came with the ‘French Revolution’ in 1789.’’ Examine the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The statement is broadly valid because the French Revolution was a major turning point in the rise of nationalism:\n\n1. It challenged the absolute monarchy and promoted the idea of a nation governed by the people.\n2. It introduced the idea of popular sovereignty and national identity.\n3. The revolutionary ideals of liberty, equality and fraternity inspired people across Europe.\n4. It created a sense of collective belonging among the French through shared laws, symbols and institutions.\n5. However, nationalism existed in some form even before 1789, and later movements in America, Italy and Germany also contributed to its development.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains challenge to monarchy and rise of nation-state/people’s rule.",
+      "marks": 1
+     },
+     {
+      "text": "Explains popular sovereignty/national identity.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions ideals of liberty, equality and fraternity inspiring nationalism.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions collective belonging among the French.",
+      "marks": 1
+     },
+     {
+      "text": "Adds a balanced note that nationalism existed before or developed further elsewhere.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating the French Revolution as the only source of nationalism",
+    "Listing events without explaining their nationalist significance",
+    "Confusing nationalism with patriotism alone"
+   ],
+   "alternative": {
+    "stem": "Examine the reasons that forced America to withdraw from the Vietnam war.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the syllabus.",
+    "markingPoints": [
+     {
+      "text": "Question is out of the syllabus.",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2017-q25",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Liberalisation and its effects",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What is liberalisation? Describe any four effects of liberalisation on the Indian economy.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Liberalisation refers to the process of opening up the economy to foreign investment and reducing government control over various sectors.\n\nIts effects on the Indian economy include:\n1. Increased foreign investment.\n2. Greater competition among Indian companies, improving efficiency and productivity.\n3. Access to new technologies from developed countries, improving product quality.\n4. Expansion of the services sector, especially IT and BPO, creating jobs and foreign exchange.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines liberalisation as opening the economy and reducing government control.",
+      "marks": 1
+     },
+     {
+      "text": "Effect 1: increased foreign investment.",
+      "marks": 1
+     },
+     {
+      "text": "Effect 2: greater competition improves efficiency/productivity.",
+      "marks": 1
+     },
+     {
+      "text": "Effect 3: access to new technologies improves quality.",
+      "marks": 1
+     },
+     {
+      "text": "Effect 4: expansion of services sector / IT-BPO / jobs.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing liberalisation with privatisation or globalisation",
+    "Giving more than four effects but not explaining them",
+    "Writing only positive or only negative consequences"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q26",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Reform of political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Suggest any five effective measures to reform political parties.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Effective measures to reform political parties include:\n\n1. Internal democracy: Parties should follow democratic procedures in internal functioning and decision-making.\n2. Transparency: Parties should disclose their funding sources and expenditure.\n3. Electoral reforms: The election process should be reformed to curb money and muscle power.\n4. Decentralisation: Power should be delegated to lower levels to increase participation and accountability.\n5. Education and awareness: Parties should educate people about their policies and programmes to encourage informed participation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Internal democracy in parties.",
+      "marks": 1
+     },
+     {
+      "text": "Transparency in funding/expenditure.",
+      "marks": 1
+     },
+     {
+      "text": "Electoral reforms to curb money/muscle power.",
+      "marks": 1
+     },
+     {
+      "text": "Decentralisation of power within parties.",
+      "marks": 1
+     },
+     {
+      "text": "Education/awareness among public and members.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only ideal suggestions without linking to party reform",
+    "Repeating the same reform in different words",
+    "Listing government reforms instead of party reforms"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q27",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Characteristics of democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 27,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe any five characteristics of democracy.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The characteristics of democracy include:\n\n1. Rule of law: Everyone is equal before the law.\n2. Equality: All citizens have equal rights and opportunities.\n3. Freedom: Democracy guarantees fundamental freedoms like speech, expression and association.\n4. Representation: It provides representation of diverse social groups and interests.\n5. Accountability: Elected representatives are answerable to the people for their actions.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Rule of law.",
+      "marks": 1
+     },
+     {
+      "text": "Equality.",
+      "marks": 1
+     },
+     {
+      "text": "Freedom.",
+      "marks": 1
+     },
+     {
+      "text": "Representation.",
+      "marks": 1
+     },
+     {
+      "text": "Accountability.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing features of a good government instead of democracy",
+    "Repeating the same feature under different names",
+    "Not explaining the point in one line"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q28",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Role of chemical industries in Indian economy",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 28,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Analyse the role of chemical industries in the Indian economy.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The chemical industry plays a significant role in the Indian economy in the following ways:\n\n1. Contribution to GDP: It is a major contributor to GDP and includes petrochemicals, fertilisers, pharmaceuticals and dyes.\n2. Employment generation: It provides jobs to skilled and unskilled workers, engineers, scientists and researchers.\n3. Export potential: Chemical products such as pharmaceuticals, dyes and speciality chemicals earn foreign exchange.\n4. Support to agriculture and manufacturing: Fertilisers and pesticides improve agricultural productivity, and chemicals serve as raw materials for manufacturing.\n5. Innovation and research: The industry invests in R&D to develop new products and improve competitiveness.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Contribution to GDP.",
+      "marks": 1
+     },
+     {
+      "text": "Employment generation.",
+      "marks": 1
+     },
+     {
+      "text": "Export potential / foreign exchange earnings.",
+      "marks": 1
+     },
+     {
+      "text": "Support to agriculture and manufacturing.",
+      "marks": 1
+     },
+     {
+      "text": "Innovation and research.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing only one sub-sector like fertilisers",
+    "Not connecting chemicals to other sectors",
+    "Writing generic industrial advantages without specific relevance"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q29",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map work: national movement locations",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Three features A, B and C are marked on the given political outline map of India. Identify these features with the help of the following information and write their correct names on the lines marked on the map:\n\n(i) The city associated with the Jallianwala Bagh incident.\n(ii) The place where the Indian National Congress session was held.\n(iii) The place where Gandhiji violated the Salt Law.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India with three marked points: A in north-west Punjab region, B on the east coast of Tamil Nadu, and C on the west coast of Gujarat. The corresponding locations are Jallianwala Bagh/Amritsar, Madras (1927), and Dandi (Navsari).",
+   "modelAnswer": "The marked features are:\n\nA. Amritsar — city associated with the Jallianwala Bagh incident.\nB. Madras (1927) — place where the Indian National Congress session was held.\nC. Dandi (Navsari) — place where Gandhiji violated the Salt Law.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies Amritsar for Jallianwala Bagh incident.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies Madras (1927) for INC session.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies Dandi (Navsari) for violation of Salt Law.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Marking Jallianwala Bagh as Delhi",
+    "Confusing Dandi with Sabarmati",
+    "Writing only state names instead of exact places"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2017-q30",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Map work: mineral and industrial locations",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 30,
+    "section": "C"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "On the given political outline map of India locate and label the following features with appropriate symbols:\n\n(i) Narora - Nuclear Power Plant\n(ii) Tuticorin - Major Sea Port\n(iii) Bhilai - Iron and Steel Plant",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India to be marked with Narora in western Uttar Pradesh, Tuticorin on the southern Tamil Nadu coast, and Bhilai in eastern-central Chhattisgarh.",
+   "modelAnswer": "The locations to be marked are:\n\nA. Narora — Nuclear Power Plant (Bulandshahar, Uttar Pradesh)\nB. Tuticorin — Major Sea Port\nC. Bhilai — Iron and Steel Plant",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Narora Nuclear Power Plant (U.P.).",
+      "marks": 1
+     },
+     {
+      "text": "Tuticorin Major Sea Port.",
+      "marks": 1
+     },
+     {
+      "text": "Bhilai Iron and Steel Plant.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Marking Narora in a wrong state",
+    "Confusing Tuticorin with Chennai or Kochi",
+    "Placing Bhilai in Maharashtra or Odisha"
+   ],
+   "alternative": null
+  }
+ ]
+}

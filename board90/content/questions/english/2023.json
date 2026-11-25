@@ -1,0 +1,841 @@
+{
+ "subjectId": "english",
+ "year": 2023,
+ "title": "CBSE Class 10 English Language & Literature Board Paper 2023 (Outside Delhi)",
+ "questions": [
+  {
+   "id": "english-2023-q1",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: gold, its properties, uses and social impact",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the following passage and answer the questions that follow:\n\n(1) Mankind’s fascination with gold is as old as civilization itself. The ancient Egyptians held gold in high esteem. Gold had religious significance for them, and King Tutankhamen was buried in a solid gold coffin 3300 years ago. The wandering Israelites worshipped a golden calf, and the legendary King Midas asked that whatever he touched be turned into gold.\n\n(2) Not only is gold beautiful, but it is virtually indestructible. It will not rust or corrode. Gold coins and products fabricated from the metal have survived undamaged for centuries. Gold is extremely easy to work with. One ounce, which is about the size of a cube of sugar, can be beaten into a sheet nearly 100 square feet in size, and becomes so thin that light can pass through it. An ounce of gold can also be stretched into a wire 50 miles long. Gold conducts electricity better than any other substance except copper and silver, and it is particularly important in modern electronic industry.\n\n(3) People have always longed to possess gold. Unfortunately, this longing has also brought out the worst in human character. The Spanish conquerors robbed palaces, temples and graves and killed thousands of people in their ruthless search for gold. Even today, the economy of South Africa’s gold mines depend largely on the employment of black labourers who are paid about 40 pounds a month, plus boarding and lodging. They work in conditions that can only be described as cruel. About 400 miners die in South Africa each year.\n\n(4) Much of the gold’s value lies in its scarcity. Only about 80,000 tons have been mined in the history of the world. All of it can be stored in a vault 60 feet square, or a super tanker. Great Britain was the first country to adopt the gold standard, when the Master of the Mint, Sir Issac Newton, established a fixed price for gold in 1717. The discovery of gold in the last half of the nineteenth century in California, (1848) and later in Australia and South Africa changed everything. Before the discovery, there wasn’t enough gold around for all the trading nations to link their currencies to the precious metal.\n\n(5) An out-of-work prospector named George Harrison launched South Africa into the gold age in 1886 when he discovered the metal in a farm near what is now Johannesburg. Harrison was given a 12 pounds reward by the farmer. He then disappeared and was eaten by a lion.\n\n(6) One of the biggest gold mining areas in the Soviet Union is the Kolyma River region, once infamous for its prison camp. The camp has gone, but in a way nothing has changed. Many ex-prisoners have stayed on to work in the mines and are supervised by ex-guards.\n\n(7) Despite the current rush to buy gold, 75 percent of the metal goes into making jewellery. Italy is the biggest consumer of gold for this purpose, and many Italian jewellers even tear up their wooden floors and burn them to recover the tiny flecks of gold. Historically, the desire to hoard gold at home has been primarily an occupation of the working and peasant classes, who have had no faith in paper money. George Bernard Shaw defended their instincts eloquently, “You have to choose between trusting the natural stability of the honesty and intelligence of the members of the government,” he said “and with due respect to these gentlemen, I advise to vote for gold.”\n\nBased on your understanding of the passage, answer the questions given below.\n\n(i) When was King Tutankhamen buried?\n(ii) Why did Egyptians hold gold in great esteem?\n(iii) According to the passage, which of the following statements is NOT true?\n(iv) Select the option that displays what the writer projects, with reference to the following: The wandering Israelites worshipped a golden calf.\n(v) How were the black labourers exploited?\n(vi) Complete the following with the phrase from paragraph 1:\nOpinion / Reason: King Tutankhamen was buried in a solid gold coffin 3300 years ago.\n(vii) Based on your reading of the text, list 2 reasons why the writer says that, \"Not only is gold beautiful but it is virtually indestructible.\"\n(viii) Who launched South Africa into the gold age?\n(ix) Select the option that corresponds to the following: The ancient Egyptians and the modern electronic industry both hold gold in high esteem.\n(x) Supply one point to justify the following: The desire to hoard gold at home has been primarily an occupation of the working and peasant classes.",
+   "options": [
+    "3300 years ago",
+    "because of its religious significance",
+    "Gold is the best conductor of electricity.",
+    "importance of religion",
+    "because it is a good conductor of electricity.",
+    "because it is indestructible.",
+    "for lovely gold ornaments.",
+    "because it is indestructible.",
+    "Gold can be easily beaten, hence it is easy to work with.",
+    "Gold plays an important role in the modern electronics industry.",
+    "George Harrison",
+    "Isaac Newton",
+    "George Bernard Shaw",
+    "A farmer",
+    "The hardworking student came first because of his diligent practice.",
+    "Honesty is underrated whereas strategy is appreciated.",
+    "The vibrant colours made the interiors look luminous.",
+    "The steaming food was both appetizing and tasty.",
+    "no option"
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) King Tutankhamen was buried **3300 years ago**.\n\n(ii) The Egyptians held gold in great esteem **because of its religious significance**.\n\n(iii) The statement that is NOT true is: **Gold is the best conductor of electricity.**\n\n(iv) The correct option is **importance of religion**.\n\n(v) The black labourers were exploited by being **paid very low wages and made to work in cruel and harsh conditions** in the South African gold mines.\n\n(vi) **Opinion:** Gold had religious significance for Egyptians.\n\n(vii) Two reasons are:\n1. Gold does not rust or corrode.\n2. Gold coins and products made from gold have survived undamaged for centuries.\n\n(viii) **George Harrison** launched South Africa into the gold age.\n\n(ix) The correct option is: **Honesty is underrated whereas strategy is appreciated.**\n\n(x) The working and peasant classes may have **lacked trust in paper money** and therefore preferred to keep gold at home as a stable form of wealth.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Correct answer: 3300 years ago.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Correct answer: because of its religious significance.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Correctly identifies the false statement.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Correct option: importance of religion.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Mentions low wages and cruel/harsh working conditions.",
+      "marks": 1
+     },
+     {
+      "text": "(vi) Supplies the opinion from paragraph 1.",
+      "marks": 1
+     },
+     {
+      "text": "(vii) Any two valid reasons from the passage.",
+      "marks": 1
+     },
+     {
+      "text": "(viii) Correct answer: George Harrison.",
+      "marks": 1
+     },
+     {
+      "text": "(ix) Correct option matching the analogy/relationship.",
+      "marks": 1
+     },
+     {
+      "text": "(x) Gives one valid justification about lack of faith in paper money.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing 'indestructible' instead of the religious significance in question (ii).",
+    "In question (iii), selecting 'gold conducts electricity better than any other substance except copper and silver' as a true/false mismatch without checking the exact wording.",
+    "Writing vague exploitation reasons without mentioning both wages and harsh conditions."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2023-q2",
+   "subjectId": "english",
+   "chapterId": "en-reading",
+   "inSyllabus": true,
+   "topic": "Reading comprehension: Mars mission blackout phase",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the passage given below:\n\n(1) Starting Monday, the country’s low-cost Mars mission with the red planet for an extended period will enter the “blackout” phase snapping communication with the satellite. From June 8 to 22 the Sun will block Mars from the Earth snapping communication with the satellite.\n\n(2) A senior Indian Space Research Organisation official said. “This will be for the first time that there will be a communication break for such a long period of about 15 days. During this period, there will be no communication with the satellite”, he added.\n\n(3) Expressing confidence about regaining control over the satellite once the blackout phase is over, he said, “the scenario has been tested and the line of communication will be established.” The spacecraft’s life has been extended for another six months in March due to surplus fuel.\n\n(4) Stating that the spacecraft has been “configured” for the blackout, the ISRO official said, “we are not sending any commands to the spacecraft now, till 8th June few hours of signals will be sent by the spacecraft that will be for about two to three hours per day”. In May next year, the mission will have to go through a similar phase once again, if there is another extension of mission life when the Earth will come between the Sun and Mars.\n\n(5) Scripting space history, India on September 24 last successfully placed its low-cost Mars spacecraft in orbit around the red planet in its very first attempt, breaking into an elite club of three countries.\n\n(i) Infer one reason for the following based on information in paragraph 1. The 'blackout' phase is significant ________.\n(ii) Choose the appropriate option to fill in the blank. From paragraph 1 & 2, we can infer that there will be ________.\n(iii) The communication with the satellite will break for approximately ______ days.\n(iv) Complete the following analogy correctly with a word/phrase from paragraph 2: aroma : cooking :: ________ : space research.\n(v) According to ISRO official till 8th July, when Sun will block Mars, ______ signal/signals per day will be sent to the spacecraft.\n(vi) Select the correct option to complete the following sentence: The ISRO officials are ______ about their control over the spacecraft after the blackout phase.\n(vii) The spacecraft’s life was extended by six months because of ______.\n(viii) Read the following sentences: (A) The blackout was a sudden development. (B) Because of this, the officials are very nervous about the success of the spacecraft. Choose the correct option.\n(ix) Substitute the word 'nonpareil' with one word similar in meaning in the following sentence from paragraph 5: India managed to get into the nonpareil club of Mars spacecraft in orbit.\n(x) The word 'fascination' in the opening sentence means the same as ______.",
+   "options": [
+    "no communication with the people.",
+    "blackout phase.",
+    "satellite will get no communication.",
+    "moon will block the earth.",
+    "the communication break will be for 15 days.",
+    "10",
+    "15",
+    "20",
+    "25",
+    "communication",
+    "signals",
+    "satellite",
+    "spacecraft",
+    "no",
+    "considerable",
+    "indefinite",
+    "only for a few",
+    "doubtful",
+    "apprehensive",
+    "confident",
+    "jittery",
+    "extra fuel",
+    "incomplete work",
+    "lack of communication amongst ISRO officials",
+    "technical problems in its landing",
+    "Both (A) & (B) are true.",
+    "Both (A) & (B) are false.",
+    "(A) is true and (B) is false.",
+    "(A) is false and (B) is true.",
+    "elite",
+    "enchantment",
+    "boredom",
+    "disinterest",
+    "ugliness"
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The ‘blackout’ phase is significant because the Sun will block Mars from Earth, causing a disruption in communication with the satellite.\n\n(ii) The correct inference is: **blackout phase, satellite will get no communication, and the communication break will be for 15 days**.\n\n(iii) The communication will break for approximately **15 days**.\n\n(iv) **communication / signals / satellite** are integral to space research.\n\n(v) Only **a few** signals per day will be sent to the spacecraft.\n\n(vi) The ISRO officials are **confident** about their control over the spacecraft after the blackout phase.\n\n(vii) The spacecraft’s life was extended by six months because of **surplus fuel**.\n\n(viii) **Both (A) & (B) are false.**\n\n(ix) The word is **elite**.\n\n(x) **Fascination** means **enchantment**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Explains significance of blackout phase correctly.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Selects the correct combination: 2, 3 & 5.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Correct answer: 15.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Supplies an appropriate word/phrase from paragraph 2.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Identifies that only a few signals will be sent per day.",
+      "marks": 1
+     },
+     {
+      "text": "(vi) Correct answer: confident.",
+      "marks": 1
+     },
+     {
+      "text": "(vii) Correct answer: surplus fuel / extra fuel.",
+      "marks": 1
+     },
+     {
+      "text": "(viii) Correctly evaluates the statements.",
+      "marks": 1
+     },
+     {
+      "text": "(ix) Correct substitute: elite.",
+      "marks": 1
+     },
+     {
+      "text": "(x) Correct synonym: enchantment.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing the blackout phase with a total loss of the mission.",
+    "Using 'communication' alone in the analogy without matching the paragraph context.",
+    "Choosing 'doubtful' because of blackout, though the passage says officials are confident."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2023-q3",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Grammar: vocabulary, reported speech, modals, error correction and narration",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Attempt any TEN of the following questions:\n\n(i) Fill in the blank by choosing the correct option: You should _______ your mother for your rude behaviour.\n(ii) Read the conversations between a customer and a waiter. Complete the sentence by reporting the waiter’s reply correctly.\n(iii) Select the correct option to fill in the blank: ______ you help me cross the road, young man?\n(iv) Select the option that identifies the error and supplies the correction: Twenty years ago, kids at school had never even heard of the internet.\n(v) Complete the given narrative, by filling in the blanks with the correct option: NO NEWS ______ GOOD NEWS.\n(vi) Fill in the blank by using the correct form of the word in the bracket: When a satellite ______ (launch), the rocket begins by going slowly upwards.\n(vii) Report the dialogue between two friends Seema and Anu, by completing the sentence.\n(viii) Identify the error in the given sentence and supply the correction: Behind every success film there is a lengthy creative process.\n(ix) Report Ritu’s question: Ritu: “Anita, what is the matter?”\n(x) Fill in the blank by choosing the correct option to complete the slogan: ______ EDUCATED MIND CAN TEACH MANY.\n(xi) Select the correct option to complete the narration of a dialogue between Raj and his wife.\n(xii) Identify the error in the statement given below and supply the correction: The evil of begging is very common into our country.",
+   "options": [
+    "apologise for",
+    "apologise at",
+    "apologise with",
+    "apologise to",
+    "to change it.",
+    "Will",
+    "May",
+    "Shall",
+    "Might",
+    "Error: years / Correction: year",
+    "Error: at / Correction: in",
+    "Error: had / Correction: have",
+    "Error: the / Correction: an",
+    "HAS",
+    "HAD",
+    "IS",
+    "ARE",
+    "is launched",
+    "are launched",
+    "have been launched",
+    "were launched",
+    "that she was going to Dr. Sen’s house.",
+    "Error: success / Correction: successful",
+    "Ritu asked Anita what the matter was.",
+    "THE",
+    "A",
+    "AN",
+    "THIS",
+    "she will invite her friends too.",
+    "she would invite her friends too.",
+    "she can invite her friends too.",
+    "she could invite her friends too.",
+    "Error: into / Correction: in"
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **apologise to**\n\n(ii) The waiter politely offered **to change it**.\n\n(iii) **Will**\n\n(iv) Error: **at** → Correction: **in**\n\n(v) **IS**\n\n(vi) **is launched**\n\n(vii) Anu says **that she was going to Dr. Sen’s house**.\n\n(viii) Error: **success** → Correction: **successful**\n\n(ix) Ritu asked Anita **what the matter was**.\n\n(x) **AN** educated mind can teach many.\n\n(xi) The wife added that **she would invite her friends too**.\n\n(xii) Error: **into** → Correction: **in**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Correct option: apologise to.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Correctly reports the waiter’s reply.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Correct option: Will.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Identifies the error and correction correctly.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Correct option: IS.",
+      "marks": 1
+     },
+     {
+      "text": "(vi) Correct form: is launched.",
+      "marks": 1
+     },
+     {
+      "text": "(vii) Correct reported speech.",
+      "marks": 1
+     },
+     {
+      "text": "(viii) Identifies success → successful.",
+      "marks": 1
+     },
+     {
+      "text": "(ix) Correctly reports the question.",
+      "marks": 1
+     },
+     {
+      "text": "(x) Correct option: AN.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using 'apologise for' instead of 'apologise to' in question (i).",
+    "Keeping direct speech tense unchanged in reported speech items.",
+    "Choosing 'the' instead of 'an' before 'educated mind'."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2023-q4",
+   "subjectId": "english",
+   "chapterId": "en-letter",
+   "inSyllabus": true,
+   "topic": "Formal letter: letter to editor / enquiry letter",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) You are Rohit/Rohini of A-45, Pitampura, Delhi. You observed that the subways in Delhi are seldom used by pedestrians who are always trying to cut across traffic. You have decided to write a letter to the editor of 'Hindustan Times' highlighting the dire need of creating awareness about it. Based on the points given along with your own ideas write a letter in 100-120 words.\n\n- infrastructure unutilized\n- pedestrians prone to accidents\n- accumulation of stagnant water/garbage in subways\n- need for improvement and regular cleanliness under proper supervision.\n\nOR\n\n(b) You are Shivam/Shivani of C-12, Janakpuri, Indore. You wish to make a pilgrimage to Badrinath, Kedarnath and Haridwar with your family of six. Write a letter to R.K. Travels, enquiring about the schedule of their conducted tour by Deluxe buses to these places. Ask about the charges, boarding and lodging arrangements and the total time needed for the tour. (Word limit 100-120 words)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Formal letter to the editor highlighting the need to create awareness about using subways:\n\nA-45, Pitampura,\nDelhi\nJuly 15, 2023\nThe Editor\nHindustan Times\nNew Delhi\nSubject: Urgent need to create awareness about utilizing subways\n\nDear Editor,\nI am writing to draw attention to the fact that the subways in Delhi are seldom used by pedestrians. Though these subways are meant to provide safe passage, people often cross roads dangerously, risking accidents. As a result, the infrastructure remains unutilized.\n\nAnother problem is the accumulation of stagnant water and garbage in these subways, making them unhygienic and unpleasant to use. Regular cleanliness, maintenance and proper supervision are needed urgently. Awareness campaigns and strict monitoring can encourage people to use subways and reduce traffic-related dangers.\n\nYours sincerely,\nRohini\n\n(b) Enquiry letter to R.K. Travels:\n\nC-12, Janakpuri,\nIndore\nJuly 15, 2023\nThe Manager\nR.K. Travels, Indore\nSubject: Enquiry for conducted tour to Badrinath, Kedarnath and Haridwar\n\nDear Sir/Madam,\nI am interested in a conducted tour by Deluxe bus for my family of six to Badrinath, Kedarnath and Haridwar. Kindly inform me about the schedule, duration and charges of the tour. Please also let me know the boarding and lodging arrangements available during the journey.\n\nI would also like to know the total time required for the tour and any additional facilities provided by your travel agency. Please send the details at the earliest.\n\nYours sincerely,\nShivam",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format: sender’s address, date, addressee, subject, salutation and closing.",
+      "marks": 1
+     },
+     {
+      "text": "Relevant content covering all required points.",
+      "marks": 2
+     },
+     {
+      "text": "Organisation/coherence and logical sequencing.",
+      "marks": 1
+     },
+     {
+      "text": "Accuracy: language, grammar and word limit.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing subject line or incorrect letter format.",
+    "Not covering all prompts, especially charges and time needed in the enquiry letter.",
+    "Writing an article instead of a formal letter."
+   ],
+   "alternative": {
+    "stem": "(b) You are Shivam/Shivani of C-12, Janakpuri, Indore. You wish to make a pilgrimage to Badrinath, Kedarnath and Haridwar with your family of six. Write a letter to R.K. Travels, enquiring about the schedule of their conducted tour by Deluxe buses to these places. Ask about the charges, boarding and lodging arrangements and the total time needed for the tour. (Word limit 100-120 words)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "C-12, Janakpuri,\nIndore\nJuly 15, 2023\nThe Manager\nR.K. Travels, Indore\nSubject: Enquiry for conducted tour to Badrinath, Kedarnath and Haridwar\n\nDear Sir/Madam,\nI am planning a pilgrimage with my family of six to Badrinath, Kedarnath and Haridwar. Kindly inform me about the schedule of your Deluxe bus conducted tour, along with the charges for the package.\n\nPlease also share details of the boarding and lodging arrangements, quality of accommodation, and any meals included in the tour. I would also like to know the total time required for the entire trip, including travel and sightseeing.\n\nKindly send the details at the earliest so that we may make our travel plans accordingly.\n\nYours sincerely,\nShivani",
+    "markingPoints": [
+     {
+      "text": "Proper formal letter format.",
+      "marks": 1
+     },
+     {
+      "text": "Includes schedule, charges, lodging/boarding and total time needed.",
+      "marks": 2
+     },
+     {
+      "text": "Clear organisation and appropriate style.",
+      "marks": 1
+     },
+     {
+      "text": "Language accuracy and relevance.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2023-q5",
+   "subjectId": "english",
+   "chapterId": "en-paragraph",
+   "inSyllabus": true,
+   "topic": "Analytical paragraph based on bar graph",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) The given bar graph shows the increasing use of skin care products by men and women over the period of three months. Write an analytical paragraph elaborating the given information in about 100 words.\n\nOR\n\n(b) The given bar graph shows the preferences of children in a school in playing different games over the span of six years. Write an analytical paragraph about the given information in about 100 words.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Bar graph (a): Three months—June, July, August; products: Facewash, Toner, Sunscreen; two clusters for Men and Women. Bar graph (b): Years 2014–2019; games: Volleyball and Basketball; number of students on vertical axis.",
+   "modelAnswer": "(a) The bar graph shows the use of facewash, toner and sunscreen by men and women over June, July and August. In both groups, facewash is used the most, showing that it is the most preferred skincare product. Women use toner more than men, while men use sunscreen more than women. Overall usage rises over the three months, with August showing the highest consumption, especially for sunscreen. The graph suggests growing awareness about skincare and hygiene among both men and women.\n\nOR\n\n(b) The bar graph shows the preference of students for volleyball and basketball from 2014 to 2019. Volleyball starts lower, rises sharply in 2016 and then falls again by 2019. Basketball also fluctuates but remains relatively more stable than volleyball. In some years, basketball is preferred more, while in others volleyball leads. Overall, the trend shows that students’ interest in both games changes over time, though volleyball shows greater variation. The graph can help the school plan sports activities accordingly.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly describes the graph/data given.",
+      "marks": 2
+     },
+     {
+      "text": "Compares key trends and variations logically.",
+      "marks": 2
+     },
+     {
+      "text": "Uses appropriate analytical style and language accuracy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Just describing the graph without comparing trends.",
+    "Ignoring one of the categories/products/games.",
+    "Writing a summary much longer or shorter than the expected length."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2023-q6",
+   "subjectId": "english",
+   "chapterId": "ff-from-the-diary-of-anne-frank",
+   "inSyllabus": true,
+   "topic": "Diary extract from Anne Frank",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 6,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the following passage and answer the questions that follow:\n\nI started right away at the Montessori nursery school. I stayed there until I was six, at which time I started in the first form. In the sixth form my teacher was Mrs. Kuperus, the headmistress. At the end of the year we were both in tears as we said a heartbreaking farewell.\n\nIn the summer of 1941 Grandma fell ill and had to have an operation, so my birthday passed with little celebration.\n\n(i) The narrator 'I' refers to\n(ii) The phrase 'right away' in this extract most nearly means\n(iii) What does the narrator mean by saying 'we were both in tears'?\n(iv) Complete the analogy by selecting a word from the text: dawn : dusk : mourning : ________.\n(v) Select the option that correctly captures the application of the word 'form' as used in the extract.",
+   "options": [
+    "Mr. Keesing",
+    "Mrs. Kuperus",
+    "Anne Frank",
+    "Miss Margot",
+    "with delay",
+    "the correct way",
+    "immediately",
+    "overtaking from right",
+    "Raghav was in good form while playing the match.",
+    "Saheb was promoted to the next form after the annual exam.",
+    "My brother did not know how to form a circle.",
+    "Anne saw the form on the headmaster’s desk."
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The narrator ‘I’ refers to **Anne Frank**.\n\n(ii) ‘Right away’ means **immediately**.\n\n(iii) It means that both Anne and Mrs. Kuperus were crying while saying farewell, showing sadness and affection.\n\n(iv) dawn : dusk :: mourning : **celebration**.\n\n(v) ‘Form’ here means a **class/grade**. The correct example is: **Saheb was promoted to the next form after the annual exam.**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Correctly identifies the narrator as Anne Frank.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Correct meaning of 'right away'.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Explains the emotional meaning of 'we were both in tears'.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Correct analogy: mourning : celebration.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Correct contextual use of 'form' as class/grade.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Anne Frank with the headmistress.",
+    "Choosing the wrong sense of 'form' (shape/formality instead of school class).",
+    "Giving a one-word answer for (iii) without explaining the emotion."
+   ],
+   "alternative": {
+    "stem": "(b) The two boys started in surprise at the fresh muddy imprints of a pair of bare feet. What was a barefooted man doing on the steps of a house in the middle of London? And where was the man?\n\nAs they gazed, a remarkable sight met, their eyes. A fresh footmark appeared from nowhere!\nFurther footprints followed, one after another, descending the steps and progressing down the street. The boys followed, fascinated, until the muddy impressions became fainter and fainter and at last disappeared altogether.\n\n(i) The boys were surprised to see a barefooted man in London because ________.\n(ii) Select the option that correctly captures the usage of the word 'started' in the above extract.\n(iii) The boys' reaction can best be described as ________.\n(iv) Complete the analogy by selecting the suitable word from the text: Disappeared : Vanished :: Extraordinary : ________.\n(v) According to the extract the boys were ________ when they saw the footmark.",
+    "options": [
+     "everybody in London moved around in shoes.",
+     "it was very cold in London to move around barefoot.",
+     "the muddy footprints were fresh.",
+     "only a homeless person would walk barefoot.",
+     "When I reached the theatre the movie had already started.",
+     "The fire started from the kitchen.",
+     "On hearing the bell ring, the sleeping Raman started and jumped out of bed.",
+     "Taking a deep breath, Ravi started down the stairs.",
+     "captivated, bored",
+     "repulsed, absorbed",
+     "curious, unhappy",
+     "captivated, interested",
+     "remarkable",
+     "terrified",
+     "nervous",
+     "delighted",
+     "curious",
+     "puzzled"
+    ],
+    "correctOption": null,
+    "modelAnswer": "(i) They were surprised because it was very cold in London to move around barefoot.\n\n(ii) The correct usage is: **On hearing the bell ring, the sleeping Raman started and jumped out of bed.**\n\n(iii) Their reaction was **captivated, interested**.\n\n(iv) Disappeared : Vanished :: Extraordinary : **remarkable**.\n\n(v) The boys were **curious and puzzled** when they saw the footmark.",
+    "markingPoints": [
+     {
+      "text": "(i) Correctly explains why the boys were surprised.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Correct usage of 'started' in the sense of 'jerked/jumped'.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Correct description of the boys' reaction.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Correct synonym from the text: remarkable.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Identifies the boys as curious and puzzled.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2023-q7",
+   "subjectId": "english",
+   "chapterId": "po-how-to-tell-wild-animals",
+   "inSyllabus": true,
+   "topic": "Poetry extract: leopard / tiger comparison",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 7,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "(a) Read the following extract and answer the questions that follow by choosing the most appropriate option:\n\nIf strolling forth, a beast you view,\nWhose hide with spots is peppered,\nAs soon as he has leapt on you,\nYou’ll know it’s the leopard.\n’Twill do no good to roar with pain,\nHe’ll only lep and lep again.\n\n(i) One can find out that it is a leopard by the way it ________.\n(ii) State whether the following statement is true or false: When an animal repeatedly leaps at a person, it is a leopard.\n(iii) Complete the sentence appropriately: It is clear that repetition is a poetic device used for ‘lep and lep again’ because ________.\n(iv) The Royal Bengal Tiger has black stripes on yellow skin whereas a leopard has ________.\n(v) Complete the analogy with a word from the extract: claws : nails :: ? : skin\n\nOR\n\n(b) He stalks in his vivid stripes\nThe few steps of his cage\nOn pads of velvet quiet\nIn his quiet rage.\nHe should be lurking in shadow\nSliding through long grass\nNear the water hole\nWhere plump deer pass\n\n(i) ‘He’ is in a rage because he is\n(ii) He is lurking in the shadow because ________.\n(iii) The above lines express the tiger’s ________.\n(iv) Complete the sentence appropriately: It is clear that metaphor is the poetic device used for ‘pads of velvet’ – because ________.\n(v) The contrast in the above extract is between life in the forest and life in the ________.",
+   "options": [
+    "leaps",
+    "eats",
+    "looks",
+    "roars",
+    "True",
+    "False",
+    "it creates a rhyming effect and emphasizes the agility and quick movements of the leopard.",
+    "it is a repetition of the same sound to stress speed.",
+    "dark spots on its skin.",
+    "white stripes on its skin.",
+    "claws",
+    "hide",
+    "fur",
+    "teeth",
+    "hungry",
+    "tied",
+    "thirsty",
+    "in a cage",
+    "he wants to catch his prey.",
+    "he is afraid of the deer.",
+    "he is tired after running.",
+    "anger",
+    "fear",
+    "resignation",
+    "acceptance",
+    "it compares the tiger’s quiet and smooth movements with the softness and smoothness of velvet.",
+    "it means the tiger is actually standing on velvet.",
+    "it compares the tiger’s colour with velvet.",
+    "circus",
+    "national park",
+    "cave",
+    "zoo"
+   ],
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) One can find out it is a leopard by the way it **leaps**.\n\n(ii) **True**.\n\n(iii) Repetition is used because it creates a rhyming effect and emphasises the leopard’s quick movements.\n\n(iv) A leopard has **dark spots on its skin**.\n\n(v) claws : nails :: **hide** : skin.\n\nOR\n\n(b)\n(i) ‘He’ is in a rage because he is **in a cage**.\n\n(ii) He is lurking in the shadow because **he wants to catch his prey**.\n\n(iii) The lines express the tiger’s **anger**.\n\n(iv) ‘Pads of velvet’ is a metaphor because it compares the tiger’s quiet and smooth movements to the softness and smoothness of velvet.\n\n(v) The contrast is between life in the forest and life in the **zoo**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a)(i) Correct answer: leaps.",
+      "marks": 1
+     },
+     {
+      "text": "(a)(ii) Correct True/False response.",
+      "marks": 1
+     },
+     {
+      "text": "(a)(iii) Explains repetition in the line.",
+      "marks": 1
+     },
+     {
+      "text": "(a)(iv) Correct description of leopard skin.",
+      "marks": 1
+     },
+     {
+      "text": "(a)(v) Correct analogy completion: hide : skin.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing leopard with tiger in the first extract.",
+    "Writing 'white stripes' for the leopard, which belongs to no correct description here.",
+    "For the tiger extract, confusing 'rage' with fear or hunger."
+   ],
+   "alternative": {
+    "stem": "(b) He stalks in his vivid stripes\nThe few steps of his cage\nOn pads of velvet quiet\nIn his quiet rage.\nHe should be lurking in shadow\nSliding through long grass\nNear the water hole\nWhere plump deer pass\n\n(i) ‘He’ is in a rage because he is\n(ii) He is lurking in the shadow because ________.\n(iii) The above lines express the tiger’s ________.\n(iv) Complete the sentence appropriately: It is clear that metaphor is the poetic device used for ‘pads of velvet’ – because ________.\n(v) The contrast in the above extract is between life in the forest and life in the ________.",
+    "options": [
+     "hungry",
+     "tied",
+     "thirsty",
+     "in a cage",
+     "he wants to catch his prey.",
+     "he is afraid of the deer.",
+     "he is tired after running.",
+     "anger",
+     "fear",
+     "resignation",
+     "acceptance",
+     "it compares the tiger’s quiet and smooth movements with the softness and smoothness of velvet.",
+     "it means the tiger is actually standing on velvet.",
+     "it compares the tiger’s colour with velvet.",
+     "circus",
+     "national park",
+     "cave",
+     "zoo"
+    ],
+    "correctOption": null,
+    "modelAnswer": "(i) ‘He’ is in a rage because he is **in a cage**.\n\n(ii) He is lurking in the shadow because **he wants to catch his prey**.\n\n(iii) The above lines express the tiger’s **anger**.\n\n(iv) The phrase ‘pads of velvet’ is a metaphor because it compares the tiger’s quiet and smooth movements to the softness and smoothness of velvet.\n\n(v) The contrast is between life in the forest and life in the **zoo**.",
+    "markingPoints": [
+     {
+      "text": "(i) Correct answer: in a cage.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Correct explanation of lurking in shadow.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Correct emotion: anger.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Explains metaphor correctly.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Correct answer: zoo.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2023-q8",
+   "subjectId": "english",
+   "chapterId": "ff-the-sermon-at-benares",
+   "inSyllabus": true,
+   "topic": "Short answers from First Flight poems and prose",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 12,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the following questions and answer any four of the five questions given below:\n\n(a) What did Kisa Gotami do after the death of her only son?\n(b) What are the raindrops compared to and why?\n(c) How is the Goan baker still an important part of the life of a Goan village?\n(d) How did Chubukov react when Lomov asked for the hand of his daughter in marriage?\n(e) Why does Amanda wish to be a mermaid?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) After the death of her only son, Kisa Gotami went from house to house asking for medicine to cure her son. When she came to the Buddha, he asked her to bring mustard seeds from a house where nobody had died. Through this, she understood the universal truth of death and accepted it.\n\n(b) The raindrops are compared to coins by Lencho. Larger raindrops are compared to ten-cent coins and smaller ones to five-cent coins because rain would bring him a good harvest and, therefore, money.\n\n(c) The Goan baker is still important because villagers depend on him for daily bread and other baked goods. He is also a familiar and trusted member of the village community.\n\n(d) Chubukov reacted with great happiness. He said he had been hoping for it for a long time and immediately became excited about the proposal.\n\n(e) Amanda wishes to be a mermaid because she longs for a carefree, free and imaginative life away from constant scolding and restrictions.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Each correct sub-answer is worth 3 marks if chosen.",
+      "marks": 3
+     },
+     {
+      "text": "Any relevant textual explanation earns full credit for each attempted part.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up Kisa Gotami’s story with other Buddhist anecdotes.",
+    "Forgetting the coin comparison in the rain question.",
+    "Answering with only one line and not explaining the reason behind the comparison."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2023-q9",
+   "subjectId": "english",
+   "chapterId": "fp-the-thief-s-story",
+   "inSyllabus": true,
+   "topic": "Short answers from Footprints Without Feet",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 6,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the following questions and answer any two of the three questions that follow:\n\n(a) Why did Hari Singh smile in his most appealing way towards the end of the story?\n(b) What excuses did Mrs. Pumphrey make about Mr. Herriot’s advice?\n(c) What lesson did Ebright learn when he did not win anything at a science fair?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Hari Singh smiled his most appealing smile at the end because he was grateful to Anil. His smile showed sincerity, not deceit, after he realised Anil still trusted him.\n\n(b) Mrs. Pumphrey made excuses by saying Tricki was undernourished, so she gave him extra food such as malt, cod-liver oil and Horlicks. She also said she could not resist his pleading looks and kept feeding him cream cakes and chocolates.\n\n(c) Ebright learned that science is not just about display or winning prizes. He realised that real science involves proper experiments and careful investigation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Each correct answer is worth 3 marks; attempt any two.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying Hari Singh smiled because he succeeded in stealing.",
+    "Writing only one excuse of Mrs. Pumphrey and missing her overfeeding habits.",
+    "Stating that Ebright learned only to work harder without mentioning the importance of experiments."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2023-q10",
+   "subjectId": "english",
+   "chapterId": "ff-two-stories-about-flying",
+   "inSyllabus": true,
+   "topic": "Long answer: motivation and courage in life",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 6,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Answer any one of the following questions in 100-120 words:\n\n(a) Motivation plays an important role in taking risks in life and in succeeding. Do you agree? Discuss with reference to the pilot of the old Dakota and the young seagull.\n\n(b) Valli was an extraordinary girl who had self-confidence and courage to realise her ambition by planning and drawing on her spirit of adventure. Discuss in reference to the chapter 'Madam Rides the Bus'.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Yes, motivation plays an important role in taking risks and succeeding. In 'The Black Aeroplane', the pilot of the old Dakota was motivated by the desire to reach home in time and have a good English breakfast. This motivated him to fly through danger and trust his own judgement. Similarly, in 'His First Flight', the young seagull was afraid to fly, but hunger and the hope of getting food from his mother motivated him to take the leap. In both stories, motivation gives courage to act in difficult situations and helps the characters achieve success.\n\nOR\n\n(b) Valli is an extraordinary girl because she has self-confidence, courage and determination. She plans her bus journey carefully, saves money from her pocket money and observes the bus schedule. She overcomes her fear and travels alone, showing remarkable independence for a child. Her spirit of adventure and her willingness to learn from experience make her mature and brave. Valli’s journey proves that confidence and careful planning can help a person achieve even a difficult dream.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Statement of agreement/disagreement and relevance to the question.",
+      "marks": 1
+     },
+     {
+      "text": "Uses correct reference to the pilot of the Dakota and the young seagull / Valli.",
+      "marks": 2
+     },
+     {
+      "text": "Explains motivation, courage, risk or self-confidence clearly.",
+      "marks": 2
+     },
+     {
+      "text": "Well-structured, within word limit, and accurate language.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up the pilot in 'The Black Aeroplane' with the Dakota pilot’s purpose and experience.",
+    "Discussing Valli without mentioning planning and self-confidence.",
+    "Writing a general moral essay with no textual reference."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2023-q11",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Long answer: character sketch and theme from Footprints Without Feet",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 6,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Answer any one of the following questions in 100-120 words:\n\n(a) Destiny had been cruel to Bholi yet she made a place for herself in a conservative society. Discuss.\n\n(b) Matilda was very proud of her beauty and charm and this led to her downfall. Elaborate.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Bholi’s destiny was cruel to her because of her poor health, lack of beauty and her stammer, which made others mock her. However, she overcame these hardships through education. School gave her confidence, dignity and a voice of her own. She refused to marry an older man who demanded dowry, showing courage and self-respect. In a conservative society, Bholi makes a place for herself by becoming educated, independent and brave. She proves that inner strength and learning can defeat oppression and social prejudice.\n\nOR\n\n(b) Matilda was proud of her beauty, charm and dream of a luxurious life. She was unhappy with her ordinary middle-class existence and wanted to appear fashionable and admired. This pride led her to borrow a diamond necklace for a party. When the necklace was lost, she and her husband spent years repaying the debt by living in poverty. At the end, she learns that the necklace was fake. Her downfall came from vanity, dissatisfaction and the desire to impress others. The story teaches the dangers of pride and materialism.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Clear, relevant response to the chosen question.",
+      "marks": 2
+     },
+     {
+      "text": "Textual references to Bholi/Matilda and key events.",
+      "marks": 2
+     },
+     {
+      "text": "Explains the theme or lesson effectively.",
+      "marks": 1
+     },
+     {
+      "text": "Language, structure and length within limits.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing Bholi only as a victim without showing her transformation.",
+    "Focusing on the necklace plot but not the theme of vanity and downfall.",
+    "Ignoring the role of education in Bholi’s success."
+   ],
+   "alternative": null
+  }
+ ]
+}

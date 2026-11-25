@@ -1,0 +1,652 @@
+{
+ "subjectId": "sst",
+ "year": 2022,
+ "title": "CBSE Social Science Outside Delhi Term-II 2022 Solved Paper",
+ "questions": [
+  {
+   "id": "sst-2022-q1",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Champaran Satyagraha",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why did Mahatma Gandhi travel to Champaran in Bihar in 1917? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Mahatma Gandhi went to Champaran in 1917 to investigate the plight of indigo cultivators. They were being forced by British planters to grow indigo on a large part of their land and were exploited through unfair terms and low prices. Gandhi’s visit led to the Champaran Satyagraha, an early non-violent protest against British oppression.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "He went to investigate the plight of indigo farmers in Champaran.",
+      "marks": 1
+     },
+     {
+      "text": "They were being forced by British planters to grow indigo and were exploited / paid very low prices.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that he went for a satyagraha without mentioning indigo farmers",
+    "Confusing Champaran with Kheda or Ahmedabad",
+    "Not stating the exploitative condition of the peasants"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q2",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "National Highways",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Explain the importance of National Highways in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "National Highways are the main roads that connect major cities, ports and state capitals across India. They help in the fast movement of goods and passengers, reduce transport costs, and support trade, economic development and national integration. They are also important for defence and emergency movement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "They connect important parts of the country and facilitate movement of goods and people.",
+      "marks": 1
+     },
+     {
+      "text": "They reduce transport cost and support economic growth / defence / emergency movement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing only local roads instead of national highways",
+    "Missing the economic importance",
+    "Writing too generally without explaining connectivity"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q3",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Classification of industries by raw material source",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Classify industries on the basis of source of raw materials.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Industries can be classified on the basis of source of raw materials into:\n1. Agricultural industries\n2. Mineral-based industries\n3. Forest-based industries",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Agricultural industries",
+      "marks": 1
+     },
+     {
+      "text": "Mineral-based industries and forest-based industries",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Classifying industries by size or ownership instead of raw materials",
+    "Giving examples only without the classification",
+    "Omitting one category"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q4",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "One-party system and two-party system",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How is one-party system different from two-party system? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "In a one-party system, only one political party is allowed to rule and there is no real competition for power. In a two-party system, two major parties compete for power and voters have a choice between them. Examples of one-party systems are China and North Korea, while the United States and the United Kingdom are examples of two-party systems.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "One-party system: only one party rules; no real competition or choice.",
+      "marks": 1
+     },
+     {
+      "text": "Two-party system: two major parties compete; examples given correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up one-party and multi-party systems",
+    "Not mentioning examples",
+    "Writing only the definition of one system"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q5",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Double coincidence of wants",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How do double coincidence of wants arise?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Double coincidence of wants arises in barter when two people each want exactly what the other has to offer. Exchange can take place only if the wants of both parties match. For example, if one person wants to sell a book and buy a pen, he must find another person who wants the book and has a pen to sell.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both parties must want what the other has to offer.",
+      "marks": 1
+     },
+     {
+      "text": "A suitable example of barter / matching wants.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining money instead of barter",
+    "Missing the idea of matching wants",
+    "Giving a vague example without showing mutual need"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q6",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Withdrawal of Non-Cooperation Movement / First World War and India",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why did Mahatma Gandhi decide to withdraw the Non-Cooperation Movement in February 1922? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Mahatma Gandhi decided to withdraw the Non-Cooperation Movement in February 1922 because of the Chauri Chaura incident. In that incident, a crowd set fire to a police station, and 22 policemen were killed. Gandhi felt that the movement had turned violent, which went against the principle of non-violence, so he withdrew it.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "The movement was withdrawn because of the Chauri Chaura incident.",
+      "marks": 1
+     },
+     {
+      "text": "A police station was burnt and 22 policemen were killed.",
+      "marks": 1
+     },
+     {
+      "text": "Gandhi felt the movement had become violent and against non-violence.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only 'because it turned violent' without naming Chauri Chaura",
+    "Confusing the number of policemen killed",
+    "Omitting Gandhi’s non-violent principle"
+   ],
+   "alternative": {
+    "stem": "How did the First World War create a new economic situation in India? Explain.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The First World War created a new economic situation in India in several ways. First, it disrupted the supply of goods and increased demand for Indian goods in world markets. Second, India supplied raw materials and war requirements to Britain, which helped expand industries such as jute, cotton and steel. Third, it created job opportunities and increased exports, changing the pattern of production and trade in India.",
+    "markingPoints": [
+     {
+      "text": "War disrupted supplies and increased demand for Indian goods.",
+      "marks": 1
+     },
+     {
+      "text": "India supplied raw materials; industries like jute, cotton and steel expanded.",
+      "marks": 1
+     },
+     {
+      "text": "New job opportunities and rise in exports created a changed economic situation.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2022-q7",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Outcomes of democracy: economic growth and development",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Analyse the outcomes of democracies in terms of economic growth and development.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Democracies are often associated with economic growth and development because they provide stability, protect rights and encourage participation. Democratic governments can create conditions for entrepreneurship, investment and better policies. However, democracy does not automatically guarantee high growth or development. The actual outcomes depend on the quality of institutions, governance and policies followed by the government.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Democracy is associated with stability, rights and participation that support growth.",
+      "marks": 1
+     },
+     {
+      "text": "It can encourage entrepreneurship, investment and better development policies.",
+      "marks": 1
+     },
+     {
+      "text": "Growth and development depend on institutions, governance and policies; democracy alone is not sufficient.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only advantages without analysis",
+    "Claiming democracy always ensures highest growth",
+    "Not linking growth with governance and institutions"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q8",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Terms of credit",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 8,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Explain the three important terms of Credit.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The three important terms of credit are:\n1. Interest rate: the extra amount the borrower pays over and above the principal.\n2. Collateral: an asset or security that the borrower pledges to the lender.\n3. Documentation: the papers and records used to prove identity, income and repayment capacity, which assure the lender.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Interest rate explained correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Collateral explained correctly with the idea of security/asset.",
+      "marks": 1
+     },
+     {
+      "text": "Documentation explained correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up collateral with interest",
+    "Writing only one or two terms",
+    "Using vague descriptions without explaining the lender’s security"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q9",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Challenges faced by political parties / role of political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) Examine any five major challenges faced by the political parties in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The major challenges faced by political parties in India are:\n1. Lack of internal democracy: decision-making is concentrated in a few hands.\n2. Dynastic succession: political leadership often passes within families.\n3. Factionalism: internal groups and rivalries weaken unity.\n4. Money and muscle power: unfair influence in elections and party politics.\n5. Lack of meaningful choice: parties often offer similar policies, so voters do not get real alternatives.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one valid challenge explained.",
+      "marks": 1
+     },
+     {
+      "text": "Any second valid challenge explained.",
+      "marks": 1
+     },
+     {
+      "text": "Any third valid challenge explained.",
+      "marks": 1
+     },
+     {
+      "text": "Any fourth valid challenge explained.",
+      "marks": 1
+     },
+     {
+      "text": "Any fifth valid challenge explained.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing challenges without explanation",
+    "Repeating the same challenge in different words",
+    "Writing irrelevant issues not linked to political parties"
+   ],
+   "alternative": {
+    "stem": "“Political parties play an important role in democratic countries.” Justify the statement.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Political parties are essential in a democracy because they help people participate in decision-making, form and run governments, and provide opposition and criticism. They ensure representation of different sections of society, make the government accountable, educate citizens politically, and promote political stability by allowing peaceful transfer of power.",
+    "markingPoints": [
+     {
+      "text": "They help citizens participate in decision-making and elections.",
+      "marks": 1
+     },
+     {
+      "text": "They form governments and provide opposition/ensure efficient government.",
+      "marks": 1
+     },
+     {
+      "text": "They ensure representation, accountability and political education.",
+      "marks": 1
+     },
+     {
+      "text": "They promote political stability and peaceful transfer of power.",
+      "marks": 1
+     },
+     {
+      "text": "Any other valid justification linked to democracy.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2022-q10",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Transformation of markets / MNCs and globalisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) How are our markets transformed in recent years? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Our markets have transformed in recent years because of globalisation, technology and changing consumer preferences. Global trade and investment have created wider supply chains and new markets. Technology has expanded e-commerce, digital payments and online marketing, changing the way goods are bought and sold. Consumer demand has also shifted towards eco-friendly and better-quality products. For example, Amazon and Flipkart have changed retail shopping, and electric vehicles are changing the automobile market.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Globalisation has expanded trade, investment and supply chains.",
+      "marks": 1
+     },
+     {
+      "text": "Technology has changed markets through e-commerce, online payments and digital marketing.",
+      "marks": 1
+     },
+     {
+      "text": "Changing consumer preferences have altered demand patterns.",
+      "marks": 1
+     },
+     {
+      "text": "Example of e-commerce platforms transforming retail.",
+      "marks": 1
+     },
+     {
+      "text": "Example such as electric vehicles or another valid example.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only globalisation and ignoring technology",
+    "Giving examples without stating how markets changed",
+    "Writing general business ideas not related to markets"
+   ],
+   "alternative": {
+    "stem": "How do Multi National Corporations (MNCs) interlink production across countries? Explain with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "MNCs interlink production across countries by setting up global supply chains. They source raw materials from one country, carry out production in another, and sell goods in many countries. They establish subsidiaries or branches in different countries and also share technology and research. For example, Apple sources components from countries like China and South Korea, manufactures in countries such as China and India, and sells worldwide.",
+    "markingPoints": [
+     {
+      "text": "MNCs create global supply chains across countries.",
+      "marks": 1
+     },
+     {
+      "text": "They source raw materials / components from different countries.",
+      "marks": 1
+     },
+     {
+      "text": "They set up subsidiaries or branches for production and distribution.",
+      "marks": 1
+     },
+     {
+      "text": "They share technology and R&D across countries.",
+      "marks": 1
+     },
+     {
+      "text": "Valid example such as Apple / another MNC.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2022-q11",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Satyagraha and Gandhian thought",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 11,
+    "section": "D"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given case and answer the questions that follow:\n\nMahatma Gandhi’s thoughts on Satyagraha\n‘It is said of “passive resistance” that it is the weapon of the weak, but the power which is the subject of this article can be used only by the strong. This power is not passive resistance; indeed it calls for intense activity. The movement in South Africa was not passive but active...’\n‘Satyagraha is not physical force. A satyagrahi does not inflict pain on the adversary; he does not seek his destruction. In the use of Satyagraha, there is no ill-will whatever.’\n‘Satyagraha is pure soul-force. Truth is the very substance of the soul. That is why this force is called Satyagraha. The soul is informed with knowledge. In it burns the flame of love... Non-violence is the supreme dharma...’\n‘It is certain that India cannot rival Britain or Europe in force of arms. The British worship the war-god and they can all of them become, as they are becoming, bearers of arms. The hundreds of millions in India can never carry arms. They have made the religion of nonviolence their own...’\n\n(i) What type of movement Gandhiji organised in South Africa?\n(ii) Why is Satyagraha considered as pure soul-force?\n(iii) How has Gandhiji described passive resistance?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Gandhiji organised a mass agitation / Satyagraha movement in South Africa.\n\n(ii) Satyagraha is considered pure soul-force because it is based on truth, love and non-violence. It does not use physical force or hatred against the opponent.\n\n(iii) Gandhiji described passive resistance as not the weapon of the weak. He said it is an active and intense form of struggle, unlike mere passivity, and it is related to Satyagraha without ill-will.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the movement as Satyagraha / mass agitation in South Africa.",
+      "marks": 1
+     },
+     {
+      "text": "Explains Satyagraha as pure soul-force based on truth and non-violence.",
+      "marks": 1
+     },
+     {
+      "text": "Passive resistance described as a weapon of the strong / active and intense, not passive.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions absence of ill-will / physical force in the explanation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing 'passive resistance' as the movement he organised",
+    "Not mentioning truth and non-violence in soul-force",
+    "Stating that passive resistance is a weak or purely passive act"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q12",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Jute industry in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 12,
+    "section": "D"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given case and answer the questions that follow:\n\nChallenges faced by the Jute industry include stiff competition in the international market from synthetic substitutes and from other competitors like Bangladesh, Brazil, Philippines, Egypt and Thailand. However, the internal demand has been on the increase due to the Government policy of mandatory use of jute packaging. To stimulate demand, the products need to be diversified. In 2005, National Jute Policy was formulated with the objective of increasing productivity, improving quality, ensuring good prices to the jute farmers and enhancing the yield per hectare. The main markets are U.S.A., Canada, Russia, United Arab Republic, U.K. and Australia. The growing global concern for environment friendly, biodegradable materials, has once again opened the opportunity for jute products.\n\n(i) Mention any two challenges faced by jute industry in India.\n(ii) What was the main objective of National Jute Policy formulated in 2005?\n(iii) How has jute industry once again opened the new opportunities for its products?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Two challenges faced by the jute industry in India are:\n- stiff competition from synthetic substitutes in the international market,\n- competition from other jute-producing countries such as Bangladesh, Brazil, Philippines, Egypt and Thailand.\n\n(ii) The main objective of the National Jute Policy, 2005 was to increase productivity, improve quality, ensure good prices for jute farmers and enhance yield per hectare.\n\n(iii) The growing global concern for environment-friendly and biodegradable materials has revived demand for jute. Since jute is biodegradable, it has opened new opportunities for jute products.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any two correct challenges of the jute industry.",
+      "marks": 1
+     },
+     {
+      "text": "States the objective of National Jute Policy, 2005 correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Explains revival of demand due to biodegradable / environment-friendly nature of jute.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only one challenge",
+    "Writing the policy objective too vaguely",
+    "Not linking new opportunities to eco-friendly and biodegradable nature of jute"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2022-q13",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map work: Congress Session and locations of nuclear power plants / airport",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 13,
+    "section": "E"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "On the given outline political map of India:\n- (a) Identify the place where the National Congress Session was held in September 1920.\n- (b) Locate and label Tarapur Nuclear Power Plant OR Kalpakkam Nuclear Power Plant.\n- (c) Locate and label Hyderabad - Rajiv Gandhi International Airport.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Outline political map of India. The marked point (A) for part (a) is in West Bengal on the eastern coast; Tarapur is on the Maharashtra coast near Mumbai; Kalpakkam is on the Tamil Nadu east coast near Chennai; Hyderabad is in Telangana in south-central India.",
+   "modelAnswer": "(a) Calcutta.\n(b) Tarapur Nuclear Power Plant or Kalpakkam Nuclear Power Plant.\n(c) Hyderabad - Rajiv Gandhi International Airport.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Calcutta identified correctly.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Tarapur Nuclear Power Plant OR Kalpakkam Nuclear Power Plant located correctly.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Hyderabad - Rajiv Gandhi International Airport located correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Marking Allahabad or Nagpur instead of Calcutta",
+    "Confusing Tarapur with Kalpakkam",
+    "Placing Hyderabad in the wrong state/region"
+   ],
+   "alternative": null
+  }
+ ]
+}

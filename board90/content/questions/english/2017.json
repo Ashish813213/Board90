@@ -1,0 +1,498 @@
+{
+ "subjectId": "english",
+ "year": 2017,
+ "title": "CBSE Solved Paper 2017 (Outside Delhi) – Class 10 English Language & Literature",
+ "questions": [
+  {
+   "id": "english-2017-q3",
+   "subjectId": "english",
+   "chapterId": "en-letter",
+   "inSyllabus": true,
+   "topic": "Formal letter: requesting repair of a broken road / OR article on the importance of a library",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Write a letter in 100-120 words to the editor of a local newspaper drawing attention of the concerned authorities to get the road repaired. You are P.V. Prabhu/Prabha, 112, Aram Nagar, Delhi.\n\nOR\n\nWrite an article in 100-120 words on ‘A library is good for all — the old and young’. You are P.V. Prabhu/Prabha. Use the following clues:\n- best place in the school\n- reference books, help books, newspapers, etc.\n- don’t have to buy expensive ones\n- books to relax – novels, plays, etc.\n- books – treasure of knowledge\n- spend leisure hours",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**Option 1: Letter to the Editor**\n\n112, Aram Nagar,\nDelhi\n18th July, 2017\n\nThe Editor\nThe Times of India\nNew Delhi\n\n**Subject: Urgent need for road repair in Aram Nagar**\n\nDear Sir/Madam,\n\nI wish to draw the attention of the concerned authorities to the pathetic condition of the road leading to our local market in Aram Nagar. The road is full of potholes and broken patches, causing great inconvenience to the residents and commuters.\n\nDuring the rains, water gets collected in these potholes and becomes a breeding ground for mosquitoes and flies. This not only makes the area dirty but also creates serious health hazards. The damaged road also slows down traffic and increases the risk of accidents.\n\nI request you to kindly publish this complaint in your newspaper so that the authorities may take immediate action and get the road repaired without further delay.\n\nYours sincerely,\nP.V. Prabhu\n\n**Option 2: Article**\n\n**A Library Is Good for All**\n\nA library is a place where one can find a treasure of knowledge and information. It is the best place in a school because it caters to the needs of all age groups. It contains reference books, help books, newspapers and magazines that help students improve their knowledge.\n\nA library is also useful because one does not have to buy expensive books. One can borrow books and read them at leisure. It is a peaceful place where one can relax and enjoy novels, plays and other interesting books.\n\nBooks are a treasure of knowledge. They broaden our mind and enrich our personality. A library helps us spend our free time in a productive way. Therefore, a library is truly good for both the old and the young.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format: proper letter/article format, address, date, subject, salutation, closing / suitable title and byline.",
+      "marks": 1
+     },
+     {
+      "text": "Content: clear mention of the damaged road, potholes, breeding of mosquitoes/flies, and request for repair / or explanation of library’s usefulness with given clues.",
+      "marks": 2
+     },
+     {
+      "text": "Expression: logical presentation, grammar, vocabulary, and coherence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not writing in the correct format for a formal letter or article.",
+    "Ignoring the given clues, especially the health hazard and public inconvenience for the letter.",
+    "Writing beyond the prescribed word limit or using an informal tone."
+   ],
+   "alternative": {
+    "stem": "Write an article in 100-120 words on ‘A library is good for all — the old and young’. You are P.V. Prabhu/Prabha. Use the given clues.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "A library is a place where one can find a treasure of knowledge and information. It is not only the best place in the school but is also useful for people of all ages. It contains reference books, help books, newspapers and magazines that improve our learning.\n\nOne of the greatest advantages of a library is that we do not have to buy expensive books. We can borrow them and read them at our convenience. A library is also a wonderful place to relax. It offers novels, plays and many other books for leisure reading.\n\nBooks are a treasure of knowledge and help us grow mentally and morally. Hence, a library is truly good for both the old and the young.",
+    "markingPoints": [
+     {
+      "text": "Format and title/byline.",
+      "marks": 1
+     },
+     {
+      "text": "All required clues developed meaningfully.",
+      "marks": 2
+     },
+     {
+      "text": "Expression and language accuracy.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2017-q4",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Story writing based on an outline / or completing a given story",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Write a story in 150-200 words based on the following outline:\nA monkey and a crocodile — friends — monkey ate fruits — crocodile only fish — crocodile’s wife — wanted to eat monkey’s heart — crocodile offered the monkey a ride in the river — told him — his wife’s desire — monkey — left my heart on the tree — crocodile swam back — monkey climbed the tree — saved.\n\nOR\n\nComplete the story in 150-200 words which begins as the following:\nIt was the month of December. The school was over at 6:00 pm. I was standing at the bus stand waiting for the bus. Suddenly it became dark and a heavy rain started. ...",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**The Clever Monkey and the Crocodile**\n\nOnce upon a time, there lived a monkey and a crocodile who were the best of friends. The monkey lived on a tree near the river and spent his days eating sweet fruits. The crocodile lived in the river and ate fish. Though both were different, they enjoyed each other’s company.\n\nOne day, the crocodile took some fruits for his wife. She found them delicious, but soon she grew greedy and said that she wanted to eat the monkey’s heart, as it would be tastier than fruits. The crocodile did not want to betray his friend, but he was afraid of his wife. At last, he invited the monkey to ride on his back in the river.\n\nAs they went along, the crocodile told the monkey about his wife’s wish. The clever monkey was quick-witted. He said that he had left his heart on the tree. The crocodile believed him and swam back. As soon as they reached the tree, the monkey jumped on it and climbed up quickly. Thus, he saved himself by his intelligence.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Introduction and development of the given outline/story context.",
+      "marks": 2
+     },
+     {
+      "text": "Clear narration of the crocodile’s wife’s demand and the crocodile’s plan.",
+      "marks": 3
+     },
+     {
+      "text": "Clever response of the monkey and his escape.",
+      "marks": 3
+     },
+     {
+      "text": "Coherence, sequencing, and language accuracy.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing one or more key points from the outline.",
+    "Writing the story in the wrong tense or without proper sequence.",
+    "Ending the story abruptly without showing how the monkey saves himself."
+   ],
+   "alternative": {
+    "stem": "Complete the story in 150-200 words which begins as follows: It was the month of December. The school was over at 6:00 pm. I was standing at the bus stand waiting for the bus. Suddenly it became dark and a heavy rain started.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "It was the month of December. The school was over at 6:00 pm. I was standing at the bus stand waiting for the bus. Suddenly it became dark and a heavy rain started. The wind blew fiercely and the rain came down in sheets. I had no umbrella and my uniform was soaked within minutes. The road became slippery, and I began to worry about how I would get home safely.\n\nI looked around anxiously, but there was no bus in sight. Just then, I saw a small tea stall nearby. I ran towards it and stood under the shed with a few other people. We all waited for the rain to slow down, but it only grew heavier. After some time, a kind stranger in a car stopped and asked if anyone needed a lift. He agreed to drop me near my house.\n\nI sat in the car with relief. The stranger spoke politely and drove carefully through the rain. Soon I reached home safely. That night I realised how helpful and compassionate strangers can be in times of need.",
+    "markingPoints": [
+     {
+      "text": "Suitable beginning to the given opening lines.",
+      "marks": 2
+     },
+     {
+      "text": "Clear incident of heavy rain and difficulty at the bus stand.",
+      "marks": 3
+     },
+     {
+      "text": "Logical continuation with a helpful turn of events and safe arrival home.",
+      "marks": 3
+     },
+     {
+      "text": "Language, coherence, and completion within the word limit.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2017-q5",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Sentence completion using correct forms of words",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complete the paragraph given below by filling in the blanks with the help of the options that follow:\n\nA young person (a) ______ a picture (b) ______ both of us with ‘selfie’. I could (c) ______ say ‘no’.\n\n(a) (i) want (ii) wants (iii) wanted (iv) wanting\n(b) (i) on (ii) of (iii) in (iv) for\n(c) (i) hard (ii) harder (iii) hardest (iv) hardly",
+   "options": [
+    "wanted",
+    "wants",
+    "wanted",
+    "wanting"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The correct answers are: (a) **wanted**, (b) **of**, (c) **hardly**.\n\nCompleted paragraph:\n\nA young person wanted a picture of both of us with ‘selfie’. I could hardly say ‘no’.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) wanted",
+      "marks": 1
+     },
+     {
+      "text": "(b) of",
+      "marks": 1
+     },
+     {
+      "text": "(c) hardly",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing present tense ‘wants’ instead of past tense ‘wanted’.",
+    "Using ‘on/in/for’ instead of the correct preposition ‘of’.",
+    "Confusing ‘hard’ with ‘hardly’."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2017-q6",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Editing an error in each line",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 6,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The following paragraph has not been edited. There is an error in each line. Write the error and its correction as shown in the example.\n\nMy meetings of Mother had always been a finer experience. I would go to him whenever I was sad, happy and angry. Sometimes I would told her what somebody had said to me.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The corrected sentences are:\n\nMy meetings **with** Mother had always been a **fine** experience. I would go to **her** whenever I was sad, happy **or** angry. Sometimes I would **tell** her what somebody had said to me.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) finer → fine",
+      "marks": 1
+     },
+     {
+      "text": "(b) him → her",
+      "marks": 1
+     },
+     {
+      "text": "(c) and → or",
+      "marks": 1
+     },
+     {
+      "text": "(d) told → tell",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ignoring subject-pronoun agreement in ‘him/her’.",
+    "Not changing the verb form after ‘would’.",
+    "Using ‘and’ instead of ‘or’ in a list of alternatives."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2017-q7",
+   "subjectId": "english",
+   "chapterId": "en-grammar",
+   "inSyllabus": true,
+   "topic": "Rearranging words into meaningful sentences",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Rearrange the following words and phrases to form meaningful sentences:\n\n(a) two hands / the sound / hear / of / you can /\n(b) the / now / one hand / show me / sound of /\n(c) did / succeed / tried / not / but / Sethu /",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) You can hear the sound of two hands.\n(b) Show me the sound of one hand now.\n(c) Sethu tried but did not succeed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct rearrangement of sentence (a).",
+      "marks": 1
+     },
+     {
+      "text": "Correct rearrangement of sentence (b).",
+      "marks": 1
+     },
+     {
+      "text": "Correct rearrangement of sentence (c).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Keeping the words in the given order without adjusting grammar.",
+    "Missing articles like ‘the’ or ‘one’.",
+    "Using the wrong word order in the imperative sentence."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2017-q8",
+   "subjectId": "english",
+   "chapterId": "po-for-anne-gregory",
+   "inSyllabus": true,
+   "topic": "Poetry extract from For Anne Gregory / OR prose extract from The Proposal",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "extract",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Read the extract given below and answer the questions that follow:\n\n“Never shall a young man,\nThrown into despair\nBy those great honey-coloured\nRamparts at your ear,\nLove you for yourself alone\nAnd not your yellow hair.”\n\n(a) Whom are these lines addressed to?\n(b) What would throw a young man into despair?\n(c) What does the word, ‘ramparts’ here mean?\n\nOR\n\n“Why, you’re in evening dress! Well, I never! Are you going to a ball or what? Though I must say you look better ....”\n\n(a) Who is speaking and to whom?\n(b) Why is the person spoken to in an evening dress?\n(c) What does the word, ‘ball’ mean here?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**Option 1 (Poem: For Anne Gregory)**\n\n(a) These lines are addressed to Anne Gregory, a young girl.\n(b) The great honey-coloured ramparts at her ear, that is, her beautiful yellow hair, would throw a young man into despair.\n(c) Here, ‘ramparts’ means walls or barriers; it refers metaphorically to the girl’s yellow hair.\n\n**OR**\n\n**Option 2 (Prose: The Proposal)**\n\n(a) Natalya is speaking to Lomov.\n(b) Lomov has come in evening dress because he has come to propose to Natalya.\n(c) Here, ‘ball’ means a formal social gathering with dancing.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly identifies the person addressed / speaker and listener.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the meaning of the given line/context accurately.",
+      "marks": 1
+     },
+     {
+      "text": "Gives the meaning of ‘ramparts’ / ‘ball’ correctly in context.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Naming the wrong speaker or addressee in the prose extract.",
+    "Giving the literal instead of contextual meaning of ‘ramparts’.",
+    "Not linking Lomov’s evening dress with his proposal."
+   ],
+   "alternative": {
+    "stem": "“Why, you’re in evening dress! Well, I never! Are you going to a ball or what? Though I must say you look better ....”\n\n(a) Who is speaking and to whom?\n(b) Why is the person spoken to in an evening dress?\n(c) What does the word, ‘ball’ mean here?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(a) Natalya is speaking to Lomov.\n(b) Lomov is in evening dress because he has come to propose to Natalya.\n(c) ‘Ball’ means a formal social gathering with dancing and entertainment.",
+    "markingPoints": [
+     {
+      "text": "Correct identification of speaker and listener.",
+      "marks": 1
+     },
+     {
+      "text": "Correct reason for the evening dress.",
+      "marks": 1
+     },
+     {
+      "text": "Correct meaning of ‘ball’.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2017-q9",
+   "subjectId": "english",
+   "chapterId": "ff-glimpses-of-india",
+   "inSyllabus": true,
+   "topic": "Short answer questions from prose and poetry",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 8,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Answer the following questions in 30-40 words each:\n\n(a) What do we learn about the financial condition of the bakers of Goa?\n(b) In the poem ‘Trees’, where are the trees? What are their roots, twigs, etc trying to do?\n(c) Which book did Ebright’s mother get for him? How did it change his life?\n(d) How did M. Loisel try to make his wife happy?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The bakers of Goa were generally financially sound. Baking was a profitable occupation, and the demand for bread and other bakery items remained steady, enabling them to lead comfortable lives.\n\n(b) In the poem ‘Trees’, the trees seem to be everywhere. Their roots, twigs and leaves are described as struggling to move outward and upward, as if trying to free themselves and reach the sky.\n\n(c) Ebright’s mother gave him *The Travels of Monarch X*. It inspired his scientific curiosity by telling him about the migration of monarch butterflies and opened the world of science to him.\n\n(d) M. Loisel tried to make his wife happy by giving her the four hundred francs he had saved to buy a gun, so that she could purchase a beautiful dress and feel pleased.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Mentions the bakers’ decent financial condition and profitable business.",
+      "marks": 2
+     },
+     {
+      "text": "(b) States where the trees are and explains their roots/twigs movement.",
+      "marks": 2
+     },
+     {
+      "text": "(c) Names the book and explains its impact on Ebright.",
+      "marks": 2
+     },
+     {
+      "text": "(d) Explains how M. Loisel sacrificed his savings for his wife’s dress.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering in one or two words without explanation.",
+    "Confusing ‘Trees’ with another poem’s imagery.",
+    "Misnaming the book given to Ebright or missing its scientific influence."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "english-2017-q10",
+   "subjectId": "english",
+   "chapterId": "ff-madam-rides-the-bus",
+   "inSyllabus": true,
+   "topic": "Long answer: how Valli fulfilled her desire of riding a bus / OR how Bholi supported her father",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Answer the following question in 80-100 words:\n\nOnce we decide to achieve something, so many difficulties come in our way. With focused attention we can make that achievement. How did Valli succeed in fulfilling her desire of riding a bus?\n\nOR\n\nSchool education turned Bholi from a dumb cow into a bold girl. How did she save her father from a huge expense and become his support in his old age?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Valli had a strong desire to ride on the bus, and she worked patiently to fulfil it. She saved every spare coin she could get and resisted spending money on toys, candy and other temptations. She also carefully observed the bus timings and the people who travelled by it. After making all the necessary arrangements, she finally got the chance to travel alone on the bus and enjoyed the journey like an adult. Her determination, self-control and close observation helped her achieve her dream.\n\n**OR**\n\nBholi became bold and self-reliant through education. When Bishamber demanded a dowry of five thousand rupees after seeing her face, Bholi refused to marry such a greedy and cowardly man. By doing so, she saved her father from a huge financial burden and from humiliation. She also assured him that she would look after her parents in their old age. Education gave her confidence, dignity and the strength to support her family.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States Valli’s strong desire and her determined planning/saving/observation.",
+      "marks": 2
+     },
+     {
+      "text": "Explains how she finally fulfilled her wish by taking the bus ride.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Focusing only on the bus ride without explaining the planning and saving behind it.",
+    "Missing the idea of self-discipline and observation.",
+    "For the Bholi alternative, failing to mention the dowry demand and her refusal."
+   ],
+   "alternative": {
+    "stem": "School education turned Bholi from a dumb cow into a bold girl. How did she save her father from a huge expense and become his support in his old age?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Bholi became bold and self-reliant through education. When Bishamber demanded a dowry of five thousand rupees after seeing her face, Bholi refused to marry such a greedy and cowardly man. By doing so, she saved her father from a huge financial burden and from humiliation. She also assured him that she would look after her parents in their old age. Education gave her confidence, dignity and the strength to support her family.",
+    "markingPoints": [
+     {
+      "text": "Mentions Bishamber’s dowry demand and Bholi’s refusal.",
+      "marks": 2
+     },
+     {
+      "text": "Explains how this saved her father from financial burden and humiliation.",
+      "marks": 1
+     },
+     {
+      "text": "Shows that she became her parents’ support in old age.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "english-2017-q11",
+   "subjectId": "english",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Long answer on Helen Keller / Anne Frank diary - out of syllabus in current scheme",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Answer the following question in 150-200 words:\n\nHow did Helen Keller get out of the traumatic experience of ‘Frost King’?\n\nOR\n\nWhat do you know about Mr. Keith as Helen Keller’s teacher?\n\nOR\n\nHow is Anne more mature than Peter? Describe her feelings for him.\n\nOR\n\nAnne’s diary is as important for Anne as any other character in the annexe. What is your opinion?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "These questions are marked **Out of the Syllabus** in the source paper. Hence, no model answer is required for the current syllabus mapping.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus for the current CBSE English syllabus mapping.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Attempting these questions as if they were part of the current syllabus.",
+    "Mixing up Helen Keller’s memoir questions with current CBSE Class 10 literature chapters."
+   ],
+   "alternative": {
+    "stem": "What do you know about Mr. Keith as Helen Keller’s teacher? / How is Anne more mature than Peter? Describe her feelings for him. / Anne’s diary is as important for Anne as any other character in the annexe. What is your opinion?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "These questions are marked **Out of the Syllabus** in the source paper. Hence, no model answer is required for the current syllabus mapping.",
+    "markingPoints": [
+     {
+      "text": "Out of syllabus for the current CBSE English syllabus mapping.",
+      "marks": 10
+     }
+    ]
+   }
+  }
+ ]
+}

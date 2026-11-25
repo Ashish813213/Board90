@@ -1,0 +1,1273 @@
+{
+ "subjectId": "sst",
+ "year": 2015,
+ "title": "CBSE Social Science Outside Delhi Term-II Solved Paper 2015",
+ "questions": [
+  {
+   "id": "sst-2015-q1",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "French Revolutionaries' aim",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What was the main aim of the French revolutionaries?\n\nOR\nWhat is the meaning of concentration camps? [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The main aim of the French revolutionaries was to overthrow the monarchy and establish a democratic republic with liberty, equality and fraternity.\n\nOR\nConcentration camps were places where large numbers of people, especially prisoners or enemies of the state, were confined forcibly under harsh conditions.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Aims at overthrowing monarchy and establishing a democratic republic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": {
+    "stem": "What is the meaning of concentration camps? [OS]",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2015-q2",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Occurrence of minerals in sedimentary rocks",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How do minerals occur in sedimentary rocks?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Minerals occur in sedimentary rocks in the form of layers or strata formed by deposition, accumulation and concentration over long periods of time.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mention deposition/accumulation over long periods in sedimentary strata.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing about igneous rocks instead of sedimentary rocks.",
+    "Failing to mention layered occurrence."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q3",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Popular movement in Nepal, April 2006",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What was the main aim of the popular movement of April 2006, in Nepal? [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q4",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Political equality in democracy",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How can you say that democracies are based on political equality?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Democracies are based on political equality because every citizen has one vote and every vote has equal value, giving all voters equal political influence.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "One person, one vote, one value / equal political influence.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Talking only about social or economic equality.",
+    "Not mentioning equal value of votes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q5",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Partisanship in political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why do political parties involve partisanship?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Political parties are parts of society and represent different interests and views; therefore, they involve partisanship.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Parties represent different sections/interests of society.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only bias without linking it to society.",
+    "Writing vague definitions of party politics."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q6",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Double coincidence of wants",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is meant by Double Coincidence of wants?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Double coincidence of wants means that two people must each want what the other has in a barter exchange for trade to take place.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both parties must want each other’s goods for barter.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Defining it as money exchange.",
+    "Missing the mutual want requirement."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q7",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Hallmark on gold jewellery",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Suppose your parents want to purchase gold jewellery along with you; then which logo will you look for on the jewellery? [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q8",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Money as medium of exchange",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "How does money act as a medium of exchange?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Money acts as a medium of exchange because it is accepted in payment for goods and services, making transactions easier than barter.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Accepted in exchange for goods and services.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only store of value.",
+    "Not connecting money to easy exchange."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q9",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Culture and nationalism in Europe",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 9,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How did nationalism develop through culture in Europe? Explain.\n\nOR\nHow did Paul Bernard argue in favour of economic development of Vietnam? Explain. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Nationalism developed through culture in Europe in several ways. Poetry, stories and music helped shape nationalist feelings. Romanticism criticised the glorification of reason and science and instead stressed emotions, intuition and mystical feelings. Johann Gottfried Herder argued that true German culture was found among the common people, or das volk, and folk songs, poetry and dances helped popularise the spirit of the nation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Culture through poetry, stories and music shaped nationalist feelings.",
+      "marks": 1
+     },
+     {
+      "text": "Romanticism emphasized emotions, intuition and mystical feelings over reason and science.",
+      "marks": 1
+     },
+     {
+      "text": "Herder and folk culture (folk songs/poetry/dance) expressed national spirit.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about political nationalism, not cultural nationalism.",
+    "Forgetting Romanticism or Herder."
+   ],
+   "alternative": {
+    "stem": "How did Paul Bernard argue in favour of economic development of Vietnam? Explain. [OS]",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2015-q10",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Poona Pact",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe the main features of ‘Poona Pact’.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Poona Pact, signed in September 1932, provided that the Depressed Classes, later called Scheduled Castes, would get reserved seats in the provincial and central legislative councils. These seats were to be elected by the general electorate. The pact came after Gandhiji's fast unto death. Dr. B.R. Ambedkar finally agreed to Gandhiji's position.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Reserved seats for Depressed Classes/Scheduled Castes.",
+      "marks": 1
+     },
+     {
+      "text": "Seats to be elected by the general electorate.",
+      "marks": 1
+     },
+     {
+      "text": "Pact followed Gandhiji’s fast and Ambedkar agreed.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Poona Pact with separate electorates.",
+    "Missing the role of Gandhiji’s fast."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q11",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Salt March as resistance",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 11,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How did ‘Salt March’ become an effective tool of resistance against colonialism?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Salt March became an effective tool of resistance because salt was a basic necessity used by both rich and poor. Gandhiji made salt a powerful symbol of protest. When the government refused to negotiate, he led the Salt March with 78 volunteers to Dandi, broke the salt law and made salt. This inspired people across India to violate salt laws, make salt themselves and protest against British salt factories, thus spreading nationalist feeling.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Salt was a common necessity for rich and poor.",
+      "marks": 1
+     },
+     {
+      "text": "Gandhiji used salt as a powerful symbol of protest.",
+      "marks": 1
+     },
+     {
+      "text": "Dandi March inspired nationwide breaking of salt laws.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only the march route without its significance.",
+    "Not mentioning salt as a mass symbol."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q12",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Importance of railways in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 12,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain the importance of railways as the principal mode of transportation for freight and passengers in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Railways are the principal mode of inland transport in India and the lifeline of the country. They carry large volumes of freight and passengers over long distances. Railways are useful for business, tourism and pilgrimage. They connect different regions and support the economy as the largest public sector undertaking in the country.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Principal inland transport/lifeline; carries large freight and passengers.",
+      "marks": 1
+     },
+     {
+      "text": "Useful for business, tourism and pilgrimage over long distances.",
+      "marks": 1
+     },
+     {
+      "text": "Important for national economy and regional connectivity.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about passenger transport.",
+    "Forgetting their role in freight and economy."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q13",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Chhota Nagpur plateau and iron and steel industries",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 13,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why has the ‘Chhota Nagpur plateau region’ the maximum concentration of iron and steel industries? Analyse the reasons. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q14",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Solar energy and energy conservation",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 14,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How can solar energy solve the energy problem to some extent in India? Give your opinion.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Solar energy can help reduce India’s energy shortage because it is renewable, widely available and non-polluting. It can be used for cooking, heating, lighting and power generation, especially in sunny regions and remote areas. It reduces dependence on fossil fuels and saves conventional energy resources.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Solar energy is renewable and abundantly available.",
+      "marks": 1
+     },
+     {
+      "text": "Can be used for cooking, heating, lighting and power generation.",
+      "marks": 1
+     },
+     {
+      "text": "Reduces dependence on fossil fuels and pollution.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning unrelated energy sources.",
+    "Not linking solar energy to conservation and rural use."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q15",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Dynastic succession in political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 15,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Dynastic succession is one of the most serious challenges before the political parties.” Analyse the statement. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q16",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Democracy accountability and responsiveness",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 16,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How is democracy accountable and responsive to the needs and expectations of the citizens? Analyse.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Democracy is people’s own government. Citizens elect their representatives and can question them. A democratic government is expected to meet people’s needs and expectations. It must also create institutions and mechanisms through which people can hold it accountable and ensure responsiveness to public opinion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "People elect representatives and can question them.",
+      "marks": 1
+     },
+     {
+      "text": "Government is expected to meet needs and expectations of people.",
+      "marks": 1
+     },
+     {
+      "text": "Democracy creates mechanisms for accountability and responsiveness.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about elections, not accountability.",
+    "Not mentioning public expectations."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q17",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Challenge as opportunity for progress",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 17,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“A challenge is an opportunity for progress.” Support the statement with your arguments. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q18",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Modern currency as medium of exchange",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 18,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why is modern currency accepted as a medium of exchange without any use of its own? Find out the reason.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Modern currency is accepted because the government gives it legal sanction. The Reserve Bank of India issues banknotes on behalf of the government. No one else is authorised to issue money. The law makes rupees acceptable as payment for all transactions in India, so people must accept them.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Government authorises modern money; RBI issues notes.",
+      "marks": 1
+     },
+     {
+      "text": "No other person/entity can issue money.",
+      "marks": 1
+     },
+     {
+      "text": "Law makes rupees legal tender for all transactions.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying currency is accepted because it has intrinsic use.",
+    "Forgetting the role of legal sanction/legal tender."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q19",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Foreign trade and integration of countries",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 19,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Foreign trade integrates the different countries.” Support the statement with arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Foreign trade integrates countries by linking producers and consumers across borders. It expands markets for producers and offers consumers a wider choice of goods from other countries. It increases competition among producers, both domestic and foreign. Thus, foreign trade connects economies and promotes interdependence among countries.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Connects producers and consumers across countries.",
+      "marks": 1
+     },
+     {
+      "text": "Expands markets and consumer choice.",
+      "marks": 1
+     },
+     {
+      "text": "Increases competition and interdependence among countries.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about imports or exports separately.",
+    "Not explaining how countries become interconnected."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q20",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Right to seek redressal",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 20,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain with an example how you can use the right to seek redressal. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q21",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Creating collective identity among French people",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 21,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe any five steps taken by the French Revolutionaries to create a sense of collective identity among the French people.\n\nOR\nDescribe any five steps taken by the French for the development of the ‘Mekong Delta Region’. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The French Revolutionaries created a sense of collective identity among the French people by taking several steps: they introduced new hymns, oaths and commemorations of national martyrs; they set up a centralised administrative system with uniform laws for the entire nation; they promoted French as the national language and discouraged regional dialects; they emphasized the concepts of la patrie and le citoyen to give people a shared national identity; and they replaced the royal standard with the tricolour flag.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "New hymns, oaths and commemorations of national martyrs.",
+      "marks": 1
+     },
+     {
+      "text": "Uniform laws and centralised administration.",
+      "marks": 1
+     },
+     {
+      "text": "Promotion of French language and discouraging local dialects.",
+      "marks": 1
+     },
+     {
+      "text": "Emphasis on la patrie and le citoyen.",
+      "marks": 1
+     },
+     {
+      "text": "Adoption of the tricolour flag in place of the royal standard.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing general nationalism points without specific measures.",
+    "Missing language policy or symbols like the tricolour."
+   ],
+   "alternative": {
+    "stem": "Describe any five steps taken by the French for the development of the ‘Mekong Delta Region’. [OS]",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2015-q22",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Indian merchants and industrialists during Civil Disobedience Movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 22,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "What were the attitudes of the Indian merchants and the industrialists toward the Civil Disobedience Movement?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Indian merchants and industrialists initially supported the Civil Disobedience Movement because many had made huge profits during the First World War and wanted protection from foreign goods. They wanted a favourable rupee-sterling exchange rate to reduce imports. They organised themselves through the FICCI in 1927 and the Indian Industrial and Commercial Congress in 1920. They also gave financial support to the movement, but did not always buy or sell imported goods. Many business people saw Swaraj as a period when trade and industry would flourish without colonial restrictions.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "They supported the movement initially due to wartime profits and anti-import interests.",
+      "marks": 1
+     },
+     {
+      "text": "Wanted protection from foreign goods and favourable exchange rate.",
+      "marks": 1
+     },
+     {
+      "text": "Organised themselves through FICCI and Indian Industrial and Commercial Congress.",
+      "marks": 1
+     },
+     {
+      "text": "Gave financial support and boycotted imported goods in many cases.",
+      "marks": 1
+     },
+     {
+      "text": "Saw Swaraj as freedom for trade and industry without colonial restrictions.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying all merchants fully opposed the movement.",
+    "Missing the role of wartime profits and anti-import demands."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q23",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Manufacturing sector and its importance",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 23,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "What is the manufacturing sector? Why is it considered the backbone of development? Interpret the reasons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Manufacturing is the production of goods in large quantities by processing raw materials into more valuable products. It is called the backbone of development because it provides the base for economic growth, helps modernise agriculture, creates employment, reduces poverty, increases exports and produces a wide variety of finished goods from raw materials.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Definition: large-scale production by processing raw materials into finished goods.",
+      "marks": 1
+     },
+     {
+      "text": "Foundation of the economy and helps modernise agriculture.",
+      "marks": 1
+     },
+     {
+      "text": "Creates employment and helps reduce unemployment and poverty.",
+      "marks": 1
+     },
+     {
+      "text": "Boosts exports and trade.",
+      "marks": 1
+     },
+     {
+      "text": "Produces high-quality finished goods from raw materials.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing manufacturing with service sector.",
+    "Listing only one reason for importance."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q24",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Coal in India and its forms",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 24,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Which is the most abundantly available fossil fuel in India? Assess the importance of its different forms.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Coal is the most abundantly available fossil fuel in India. Its important forms are peat, lignite, bituminous and anthracite. Peat has low carbon content and high moisture. Lignite is a soft brown coal used for electricity generation. Bituminous coal is the most widely used for commercial purposes and is also used in blast furnaces for melting iron. Anthracite is the best and hardest form of coal.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Coal is the most abundantly available fossil fuel in India.",
+      "marks": 1
+     },
+     {
+      "text": "Peat has low carbon and high moisture content.",
+      "marks": 1
+     },
+     {
+      "text": "Lignite is soft brown coal used for power generation.",
+      "marks": 1
+     },
+     {
+      "text": "Bituminous coal is widely used commercially and in blast furnaces.",
+      "marks": 1
+     },
+     {
+      "text": "Anthracite is the hardest/best form of coal.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Naming petroleum instead of coal.",
+    "Mixing up the qualities of different coal types."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q25",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Political party and its components",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 25,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "What is meant by a political party? Describe the three components of a political party.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A political party is a group of people who come together to contest elections and gain political power, while sharing common policies and programmes for the society. The three components are: leaders, who frame policies and select candidates; active members, who take part in the party’s work and committees; and followers, who support the party and vote for it because they share its ideology.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Definition of political party as a group contesting elections and holding power with common policies.",
+      "marks": 2
+     },
+     {
+      "text": "Leaders frame policies and select candidates.",
+      "marks": 1
+     },
+     {
+      "text": "Active members participate in party work.",
+      "marks": 1
+     },
+     {
+      "text": "Followers support and vote for the party.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Omitting one of the three components.",
+    "Writing only about elections without mentioning ideology/programmes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q26",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Reforms in political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 26,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Suggest five effective measures to reform political parties.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Some effective measures to reform political parties are: laws should regulate their internal organisation; parties should maintain a register of members; they should give at least one-third tickets to women candidates; women should have a fixed share in decision-making bodies; and elections should be subsidised by the government so that parties do not depend excessively on wealthy donors.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Law to regulate internal party functioning.",
+      "marks": 1
+     },
+     {
+      "text": "Maintain a register of members.",
+      "marks": 1
+     },
+     {
+      "text": "One-third tickets for women candidates.",
+      "marks": 1
+     },
+     {
+      "text": "Adequate women in decision-making structures.",
+      "marks": 1
+     },
+     {
+      "text": "State subsidy for elections / public funding.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving vague suggestions without specific reforms.",
+    "Repeating the same reform in different words."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q27",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Role of banks in economy",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "How do banks play an important role in the economy of India? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Banks play an important role in India’s economy by accepting deposits and keeping people’s money safe. They pay interest on deposits and encourage savings. Banks also act as intermediaries between surplus and deficit units by giving loans. They provide credit at reasonable interest rates and flexible terms. Banks support industry and agriculture by supplying funds and special facilities, helping production and economic growth.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Accept deposits and keep money safe.",
+      "marks": 1
+     },
+     {
+      "text": "Pay interest and encourage savings.",
+      "marks": 1
+     },
+     {
+      "text": "Act as intermediaries by providing loans.",
+      "marks": 1
+     },
+     {
+      "text": "Provide credit at reasonable rates and flexible terms.",
+      "marks": 1
+     },
+     {
+      "text": "Support industry and agriculture through finance/special arrangements.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only deposit safety.",
+    "Ignoring loans and productive role of banks."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q28",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Globalisation, competition and consumer benefit",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "“Globalization and greater competition among producers has been advantageous to consumers. Support the statement with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Globalisation and competition have benefited consumers in many ways. Consumers, especially in urban areas, now have more choice of goods and services. They can buy better quality products at lower prices. Their standard of living has improved. Competition has also pushed Indian companies to improve quality, invest in new technology and upgrade production methods. Thus consumers have gained from wider choice, better quality and lower prices.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Wider choice of goods and services for consumers.",
+      "marks": 1
+     },
+     {
+      "text": "Better quality and lower prices.",
+      "marks": 1
+     },
+     {
+      "text": "Improved standard of living.",
+      "marks": 1
+     },
+     {
+      "text": "Competition pushed firms to improve quality and technology.",
+      "marks": 1
+     },
+     {
+      "text": "Overall benefit to consumers through globalisation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Discussing only benefits to producers.",
+    "Ignoring examples of better quality and lower prices."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q29",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map: Indian National Congress session, Peasant movement, Non-Cooperation call-off place",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 29,
+    "section": "D"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Three features A, B and C are marked on the given political outline map of India. Identify these features with the help of the following information and write their correct name on the lines marked in the map:\n\n(i) The place where the Indian National Congress Session was held in 1927.\n(ii) The place associated with the Peasant’s Satyagraha.\n(iii) The place relate to calling off the Non-Cooperation Movement.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India with three labelled points: A in Tamil Nadu on the east coast, B in western Gujarat, and C in north-central Uttar Pradesh/Bihar belt.",
+   "modelAnswer": "A – Madras (Chennai)\n\nB – Kheda or Ahmedabad\n\nC – Chauri Chaura",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "A = Madras (Chennai).",
+      "marks": 1
+     },
+     {
+      "text": "B = Kheda or Ahmedabad.",
+      "marks": 1
+     },
+     {
+      "text": "C = Chauri Chaura.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Madras with Calcutta or Bombay.",
+    "Writing Kheda and Ahmedabad as if both are mandatory instead of accepting either one."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2015-q30",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Map: iron ore mine, East-West Corridor terminal station, software technology park",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(i) Two features A and B are marked on the given political outline map of India. Identify these features with the help of the following information and write their correct names on the lines marked in the map:\n\nA. Iron-ore mine\nB. Terminal Station of East-West Corridor\n\n(ii) On the same political outline map of India, locate and label the following:\n\nVishakhapatnam – Software Technology Park. [OS]",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India with A marked in central-eastern India in Chhattisgarh and B marked on the western coast in Gujarat; also a label point for Vishakhapatnam on the east coast of Andhra Pradesh.",
+   "modelAnswer": "(i) A – Chhattisgarh, Durg\n\nB – Porbander\n\n(ii) Vishakhapatnam – Software Technology Park",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "A = Chhattisgarh, Durg (iron-ore mine).",
+      "marks": 1
+     },
+     {
+      "text": "B = Porbander (terminal station of East-West Corridor).",
+      "marks": 1
+     },
+     {
+      "text": "Vishakhapatnam – Software Technology Park located and labelled.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the state or only the city for A.",
+    "Confusing Porbander with another coastal station."
+   ],
+   "alternative": null
+  }
+ ]
+}

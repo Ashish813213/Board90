@@ -1,0 +1,1628 @@
+{
+ "subjectId": "sst",
+ "year": 2023,
+ "title": "CBSE Class 10 Social Science Board Paper (Outside Delhi) 2023",
+ "questions": [
+  {
+   "id": "sst-2023-q1",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Matching leaders with roles in the unification of Italy",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Match the following and choose the correct option.",
+   "options": [
+    "A-I, B-IV, C-III, D-II",
+    "A-II, B-I, C-IV, D-III",
+    "A-IV, B-II, C-III, D-I",
+    "A-I, B-IV, C-II, D-III"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Victor Emmanuel II was proclaimed King of Unified Italy, Giuseppe Mazzini founded the Young Italy Movement, Giuseppe Garibaldi conquered the Kingdom of the Two Sicilies, and Count Cavour was the Chief Minister of Italy. Hence the correct match is A-IV, B-II, C-III, D-I.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct matching of all four leaders with roles.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q2",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "First weekly newspaper in Bengal",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Who among the following brought out ‘Bengal Gazette’ the first weekly newspaper?",
+   "options": [
+    "Bipin Chandra Pal",
+    "Bal Gangadhar Tilak",
+    "Gangadhar Bhattacharya",
+    "Raja Rammohan Roy"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The first weekly newspaper, Bengal Gazette, was brought out by Gangadhar Bhattacharya.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Gangadhar Bhattacharya brought out Bengal Gazette.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q3",
+   "subjectId": "sst",
+   "chapterId": "h-industry",
+   "inSyllabus": true,
+   "topic": "Industries expanded by railway growth in England",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following industries increased with the expansion of railways in England from 1840s to 1860s?",
+   "options": [
+    "Iron and Steel",
+    "Jute and Cotton",
+    "Aluminium and Bauxite",
+    "Copper and Steel"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Railway expansion led to a rise in demand for iron and steel for rails, locomotives, and rolling stock.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Iron and steel industries increased due to railway expansion.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q4",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Reasons for European migration to America",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why did Europeans flee to America in 19th century? Identify the correct reason from the following options:",
+   "options": [
+    "Poverty and diseases",
+    "Due to gold rush",
+    "To escape from the French Revolution",
+    "As an aftermath of the Vietnam War"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Many Europeans migrated to America because of poverty, unemployment, and diseases in Europe.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Poverty and diseases were major reasons for migration.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q5",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Identification of rice crop from climatic features",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Identify the crop with the help of the following information and choose the correct option.\n(i) This is the staple food crop.\n(ii) This is a Kharif crop.\n(iii) It requires high temperature and high humidity.\n(iv) It requires above $100$ cm of annual rainfall.",
+   "options": [
+    "Wheat",
+    "Maize",
+    "Rice",
+    "Jwar"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The crop is rice because it is a staple Kharif crop that requires high temperature, high humidity, and more than $100$ cm rainfall.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Rice matches all the given climatic and crop features.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q6",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Matching rivers with dams",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Match the Column-I with Column-II and choose the correct option:\n\nColumn-I (River)\nA. Mahanadi\nB. Narmada\nC. Chambal\nD. Chenab\n\nColumn-II (Dam)\nI. Sardar Sarovar\nII. Hirakud\nIII. Salal\nIV. Rana Pratap Sagar",
+   "options": [
+    "A-IV, B-III, C-II, D-I",
+    "A-III, B-IV, C-I, D-II",
+    "A-II, B-I, C-IV, D-III",
+    "A-I, B-II, C-III, D-IV"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Mahanadi - Hirakud, Narmada - Sardar Sarovar, Chambal - Rana Pratap Sagar, Chenab - Salal. Hence A-II, B-I, C-IV, D-III.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly match all river-dam pairs.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q7",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Soil type and region matching",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following pair is correctly matched?",
+   "options": [
+    "Alluvial Soil – Western Rajasthan",
+    "Black Soil – Northern Plain",
+    "Arid Soil – Deccan Plateau",
+    "Laterite Soil – Western Ghats"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Laterite soil is found in the Western Ghats region.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Laterite soil is correctly matched with Western Ghats.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q8",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "World Development Report publishing organisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following organisations prepares the ‘World Development Report’ ?",
+   "options": [
+    "World Bank",
+    "International Monetary Fund",
+    "World Health Organisation",
+    "International Labour Organisation"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The World Development Report is prepared by the World Bank.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "World Bank prepares the World Development Report.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q9",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Preceding agency of NITI Aayog",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following is the preceding Government Agency of NITI Aayog?",
+   "options": [
+    "Planning Commission",
+    "Election Commission",
+    "University Grants Commission",
+    "Union Public Service Commission"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The Planning Commission was the preceding government agency replaced by NITI Aayog.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Planning Commission was the predecessor of NITI Aayog.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q10",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Average income calculation",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assume there are four families in a locality. If the income of each family is ₹6,000, ₹4,000, ₹7,000 and ₹3,000 then find out the average income of the locality from the following options:",
+   "options": [
+    "₹5,000",
+    "₹3,000",
+    "₹2,000",
+    "₹6,000"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Average income $= \\dfrac{6000+4000+7000+3000}{4}=\\dfrac{20000}{4}=₹5000$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Add all incomes: ₹20,000.",
+      "marks": 0.5
+     },
+     {
+      "text": "Divide by 4 families to get ₹5,000.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding incomes correctly but dividing by the wrong number of families.",
+    "Writing ₹20,000 as the average instead of the total."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q11",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Benefit of joint production with an MNC",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following is a major benefit to a local company which goes for joint production with an MNC?",
+   "options": [
+    "MNC provides Money and Technology to local company.",
+    "MNC takes all decisions to reduce burden of local company.",
+    "MNC purchases all shares of local company for faster production",
+    "MNC might ask for labour and capital investment from local company."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "A local company benefits because the MNC provides money and technology.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "MNC provides finance and technology to the local company.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q12",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Sector and occupation matching",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following pairs is correctly matched?",
+   "options": [
+    "Primary Sector – Money Lender",
+    "Secondary Sector – Priest",
+    "Tertiary Sector – Bank",
+    "Manufacturing Sector – Gardener"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Banking is a tertiary sector activity, so the correct match is Tertiary Sector – Bank.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Tertiary sector is correctly matched with Bank.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q13",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Identify an unorganised sector activity",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following is an activity of the unorganised sector?",
+   "options": [
+    "A teacher teaching in a school.",
+    "A worker going to work in a big factory.",
+    "A doctor treating patients in a hospital.",
+    "A daily wage labourer working under a contractor."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "A daily wage labourer working under a contractor is an example of the unorganised sector.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Daily wage labourer under contractor is unorganised sector work.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q14",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Decision-making in Self Help Groups",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Who among the following takes the decision regarding saving and loan activities in the Self Help Groups (SHGs)?",
+   "options": [
+    "Manager of a Bank",
+    "Members of Non-Governmental Organisation (NGO)",
+    "Local Money Lenders",
+    "Members of Self-Help Group (SHG)"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Members of the Self-Help Group take decisions regarding savings and loans.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Members of SHG decide saving and loan activities.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q15",
+   "subjectId": "sst",
+   "chapterId": "p-power",
+   "inSyllabus": true,
+   "topic": "Meaning and benefits of power sharing",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Consider the following statements on Power sharing and choose the correct option.\n(i) Imposing the will of majority community over others.\n(ii) It helps in reducing the possibility of conflict between the social groups.\n(iii) Power sharing is a good way to ensure the stability of political order.\n(iv) It brings socio-political opposition among parties.",
+   "options": [
+    "(i) and (iii)",
+    "(ii) and (iii)",
+    "(i) and (iv)",
+    "(i) and (ii)"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Statements (ii) and (iii) are correct because power sharing reduces conflict and promotes stability.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify statements (ii) and (iii) as correct.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting statement (i) because it mentions majority community.",
+    "Confusing power sharing with majority rule."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q16",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Role of political parties and media",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): Political parties are important in the functioning of democracy.\nReason (R): The media plays an important role in the making of Political parties.",
+   "options": [
+    "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Assertion (A) is true because political parties are essential to democracy. Reason (R) is false because media does not make political parties; it informs and influences public opinion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion is true.",
+      "marks": 0.5
+     },
+     {
+      "text": "Reason is false.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking media creates parties.",
+    "Choosing option (a) because both statements sound important."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q17",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Subjects and lists in the Constitution",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Match the Column-I with Column-II and choose the correct option:\n\nColumn-I (Subjects)\nA. E-Programming\nB. Police\nC. Education\nD. Defence\n\nColumn-II (List)\nI. Concurrent List\nII. Union List\nIII. State List\nIV. Residuary List",
+   "options": [
+    "A-IV, B-III, C-I, D-II",
+    "A-III, B-IV, C-I, D-II",
+    "A-IV, B-I, C-III, D-II",
+    "A-IV, B-II, C-I, D-III"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "E-programming falls under residuary matters, police is in the state list, education is in the concurrent list, and defence is in the union list.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct matching of all subjects with the constitutional lists.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Putting education in the Union List.",
+    "Confusing residuary powers with Union List."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q18",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "One-party system",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following countries have One Party System?",
+   "options": [
+    "China",
+    "India",
+    "Pakistan",
+    "America"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "China has a one-party system.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "China follows a one-party system.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q19",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Features of Indian secularism",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the following statements and choose the correct option:\n(i) There is no official religion in India.\n(ii) Communities have freedom to profess and practice their religion.\n(iii) State helps communities by giving aid to educational institutions run by them.\n(iv) India believes in theocracy.",
+   "options": [
+    "(i), (ii) and (iii)",
+    "(i), (ii) and (iv)",
+    "(ii), (iii) and (iv)",
+    "(i), (iii) and (iv)"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Statements (i), (ii), and (iii) are correct; India is secular and does not follow theocracy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Select statements (i), (ii) and (iii).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including theocracy as an Indian principle.",
+    "Missing the state support to minority educational institutions."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q20",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Women’s representation in parliament",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following countries has the highest representation of women in their National Parliament?",
+   "options": [
+    "Russia",
+    "Australia",
+    "Sweden",
+    "India"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Among the given options, Sweden has the highest representation of women in national parliament.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Sweden has the highest representation among the options.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q21",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Treaty of Constantinople and Greek independence",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How did the ‘Treaty of Constantinople’ of 1832 recognize Greece as an independent nation? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Treaty of Constantinople, signed in 1832, recognized Greece as an independent sovereign nation. It granted autonomy from the Ottoman Empire and established Greece as a constitutional state with its own borders. The treaty was supported by the Great Powers of Europe, including Britain, France, and Russia.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Recognized Greece as an independent sovereign state / granted autonomy from the Ottoman Empire.",
+      "marks": 1
+     },
+     {
+      "text": "Established constitutional government and borders with support of Great Powers.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that Greece was freed without mentioning the treaty.",
+    "Confusing the Treaty of Constantinople with the Treaty of Vienna."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q22",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Modernisation of agriculture / Rabi cropping season",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Explain any two efforts taken by the Government of India to modernise agriculture.\nOR\n(b) Explain any two features of Rabi cropping season.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Two efforts taken by the Government of India to modernise agriculture are: the Green Revolution, which increased productivity through HYV seeds, irrigation and fertilisers; and technology transfer, which introduced improved agricultural techniques and inputs.\n\nOR\n\n(b) Two features of Rabi cropping season are: Rabi crops are sown in winter, between October and December, and harvested in spring; they depend on winter rainfall and irrigation. Examples include wheat, gram, barley, peas and mustard.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any two valid efforts/features explained.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning Kharif features in the Rabi answer.",
+    "Describing only one effort or one feature."
+   ],
+   "alternative": {
+    "stem": "Explain any two features of Rabi cropping season.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Rabi crops are sown in winter, between October and December, and harvested in spring. They depend on winter rainfall and irrigation. Examples include wheat, barley, gram, peas and mustard.",
+    "markingPoints": [
+     {
+      "text": "Sown in winter and harvested in spring.",
+      "marks": 1
+     },
+     {
+      "text": "Depend on winter rainfall/irrigation with correct examples.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2023-q23",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Recognition of political parties by Election Commission",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain the role of Election Commission regarding recognition of Political Parties in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Election Commission maintains the register of political parties and grants them recognition as national or state parties on the basis of their performance in elections. It also monitors their financial and organisational functioning and ensures that they follow the rules and guidelines prescribed by the Commission.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Maintains register and grants recognition as national/state parties based on electoral performance.",
+      "marks": 1
+     },
+     {
+      "text": "Monitors financial and organisational aspects and enforces guidelines.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying political parties recognise the Election Commission.",
+    "Confusing recognition of parties with voter registration."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q24",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Creating employment in rural areas",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "How to create more employment in rural areas? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "More employment in rural areas can be created by developing infrastructure such as roads, electricity and irrigation, which attracts industries and businesses. Skill development and entrepreneurship also help rural youth start small enterprises. Government schemes like MGNREGA can provide wage employment and create rural assets.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one measure explained with example (infrastructure/skills/entrepreneurship/schemes).",
+      "marks": 1
+     },
+     {
+      "text": "Second measure explained with example.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only generic statements without examples.",
+    "Mentioning urban employment measures instead of rural ones."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q25",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Effects of print culture on the French Revolution",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 25,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Examine any three effects of Print culture on the French Revolution.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Print culture played an important role in the French Revolution. First, it spread the ideas of the Enlightenment and revolutionary thinking to a wider audience. Second, it helped form public opinion by creating a public sphere where people could debate political and social issues. Third, it contributed to the rise of nationalism by promoting common ideas, shared history and a sense of collective identity.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Spread of Enlightenment/revolutionary ideas.",
+      "marks": 1
+     },
+     {
+      "text": "Formation of public opinion/public sphere.",
+      "marks": 1
+     },
+     {
+      "text": "Rise of nationalism/common identity.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about literacy, not revolution.",
+    "Repeating the same point in different words."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q26",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Tourism as trade / Importance of transportation",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 26,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Why do we call Tourism as a Trade? Explain.\nOR\n(b) Explain the importance of transportation in the economic development of the country.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Tourism is called a trade because it involves the exchange of services for money. Tourists pay for accommodation, transport, food and entertainment, which earns revenue for the tourism industry. It also involves the movement of goods and services and contributes to the balance of trade.\n\nOR\n\n(b) Transportation is important because it helps move goods and people, which is essential for trade and commerce. It reduces costs, improves access to markets and increases the competitiveness of industries. It also creates jobs and supports infrastructure development.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain tourism as exchange of services for money and revenue generation.",
+      "marks": 1
+     },
+     {
+      "text": "Mention contribution to trade/balance of trade or movement of goods/services.",
+      "marks": 1
+     },
+     {
+      "text": "Any one additional valid point or example.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Defining tourism without linking it to trade.",
+    "Writing only about roads without linking transport to economy."
+   ],
+   "alternative": {
+    "stem": "Explain the importance of transportation in the economic development of the country.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Transportation is important because it helps move goods and people, which is essential for trade and commerce. It reduces costs, improves access to markets and increases the competitiveness of industries. It also creates employment opportunities and helps develop infrastructure.",
+    "markingPoints": [
+     {
+      "text": "Transportation facilitates movement of goods and people.",
+      "marks": 1
+     },
+     {
+      "text": "It reduces costs and improves access/competitiveness.",
+      "marks": 1
+     },
+     {
+      "text": "It creates employment and develops infrastructure.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2023-q27",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Formal and informal sources of credit",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Distinguish between formal and informal sources of credit.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Formal sources of credit are regulated by the government and follow legal procedures. They usually charge lower interest rates and include banks, cooperatives and government-sponsored schemes. Informal sources are not regulated by the government and depend on personal relationships and trust. They usually charge higher interest rates and include moneylenders, relatives and friends.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Formal sources are regulated by government; informal are not.",
+      "marks": 1
+     },
+     {
+      "text": "Formal sources usually have lower interest and legal formalities; informal charge higher interest and depend on trust.",
+      "marks": 1
+     },
+     {
+      "text": "Correct examples of both formal and informal sources.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing only examples without distinctions.",
+    "Saying informal credit is always illegal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q28",
+   "subjectId": "sst",
+   "chapterId": "p-power",
+   "inSyllabus": true,
+   "topic": "Forms of power sharing in democracies",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“In modern democracies, power sharing arrangements can take many forms.” Explain the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Power sharing in modern democracies can take several forms. In federalism, power is shared between the central and state governments. In coalition government, power is shared between two or more political parties. In devolution, power is transferred from the central government to local bodies. Thus, power sharing may occur horizontally or vertically in different ways.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain federalism as a form of power sharing.",
+      "marks": 1
+     },
+     {
+      "text": "Explain coalition government as a form of power sharing.",
+      "marks": 1
+     },
+     {
+      "text": "Explain devolution or another valid form of power sharing.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using only one form with no explanation.",
+    "Confusing devolution with federalism."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q29",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Sustainability and development",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Why is the issue of sustainability important for development? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Sustainability is important because development should meet present needs without harming the ability of future generations to meet their needs. It requires balancing economic growth with social justice and environmental protection. Examples include renewable energy, organic farming, eco-tourism and green buildings, which use resources efficiently and reduce environmental damage.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define sustainability as meeting present needs without harming future needs.",
+      "marks": 1
+     },
+     {
+      "text": "Explain balance of economic, social and environmental concerns.",
+      "marks": 1
+     },
+     {
+      "text": "Give valid examples such as renewable energy or organic farming.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Talking only about environment without linking to development.",
+    "Using examples that are not sustainable."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q30",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Business class and Civil Disobedience Movement",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) How did the business class relate itself to the Civil Disobedience Movement? Explain with examples.\nOR\n(b) ‘Workers of Assam had their own understanding of Mahatma Gandhi and the notion of Swaraj’. Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The business class had a mixed reaction to the Civil Disobedience Movement. Many industrialists and traders supported it because it encouraged boycott of foreign goods and promoted swadeshi industries. Business leaders like Purshottamdas Thakurdas and G.D. Birla supported the movement financially and morally. However, some business groups opposed it because they feared loss of profit, disorder and labour unrest.\n\nOR\n\n(b) The tea garden workers of Assam understood Gandhi and Swaraj in their own way. They believed Swaraj would bring freedom from oppression, better wages and improved working conditions. They saw Gandhi as a leader who could unite people against British rule. Many workers organised themselves, went on strike and imagined Swaraj as social and economic justice.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Business class had mixed response to the movement.",
+      "marks": 1
+     },
+     {
+      "text": "Supporters promoted swadeshi and gave financial/moral support with examples.",
+      "marks": 2
+     },
+     {
+      "text": "Some business groups opposed the movement due to fear of loss/unrest.",
+      "marks": 1
+     },
+     {
+      "text": "Conclusion showing mixed relationship / link to swadeshi and nationalism.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying all business groups supported the movement.",
+    "Ignoring the role of profits and concerns about unrest."
+   ],
+   "alternative": {
+    "stem": "‘Workers of Assam had their own understanding of Mahatma Gandhi and the notion of Swaraj’. Explain with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The tea garden workers of Assam had their own understanding of Gandhi and Swaraj. They associated Swaraj with freedom from oppression, better wages, improved living conditions and social justice. They saw Gandhi as a leader who could fight British rule and unite communities. Many workers organised themselves into unions and used strikes and protests to demand their rights.",
+    "markingPoints": [
+     {
+      "text": "Workers linked Swaraj with wages, living conditions and social justice.",
+      "marks": 2
+     },
+     {
+      "text": "They saw Gandhi as a leader against British rule and for unity.",
+      "marks": 1
+     },
+     {
+      "text": "Mention unions/strikes or other example of worker action.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2023-q31",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Reducing industrial water pollution / Manufacturing and economy",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 31,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) How can the industrial pollution of fresh water be reduced? Explain with examples.\nOR\n(b) “The economic strength of a country is measured by the development of manufacturing industries”. Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Industrial pollution of fresh water can be reduced by treating effluents before discharge through physical, chemical or biological treatment. Industries should recycle and reuse water to reduce demand for fresh water. Green technologies, strict pollution control norms and awareness campaigns also help. For example, using water treatment plants and recycling units reduces contamination of rivers.\n\nOR\n\n(b) Manufacturing industries are a key indicator of a country's economic strength because they create employment, add value to raw materials and increase exports. They stimulate growth in related sectors such as transport, banking and retail. For example, the growth of manufacturing in China increased exports and raised incomes, while India's industries like automobiles and textiles have contributed to broader economic development.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Treat industrial effluents before discharge.",
+      "marks": 1
+     },
+     {
+      "text": "Recycle/reuse water or adopt cleaner technologies.",
+      "marks": 1
+     },
+     {
+      "text": "Implement pollution control norms/awareness with example.",
+      "marks": 1
+     },
+     {
+      "text": "Any one additional valid method or explanation.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Only naming solutions without explaining them.",
+    "Writing about domestic sewage instead of industrial pollution."
+   ],
+   "alternative": {
+    "stem": "“The economic strength of a country is measured by the development of manufacturing industries”. Explain with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Manufacturing industries are a major measure of a country's economic strength because they generate employment, produce value-added goods and boost exports. They also support the growth of other sectors like transport, trade and services. For example, China's manufacturing growth increased exports and lifted people out of poverty. In India, industries like automobiles and textiles have supported economic development.",
+    "markingPoints": [
+     {
+      "text": "Manufacturing creates employment and value-added goods.",
+      "marks": 2
+     },
+     {
+      "text": "Manufacturing increases exports and supports other sectors.",
+      "marks": 2
+     },
+     {
+      "text": "Relevant example from India or China.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2023-q32",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Why democratic government is legitimate / democracy vs dictatorship",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 32,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Why is Democratic Government considered as Legitimate Government? Explain.\nOR\n(b) How is democracy a better form of government in comparison to dictatorship? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Democratic government is considered legitimate because it is based on popular sovereignty and the consent of the people. People elect their representatives in free and fair elections and participate in decision-making. The government is accountable and can be changed peacefully. Democracy also protects freedom of speech and rights, which gives it credibility and legitimacy.\n\nOR\n\n(b) Democracy is better than dictatorship because it is based on equality, freedom and justice. It allows people to participate in decision-making and hold leaders accountable. It protects human rights, the rule of law and peaceful conflict resolution. Dictatorship concentrates power in one person or group and often suppresses freedoms.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Based on popular sovereignty / people’s consent.",
+      "marks": 1
+     },
+     {
+      "text": "Free and fair elections and participation in governance.",
+      "marks": 1
+     },
+     {
+      "text": "Accountability and peaceful change of government.",
+      "marks": 1
+     },
+     {
+      "text": "Protection of rights/freedom and legitimacy of people’s government.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering with only definition of democracy.",
+    "Confusing legitimacy with efficiency."
+   ],
+   "alternative": {
+    "stem": "How is democracy a better form of government in comparison to dictatorship? Explain.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Democracy is better than dictatorship because it rests on equality, freedom and justice. People can participate in decision-making and hold leaders accountable. Democracy protects human rights, ensures the rule of law and allows peaceful resolution of conflicts. In contrast, dictatorship concentrates power and often suppresses rights and dissent.",
+    "markingPoints": [
+     {
+      "text": "Democracy ensures equality, freedom and justice.",
+      "marks": 1
+     },
+     {
+      "text": "People participate and hold leaders accountable.",
+      "marks": 1
+     },
+     {
+      "text": "Democracy protects rights, rule of law and peaceful conflict resolution.",
+      "marks": 1
+     },
+     {
+      "text": "Contrast with dictatorship’s concentration of power/suppression of rights.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2023-q33",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Liberalisation and globalisation in India / uneven impact of globalisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 33,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) “Liberalisation of foreign trade and foreign investment policy have shown far reaching changes in India.” Support the statement with suitable arguments.\nOR\n(b) ‘Among producers and workers, the impact of globalisation has not been uniform.’ Support the statement with suitable arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Liberalisation of foreign trade and foreign investment has brought major changes in India. It opened the economy to global markets, increased competition and improved efficiency. Foreign investment brought capital, technology and job opportunities. It also integrated India with the world economy and made Indian producers more competitive.\n\nOR\n\n(b) Globalisation has affected producers and workers unevenly. Large producers who can compete globally have gained access to new markets and technology, but small producers and farmers often face intense competition and losses. Similarly, skilled workers in demand may gain better wages, while low-skilled and informal workers often face job insecurity, exploitation and lower incomes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Liberalisation opened the economy to trade and investment.",
+      "marks": 1
+     },
+     {
+      "text": "It increased competition, technology inflow and efficiency.",
+      "marks": 1
+     },
+     {
+      "text": "It created jobs and integrated India with the global economy.",
+      "marks": 1
+     },
+     {
+      "text": "Any two other valid impacts/examples.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only advantages without economic explanation.",
+    "Confusing liberalisation with privatisation."
+   ],
+   "alternative": {
+    "stem": "‘Among producers and workers, the impact of globalisation has not been uniform.’ Support the statement with suitable arguments.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Globalisation has not affected all producers and workers equally. Large producers with capital and technology often benefit from access to global markets, while small producers and farmers face competition from multinational corporations and may suffer losses. Among workers, skilled workers may get better wages and opportunities, but low-skilled and informal workers often face insecurity, job losses and exploitation.",
+    "markingPoints": [
+     {
+      "text": "Some producers benefit due to technology and market access.",
+      "marks": 2
+     },
+     {
+      "text": "Small producers/farmers face competition and losses.",
+      "marks": 1
+     },
+     {
+      "text": "Skilled workers may gain, but low-skilled workers face insecurity/exploitation.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2023-q34",
+   "subjectId": "sst",
+   "chapterId": "h-industry",
+   "inSyllabus": true,
+   "topic": "Industrial development in colonial India and swadeshi",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 34,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given source and answer the questions that follow:\n\nIndustrial Development\nBy the first decade of the twentieth century a series of changes affected the pattern of industrialisation in India. As the swadeshi movement gathered momentum, nationalists mobilised people to boycott foreign cloth. Industrial groups organised themselves to protect their collective interests, pressurising the government to increase tariff protection and grant other concessions. From 1906, moreover, the export of Indian yarn to China declined since produce from Chinese and Japanese mills flooded the Chinese market. So industrialists in India began shifting from yarn to cloth production. Cotton piece goods production in India doubled between 1900 and 1912.\nYet, till the First World War, industrial growth was slow. The war created a dramatically new situation. With British mills busy with war production to meet the needs of the army, Manchester imports into India declined. Suddenly, Indian mills had a vast home market to supply. As the war prolonged, Indian factories were called upon to supply war needs: jute bags, cloth for army uniforms, tents and leather boots, horse and mule saddles and a host of other items. New factories were set up and old one ran multiple shifts. Many new workers were employed and everyone was made to work longer hours. Over the war years industrial production boomed.\n\n(i) What was the Swadeshi Movement?\n(ii) Why did the cotton piece goods production in India double between 1900 to 1912?\n(iii) Explain any two events that helped India to regain its market.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The Swadeshi Movement was a nationalist movement that promoted the use of Indian-made goods and the boycott of foreign cloth.\n(ii) Cotton piece goods production doubled because exports of Indian yarn to China declined after Chinese and Japanese mills flooded the market, so Indian industrialists shifted from yarn to cloth production.\n(iii) Two events that helped India regain its market were the Swadeshi Movement, which encouraged boycott of foreign cloth and support for Indian industries, and the First World War, which reduced Manchester imports and created a large home market for Indian mills.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define Swadeshi Movement as boycott of foreign cloth and promotion of Indian goods.",
+      "marks": 1
+     },
+     {
+      "text": "Reason for doubling: decline in yarn export and shift to cloth production.",
+      "marks": 1
+     },
+     {
+      "text": "First World War created market for Indian mills.",
+      "marks": 1
+     },
+     {
+      "text": "Swadeshi movement helped Indian industries regain market.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Swadeshi with non-cooperation movement only.",
+    "Mentioning one event only in part (iii)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q35",
+   "subjectId": "sst",
+   "chapterId": "g-forest",
+   "inSyllabus": true,
+   "topic": "Community and conservation of forests and wildlife",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 35,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given source and answer the questions that follow:\n\nCommunity and Conservation\nConservation strategies are not new in our country. We often ignore that in India, forests are also home to some of the traditional communities. In some areas of India, local communities are struggling to conserve these habitats along with government officials, recognising that only this will secure their own long-term livelihood. In Sariska Tiger Reserve, Rajasthan, villagers have fought against mining by citing the Wildlife Protection Act. In many areas, villagers themselves are protecting habitats and explicitly rejecting government involvement. The inhabitants of five villages in the Alwar district of Rajasthan have declared 1,200 hectares of forest as the Bhairodev Dakav ‘Sonchuri’, declaring their own set of rules and regulations which do not allow hunting, and are protecting the wildlife against any outside encroachments.\n\n(i) How are forests related with Communities?\n(ii) Explain the aim of ‘Wildlife Protection Act’.\n(iii) How are communities working for the conservation of Wildlife? Explain with example.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Forests are closely related to communities because many traditional communities depend on them for food, fuel, medicine, culture, spirituality and livelihood.\n(ii) The Wildlife Protection Act aims to protect endangered species, prevent hunting, safeguard habitats and restrict trade in wildlife.\n(iii) Communities conserve wildlife by protecting habitats, opposing mining, preventing hunting and setting local rules. For example, villagers in the Alwar district declared 1,200 hectares as Bhairodev Dakav ‘Sonchuri’ and banned hunting to protect wildlife.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Forests provide resources and livelihood to communities.",
+      "marks": 1
+     },
+     {
+      "text": "Aim of Wildlife Protection Act: protect endangered species / stop hunting / safeguard habitats.",
+      "marks": 1
+     },
+     {
+      "text": "Community action for conservation with example from Sariska or Alwar.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that forests are important without linking to communities.",
+    "Using vague examples without mentioning local conservation efforts."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q36",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Decentralisation in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 36,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given source and answer the questions that follow:\n\nDecentralisation in India\nThis new system of local government is the largest experiment in democracy conducted anywhere in the world. There are now about 36 lakh elected representatives in the panchayats and municipalities etc., all over the country. This number is bigger than the population of many countries in the world. Constitutional status for local government has helped to deepen democracy in our country. It has also increased women’s representation and voice in our democracy. At the same time, there are many difficulties. While elections are held regularly of Panchayats and people participate enthusiastically in it but meeting of gram sabhas are not held regularly.\n\n(i) Why is Indian decentralisation considered as the largest experiment in democracy?\n(ii) Analyse how constitutional status for local government has helped to deepen democracy in India?\n(iii) Explain any two steps taken by the Indian Government for decentralisation.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Indian decentralisation is called the largest experiment in democracy because millions of people elect representatives in panchayats and municipalities across the country, making it one of the biggest democratic systems in the world.\n(ii) Constitutional status for local government has deepened democracy by giving local bodies legal recognition and greater powers. It has also increased women’s representation and participation in decision-making.\n(iii) Two steps taken by the government are: creating panchayats and municipalities as the third tier of government with powers and resources, and reserving one-third seats for women in local bodies.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Large number of elected representatives across panchayats and municipalities.",
+      "marks": 1
+     },
+     {
+      "text": "Constitutional status gave recognition/powers and deepened democracy.",
+      "marks": 1
+     },
+     {
+      "text": "Increased women’s representation/voice.",
+      "marks": 1
+     },
+     {
+      "text": "Any two decentralisation steps such as third tier status and women reservation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying it is only the largest because India is a large country.",
+    "Forgetting to mention women’s representation in part (ii)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2023-q37",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map based question: Congress session and Salt Satyagraha; locations of transport/industrial points",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 37,
+    "section": "F"
+   },
+   "type": "map",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) Two places (A) and (B) have been marked on the given political outline map of India. Identify them with the help of given information and write their correct names on the lines drawn near them.\n(i) The place where Indian National Congress Session was held in 1927.\n(ii) The place where Mahatma Gandhi broke Salt law.\n\n(b) On the same outline map of India locate and label any three of the following with suitable symbols.\n(i) Indira Gandhi International Airport\n(ii) Kakrapara – Atomic Power Station\n(iii) Hyderabad – Software Technology Park\n(iv) Kandla Sea Port",
+   "options": null,
+   "correctOption": null,
+   "figure": "Outline political map of India. Mark (A) is in Tamil Nadu on the south-eastern coast; mark (B) is on the Gujarat coast near the Gulf of Khambhat. The map also requires marking Indira Gandhi International Airport at Delhi, Kakrapara Atomic Power Station in Gujarat, Hyderabad Software Technology Park in Telangana, and Kandla Sea Port in Gujarat.",
+   "modelAnswer": "(a) The Indian National Congress Session of 1927 was held at Madras (now Chennai), so A is Madras/Chennai. Mahatma Gandhi broke the Salt Law at Dandi in Gujarat, so B is Dandi.\n\n(b) Any three of the following should be marked correctly on the map: Indira Gandhi International Airport at Delhi, Kakrapara Atomic Power Station in Gujarat, Hyderabad Software Technology Park in Hyderabad, and Kandla Sea Port in Gujarat.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify A as Madras/Chennai.",
+      "marks": 1
+     },
+     {
+      "text": "Identify B as Dandi.",
+      "marks": 1
+     },
+     {
+      "text": "Mark any one correct location from part (b).",
+      "marks": 1
+     },
+     {
+      "text": "Mark any second correct location from part (b).",
+      "marks": 1
+     },
+     {
+      "text": "Mark any third correct location from part (b).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Madras with Mumbai or Calcutta.",
+    "Marking Salt Law place as Sabarmati instead of Dandi.",
+    "Locating Kandla or Kakrapara in the wrong state."
+   ],
+   "alternative": null
+  }
+ ]
+}

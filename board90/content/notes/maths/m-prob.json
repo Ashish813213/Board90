@@ -1,0 +1,37 @@
+{
+ "chapterId": "m-prob",
+ "subjectId": "maths",
+ "sections": [
+  {
+   "kind": "concept",
+   "title": "Key concepts",
+   "body": "- **Random experiment**: an experiment or process with a well-defined set of possible outcomes, but the exact outcome is not known in advance.\n- **Outcome**: one possible result of a random experiment.\n- **Sample space**: the set of all possible outcomes.\n- **Event**: any subset of the sample space.\n- **Favourable outcomes**: the outcomes that satisfy the event.\n- **Equally likely outcomes**: outcomes having the same chance of occurring.\n- **Classical probability**: if all outcomes are equally likely, then\n  $$P(E)=\\frac{\\text{number of favourable outcomes}}{\\text{total number of outcomes}}$$\n- **Sure event**: an event that must happen; probability is $1$.\n- **Impossible event**: an event that cannot happen; probability is $0$.\n- **Complementary event**: the event that E does not occur; if $E$ is an event, then\n  $$P(E)+P(\\overline{E})=1$$\n- For board questions, always first identify whether outcomes are equally likely, then list the sample space correctly, then count favourable outcomes.\n- In two-dice questions, outcomes are ordered pairs like $(1,2)$ and $(2,1)$, so they are different outcomes.\n- In card questions, use the standard deck facts: 52 cards, 4 suits, 13 cards in each suit, and 26 red + 26 black cards."
+  },
+  {
+   "kind": "formula",
+   "title": "Formulas & facts",
+   "body": "| Topic | Quick fact |\n|---|---|\n| Probability | $P(E)=\\dfrac{n(E)}{n(S)}$ |\n| Range | $0\\le P(E)\\le 1$ |\n| Complement | $P(\\overline{E})=1-P(E)$ |\n| Total outcomes for one die | $6$ |\n| Total outcomes for two dice | $6\\times 6=36$ |\n| Total outcomes for three children | $2^3=8$ (if each child is boy/girl) |\n| Standard deck | $52$ cards |\n| Suits in a deck | $4$ suits, $13$ cards each |\n| Red cards / black cards | $26$ each |\n| Face cards in a deck | $12$ (J, Q, K in each suit) |\n| Kings / queens / jacks | $4$ each |\n| Prime numbers on one die | $2,3,5$ so $3$ favourable outcomes |\n| Multiples of $k$ from $1$ to $n$ | $\\left\\lfloor\\dfrac{n}{k}\\right\\rfloor$ |\n| Count of integers from $a$ to $b$ | $b-a+1$ |\n| Count of perfect squares in a range | list the squares and count |\n\nHigh-yield counts:\n- Sum $>10$ on two dice: $(5,6),(6,5),(6,6)$ so probability $\\dfrac{3}{36}=\\dfrac{1}{12}$.\n- Doublet on two dice: $(1,1)$ to $(6,6)$, so $6$ outcomes out of $36$.\n- Product $6$ on two dice: $(1,6),(2,3),(3,2),(6,1)$, so $4/36=1/9$."
+  },
+  {
+   "kind": "diagram",
+   "title": "Must-know diagrams",
+   "body": "No diagram is required in this chapter. Use these answer frameworks instead.\n\n**1-mark probability answer framework**\n- Write the sample space size.\n- Count favourable outcomes.\n- Apply $P(E)=\\frac{\\text{favourable}}{\\text{total}}$.\n- Simplify the fraction.\n\n**3-mark answer framework**\n- Step 1: State total outcomes clearly.\n- Step 2: List or count favourable outcomes.\n- Step 3: Write the probability formula.\n- Step 4: Simplify and box the final answer.\n\n**4-5 mark case-study framework**\n- Read the given table/pie chart carefully.\n- Convert percentages/angles into counts if needed.\n- Solve each subpart separately.\n- If the question says \"or\", \"and\", \"neither\", or \"at least one\", use set counting or complement.\n- End each part with a clear final statement.\n\n**Marks usually awarded for**\n- correct total outcomes\n- correct favourable outcomes\n- correct use of formula\n- correct simplification and final fraction"
+  },
+  {
+   "kind": "mistakes",
+   "title": "Common mistakes",
+   "body": "- **Counting two-dice outcomes as 6 instead of 36** → Fix: use ordered pairs; total outcomes are $6\\times6=36$.\n- **Treating $(1,2)$ and $(2,1)$ as the same** → Fix: for two dice, order matters.\n- **Forgetting overlap in \"A or B\" questions** → Fix: use $n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$.\n- **Using the original total after cards are removed** → Fix: first update the total number of cards, then calculate probability.\n- **Not simplifying the fraction** → Fix: reduce to lowest terms before writing the final answer.\n- **Mixing up \"at least one\" with \"exactly one\"** → Fix: read the wording carefully; for \"at least one\", complement is often fastest.\n- **Writing decimal answers without need** → Fix: CBSE prefers exact fraction unless decimal is asked.\n- **For number-range questions, missing the count of total numbers** → Fix: use $b-a+1$ for numbers from $a$ to $b$ inclusive."
+  },
+  {
+   "kind": "pyq_hotlist",
+   "title": "PYQ hotlist",
+   "body": "**1) Two dice together** — asked in **2014, 2016, 2017, 2018, 2020, 2024**\n- Pattern: sum, product, even/odd, doublet, prime/greater than, or \"at least one\".\n- Approach: write ordered pairs from 36 outcomes; count the favourable pairs only.\n\n**2) Playing cards and deck modifications** — asked in **2014, 2015, 2023, 2024**\n- Pattern: face cards, kings/queens/jacks, black/red cards, cards after removing some cards.\n- Approach: know 52-card facts; if cards are removed, adjust the total first.\n\n**3) Numbers from a fixed range** — asked in **2016, 2018, 2023, 2024**\n- Pattern: primes, perfect squares, multiples, divisibility, numbers in an interval.\n- Approach: list the favourable numbers quickly and divide by the total count in the interval.\n\n**4) Finding unknown counts from probability** — asked in **2015, 2017, 2019**\n- Pattern: given probability and total objects, find the number of a type of object.\n- Approach: let the required number be $x$, write $\\frac{x}{\\text{total}}=$ given probability, then solve.\n\n**5) Complement and \"at least one\" questions** — asked in **2014, 2020**\n- Pattern: at least one boy, not divisible by, neither this nor that.\n- Approach: use $1-P(\\text{complement})$ whenever direct counting is long.\n\n**6) Case-study / chart-based probability** — asked in **2023, 2024**\n- Pattern: pie chart, survey data, or grouped information followed by multiple sub-questions.\n- Approach: extract counts first, then apply probability to each part.\n\n**Likely in 2027**\n- **Two dice question**: the chapter is repeatedly tested, and CBSE often rotates sum/product/even-odd patterns.\n- **Cards question with a twist**: deck-based probability is a board favourite, especially with unions like \"spade or ace\" or after removals.\n- **Case-study/data-based question**: recent papers show a strong trend toward 4-mark contextual probability questions, so a chart or survey-based item is very likely."
+  },
+  {
+   "kind": "last_night",
+   "title": "Last-night revision",
+   "body": "- Memorise: $P(E)=\\dfrac{\\text{favourable}}{\\text{total}}$.\n- Always check: are outcomes equally likely?\n- Two dice = $36$ ordered outcomes.\n- One die primes = $2,3,5$.\n- Deck facts: $52$ cards, $4$ suits, $13$ each.\n- Face cards = $12$; kings/queens/jacks = $4$ each.\n- Red cards = $26$, black cards = $26$.\n- Use complement for \"at least one\" and \"neither\".\n- For \"or\", count overlap carefully.\n- For numbers in a range, total count = $b-a+1$.\n- For cards/dice, write the sample space first if you are stuck.\n- Final answer should be a simplified fraction, unless decimal is asked."
+  }
+ ],
+ "pyqCount": 24
+}

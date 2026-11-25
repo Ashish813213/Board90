@@ -1,0 +1,1433 @@
+{
+ "subjectId": "science",
+ "year": 2015,
+ "title": "CBSE 2015 Outside Delhi Term-II Science (Solved Paper)",
+ "questions": [
+  {
+   "id": "science-2015-q1",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Covalent bonding in ethane",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Write the number of covalent bonds in the molecule of ethane.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Ethane, $C_2H_6$, has a total of $7$ covalent bonds.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ethane has 7 covalent bonds.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting only the C–C bond and forgetting the six C–H bonds.",
+    "Writing 6 instead of 7."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q2",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Life process responsible for increase in population",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Name the life process of an organism that helps in the growth of its population.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Reproduction is the life process that helps in the growth of a population.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name reproduction as the process responsible for population growth.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing growth or development instead of reproduction.",
+    "Confusing with nutrition or respiration."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q3",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "10% law of energy transfer",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What will be the amount of energy available to the organisms of the 2nd trophic level of a food chain, if the energy available at the first trophic level is $10{,}000$ joules?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "By the $10\\%$ law, the second trophic level receives $10\\%$ of $10{,}000$ J, i.e. $1000$ J.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply 10% law correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Energy at second trophic level = $1000$ J.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking 10% of 10,000 as 10,000.",
+    "Subtracting 10% instead of taking transfer to the next level."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q4",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Refractive index and speed of light",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The absolute refractive indices of glass and water are $\\frac{4}{3}$ and $\\frac{3}{2}$ respectively. If the speed of light in glass is $2\\times10^8\\ \\text{m/s}$, calculate the speed of light in (i) vacuum, (ii) water.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For glass, $n=\\dfrac{c}{v}$. Given $\\dfrac{4}{3}=\\dfrac{c}{2\\times10^8}$, so\n$$c=\\frac{4}{3}\\times2\\times10^8=\\frac{8}{3}\\times10^8\\ \\text{m/s}.$$ \nNow for water, $n=\\dfrac{c}{v}$, so\n$$\\frac{3}{2}=\\frac{\\frac{8}{3}\\times10^8}{v}$$\n$$v=\\frac{16}{9}\\times10^8\\ \\text{m/s}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $n=\\frac{c}{v}$ for glass and find $c$ correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Use $n=\\frac{c}{v}$ for water and find $v=\\frac{16}{9}\\times10^8\\ \\text{m/s}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the wrong refractive index relation.",
+    "Interchanging the speeds in glass and water."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q5",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Pollution of river Ganga",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "List two main causes of the pollution of water of the river Ganga. State how pollution and contamination of river water prove harmful for the health of the people of neighbouring areas.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q6",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Biodiversity and its preservation",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "What is biodiversity? What will happen if biodiversity of an area is not preserved? Mention one effect of it.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q7",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Tests to distinguish alcohol and carboxylic acid",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "List two tests for experimentally distinguishing between an alcohol and a carboxylic acid and describe how these tests are performed.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two tests are:\n\n1. Sodium bicarbonate test: Add a pinch of sodium hydrogen carbonate to each substance separately. A carboxylic acid reacts with it to produce brisk effervescence due to $CO_2$ gas, while alcohol shows no reaction.\n\n2. Litmus test: Place a drop of each substance on blue litmus paper. Carboxylic acid turns blue litmus red, while alcohol does not change the colour of litmus paper because it is neutral.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Sodium bicarbonate test described correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Litmus test described correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Correct conclusion that carboxylic acid is acidic and alcohol is neutral.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using red litmus instead of blue litmus in the acid test.",
+    "Saying alcohol gives effervescence with sodium bicarbonate."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q8",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Electron-dot structure of ethyne and welding",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Draw the electron-dot structure for ethyne. A mixture of ethyne and oxygen is burnt for welding. In your opinion, why cannot we use a mixture of ethyne and air for this purpose?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The electron-dot structure of ethyne $C_2H_2$ is\n$$H\\!:\\!C\\equiv C\\!:\\!H$$\nshowing a triple bond between the two carbon atoms.\n\nWe cannot use ethyne and air for welding because air contains a lower percentage of oxygen. Therefore ethyne undergoes incomplete combustion and the temperature required for welding is not achieved. In pure oxygen, complete combustion occurs and a much higher temperature is obtained.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct electron-dot structure of ethyne with triple bond.",
+      "marks": 1
+     },
+     {
+      "text": "State that pure oxygen gives complete combustion and high temperature.",
+      "marks": 1
+     },
+     {
+      "text": "State that air has insufficient oxygen causing incomplete combustion and lower temperature.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing ethene instead of ethyne.",
+    "Writing that air has no oxygen at all."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q9",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Comparison of Group 1 and Group 2 elements",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Two elements ‘P’ and ‘Q’ belong to the same of the modern periodic table and are in Group-1 and Group-2 respectively. Compare their following characteristics in tabular form:\n\n(i) The number of electrons in their atoms\n(ii) The sizes of their atoms\n(iii) Their metallic characters\n(iv) Their tendencies to lose electrons\n(v) The formula of their oxides\n(vi) The formula of their chlorides",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q10",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Electronic configuration and periodic table position",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Taking the example of an element of atomic number 16, explain how the electronic configuration of the atom of an element relates to its position in the modern periodic table and how valency of element is calculated on the basis of its atomic number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q11",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Characteristics of sexual reproduction",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "List six specific characteristic of sexual reproduction.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The characteristics of sexual reproduction are:\n1. It involves fusion of male and female gametes to form a zygote.\n2. It produces offspring with genetic variation.\n3. Gamete formation involves meiosis.\n4. It usually requires two parents or two gametes.\n5. It is a slower process than asexual reproduction.\n6. It involves recombination of genetic material, so offspring differ from parents.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Fusion of gametes and zygote formation.",
+      "marks": 1
+     },
+     {
+      "text": "Genetic variation in offspring.",
+      "marks": 1
+     },
+     {
+      "text": "Meiosis/gamete formation and any other valid characteristic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing features of asexual reproduction.",
+    "Giving fewer than six points when the question asks for six specific characteristics."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q12",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Chromosomes and maintenance of chromosome number",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "What are chromosomes? Explain how in sexually reproducing organisms the number of chromosomes in the progeny is maintained.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Chromosomes are structures made of DNA and proteins that carry genes and hereditary information.\n\nIn sexual reproduction, meiosis produces haploid gametes with half the chromosome number. During fertilisation, one gamete from each parent fuses to form a diploid zygote. Thus, the chromosome number is restored and maintained from generation to generation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define chromosomes correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Explain meiosis produces haploid gametes.",
+      "marks": 1
+     },
+     {
+      "text": "Explain fertilisation restores diploid chromosome number.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying chromosomes are made only of DNA.",
+    "Forgetting that gametes are haploid."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q13",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Reproductive health",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "List four points of significance of reproductive health in a society. Name any two areas related to reproductive health which have improved over the past 50 years in our country.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Reproductive health is important because it:\n1. Promotes population control.\n2. Prevents and treats reproductive disorders and infections.\n3. Reduces maternal and infant mortality.\n4. Promotes gender equality and informed family planning.\n\nTwo areas improved in India over the past 50 years are maternal health and family planning.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any two correct points of significance of reproductive health.",
+      "marks": 1
+     },
+     {
+      "text": "Any two more correct points of significance.",
+      "marks": 1
+     },
+     {
+      "text": "Name any two improved areas such as maternal health and family planning.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one area of improvement.",
+    "Confusing reproductive health with general health."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q14",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Evidence of evolution from organs and fossils",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain with an example for each, how the following provides evidence in favour of evolution in organisms:\n\n(i) Homologous organs\n(ii) Analogous organs\n(iii) Fossils",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q15",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Speciation and natural selection",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain the following:\n\n(i) Speciation\n(ii) Natural Selection",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This question is out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q16",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex mirror and uses",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the image formed by a mirror for all positions of the object placed in front of it is always erect and diminished, what type of mirror is it? Draw a ray diagram to justify your answer. Where and why do we generally use this type of mirror?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A convex mirror with the object placed in front of it. The image is formed behind the mirror between the focus and the pole, always virtual, erect and diminished.",
+   "modelAnswer": "The mirror is a convex mirror.\n\nA convex mirror always forms a virtual, erect and diminished image for any object position. The image forms behind the mirror between the pole and focus.\n\nConvex mirrors are used as rear-view mirrors in vehicles and also in streetlights and parking areas because they provide a wider field of view.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the mirror as convex mirror.",
+      "marks": 1
+     },
+     {
+      "text": "State that it forms erect and diminished image, with a correct ray diagram description.",
+      "marks": 1
+     },
+     {
+      "text": "Give one correct use with reason, such as rear-view mirror because of wider field of view.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing concave mirror instead of convex mirror.",
+    "Saying the image is real."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q17",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Scattering of light and blue sky",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(i) What is meant by scattering of light?\n(ii) Use this phenomenon to explain why the clear sky appears blue\n(iii) the sun appears reddish at sunrise.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Scattering of light is the phenomenon in which light is deviated and spread in different directions by tiny particles in the atmosphere.\n\n(ii) Blue light has a shorter wavelength and is scattered more by atmospheric particles than red light. Hence the clear sky appears blue.\n\n(iii) This subpart is out of syllabus in the given paper/solved key.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define scattering of light.",
+      "marks": 1
+     },
+     {
+      "text": "Explain why blue sky appears blue due to greater scattering of blue light.",
+      "marks": 1
+     },
+     {
+      "text": "Sunrise/red appearance is out of syllabus in this paper’s key.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying blue sky is due to absorption of red light.",
+    "Using reflection instead of scattering."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q18",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Biodegradable and non-biodegradable substances",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Differentiate between biodegradable and non-biodegradable substances with the help of one example each. List two changes in habit that people must adopt to dispose non-biodegradable waste, for saving the environment.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Biodegradable substances are those that can be decomposed by microorganisms, for example food waste or paper.\nNon-biodegradable substances do not decompose easily, for example plastics or glass.\n\nTo reduce harm from non-biodegradable waste, people should:\n1. Reduce the use of single-use plastics.\n2. Segregate waste and recycle materials like paper, glass and plastic.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct distinction between biodegradable and non-biodegradable substances with one example each.",
+      "marks": 1
+     },
+     {
+      "text": "Mention one habit change such as reducing single-use plastics.",
+      "marks": 1
+     },
+     {
+      "text": "Mention one habit change such as segregation and recycling.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only examples without differentiating.",
+    "Calling plastic biodegradable."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q19",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Soap, detergent, cleansing action and hard water",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Both soap and detergent are some type of salts. What is the difference between them? Describe in brief the cleansing action of soap. Why do soaps not form lather in hard water? List two problems that arise due to the use of detergents instead of soaps.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Soaps are sodium or potassium salts of long-chain fatty acids, whereas detergents are sodium salts of sulphonic acids or ammonium salts.\n\nCleansing action of soap: soap molecules have two ends, a hydrophilic end and a hydrophobic end. The hydrophobic end attaches to oil/dirt and the hydrophilic end attaches to water. This forms micelles, which trap the dirt and can be washed away.\n\nSoaps do not form lather in hard water because calcium and magnesium ions in hard water react with soap to form insoluble scum.\n\nTwo problems with detergents are:\n1. Many detergents are non-biodegradable and cause water pollution.\n2. They may cause skin irritation or allergies.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct difference between soap and detergent.",
+      "marks": 1
+     },
+     {
+      "text": "Correct cleansing action of soap using micelle concept.",
+      "marks": 2
+     },
+     {
+      "text": "Soap does not lather in hard water due to $Ca^{2+}$/$Mg^{2+}$ ions forming scum.",
+      "marks": 1
+     },
+     {
+      "text": "Any two problems of detergents instead of soaps.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up soap and detergent definitions.",
+    "Forgetting to mention hard-water scum formation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q20",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Male and female reproductive system; placenta",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Name the human male reproductive organ that produces sperms and also secretes a hormone. Write the functions of the secreted hormone.\n(b) Name the parts of the human female reproductive system where\n(i) fertilisation takes place,\n(ii) implantation of the fertilised egg occurs.\nExplain how the embryo gets nourishment inside the mother’s body.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The testes produce sperms and secrete testosterone. Testosterone helps in the development and maintenance of male reproductive organs and secondary sexual characters like facial hair, deep voice and muscular development.\n\n(b) (i) Fertilisation takes place in the fallopian tube.\n(ii) Implantation takes place in the uterus, in the endometrium.\n\nThe embryo gets nourishment through the placenta, which connects the mother and foetus and allows transfer of nutrients, oxygen and waste materials.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name testes as the organ producing sperms and testosterone.",
+      "marks": 1
+     },
+     {
+      "text": "State any correct function of testosterone.",
+      "marks": 1
+     },
+     {
+      "text": "Fertilisation in fallopian tube and implantation in uterus/endometrium.",
+      "marks": 1
+     },
+     {
+      "text": "Explain placental nourishment.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying fertilisation occurs in the uterus.",
+    "Naming ovaries as male reproductive organ."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q21",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Mendel’s experiments: dominance and independent assortment",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 21,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "How do Mendel’s experiments show that the\n(a) traits may be dominant or recessive,\n(b) traits are inherited independently?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Mendel crossed pure tall and pure dwarf pea plants. In the first generation, all plants were tall, showing that tallness is dominant over dwarfness. In the second generation, dwarf plants reappeared in a $3:1$ ratio, showing that the trait had not disappeared but was recessive.\n\n(b) In dihybrid crosses, Mendel observed that the inheritance of one character did not affect the other. The traits assorted independently during gamete formation, proving the law of independent assortment.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain dominance using monohybrid cross and F1/F2 observations.",
+      "marks": 2.5
+     },
+     {
+      "text": "Explain independent assortment using dihybrid cross observation.",
+      "marks": 2.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not mentioning F1 and F2 results.",
+    "Confusing dominance with blending of traits."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q22",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Power of lens, focal length and ray diagram",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 22,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "What is meant by power of a lens? Define its S.I. unit.\nYou have two lenses A and B of focal lengths $+10\\ \\text{cm}$ and $-10\\ \\text{cm}$ respectively. State the nature and power of each lens. Which of the two lenses will form a virtual and magnified image of an object placed $8\\ \\text{cm}$ from the lens? Draw a ray diagram to justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two lenses A and B, with focal lengths $+10$ cm and $-10$ cm. Object is placed $8$ cm from the lens under consideration. A convex lens gives a virtual magnified image when the object lies between the optical centre and focus.",
+   "modelAnswer": "Power of a lens is the reciprocal of its focal length in metres. Its SI unit is dioptre (D).\n\nFor lens A: $f=+10\\ \\text{cm}=+0.10\\ \\text{m}$, so it is a convex lens and\n$$P=\\frac{1}{0.10}=+10\\ \\text{D}.$$ \nFor lens B: $f=-10\\ \\text{cm}=-0.10\\ \\text{m}$, so it is a concave lens and\n$$P=\\frac{1}{-0.10}=-10\\ \\text{D}.$$ \n\nLens A will form a virtual and magnified image when the object is placed $8\\ \\text{cm}$ from it, because the object lies between the optical centre and the focus of a convex lens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Define power as reciprocal of focal length and name SI unit dioptre.",
+      "marks": 1
+     },
+     {
+      "text": "State nature and power of lens A correctly.",
+      "marks": 1.5
+     },
+     {
+      "text": "State nature and power of lens B correctly.",
+      "marks": 1.5
+     },
+     {
+      "text": "Identify lens A as the lens forming virtual magnified image for object at $8$ cm.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using focal length in cm directly to calculate power.",
+    "Saying concave lens forms virtual magnified image."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q23",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex lens with half covered and image formation",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 23,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "One half of a convex lens of focal length $10\\ \\text{cm}$ is covered with a black paper. Can such a lens produce an image of a complete object placed at a distance of $30\\ \\text{cm}$ from the lens? Draw a ray diagram to justify your answer.\nA $4\\ \\text{cm}$ tall object is placed perpendicular to the principal axis of a convex lens of focal length $20\\ \\text{cm}$. The distance of the object from the lens is $15\\ \\text{cm}$. Find the nature, position and size of the image.",
+   "options": null,
+   "correctOption": null,
+   "figure": "For the first part, a convex lens of focal length 10 cm with one half covered. Object is placed at 30 cm from the lens. For the second part, a convex lens of focal length 20 cm, object height 4 cm, object distance 15 cm.",
+   "modelAnswer": "(i) Yes. Even if one half of a convex lens is covered, the complete image is formed, though it becomes less bright. For $f=10\\ \\text{cm}$ and object distance $30\\ \\text{cm}$, a real, inverted and diminished image is formed.\n\n(ii) Given: $h_1=4\\ \\text{cm}$, $f=20\\ \\text{cm}$, $u=-15\\ \\text{cm}$.\nUsing lens formula,\n$$\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}$$\n$$\\frac{1}{20}=\\frac{1}{v}-\\left(\\frac{1}{-15}\\right)$$\n$$\\frac{1}{v}=\\frac{1}{20}-\\frac{1}{15}=-\\frac{1}{60}$$\nSo, $v=-60\\ \\text{cm}$.\nThus the image is virtual and erect on the same side as the object.\nMagnification,\n$$m=\\frac{v}{u}=\\frac{-60}{-15}=4$$\nSo image height,\n$$h_2=mh_1=4\\times4=16\\ \\text{cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State that a half-covered convex lens still forms the complete image, though dimmer.",
+      "marks": 1
+     },
+     {
+      "text": "State the image nature for the first case as real, inverted, diminished.",
+      "marks": 1
+     },
+     {
+      "text": "Correct use of lens formula for the second case and obtain $v=-60$ cm.",
+      "marks": 2
+     },
+     {
+      "text": "Find magnification and image size as $16$ cm; state image is virtual and erect.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking only half the image is formed when half the lens is covered.",
+    "Sign errors in using the lens formula."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q24",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Ciliary muscles, presbyopia, myopia and empathy",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 24,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Write the importance of ciliary muscles in the human eye. Name the defect of vision that arises due to gradual weakening of the ciliary muscles in old age. What type of lenses are required by the persons suffering from this defect to see the objects clearly?\nAkshay, sitting in the last row in his class, could not see clearly the words written on the blackboard. When the teacher noticed it, he announced if any student sitting in the front row could volunteer to exchange his seat with Akshay. Salman immediately agreed to exchange his seat with Akshay. He could now see the words written on the blackboard clearly. The teacher thought it fit to send the message to Akshay’s parents advising them to get his eyesight checked.\nIn the context of the above event, answer the following questions:\n(i) Which defect of vision is Akshay suffering from? Which type of lens is used to correct this defect?\n(ii) State the values displayed by the teacher and Salman.\n(iii) In your opinion, in what way can Akshay express his gratitude towards the teacher and Salman?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Ciliary muscles help the eye lens change its curvature and focal length so that near and distant objects can be seen clearly.\n\nIn old age, weakening of ciliary muscles causes presbyopia. It is generally corrected by bifocal lenses.\n\nAkshay is suffering from myopia. It is corrected by a concave lens.\nThe teacher displayed concern and responsibility, and Salman displayed helpfulness and empathy.\nAkshay can express gratitude by thanking them sincerely and following the teacher’s advice to get his eyesight checked.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain the role of ciliary muscles.",
+      "marks": 1
+     },
+     {
+      "text": "Name presbyopia and lens required.",
+      "marks": 1
+     },
+     {
+      "text": "Identify Akshay’s defect as myopia and correction by concave lens.",
+      "marks": 2
+     },
+     {
+      "text": "State values shown by teacher and Salman, and a suitable expression of gratitude.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing myopia with hypermetropia.",
+    "Writing convex lens instead of concave lens for myopia."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q25",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Effect of acetic acid on litmus",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What do we observe on pouring acetic acid on red and blue litmus papers?",
+   "options": [
+    "Red litmus remains red and blue litmus turns red.",
+    "Red litmus turns blue and blue litmus remains blue.",
+    "Red litmus turns blue and blue litmus turns red.",
+    "Red litmus becomes colourless and blue litmus remains blue."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Acetic acid is acidic. Therefore, red litmus remains red and blue litmus turns red.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Acids turn blue litmus red; red litmus remains unchanged.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q26",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Preparation of soap and salting out",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "While preparing soap a small quantity of common salt is generally added to the reaction mixture of vegetable oil and sodium hydroxide. Which one of the following may be the purpose of adding common salt?",
+   "options": [
+    "To reduce the basic nature of the soap",
+    "To make the soap neutral",
+    "To enhance the cleansing power of the soap",
+    "To favour the precipitation of the soap"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Common salt is added to favour the precipitation of soap from the mixture, making it easier to separate.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Common salt favours precipitation of soap.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q27",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Hard water and lather formation",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 27,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "A student takes about 4 mL of distilled water in four test tubes marked P, Q, R and S. He then dissolved in each test tube an equal amount of one salt in one test tube, namely sodium sulphate in P, potassium sulphate in Q, calcium sulphate in R and magnesium sulphate in S. After that he adds an equal amount of soap solution in each test tube. On shaking each of these test tubes well, he observes a good amount of lather (foam) in the test tubes marked",
+   "options": [
+    "P and Q",
+    "Q and R",
+    "P, Q and S",
+    "P, R and S"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Good lather forms in P and Q because sodium sulphate and potassium sulphate do not contain $Ca^{2+}$ or $Mg^{2+}$ ions. Therefore, soap does not form insoluble scum with them.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify P and Q as the tubes giving lather.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing R or S, which contain calcium or magnesium ions.",
+    "Forgetting that soap reacts with calcium and magnesium ions."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q28",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Parts of embryo in red kidney bean seed",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 28,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student was asked to observe and identify the various parts of an embryo of a red kidney bean seed. He identified the parts and listed them as under:\n\nI. Tegmen\nII. Testa\nIII. Cotyledon\nIV. Radicle\nV. Plumule\n\nThe correctly identified parts among these are",
+   "options": [
+    "I, II and III",
+    "II, III and IV",
+    "III, IV and V",
+    "I, III, IV and V"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The embryo of a kidney bean seed consists of cotyledons, radicle and plumule. Tegmen and testa are seed coats, not embryo parts.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: III, IV and V.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including testa and tegmen as embryo parts.",
+    "Forgetting radicle and plumule."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q29",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Homologous structures in vegetables",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 29,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Given below is the list of vegetables available in the market. Select from these the two vegetables having homologous structures:\nPotato, sweet potato, ginger, radish, tomato, carrot, okra (Lady’s finger)",
+   "options": [
+    "Potato and sweet potato",
+    "Radish and carrot",
+    "Okra and sweet potato",
+    "Potato and tomato"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "This question is out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q30",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Focal length of concave mirror from screen image",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 30,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "A student obtains a sharp image of the distant window (W) of the school laboratory on the screen (S) using the given concave mirror (M) to determine its focal length. Which of the following distance should he measure to get the focal length of the mirror?",
+   "options": [
+    "MW",
+    "MS",
+    "SW",
+    "MW - MS"
+   ],
+   "correctOption": 1,
+   "figure": "A concave mirror M forms the image of a distant object W on a screen S. The screen is placed at the focus of the mirror; hence the mirror-screen distance equals the focal length.",
+   "modelAnswer": "For a distant object, the image is formed at the focus. Therefore, the focal length is the distance between the mirror and the screen, i.e. $MS$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Measure the distance between mirror M and screen S.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Measuring the object-mirror distance.",
+    "Subtracting distances unnecessarily."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q31",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Device identifying convex lens from image formation",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 31,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "A student used a device (X) to obtain/focus the image of a well illuminated distant building on a screen (S) as shown below in the diagram. Select the correct statement about the device (X).",
+   "options": [
+    "The device is a concave lens of focal length 8 cm.",
+    "This device is a convex mirror of focal length 8 cm.",
+    "This device is a convex lens of focal length 4 cm.",
+    "This device is a convex lens of focal length 8 cm."
+   ],
+   "correctOption": 3,
+   "figure": "A lens-like device X forms an image of a distant object on screen S placed 8 cm from X. Since a real image is formed on a screen, the device is a convex lens and its focal length equals the image distance, 8 cm.",
+   "modelAnswer": "The device is a convex lens of focal length $8$ cm because a distant object forms a sharp real image on the screen at the focal plane.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the device as a convex lens of focal length 8 cm.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing concave lens, which cannot form a real image on a screen.",
+    "Confusing mirror with lens."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q32",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Ray through rectangular glass slab",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 32,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "A student traces the path of a ray of light through a rectangular glass slab for the different values of angles of incidence. He observes all possible precautions at each step of the experiment. At the end of the experiment, on analysing the measurements, which of the following conclusions is he likely to draw?",
+   "options": [
+    "$\\angle i = \\angle e < \\angle r$",
+    "$\\angle i < \\angle e < \\angle r$",
+    "$\\angle i > \\angle e > \\angle r$",
+    "$\\angle i = \\angle e > \\angle r$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "For a rectangular glass slab, the angle of incidence equals the angle of emergence and the angle of refraction is smaller than the angle of incidence. Hence $\\angle i = \\angle e > \\angle r$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct relation: $\\angle i = \\angle e > \\angle r$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that the refracted angle is greater than the incident angle.",
+    "Forgetting that emergent ray is parallel to incident ray."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q33",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Ray through triangular glass prism",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 33,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "A student traces the path of a ray of light through a triangular glass prism for different values of angle of incidence. On analysing the ray diagrams, which one of the following conclusions is he likely to draw?",
+   "options": [
+    "The emergent ray is parallel to the incident ray.",
+    "The emergent ray bends at an angle to the direction of the incident ray.",
+    "The emergent ray and the refracted ray are at right angles to each other.",
+    "The emergent ray is perpendicular to the incident ray."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "In a prism, the emergent ray bends away from the original direction of the incident ray due to refraction at two surfaces. Therefore, the emergent ray bends at an angle to the direction of the incident ray.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Emergent ray bends at an angle to the incident ray.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the emergent ray is parallel to the incident ray, which is true for a glass slab, not a prism.",
+    "Confusing prism with mirror reflection."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q34",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Carbon dioxide test from acid and bicarbonate",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 34,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "When you add sodium hydrogen carbonate to acetic acid in a test tube, a gas liberates immediately with a brisk effervescence. Name this gas. Describe the method of testing this gas.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The gas liberated is carbon dioxide, $CO_2$.\n\nIt is tested by passing it through limewater. Limewater turns milky due to formation of calcium carbonate.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name the gas as carbon dioxide.",
+      "marks": 1
+     },
+     {
+      "text": "Describe limewater test correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Naming hydrogen instead of carbon dioxide.",
+    "Forgetting that limewater turns milky."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q35",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Budding in yeast",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 35,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Students were asked to observe the permanent slides showing different stages of budding in yeast under high power of a microscope.\n\n(a) Which adjustment screw (coarse/fine) were you asked to move focus the slides?\n(b) Draw three diagrams in correct sequence showing budding in yeast.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Three stages of budding in yeast: parent cell, outgrowth/bud formation, nucleus division and transfer to bud, and separation of daughter yeast cell.",
+   "modelAnswer": "(a) The fine adjustment screw is used under high power.\n\n(b) The sequence is: parent yeast cell forms a bud; the nucleus divides by mitosis and one daughter nucleus moves into the bud; the bud grows and separates as a new yeast cell.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name the fine adjustment screw.",
+      "marks": 1
+     },
+     {
+      "text": "Show the correct sequence/stages of budding in yeast.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the coarse adjustment screw at high power.",
+    "Mixing up budding with binary fission."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2015-q36",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Lens formula, image distance and magnification",
+   "source": {
+    "kind": "pyq",
+    "year": 2015,
+    "number": 36,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A $4\\ \\text{cm}$ tall object is placed on the principal axis of a convex lens. The distance of the object from the optical centre of the lens is $12\\ \\text{cm}$ and its sharp image is formed at a distance of $24\\ \\text{cm}$ from it on a screen on the other side of the lens. If the object is now moved a little away from the lens, in which way (towards the lens or away from the lens) will he have to move the screen to get a sharp image of the object on it again? How will the magnification of the image be affected?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A convex lens forms a sharp real image on a screen at 24 cm when the object is 12 cm from the lens. After moving the object farther away, the image forms closer to the lens and its magnification decreases.",
+   "modelAnswer": "Using the lens formula,\n$$\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}$$\nwith $u=-12\\ \\text{cm}$ and $v=24\\ \\text{cm}$, we get $f=8\\ \\text{cm}$.\nIf the object is moved farther away from the lens, the image shifts towards the lens, so the screen must be moved towards the lens. The magnification decreases.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find focal length correctly as 8 cm from the given data.",
+      "marks": 1
+     },
+     {
+      "text": "State that the screen must be moved towards the lens and magnification decreases.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Moving the screen away from the lens.",
+    "Saying magnification increases when object is moved farther away."
+   ],
+   "alternative": null
+  }
+ ]
+}

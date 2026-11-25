@@ -1,0 +1,1302 @@
+{
+ "subjectId": "sst",
+ "year": 2018,
+ "title": "CBSE Class 10 Social Science Board Paper 2018 (Delhi/Outside Delhi)",
+ "questions": [
+  {
+   "id": "sst-2018-q1",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Challenge as an opportunity for progress",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 1,
+    "section": "Very Short Answer"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "‘A challenge is not just any problem but an opportunity for progress.’ Analyse the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing a generic definition of challenge instead of noting it is out of syllabus",
+    "Attempting a Development-based answer despite the question being deleted from the current syllabus"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q2",
+   "subjectId": "sst",
+   "chapterId": "g-resources",
+   "inSyllabus": true,
+   "topic": "Classification of resources by origin",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 2,
+    "section": "Very Short Answer"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Classify resources on the basis of origin.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Resources are classified on the basis of origin into two types: biotic resources and abiotic resources.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Biotic resources are derived from living organisms.",
+      "marks": 0.5
+     },
+     {
+      "text": "Abiotic resources are non-living resources.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Classifying resources by exhaustibility instead of origin",
+    "Not naming both categories"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q3",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Control of the Roman Catholic Church over publishers and booksellers",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 3,
+    "section": "Very Short Answer"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why did the Roman Catholic Church impose control over publishers and booksellers?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Roman Catholic Church imposed control over publishers and booksellers because printed religious literature expressed ideas about God and creation in different ways, and the Church feared that such books could influence people’s minds.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Printed religious literature presented new ideas about God and creation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the Church supported the spread of printing",
+    "Giving a vague answer without mentioning fear of changing beliefs"
+   ],
+   "alternative": {
+    "stem": "Why do novels use vernacular?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q4",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Berlin Conference, 1885",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 4,
+    "section": "Very Short Answer"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why were big European powers met in Berlin in 1885?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The European powers met in Berlin in 1885 to divide and colonize Africa.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "To divide and colonize Africa.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing the Berlin Conference with a peace meeting",
+    "Mentioning German unification instead of Africa"
+   ],
+   "alternative": {
+    "stem": "Why were merchants from towns in Europe began to move countryside in seventeenth and eighteenth centuries?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Merchants moved to the countryside to take advantage of the growing demand for agricultural products from urban areas.",
+    "markingPoints": [
+     {
+      "text": "To take advantage of the growing demand for agricultural products from towns/urban areas.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q5",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Primary sector",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 5,
+    "section": "Very Short Answer"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "When we produce goods by exploiting natural resources, in which category of economic sector such activities come?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Such activities come under the primary sector of the economy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Primary sector.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it the secondary sector",
+    "Describing agriculture instead of naming the sector"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q6",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Informal sector of credit",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 6,
+    "section": "Very Short Answer"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Give any two examples of informal sector of credit.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two examples of informal sector credit are moneylenders and self-help groups (SHGs).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one valid example such as moneylenders.",
+      "marks": 0.5
+     },
+     {
+      "text": "Any one valid example such as self-help groups (SHGs).",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving examples from the formal sector like banks or cooperatives",
+    "Listing only one example"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q7",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Goals of development other than income",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 7,
+    "section": "Very Short Answer"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "State any two goals of development other than income.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two goals of development other than income are improved education and better health/well-being.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one non-income goal such as education.",
+      "marks": 0.5
+     },
+     {
+      "text": "Any one non-income goal such as health/well-being.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only higher income as a goal",
+    "Giving vague answers like ‘better life’ without explanation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q8",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Politics of social divisions",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 8,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Explain the three factors that are crucial in deciding the outcome of politics of social divisions.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Attempting a social sciences generic answer despite deletion",
+    "Writing about power sharing instead of social divisions"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q9",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "1992 constitutional amendments for local government",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 9,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe any three provisions of amendment made in Indian Constitution in 1992 for making ‘Three-Tier’ government more effective and powerful.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The 1992 Constitutional Amendment made local government more effective in three ways: regular elections to local bodies became mandatory; seats were reserved for women, Scheduled Castes, Scheduled Tribes and Other Backward Classes; and state governments were required to share powers and revenue with local bodies.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Regular elections to local government bodies were made compulsory.",
+      "marks": 1
+     },
+     {
+      "text": "Reservation of seats for women, SC, ST and OBC was provided.",
+      "marks": 1
+     },
+     {
+      "text": "States were asked to share powers and revenue with local bodies.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only Panchayati Raj without the 1992 amendment features",
+    "Mixing up state and local government powers"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q10",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Secularism in India",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 10,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Secularism is not an ideology of some political parties or persons, but it is one of the foundations of our country.” Examine the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The statement is correct because secularism is a basic principle of the Indian Constitution. The State does not promote any one religion and every citizen has the freedom to follow, practice and propagate any religion. Secularism also helps to maintain harmony in India’s diverse society and strengthens unity and peace.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Secularism is a constitutional principle/foundation of India.",
+      "marks": 1
+     },
+     {
+      "text": "The State does not favour or promote any religion; citizens are free to practice religion.",
+      "marks": 1
+     },
+     {
+      "text": "It supports harmony, diversity and unity in society.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying secularism means the country has no religion at all",
+    "Writing only about religious tolerance without mentioning the Constitution"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q11",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Sustainability and development",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 11,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How is the issue of sustainability important for development? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Sustainability is important because development should meet present needs without harming the ability of future generations to meet their needs. If resources are overused, development may be short-lived. Therefore, economic growth must be balanced with environmental protection and social welfare. For example, organic farming reduces chemical use and protects soil, while also supporting farmers and providing healthy food.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Development must meet present needs without harming future generations.",
+      "marks": 1
+     },
+     {
+      "text": "Sustainable development balances economic, social and environmental aspects.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a relevant example such as organic farming or resource conservation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Defining sustainability only as saving money",
+    "Not linking sustainability to future generations"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q12",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Importance of cheap and affordable credit",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 12,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why is cheap and affordable credit important for the country’s development? Explain any three reasons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Cheap and affordable credit is important because it helps people start small businesses, invest in agriculture and expand enterprises. It reduces the burden of interest, so borrowers can use more income for productive work. It also protects poor borrowers from exploitation by informal moneylenders and helps them improve their economic condition.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Helps people start businesses, invest in agriculture and expand enterprises.",
+      "marks": 1
+     },
+     {
+      "text": "Reduces interest burden and increases money available for productive use.",
+      "marks": 1
+     },
+     {
+      "text": "Protects poor borrowers from exploitation and improves their condition.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that credit is needed for loans without explaining development",
+    "Confusing cheap credit with free credit"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q13",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Organised sector vs unorganised sector",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 13,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Distinguish the service conditions of organized sector with that of unorganized sector.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A comparison table with three bases: Type of Employment, Job Security, Working Hours. Organised sector has formal employment, better job security, fixed working hours and overtime compensation. Unorganised sector has informal/irregular employment, job insecurity and irregular working hours.",
+   "modelAnswer": "The organised sector differs from the unorganised sector in several ways. In the organised sector, workers are engaged in formal employment in registered enterprises and labour laws are followed. They generally have better job security because of formal contracts and legal protection. Working hours are usually fixed and overtime is paid as per rules. In the unorganised sector, employment is informal and irregular, job security is low, and working hours are often uncertain.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Organised sector has formal employment in registered enterprises; unorganised sector has informal and irregular employment.",
+      "marks": 1
+     },
+     {
+      "text": "Organised sector provides better job security; unorganised sector has job insecurity.",
+      "marks": 1
+     },
+     {
+      "text": "Organised sector has fixed working hours and overtime pay; unorganised sector has irregular hours.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing advantages of only one sector without comparison",
+    "Confusing organised sector with government sector only"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q14",
+   "subjectId": "sst",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Consumer awareness",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 14,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "How can consumer awareness be spread among consumers to avoid exploitation in the market place? Explain any three ways.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering from Consumer Rights chapter despite deletion",
+    "Listing consumer rights without explaining awareness methods"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q15",
+   "subjectId": "sst",
+   "chapterId": "g-lifelines",
+   "inSyllabus": true,
+   "topic": "Importance of transport network",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 15,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Dense and efficient network of transport is a pre-requisite for local and national development.” Analyse the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A dense and efficient transport network is essential because it helps in the movement of goods and services, allowing businesses to reach larger markets and consumers to get more products. It reduces transportation costs and improves productivity, which supports economic growth. For example, the Golden Quadrilateral in India has improved trade and growth in agriculture and manufacturing.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Facilitates movement of goods and services and access to larger markets.",
+      "marks": 1
+     },
+     {
+      "text": "Reduces transaction costs and increases productivity.",
+      "marks": 1
+     },
+     {
+      "text": "Gives a relevant example such as the Golden Quadrilateral.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Discussing only one mode of transport",
+    "Not linking transport to development"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q16",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Industries and freshwater resources",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 16,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How has the ever increasing number of industries in India made worse position by exerting pressure on existing fresh water resources? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Industries need large amounts of water for production, cooling and cleaning, which leads to over-extraction of groundwater and depletion of surface water. This creates water scarcity and competition among industrial, agricultural and domestic users. In places like Tirupur, textile industries have caused groundwater depletion and pollution, affecting other users badly.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Industries use large quantities of water and deplete groundwater/surface water.",
+      "marks": 1
+     },
+     {
+      "text": "This creates scarcity and competition among users.",
+      "marks": 1
+     },
+     {
+      "text": "Relevant example such as Tirupur textile industry.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying industries only pollute water without mentioning overuse",
+    "Not giving an Indian example"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q17",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Print Revolution",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 17,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“The ‘Print Revolution’ had transformed the lives of people changing their relationship to information and knowledge.” Analyse the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Print Revolution transformed lives because printing made books and printed material available in large numbers at lower cost. This made knowledge accessible to more people and spread literacy and education. It also encouraged the growth of new ideas in science, philosophy and other fields, changing how people learned and understood the world.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Printing enabled large-scale production of books and printed material.",
+      "marks": 1
+     },
+     {
+      "text": "Information and knowledge became more accessible, promoting literacy and education.",
+      "marks": 1
+     },
+     {
+      "text": "It helped the spread of new ideas and learning in science and other fields.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Limiting the answer to the invention of printing only",
+    "Not explaining the change in access to knowledge"
+   ],
+   "alternative": {
+    "stem": "Distinguish between the themes of ‘Pride and Prejudice’ and ‘Jane Eyre’ novels written by Jane Austen and Charlotte Brontë respectively.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q18",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Rinderpest in Africa and Indian cotton weavers / London sanitation",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 18,
+    "section": "Short Answer"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe the impact of ‘Rinderpest’ on people’s livelihoods and local economy in Africa in the 1890s.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Rinderpest was a cattle disease that spread rapidly in Africa in the 1890s and caused massive death of livestock. This reduced milk and meat production and badly affected pastoral communities that depended on cattle for food, income and social status. It also damaged the local economy by disrupting trade, transport and other activities linked to livestock.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Rinderpest caused massive mortality among livestock and reduced milk/meat production.",
+      "marks": 1
+     },
+     {
+      "text": "It badly affected pastoral livelihoods dependent on livestock.",
+      "marks": 1
+     },
+     {
+      "text": "It harmed the wider local economy, including trade and transport.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing about a human epidemic instead of cattle disease",
+    "Not connecting livestock loss to livelihoods"
+   ],
+   "alternative": {
+    "stem": "Describe any three major problems faced by Indian cotton weavers in nineteenth century.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Indian cotton weavers faced three major problems in the nineteenth century: they had to compete with cheap machine-made cloth from Britain; they lost traditional markets and patronage because the old indigenous market system collapsed; and British colonial policies increased production costs and made raw materials harder to obtain. These problems reduced their income and weakened their industry.",
+    "markingPoints": [
+     {
+      "text": "Competition from cheap machine-made British textiles.",
+      "marks": 1
+     },
+     {
+      "text": "Loss of traditional markets and patronage.",
+      "marks": 1
+     },
+     {
+      "text": "High taxes/restrictive colonial policies and difficulty in getting raw materials.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q19",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Democracy and dignity/freedom of the individual",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 19,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Democracy stands much superior to any other form of government in promoting dignity and freedom of the individual.” Justify this statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Democracy promotes dignity and freedom in many ways. First, in a democracy power lies with the people, so the government is accountable to them. Second, democracy guarantees fundamental rights and freedoms and gives equal opportunities to all citizens to take part in decision-making. Third, it ensures transparency, accountability and equality before law. Fourth, free and fair elections allow peaceful transfer of power. Finally, democracy protects freedom of expression, so individuals can speak their mind without fear.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Power lies with the people and the government is accountable to them.",
+      "marks": 1
+     },
+     {
+      "text": "Democracy guarantees fundamental rights and equal participation.",
+      "marks": 1
+     },
+     {
+      "text": "It promotes transparency, accountability and equality before law.",
+      "marks": 1
+     },
+     {
+      "text": "It allows peaceful transfer of power through free and fair elections.",
+      "marks": 1
+     },
+     {
+      "text": "It protects freedom of expression and individual dignity.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one or two points in a 5-mark answer",
+    "Using examples without explaining how they show dignity and freedom"
+   ],
+   "alternative": {
+    "stem": "“Democracies lead to peaceful and harmonious life among citizens.” Justify this statement.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Democracies help create peace and harmony because they provide a peaceful way to resolve conflicts. They allow freedom of expression, so people can raise grievances without violence. Democracy also promotes social equality and inclusiveness, reducing tensions among groups. The rule of law ensures that everyone is treated equally and there is no discrimination or favoritism.",
+    "markingPoints": [
+     {
+      "text": "Provides a peaceful platform to resolve conflicts.",
+      "marks": 1
+     },
+     {
+      "text": "Promotes freedom of expression and peaceful airing of grievances.",
+      "marks": 1
+     },
+     {
+      "text": "Encourages social equality and inclusiveness.",
+      "marks": 1
+     },
+     {
+      "text": "Ensures rule of law and equality before law.",
+      "marks": 1
+     },
+     {
+      "text": "Overall conclusion that this leads to harmony among citizens.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q20",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Foreign trade and integration of markets / impact of globalisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 20,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How has foreign trade been integrating markets of different countries? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Foreign trade connects markets of different countries through the exchange of goods and services. It creates international supply chains in which producers and consumers in different countries are linked. It also leads to the growth of multinational corporations that operate across countries. Foreign trade encourages regional economic blocs such as the European Union, which reduce trade barriers and integrate markets. It increases competition, specialization and availability of goods at lower prices for consumers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Foreign trade connects buyers and sellers in different countries through exchange of goods and services.",
+      "marks": 1
+     },
+     {
+      "text": "It creates international supply chains and links producers and consumers across countries.",
+      "marks": 1
+     },
+     {
+      "text": "It promotes multinational corporations and international financial links.",
+      "marks": 1
+     },
+     {
+      "text": "It encourages regional economic blocs and reduction of trade barriers.",
+      "marks": 1
+     },
+     {
+      "text": "It increases competition, specialization and availability of cheaper goods.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only imports and exports without market integration",
+    "Not giving examples of integration"
+   ],
+   "alternative": {
+    "stem": "How do we feel the impact of globalization on our daily life? Explain with examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Globalisation affects our daily life in many ways. In culture, popular music, movies and fast food from different countries are widely consumed. In communication, the internet and social media make instant global interaction possible. In the economy, foreign investment and outsourcing create jobs and connect us with world markets. It also influences the environment through global concern over climate change and supports international cooperation through organisations like the UN.",
+    "markingPoints": [
+     {
+      "text": "Cultural impact with examples such as movies, music and food.",
+      "marks": 1
+     },
+     {
+      "text": "Communication impact through internet/social media.",
+      "marks": 1
+     },
+     {
+      "text": "Economic impact through trade, investment and outsourcing.",
+      "marks": 1
+     },
+     {
+      "text": "Environmental/global issues like climate change.",
+      "marks": 1
+     },
+     {
+      "text": "Political/global cooperation through international institutions.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q21",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Functions of political parties",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 21,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Describe any five major functions of political parties performed in a democracy.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Political parties perform many important functions in a democracy. They represent different groups and interests of people. They educate voters about issues and policies. They set the political agenda and raise important public questions. They mobilise people to vote and participate in politics. They also help form governments by contesting elections and winning a majority in the legislature.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Representation of different interests/groups.",
+      "marks": 1
+     },
+     {
+      "text": "Political education of voters.",
+      "marks": 1
+     },
+     {
+      "text": "Agenda-setting and raising public issues.",
+      "marks": 1
+     },
+     {
+      "text": "Mobilisation of voters and political participation.",
+      "marks": 1
+     },
+     {
+      "text": "Government formation through elections/majority support.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one or two functions",
+    "Confusing political parties with pressure groups"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q22",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Balkans after 1871",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 22,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Describe the explosive conditions prevailed in Balkans after 1871 in Europe.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "After 1871, the Balkans became a region of intense tension. It had many ethnic and religious groups with competing claims. The Ottoman Empire was declining, creating a power vacuum. Nationalist movements in the region wanted independent states based on ethnicity, such as Greater Serbia or independent Albania. Big powers like Russia and Austria-Hungary tried to increase their influence there. These conflicting interests led to wars and finally the assassination of Archduke Franz Ferdinand in 1914, which triggered World War I.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "The Balkans had many competing ethnic and religious groups.",
+      "marks": 1
+     },
+     {
+      "text": "The Ottoman Empire was declining, creating a power vacuum.",
+      "marks": 1
+     },
+     {
+      "text": "Nationalist movements demanded independent states.",
+      "marks": 1
+     },
+     {
+      "text": "Great powers competed for influence in the region.",
+      "marks": 1
+     },
+     {
+      "text": "This led to wars and the assassination of Franz Ferdinand in 1914.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing the entire First World War instead of Balkans only",
+    "Missing the role of rival powers and nationalism"
+   ],
+   "alternative": {
+    "stem": "Describe the role of different religious groups in the development of anti-colonial feelings in Vietnam.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of the syllabus.",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q23",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Manufacturing industries and economic strength",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 23,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why is the economic strength of a country measured by the development of manufacturing industries? Explain with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Manufacturing industries are an important measure of economic strength because they create employment for many people and add value to raw materials. They contribute significantly to GDP and national income. They promote innovation and technological development, which supports new industries. Manufacturing also increases exports and earns foreign exchange. It supports other industries through linkages with raw materials, transport and infrastructure. For example, the automobile and steel industries strengthen the economy by creating jobs, output and export earnings.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Manufacturing creates jobs and adds value to raw materials.",
+      "marks": 1
+     },
+     {
+      "text": "It contributes to GDP/national income.",
+      "marks": 1
+     },
+     {
+      "text": "It promotes innovation and technological development.",
+      "marks": 1
+     },
+     {
+      "text": "It increases exports and foreign exchange earnings.",
+      "marks": 1
+     },
+     {
+      "text": "It supports other industries and overall economic growth.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying only agriculture determines economic strength",
+    "Not explaining why manufacturing is linked to strength"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-2018-q24",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Non-Cooperation Movement and participation of middle class",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 24,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How did Non-Cooperation movement start with participation of middle class people in the cities? Explain its impact on the economic front.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Non-Cooperation Movement began in the cities with the participation of middle-class people who were dissatisfied with British rule. They boycotted British goods, institutions and services and supported swadeshi ideas. On the economic front, this boycott reduced sales of British goods, encouraged Indian industries and cloth production, and promoted Indian educational institutions. It also strengthened the nationalist economy by increasing support for indigenous products and employment.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Middle-class people in cities participated because they were dissatisfied with British rule.",
+      "marks": 1
+     },
+     {
+      "text": "They boycotted British goods, institutions and services.",
+      "marks": 1
+     },
+     {
+      "text": "Boycott reduced sales of British goods.",
+      "marks": 1
+     },
+     {
+      "text": "It encouraged swadeshi and growth of Indian industries/textiles.",
+      "marks": 1
+     },
+     {
+      "text": "It promoted Indian educational institutions and indigenous economy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing Non-Cooperation with Civil Disobedience",
+    "Writing only political impact and ignoring economic impact"
+   ],
+   "alternative": {
+    "stem": "Why was Congress reluctant to allow women to hold any position of authority within the organisation? How did women participate in Civil Disobedience Movement? Explain.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The Congress was reluctant to give women positions of authority because of conservative leadership and prevailing social norms, which discouraged women’s political participation. However, women took part actively in the Civil Disobedience Movement by organizing marches, boycotts and picketing. They also supported the boycott of foreign cloth and spun their own cloth as part of swadeshi. Many women joined organisations such as the All India Women’s Conference and the Women’s Indian Association.",
+    "markingPoints": [
+     {
+      "text": "Congress was influenced by conservative social norms and did not readily allow women authority.",
+      "marks": 1
+     },
+     {
+      "text": "Women participated in marches, boycotts and picketing.",
+      "marks": 1
+     },
+     {
+      "text": "They supported boycott of foreign cloth and swadeshi activities.",
+      "marks": 1
+     },
+     {
+      "text": "They formed/joined women’s organisations and national movement activities.",
+      "marks": 1
+     },
+     {
+      "text": "They contributed actively to the Civil Disobedience Movement.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q25",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Agricultural reforms in the 1980s and 1990s",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 25,
+    "section": "Long Answer"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“The Government of India has introduced various institutional and technological reforms to improve agriculture in the 1980s and 1990s.” Support this statement with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Government of India introduced many reforms to improve agriculture. Technological reforms included the spread of the Green Revolution, better irrigation and chemical fertilizers, and improved seeds. Institutional reforms included agricultural extension services to guide farmers, price support systems to ensure fair prices, and easier agricultural credit through regional rural banks and NABARD. These measures helped improve productivity and access to finance.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Technological reforms such as Green Revolution, better irrigation and improved seeds.",
+      "marks": 1
+     },
+     {
+      "text": "Use of chemical fertilizers and modern farming methods.",
+      "marks": 1
+     },
+     {
+      "text": "Agricultural extension services helped farmers with information and training.",
+      "marks": 1
+     },
+     {
+      "text": "Price support system ensured fair prices.",
+      "marks": 1
+     },
+     {
+      "text": "Agricultural credit through RRBs/NABARD improved access to finance.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only the Green Revolution",
+    "Confusing institutional reforms with subsidy schemes only"
+   ],
+   "alternative": {
+    "stem": "Compare intensive subsistence farming with commercial farming practiced in India.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Intensive subsistence farming is practiced by small farmers with simple tools and family labour, mainly to meet their own needs. It is labour-intensive and involves diverse crops. Commercial farming is practised on larger farms with advanced technology and machinery, mainly for sale in the market. It is capital-intensive and usually focuses on a few profitable crops. Thus, the two differ in scale, purpose, technology and labour use.",
+    "markingPoints": [
+     {
+      "text": "Intensive subsistence farming uses small holdings, simple tools and labour-intensive methods for self-consumption.",
+      "marks": 1
+     },
+     {
+      "text": "Commercial farming uses larger holdings, advanced technology and is market-oriented.",
+      "marks": 1
+     },
+     {
+      "text": "Intensive farming has crop diversity; commercial farming usually focuses on fewer high-value crops.",
+      "marks": 1
+     },
+     {
+      "text": "Commercial farming is more capital-intensive while subsistence farming is more labour-intensive.",
+      "marks": 1
+     },
+     {
+      "text": "Clear comparison in terms of scale, purpose and inputs.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-2018-q26",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map work: Indian National Congress session, Satyagraha site, airport, iron and steel plant, software technology park",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 26,
+    "section": "Map"
+   },
+   "type": "map",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(A) Two features a and b are marked on the given political outline map of India. Identify these features with the help of the following information and write their correct names on the lines marked near them:\n\n(i) The place where the Indian National Congress Session was held.\n(ii) The place where Gandhiji organized Satyagraha in favour of cotton mill workers.\n\n(B) Locate and label the following with appropriate symbols on the same given outline political map of India:\n\n(i) Raja Sansi - International Airport\n(ii) Bhadravati - Iron and Steel Plant\n(iii) Software Technology Park of West Bengal",
+   "options": null,
+   "correctOption": null,
+   "figure": "Political outline map of India. Feature (A)(a) is marked in south-east coastal India and corresponds to Madras (Chennai), Indian National Congress Session 1927. Feature (A)(b) is marked in western India and corresponds to Ahmedabad, where Gandhiji organized Satyagraha in favour of cotton mill workers (1918). For part (B), label Raja Sansi International Airport at Amritsar in Punjab, Bhadravati Iron and Steel Plant in Karnataka, and Software Technology Park of West Bengal at Kolkata.",
+   "modelAnswer": "The marked places are:\n(A)(a) Madras (Chennai) — Indian National Congress Session, 1927.\n(A)(b) Ahmedabad — Gandhiji organized Satyagraha in favour of cotton mill workers, 1918.\n(B)(i) Raja Sansi International Airport — Amritsar.\n(B)(ii) Bhadravati — Iron and Steel Plant.\n(B)(iii) Software Technology Park of West Bengal — Kolkata.\n\nThese should be marked on the political outline map of India with the appropriate symbols and labels.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify (A)(a) as Madras (Chennai) / INC Session 1927.",
+      "marks": 1
+     },
+     {
+      "text": "Identify (A)(b) as Ahmedabad / Satyagraha for cotton mill workers, 1918.",
+      "marks": 1
+     },
+     {
+      "text": "Locate Raja Sansi International Airport at Amritsar.",
+      "marks": 1
+     },
+     {
+      "text": "Locate Bhadravati Iron and Steel Plant.",
+      "marks": 1
+     },
+     {
+      "text": "Locate Software Technology Park of West Bengal at Kolkata.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up Madras and Ahmedabad",
+    "Placing Raja Sansi airport in the wrong state",
+    "Confusing Bhadravati with another industrial centre",
+    "Marking the software park at an incorrect city"
+   ],
+   "alternative": null
+  }
+ ]
+}

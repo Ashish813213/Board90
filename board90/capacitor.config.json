@@ -1,0 +1,12 @@
+{
+  "appId": "in.board90.app",
+  "appName": "Board90",
+  "webDir": "dist-android",
+  "android": {
+    "allowMixedContent": false,
+    "adjustMarginsForEdgeToEdge": "auto"
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}

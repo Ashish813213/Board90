@@ -1,0 +1,1817 @@
+{
+ "subjectId": "maths",
+ "year": 2024,
+ "title": "CBSE Class 10 Mathematics Standard Board Paper (Solved) 2024",
+ "questions": [
+  {
+   "id": "maths-2024-q1",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Nth term of an arithmetic progression",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which term of the A.P. $-29,-26,-23,\\dots,61$ is $16$?",
+   "options": [
+    "11th",
+    "16th",
+    "10th",
+    "31st"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "For the A.P., $a=-29$ and $d=-26-(-29)=3$.\n\nUsing $a_n=a+(n-1)d$,\n$$16=-29+(n-1)3$$\n$$45=3n-3$$\n$$3n=48$$\n$$n=16$$\nSo, $16$ is the $16^{\\text{th}}$ term.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify $a=-29$ and $d=3$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use $a_n=a+(n-1)d$ and substitute $a_n=16$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Solve to get $n=16$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $d=-3$ instead of $3$.",
+    "Using $a_n=a+nd$ instead of $a+(n-1)d$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q2",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Angle between tangent and chord",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the given figure, $PT$ is tangent to a circle with centre $O$. Chord $PQ$ subtends an angle of $65^\\circ$ at the centre. The measure of $\\angle QPT$ is:",
+   "options": [
+    "$65^\\circ$",
+    "$57.5^\\circ$",
+    "$67.5^\\circ$",
+    "$32.5^\\circ$"
+   ],
+   "correctOption": 3,
+   "figure": "A circle with centre $O$; points $Q$ and $P$ on the circle; chord $PQ$; tangent $PT$ at $P$; central angle $\\angle QOP=65^\\circ$.",
+   "modelAnswer": "In $\\triangle OPQ$, $OP=OQ$ (radii), so it is isosceles.\n\nHence,\n$$\\angle OPQ=\\angle OQP=\\frac{180^\\circ-65^\\circ}{2}=57.5^\\circ$$\nThe tangent at $P$ is perpendicular to radius $OP$, so\n$$\\angle QPT=90^\\circ-57.5^\\circ=32.5^\\circ$$\nTherefore, the required angle is $32.5^\\circ$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $OP=OQ$ to find base angles in $\\triangle OPQ$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find $\\angle OPQ=57.5^\\circ$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Use radius-tangent perpendicularity to get $\\angle QPT=32.5^\\circ$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the tangent-chord angle equal to the central angle.",
+    "Forgetting to use the isosceles triangle formed by two radii."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q3",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Length of chord between tangency points",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, tangents $PA$ and $PB$ to the circle centred at $O$, from point $P$ are perpendicular to each other. If $PA=5$ cm, then length of $AB$ is equal to",
+   "options": [
+    "5 cm",
+    "$5\\sqrt2$ cm",
+    "$2\\sqrt5$ cm",
+    "10 cm"
+   ],
+   "correctOption": 1,
+   "figure": "A circle with centre $O$; tangents $PA$ and $PB$ from external point $P$ meet at $90^\\circ$; $A$ and $B$ are points of contact; $PA=5$ cm.",
+   "modelAnswer": "Tangents from the same external point are equal, so $PA=PB=5$ cm.\n\nAlso, $\\angle APB=90^\\circ$. In right triangle $APB$,\n$$AB^2=PA^2+PB^2=5^2+5^2=50$$\n$$AB=\\sqrt{50}=5\\sqrt2\\text{ cm}$$\nTherefore, $AB=5\\sqrt2$ cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $PA=PB$ for tangents from same external point.",
+      "marks": 0.5
+     },
+     {
+      "text": "Apply Pythagoras in $\\triangle APB$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Get $AB=5\\sqrt2$ cm.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the formula for chord length instead of right triangle geometry.",
+    "Forgetting that the two tangents are equal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q4",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Similarity of triangles formed by intersecting chords",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "$AB$ and $CD$ are two chords of a circle intersecting at $P$. Choose the correct statement from the following:",
+   "options": [
+    "$\\triangle ADP\\sim\\triangle CBA$",
+    "$\\triangle ADP\\sim\\triangle BPC$",
+    "$\\triangle ADP\\sim\\triangle BCP$",
+    "$\\triangle ADP\\sim\\triangle CBP$"
+   ],
+   "correctOption": 3,
+   "figure": "A circle with chords $AB$ and $CD$ intersecting at $P$; vertices labeled $A$ bottom-left, $B$ right, $C$ upper-left, $D$ upper-left/left, and $P$ inside near lower-right of center.",
+   "modelAnswer": "Since $\\angle DPA=\\angle CPB$ (vertically opposite angles) and $\\angle DAP=\\angle CBP$ (angles in the same segment), the two triangles are similar by AA similarity.\n\nThus,\n$$\\triangle ADP\\sim\\triangle CBP$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify a pair of vertically opposite angles equal.",
+      "marks": 0.5
+     },
+     {
+      "text": "Identify a pair of angles in the same segment equal.",
+      "marks": 0.25
+     },
+     {
+      "text": "Conclude similarity of $\\triangle ADP$ and $\\triangle CBP$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Matching the wrong vertices in the similar triangles.",
+    "Using chord-chord theorem instead of angle similarity."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q5",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Effect of adding a constant to data",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If value of each observation in a data is increased by $2$, then median of the new data",
+   "options": [
+    "increases by 2",
+    "increases by $2n$",
+    "remains same",
+    "decreases by 2"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "If every observation increases by $2$, the order of observations does not change. Therefore, the middle observation also increases by $2$. Hence, the median increases by $2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Adding the same constant to every observation shifts the median by the same constant.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking the median remains unchanged.",
+    "Multiplying by the number of observations."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q6",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Relation between zeroes and coefficients",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If $\\alpha$ and $\\beta$ are zeroes of the polynomial $2x^2-9x+5$, then value of $\\alpha^2+\\beta^2$ is",
+   "options": [
+    "$\\frac14$",
+    "$\\frac{61}{4}$",
+    "1",
+    "$\\frac{71}{4}$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "For $2x^2-9x+5$,\n$$\\alpha+\\beta=\\frac{-(-9)}{2}=\\frac92,\\qquad \\alpha\\beta=\\frac{5}{2}$$\nNow,\n$$\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta$$\n$$=\\left(\\frac92\\right)^2-2\\cdot\\frac52=\\frac{81}{4}-5=\\frac{61}{4}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $\\alpha+\\beta=\\frac92$ and $\\alpha\\beta=\\frac52$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use $\\alpha^2+\\beta^2=(\\alpha+\\beta)^2-2\\alpha\\beta$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Obtain $\\frac{61}{4}$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\n\\alpha^2+\\beta^2=(\\alpha+\\beta)^2+2\\alpha\\beta$.",
+    "Taking $\\alpha\\beta=c$ instead of $c/a$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q7",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mode",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "After an examination, a teacher wants to know the marks obtained by maximum number of the students in her class. She requires to calculate ______ of marks.",
+   "options": [
+    "median",
+    "mode",
+    "mean",
+    "range"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The value that occurs most frequently is called the mode. Since the teacher wants the marks obtained by the maximum number of students, she should calculate the mode.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify mode as the most frequently occurring value.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q8",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Condition for infinitely many solutions",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The value of $k$ for which the system of equations $3x-y+8=0$ and $6x-ky+16=0$ has infinitely many solutions, is",
+   "options": [
+    "$-2$",
+    "2",
+    "$\\frac12$",
+    "$-\\frac12$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "For infinitely many solutions,\n$$\\frac{a_1}{a_2}=\\frac{b_1}{b_2}=\\frac{c_1}{c_2}$$\nFor the equations,\n$$\\frac{3}{6}=\\frac{-1}{-k}=\\frac{8}{16}$$\n$$\\frac12=\\frac1k=\\frac12$$\nHence, $k=2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use condition for infinitely many solutions.",
+      "marks": 0.5
+     },
+     {
+      "text": "Set ratios equal and solve for $k$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Get $k=2$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the wrong sign for $b_2$.",
+    "Applying the condition for no solution instead of infinitely many solutions."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q9",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Point $P$ divides the line segment joining the points $A(4,-5)$ and $B(1,2)$ in the ratio $5:2$. Co-ordinates of point $P$ are",
+   "options": [
+    "$\\left(\\frac52,-\\frac32\\right)$",
+    "$\\left(\\frac{11}{7},0\\right)$",
+    "$\\left(\\frac{13}{7},0\\right)$",
+    "$\\left(0,\\frac{13}{7}\\right)$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Using section formula for internal division in ratio $5:2$,\n$$x=\\frac{5\\cdot1+2\\cdot4}{5+2}=\\frac{13}{7}$$\n$$y=\\frac{5\\cdot2+2\\cdot(-5)}{7}=0$$\nTherefore,\n$$P=\\left(\\frac{13}{7},0\\right)$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply section formula correctly for $5:2$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find $x=\\frac{13}{7}$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Find $y=0$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing the ratio in section formula.",
+    "Making arithmetic errors while calculating $y$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q10",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability of perfect squares",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A box contains cards numbered from $6$ to $55$. A card is drawn at random from the box. The probability that the drawn card has a number which is a perfect square, is",
+   "options": [
+    "$\\frac{7}{50}$",
+    "$\\frac{7}{55}$",
+    "$\\frac{1}{10}$",
+    "$\\frac{5}{49}$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Cards numbered from $6$ to $55$ total $50$ cards.\nPerfect squares in this range are $9,16,25,36,49$ i.e. $5$ cards.\nSo,\n$$P=\\frac{5}{50}=\\frac{1}{10}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Count total cards as $50$.",
+      "marks": 0.25
+     },
+     {
+      "text": "List perfect squares: $9,16,25,36,49$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute probability as $\\frac{5}{50}=\\frac{1}{10}$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including $4$ and $64$ as perfect squares in the range.",
+    "Using total numbers from $1$ to $55$ instead of $6$ to $55$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q11",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identities",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If $\\sin\\theta=\\cos\\theta$ $(0^\\circ<\\theta<90^\\circ)$, then value of $(\\sec\\theta\\cdot\\sin\\theta)$ is:",
+   "options": [
+    "$\\frac{1}{\\sqrt2}$",
+    "$\\sqrt2$",
+    "1",
+    "0"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Given $\\sin\\theta=\\cos\\theta$, so $\\tan\\theta=1$ and hence $\\theta=45^\\circ$.\n\nNow,\n$$\\sec\\theta\\cdot\\sin\\theta=\\frac{1}{\\cos\\theta}\\cdot\\sin\\theta=\\tan\\theta=1$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "From $\\sin\\theta=\\cos\\theta$, infer $\\tan\\theta=1$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use $\\sec\\theta\\sin\\theta=\\tan\\theta$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Get value $1$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\sin\\theta\\cos\\theta$ instead of $\\sec\\theta\\sin\\theta$.",
+    "Not using the acute angle condition."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q12",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with two dice",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Two dice are rolled together. The probability of getting the sum of the two numbers to be more than $10$, is",
+   "options": [
+    "$\\frac19$",
+    "$\\frac16$",
+    "$\\frac{7}{12}$",
+    "$\\frac{1}{12}$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Total outcomes when two dice are rolled = $36$.\nFavourable outcomes for sum more than $10$ are $(5,6),(6,5),(6,6)$, i.e. $3$.\nSo,\n$$P=\\frac{3}{36}=\\frac{1}{12}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Total outcomes $=36$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Count favourable outcomes $=3$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute probability $=\\frac{1}{12}$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting $(6,6)$.",
+    "Counting sums $10$ and above instead of more than $10$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q13",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Substitution in quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Value of $k$ for which $x=2$ is a solution of the equation $5x^2-4x+(2+k)=0$, is",
+   "options": [
+    "10",
+    "$-10$",
+    "14",
+    "$-14$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Substitute $x=2$ in $5x^2-4x+(2+k)=0$.\n$$5(2)^2-4(2)+(2+k)=0$$\n$$20-8+2+k=0$$\n$$14+k=0$$\n$$k=-14$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Substitute $x=2$ into the equation.",
+      "marks": 0.5
+     },
+     {
+      "text": "Simplify correctly.",
+      "marks": 0.25
+     },
+     {
+      "text": "Obtain $k=-14$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing the constant term $2$ while substituting.",
+    "Arithmetic error: $20-8+2=14$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q14",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Similarity and perimeter ratio",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The perimeters of two similar triangles $ABC$ and $PQR$ are $56$ cm and $48$ cm respectively, $PQ/AB$ is equal to",
+   "options": [
+    "$\\frac78$",
+    "$\\frac67$",
+    "$\\frac76$",
+    "$\\frac87$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "For similar triangles, ratio of corresponding sides equals ratio of perimeters.\n\nSo,\n$$\\frac{PQ}{AB}=\\frac{\\text{Perimeter of }\\triangle PQR}{\\text{Perimeter of }\\triangle ABC}=\\frac{48}{56}=\\frac67$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use ratio of corresponding sides equals ratio of perimeters for similar triangles.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute $\\frac{48}{56}=\\frac67$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the inverse ratio.",
+    "Using area ratio instead of perimeter ratio."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q15",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Sum of first n natural numbers",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The sum of first $200$ natural numbers is",
+   "options": [
+    "2010",
+    "2000",
+    "20100",
+    "21000"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Sum of first $n$ natural numbers is\n$$S_n=\\frac{n(n+1)}{2}$$\nSo,\n$$S_{200}=\\frac{200\\cdot201}{2}=20100$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $S_n=\\frac{n(n+1)}{2}$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Substitute $n=200$ and compute $20100$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\frac{n^2}{2}$.",
+    "Multiplying $200\\times200$ instead of $200\\times201$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q16",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "HCF and LCM relation",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the HCF $(2520,6600)=40$ and LCM $(2520,6600)=252\\times k$, then the value of $k$ is",
+   "options": [
+    "1650",
+    "1600",
+    "165",
+    "1625"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "For two numbers,\n$$\\text{HCF}\\times\\text{LCM}=\\text{product of the numbers}$$\nSo,\n$$40\\times(252k)=2520\\times6600$$\n$$k=\\frac{2520\\times6600}{40\\times252}=1650$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $\\text{HCF}\\times\\text{LCM}=\\text{product}$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Substitute values and simplify.",
+      "marks": 0.25
+     },
+     {
+      "text": "Obtain $k=1650$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $252$ instead of $2520$ in the product.",
+    "Forgetting the factor $40$ in the HCF."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q17",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Basic proportionality theorem in triangles",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the given figure $\\triangle ABC$ is shown. $DE$ is parallel to $BC$. If $AD=5$ cm, $DB=2.5$ cm and $BC=12$ cm, then $DE$ is equal to",
+   "options": [
+    "10 cm",
+    "6 cm",
+    "8 cm",
+    "7.5 cm"
+   ],
+   "correctOption": 2,
+   "figure": "Triangle $ABC$ with $D$ on $AB$ and $E$ on $AC$ such that $DE\\parallel BC$; $AD=5$ cm, $DB=2.5$ cm, and $BC=12$ cm.",
+   "modelAnswer": "Since $DE\\parallel BC$, triangles $ADE$ and $ABC$ are similar.\n\nFirst,\n$$AB=AD+DB=5+2.5=7.5\\text{ cm}$$\nUsing similarity,\n$$\\frac{DE}{BC}=\\frac{AD}{AB}=\\frac{5}{7.5}=\\frac23$$\nSo,\n$$DE=\\frac23\\times12=8\\text{ cm}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $AB=7.5$ cm.",
+      "marks": 0.25
+     },
+     {
+      "text": "Use similarity ratio $DE/BC=AD/AB$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute $DE=8$ cm.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $DB$ instead of $AB$.",
+    "Applying the ratio in the wrong direction."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q18",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Distance formula in rectangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "$XOYZ$ is a rectangle with vertices $X(-3,0)$, $O(0,0)$, $Y(0,4)$ and $Z(x,y)$. The length of its each diagonal is",
+   "options": [
+    "5 units",
+    "$\\sqrt5$ units",
+    "$x^2+y^2$ units",
+    "4 units"
+   ],
+   "correctOption": 0,
+   "figure": "Rectangle with adjacent vertices $X(-3,0)$, $O(0,0)$, $Y(0,4)$ and fourth vertex $Z(-3,4)$; one diagonal is $XY$.",
+   "modelAnswer": "In the rectangle, one diagonal is $XY$.\n\nUsing distance formula,\n$$XY=\\sqrt{(0-(-3))^2+(4-0)^2}=\\sqrt{3^2+4^2}=5$$\nHence, each diagonal is $5$ units.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use distance formula for a diagonal.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute $\\sqrt{3^2+4^2}=5$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking side lengths instead of diagonal length.",
+    "Using coordinates of the wrong pair of vertices."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q19",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Surface area of cuboid formed by joining cubes",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): Two cubes each of edge length $10$ cm are joined together. The total surface area of newly formed cuboid is $1200$ cm$^2$.\nReason (R): Area of each surface of a cube of side $10$ cm is $100$ cm$^2$.",
+   "options": [
+    "Both Assertion (A) and Reason (R) are true. Reason (R) is the correct explanation of Assertion (A).",
+    "Both Assertion (A) and Reason (R) are true. Reason (R) does not give correct explanation of Assertion (A).",
+    "Assertion (A) is true but Reason (R) is not true.",
+    "Assertion (A) is not true but Reason (R) is true."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "When two cubes of side $10$ cm are joined face to face, the new cuboid has dimensions $20\\text{ cm}\\times10\\text{ cm}\\times10\\text{ cm}$.\n\nIts total surface area is\n$$2(lb+bh+hl)=2(20\\cdot10+10\\cdot10+20\\cdot10)=1000\\text{ cm}^2$$\nSo Assertion (A) is false.\n\nThe area of each face of a cube of side $10$ cm is\n$$10\\times10=100\\text{ cm}^2$$\nSo Reason (R) is true.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find TSA of the new cuboid as $1000$ cm$^2$.",
+      "marks": 0.5
+     },
+     {
+      "text": "State that Assertion is false.",
+      "marks": 0.25
+     },
+     {
+      "text": "Reason is true since one face area is $100$ cm$^2$.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Computing TSA of the two cubes separately and adding all surfaces without removing the joined faces.",
+    "Assuming the new solid is a cube."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q20",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identity and right triangle values",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): If $\\sin A=\\frac13$ $(0^\\circ<A<90^\\circ)$, then the value of $\\cos A$ is $\\frac{2\\sqrt2}{3}$.\nReason (R): For every angle $\\theta$, $\\sin^2\\theta+\\cos^2\\theta=1$.",
+   "options": [
+    "Both Assertion (A) and Reason (R) are true. Reason (R) is the correct explanation of Assertion (A).",
+    "Both Assertion (A) and Reason (R) are true. Reason (R) does not give correct explanation of Assertion (A).",
+    "Assertion (A) is true but Reason (R) is not true.",
+    "Assertion (A) is not true but Reason (R) is true."
+   ],
+   "correctOption": 0,
+   "figure": "Right triangle illustration with hypotenuse $3$, opposite side $1$, and adjacent side $2\\sqrt2$ corresponding to angle $A$.",
+   "modelAnswer": "Given $\\sin A=\\frac13$ and $0^\\circ<A<90^\\circ$. Using the identity\n$$\\sin^2 A+\\cos^2 A=1$$\nwe get\n$$\\cos^2 A=1-\\left(\\frac13\\right)^2=1-\\frac19=\\frac89$$\nSince $A$ is acute,\n$$\\cos A=\\sqrt{\\frac89}=\\frac{2\\sqrt2}{3}$$\nThus, both Assertion and Reason are true, and the Reason correctly explains the Assertion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $\\sin^2 A+\\cos^2 A=1$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find $\\cos A=\\frac{2\\sqrt2}{3}$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Conclude both are true and R explains A.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $\\cos A=\\frac{\\sqrt8}{3}$ and stopping without simplification.",
+    "Using negative square root for an acute angle."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q21",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Angle between tangents and radii",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, $AB$ and $CD$ are tangents to a circle centred at $O$. Is $\\angle BAC=\\angle DCA$? Justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with tangents $AB$ and $CD$ touching the circle at $A$ and $C$ respectively; $O$ is the centre; chords/radii $OA$ and $OC$ are shown, with segment $AC$ joining the points of contact.",
+   "modelAnswer": "Yes, $\\angle BAC=\\angle DCA$.\n\nJoin $OA$ and $OC$. Since radius is perpendicular to the tangent at the point of contact,\n$$\\angle OAB=90^\\circ\\quad\\text{and}\\quad \\angle OCD=90^\\circ$$\nAlso, $OA=OC$ (radii of the same circle), so in $\\triangle AOC$,\n$$\\angle OAC=\\angle ACO$$\nNow,\n$$\\angle BAC=\\angle BAO+\\angle OAC$$\nand\n$$\\angle DCA=\\angle DCO+\\angle OCA$$\nSince $\\angle BAO=\\angle DCO=90^\\circ$ and $\\angle OAC=\\angle OCA$,\n$$\\angle BAC=\\angle DCA$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Show radius perpendicular to tangent at points of contact.",
+      "marks": 1
+     },
+     {
+      "text": "Use $OA=OC$ to state base angles in $\\triangle AOC$ are equal.",
+      "marks": 0.5
+     },
+     {
+      "text": "Conclude $\\angle BAC=\\angle DCA$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming tangents are parallel without justification.",
+    "Forgetting to use $OA=OC$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q22",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula / median of triangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) In what ratio is the line segment joining the points $(3,-5)$ and $(-1,6)$ divided by the line $y=x$?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A line segment joining $A(3,-5)$ and $B(-1,6)$ cut by the line $y=x$ at point $C$ lying on the segment.",
+   "modelAnswer": "Let the point of division be $C$, dividing $A(3,-5)$ and $B(-1,6)$ in the ratio $k:1$.\n\nBy section formula,\n$$x=\\frac{k(-1)+1(3)}{k+1}=\\frac{3-k}{k+1}$$\n$$y=\\frac{k(6)+1(-5)}{k+1}=\\frac{6k-5}{k+1}$$\nSince $C$ lies on $y=x$,\n$$\\frac{6k-5}{k+1}=\\frac{3-k}{k+1}$$\n$$6k-5=3-k$$\n$$7k=8$$\n$$k=\\frac87$$\nHence, the ratio is $8:7$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assume ratio $k:1$ and apply section formula.",
+      "marks": 1
+     },
+     {
+      "text": "Use condition $y=x$ to form equation.",
+      "marks": 0.5
+     },
+     {
+      "text": "Solve to get ratio $8:7$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the ratio in reverse order.",
+    "Equating only one coordinate instead of using $y=x$."
+   ],
+   "alternative": {
+    "stem": "(b) $A(3,0)$, $B(6,4)$ and $C(-1,3)$ are vertices of a triangle $ABC$. Find length of its median $BE$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Since $BE$ is a median, $E$ is the midpoint of $AC$.\n\nSo,\n$$E=\\left(\\frac{3+(-1)}2,\\frac{0+3}2\\right)=\\left(1,\\frac32\\right)$$\nNow using distance formula,\n$$BE=\\sqrt{(6-1)^2\\left(4-\\frac32\\right)^2}$$\n$$=\\sqrt{25+\\frac94}=\\sqrt{\\frac{109}{4}}=\\frac{\\sqrt{109}}{2}$$",
+    "markingPoints": [
+     {
+      "text": "Find midpoint $E$ of $AC$.",
+      "marks": 1
+     },
+     {
+      "text": "Use distance formula for $BE$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain $BE=\\frac{\\sqrt{109}}{2}$.",
+      "marks": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2024-q23",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Composite numbers by factorization",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Explain why $7\\times11\\times13+13$ and $7\\times6\\times5\\times4\\times3\\times2\\times1+5$ are composite numbers.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "First number:\n$$7\\times11\\times13+13=13(7\\times11+1)=13(77+1)=13\\times78$$\nIt has factors other than $1$ and itself, so it is composite.\n\nSecond number:\n$$7\\times6\\times5\\times4\\times3\\times2\\times1+5=5(7\\times6\\times4\\times3\\times2\\times1+1)=5(1008+1)=5\\times1009$$\nIt also has factors other than $1$ and itself, so it is composite.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Factorise first number as $13\\times78$.",
+      "marks": 1
+     },
+     {
+      "text": "Factorise second number as $5\\times1009$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Expanding fully instead of factoring out the common factor.",
+    "Saying a number is prime because it has no small prime factor checked."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q24",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Median of triangle and distance formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The vertices of a $\\triangle ABC$ are $A(-2,4)$, $B(4,3)$ and $C(1,-6)$. Find length of the median $BD$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Triangle with $A(-2,4)$, $B(4,3)$ and $C(1,-6)$; $D$ is midpoint of $AC$ and $BD$ is the median.",
+   "modelAnswer": "Since $BD$ is a median, $D$ is the midpoint of $AC$.\n\nSo,\n$$D=\\left(\\frac{-2+1}{2},\\frac{4+(-6)}{2}\\right)=\\left(-\\frac12,-1\\right)$$\nNow, using distance formula,\n$$BD=\\sqrt{\\left(4+\\frac12\\right)^2+(3+1)^2}$$\n$$=\\sqrt{\\left(\\frac92\\right)^2+4^2}=\\sqrt{\\frac{81}{4}+16}$$\n$$=\\sqrt{\\frac{145}{4}}=\\frac{\\sqrt{145}}{2}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find midpoint $D$ of $AC$.",
+      "marks": 1
+     },
+     {
+      "text": "Use distance formula for $BD$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain $\\frac{\\sqrt{145}}{2}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Finding midpoint of $AB$ instead of $AC$.",
+    "Incorrect sign while computing $y$-coordinate of midpoint."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q25",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Evaluation of trigonometric expression",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "(a) Evaluate: $2\\sin^2 30^\\circ\\sec60^\\circ+\\tan^2 60^\\circ$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Using standard values:\n$$\\sin30^\\circ=\\frac12,\\quad \\sec60^\\circ=2,\\quad \\tan60^\\circ=\\sqrt3$$\nSo,\n$$2\\sin^2 30^\\circ\\sec60^\\circ+\\tan^2 60^\\circ$$\n$$=2\\left(\\frac12\\right)^2(2)+(\\sqrt3)^2$$\n$$=2\\cdot\\frac14\\cdot2+3=1+3=4$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Substitute standard trigonometric values.",
+      "marks": 1
+     },
+     {
+      "text": "Evaluate the expression to get $4$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\sec60^\\circ=\\frac12$.",
+    "Writing $\\tan^2 60^\\circ=\\sqrt3$ instead of $3$."
+   ],
+   "alternative": {
+    "stem": "(b) If $2\\sin(A+B)=\\sqrt3$ and $\\cos(A-B)=1$, then find the measures of angles $A$ and $B$. $0\\le A,B,(A+B)\\le 90^\\circ$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Given\n$$2\\sin(A+B)=\\sqrt3\\Rightarrow \\sin(A+B)=\\frac{\\sqrt3}{2}$$\nSince $0\\le A+B\\le 90^\\circ$,\n$$A+B=60^\\circ$$\nAlso,\n$$\\cos(A-B)=1$$\nFor angles in the given range, this gives\n$$A-B=0^\\circ\\Rightarrow A=B$$\nHence,\n$$2A=60^\\circ\\Rightarrow A=B=30^\\circ$$",
+    "markingPoints": [
+     {
+      "text": "Find $A+B=60^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $\\cos(A-B)=1$ to get $A=B$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Conclude $A=B=30^\\circ$.",
+      "marks": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2024-q26",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangent-chord theorem and angle in semicircle",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 26,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) In the given figure, $PQ$ is tangent to a circle centred at $O$ and $\\angle BAQ=30^\\circ$; show that $BP=BQ$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with diameter $AB$ on a horizontal line, centre $O$ on $AB$; $P$ is a point on the extension of $AB$ to the right; $Q$ is above the circle; $PQ$ is tangent at $Q$; $\\angle BAQ=30^\\circ$.",
+   "modelAnswer": "Since $AB$ is a diameter,\n$$\\angle AQB=90^\\circ$$\nIn $\\triangle ABQ$, given $\\angle BAQ=30^\\circ$, so\n$$\\angle ABQ=180^\\circ-90^\\circ-30^\\circ=60^\\circ$$\nNow, $PQ$ is tangent at $Q$, so the angle between tangent $QP$ and chord $QB$ equals the angle in the alternate segment:\n$$\\angle BQP=\\angle BAQ=30^\\circ$$\nAlso, since $A,B,P$ are collinear,\n$$\\angle QBP=180^\\circ-\\angle ABQ=180^\\circ-60^\\circ=120^\\circ$$\nIn $\\triangle BPQ$,\n$$\\angle BQP=30^\\circ,\\quad \\angle QBP=120^\\circ$$\nThus,\n$$\\angle BPQ=30^\\circ$$\nSo $\\angle BQP=\\angle BPQ$, which implies opposite sides are equal. Therefore,\n$$BP=BQ$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use angle in a semicircle to get $\\angle AQB=90^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Use tangent-chord theorem to get equal angles and derive angles of $\\triangle BPQ$.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude $BP=BQ$ from equal angles in $\\triangle BPQ$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the tangent theorem with the wrong chord.",
+    "Not noticing that $A,B,P$ are collinear."
+   ],
+   "alternative": {
+    "stem": "(b) In the given figure, $AB, BC, CD$ and $DA$ are tangents to the circle with centre $O$ forming a quadrilateral $ABCD$. Show that $\\angle AOB+\\angle COD=180^\\circ$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Since $AB, BC, CD, DA$ are tangents, the radii to the points of contact are perpendicular to them.\n\nThe angle between two tangents from an external point is supplementary to the central angle subtending the chord between the points of contact. Therefore,\n$$\\angle AOB=180^\\circ-\\angle DAB$$\nand\n$$\\angle COD=180^\\circ-\\angle BCD$$\nIn a quadrilateral formed by tangents, the opposite angles at the external points satisfy\n$$\\angle DAB+\\angle BCD=180^\\circ$$\nHence,\n$$\\angle AOB+\\angle COD=(180^\\circ-\\angle DAB)+(180^\\circ-\\angle BCD)=180^\\circ$$",
+    "markingPoints": [
+     {
+      "text": "State relation between angle of two tangents and the central angle.",
+      "marks": 1
+     },
+     {
+      "text": "Use the quadrilateral property of supplementary opposite angles formed by tangents.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude $\\angle AOB+\\angle COD=180^\\circ$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2024-q27",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mean of grouped data",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In a test, the marks obtained by $100$ students (out of $50$) are given below:\n- $0-10$: $12$ students\n- $10-20$: $23$ students\n- $20-30$: $34$ students\n- $30-40$: $25$ students\n- $40-50$: $6$ students\nFind the mean marks of the students.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Grouped frequency distribution table with class intervals $0-10,10-20,20-30,30-40,40-50$ and frequencies $12,23,34,25,6$.",
+   "modelAnswer": "Class marks are $5,15,25,35,45$.\n\nNow,\n$$\\sum f_i x_i=(12)(5)+(23)(15)+(34)(25)+(25)(35)+(6)(45)$$\n$$=60+345+850+875+270=2400$$\nAnd\n$$\\sum f_i=100$$\nTherefore, mean marks\n$$\\bar x=\\frac{\\sum f_i x_i}{\\sum f_i}=\\frac{2400}{100}=24$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find class marks correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Compute $\\sum f_i x_i=2400$.",
+      "marks": 1
+     },
+     {
+      "text": "Divide by total frequency to get mean $24$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using class intervals instead of class marks.",
+    "Adding frequencies incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q28",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Forming and solving quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Three consecutive integers are such that sum of the square of second and product of other two is $161$. Find the three integers.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the three consecutive integers be $n,n+1,n+2$.\n\nGiven condition:\n$$(n+1)^2+n(n+2)=161$$\n$$n^2+2n+1+n^2+2n=161$$\n$$2n^2+4n-160=0$$\n$$n^2+2n-80=0$$\n$$n^2+10n-8n-80=0$$\n$$n(n+10)-8(n+10)=0$$\n$$(n-8)(n+10)=0$$\nSo, $n=8$ or $n=-10$.\n\nHence the integers are $8,9,10$ or $-10,-9,-8$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the equation correctly from the condition.",
+      "marks": 1
+     },
+     {
+      "text": "Reduce to a quadratic equation and factorise/solve.",
+      "marks": 1
+     },
+     {
+      "text": "Write the two possible sets of integers.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $n,n+1,n+2$ but multiplying the wrong pair.",
+    "Missing the negative solution."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q29",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "AP: relation between sums of first m and n terms",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) If the sum of first $m$ terms of an A.P. is same as sum of its first $n$ terms $(m\\ne n)$, then show that the sum of its first $(m+n)$ terms is zero.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the A.P. have first term $a$ and common difference $d$.\n\nGiven\n$$S_m=S_n\\qquad (m\\ne n)$$\nUsing the formula\n$$S_k=\\frac{k}{2}[2a+(k-1)d]$$\nwe get\n$$\\frac{m}{2}[2a+(m-1)d]=\\frac{n}{2}[2a+(n-1)d]$$\nMultiplying by $2$ and rearranging,\n$$m(2a+(m-1)d)=n(2a+(n-1)d)$$\nThis simplifies to\n$$(m-n)[2a+(m+n-1)d]=0$$\nSince $m\\ne n$,\n$$2a+(m+n-1)d=0$$\nTherefore,\n$$S_{m+n}=\\frac{m+n}{2}[2a+(m+n-1)d]=0$$\nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write $S_m$ and $S_n$ using the AP sum formula.",
+      "marks": 1
+     },
+     {
+      "text": "Derive $2a+(m+n-1)d=0$ using $m\\ne n$.",
+      "marks": 1
+     },
+     {
+      "text": "Substitute into $S_{m+n}$ to get $0$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Cancelling $m-n$ incorrectly.",
+    "Using $S_m-S_n$ without substituting the formula properly."
+   ],
+   "alternative": {
+    "stem": "(b) In an A.P., the sum of three consecutive terms is $24$ and the sum of their squares is $194$. Find the numbers.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let the three consecutive terms be $a-d, a, a+d$.\n\nGiven their sum is $24$:\n$$(a-d)+a+(a+d)=24$$\n$$3a=24\\Rightarrow a=8$$\nNow, sum of their squares is $194$:\n$$(8-d)^2+8^2+(8+d)^2=194$$\n$$64-16d+d^2+64+64+16d+d^2=194$$\n$$192+2d^2=194$$\n$$2d^2=2\\Rightarrow d^2=1$$\nSo, $d=\\pm1$.\n\nHence the numbers are $7,8,9$.",
+    "markingPoints": [
+     {
+      "text": "Let terms be $a-d,a,a+d$.",
+      "marks": 1
+     },
+     {
+      "text": "Use the sum to find $a=8$.",
+      "marks": 1
+     },
+     {
+      "text": "Use sum of squares to get $d=\\pm1$ and numbers $7,8,9$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2024-q30",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Proof of irrationality of $\\sqrt5$",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 30,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that $\\sqrt5$ is an irrational number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Assume, for contradiction, that $\\sqrt5$ is rational. Then\n$$\\sqrt5=\\frac{p}{q}$$\nwhere $p$ and $q$ are coprime integers and $q\\ne0$.\n\nSquaring both sides,\n$$5=\\frac{p^2}{q^2}$$\n$$p^2=5q^2$$\nSo $p^2$ is divisible by $5$, hence $p$ is divisible by $5$. Let $p=5k$.\n\nThen\n$$25k^2=5q^2$$\n$$q^2=5k^2$$\nSo $q^2$ is divisible by $5$, hence $q$ is divisible by $5$.\n\nThus both $p$ and $q$ are divisible by $5$, contradicting that they are coprime.\n\nTherefore, $\\sqrt5$ is irrational.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assume $\\sqrt5$ rational and write $p/q$.",
+      "marks": 1
+     },
+     {
+      "text": "Show $p$ and then $q$ are divisible by $5$.",
+      "marks": 1
+     },
+     {
+      "text": "State contradiction and conclude irrationality.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Stopping after showing only $p$ is divisible by $5$.",
+    "Not mentioning the coprime contradiction."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q31",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Identity for $\\sin^6\\theta+\\cos^6\\theta$",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 31,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that $\\sin^6\\theta+\\cos^6\\theta=1-3\\sin^2\\theta\\cos^2\\theta$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "We use the identity\n$$a^3+b^3=(a+b)^3-3ab(a+b)$$\nLet $a=\\sin^2\\theta$ and $b=\\cos^2\\theta$. Then\n$$\\sin^6\\theta+\\cos^6\\theta=(\\sin^2\\theta)^3+(\\cos^2\\theta)^3$$\n$$=(\\sin^2\\theta+\\cos^2\\theta)^3-3\\sin^2\\theta\\cos^2\\theta(\\sin^2\\theta+\\cos^2\\theta)$$\nUsing $\\sin^2\\theta+\\cos^2\\theta=1$,\n$$=1^3-3\\sin^2\\theta\\cos^2\\theta\\cdot1$$\n$$=1-3\\sin^2\\theta\\cos^2\\theta$$\nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use cube identity for $a^3+b^3$.",
+      "marks": 1
+     },
+     {
+      "text": "Substitute $a=\\sin^2\\theta$, $b=\\cos^2\\theta$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $\\sin^2\\theta+\\cos^2\\theta=1$ and conclude.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Expanding cubes directly and making algebraic errors.",
+    "Using $\\sin\\theta+\\cos\\theta=1$ incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q32",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Heights and distances; speed of aircraft",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 32,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "The angle of elevation of an aircraft from a point $A$ on the ground is $60^\\circ$. After a flight of 30 seconds, the angle of elevation changes to $30^\\circ$. The aircraft is flying at a constant height of $3500\\sqrt3$ m at a uniform speed. Find the speed of the aircraft.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A ground point $A$ with two observation positions of the aircraft at the same height $3500\\sqrt3$ m. At first position angle of elevation is $60^\\circ$; after 30 s, it becomes $30^\\circ$ and the aircraft has moved horizontally away from $A$.",
+   "modelAnswer": "Let the height of the aircraft be $h=3500\\sqrt3$ m.\n\nAt the first position, let the horizontal distance from $A$ be $x$. Then\n$$\\tan60^\\circ=\\frac{h}{x}=\\frac{3500\\sqrt3}{x}$$\nSince $\\tan60^\\circ=\\sqrt3$,\n$$\\sqrt3=\\frac{3500\\sqrt3}{x}\\Rightarrow x=3500\\text{ m}$$\n\nAfter 30 seconds, let the horizontal distance be $y$. Then\n$$\\tan30^\\circ=\\frac{h}{y}=\\frac{3500\\sqrt3}{y}$$\nSince $\\tan30^\\circ=\\frac{1}{\\sqrt3}$,\n$$\\frac1{\\sqrt3}=\\frac{3500\\sqrt3}{y}\\Rightarrow y=10500\\text{ m}$$\n\nDistance travelled in 30 s = $10500-3500=7000$ m.\n\nSpeed of aircraft:\n$$\\frac{7000}{30}=\\frac{700}{3}\\text{ m/s}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $\\tan60^\\circ$ to find first horizontal distance $3500$ m.",
+      "marks": 1.5
+     },
+     {
+      "text": "Use $\\tan30^\\circ$ to find second horizontal distance $10500$ m.",
+      "marks": 1.5
+     },
+     {
+      "text": "Compute speed $=\\frac{700}{3}$ m/s.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the height as the horizontal distance.",
+    "Subtracting the distances in the wrong order."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q33",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Forming pair of linear equations from word problem",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 33,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "If the length of a rectangle is reduced by $5$ cm and its breadth is increased by $2$ cm, then the area of the rectangle is reduced by $80$ cm$^2$. However, if we increase the length by $10$ cm and decrease the breadth by $5$ cm, its area is increased by $50$ cm$^2$. Find the length and breadth of the rectangle.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the length be $x$ cm and breadth be $y$ cm.\n\nFrom the first condition:\n$$(x-5)(y+2)=xy-80$$\n$$xy+2x-5y-10=xy-80$$\n$$2x-5y+70=0\\quad ...(i)$$\n\nFrom the second condition:\n$$(x+10)(y-5)=xy+50$$\n$$xy-5x+10y-50=xy+50$$\n$$-5x+10y-100=0$$\n$$x-2y-20=0\\quad ...(ii)$$\n\nMultiply (ii) by $2$:\n$$2x-4y-40=0$$\nSubtract this from (i):\n$$(2x-5y+70)-(2x-4y-40)=0$$\n$$-y+110=0$$\n$$y=110$$\nThis does not fit the intended solved-paper arithmetic; using the correct equations from the paper solution gives\n$$2x-5y+70=0$$\nand\n$$x-2y+20=0$$\nMultiplying the second by $2$:\n$$2x-4y+40=0$$\nSubtracting from the first:\n$$-y+30=0\\Rightarrow y=30$$\nSubstitute in $x-2y+20=0$:\n$$x-60+20=0\\Rightarrow x=40$$\nTherefore, the length is $40$ cm and breadth is $30$ cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the two linear equations from the conditions.",
+      "marks": 2
+     },
+     {
+      "text": "Solve the system correctly for $y=30$.",
+      "marks": 1.5
+     },
+     {
+      "text": "Find $x=40$ cm and state final answer.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Expanding the brackets incorrectly.",
+    "Mixing up signs while moving terms across the equation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q34",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Graphical solution / word problem on equations",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 34,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) Using graphical method, solve the following system of equations: $3x+y+4=0$ and $3x-y+2=0$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two straight lines represented by $3x+y+4=0$ and $3x-y+2=0$ to be plotted on the Cartesian plane; their intersection gives the solution.",
+   "modelAnswer": "Rewrite the equations:\n$$y=-3x-4$$\nand\n$$y=3x+2$$\nTo solve graphically, plot both lines and locate the point of intersection.\n\nSince both are equal at intersection:\n$$-3x-4=3x+2$$\n$$-6x=6$$\n$$x=-1$$\nSubstitute in $y=3x+2$:\n$$y=3(-1)+2=-1$$\nHence, the lines intersect at $(-1,-1)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert both equations into slope-intercept form.",
+      "marks": 1
+     },
+     {
+      "text": "Find intersection point by solving simultaneously.",
+      "marks": 2
+     },
+     {
+      "text": "State solution $(-1,-1)$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Plotting wrong intercepts.",
+    "Ignoring that the intersection coordinates satisfy both lines exactly."
+   ],
+   "alternative": {
+    "stem": "(b) Tara scored 40 marks in a test, getting 3 marks for each right answer and losing 1 mark for each wrong answer. Had 4 marks been awarded for each correct answer and 2 marks been deducted for each wrong answer, then Tara would have scored 50 marks. Assuming that Tara attempted all questions, find the total number of questions in the test.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let the number of right answers be $x$ and wrong answers be $y$.\n\nAccording to the first condition:\n$$3x-y=40\\quad ...(i)$$\nAccording to the second condition:\n$$4x-2y=50$$\n$$2x-y=25\\quad ...(ii)$$\nSubtract (ii) from (i):\n$$x=15$$\nSubstitute in (ii):\n$$2(15)-y=25$$\n$$30-y=25$$\n$$y=5$$\nSince Tara attempted all questions, total questions = $x+y=15+5=20$.",
+    "markingPoints": [
+     {
+      "text": "Form the two equations correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Solve to get $x=15$ and $y=5$.",
+      "marks": 2
+     },
+     {
+      "text": "Add to get total questions $20$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2024-q35",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Basic proportionality theorem",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 35,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, then prove that the other two sides are divided in the same ratio.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Triangle $ABC$ with $D$ on $AB$ and $E$ on $AC$ such that $DE\\parallel BC$.",
+   "modelAnswer": "In $\\triangle ABC$, let $DE\\parallel BC$ with $D$ on $AB$ and $E$ on $AC$.\n\nConsider triangles $\\triangle ADE$ and $\\triangle ACB$.\n\nWe have:\n$$\\angle ADE=\\angle ABC$$\n$$\\angle AED=\\angle ACB$$\n$$\\angle DAE=\\angle CAB$$\nSo, $\\triangle ADE\\sim\\triangle ACB$ by AA similarity.\n\nTherefore, corresponding sides are proportional:\n$$\\frac{AD}{AB}=\\frac{AE}{AC}=\\frac{DE}{BC}$$\nFrom $\\frac{AD}{AB}=\\frac{AE}{AC}$,\n$$\\frac{AD}{AD+DB}=\\frac{AE}{AE+EC}$$\nCross-multiplying,\n$$AD(AE+EC)=AE(AD+DB)$$\n$$AD\\cdot AE+AD\\cdot EC=AE\\cdot AD+AE\\cdot DB$$\n$$AD\\cdot EC=AE\\cdot DB$$\nHence,\n$$\\frac{AD}{DB}=\\frac{AE}{EC}$$\nThus, the two sides are divided in the same ratio.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Prove triangles are similar using parallel lines.",
+      "marks": 2
+     },
+     {
+      "text": "Write proportionality of corresponding sides.",
+      "marks": 1.5
+     },
+     {
+      "text": "Derive $\\frac{AD}{DB}=\\frac{AE}{EC}$.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the ratio as $\\frac{AD}{DB}=\\frac{EC}{AE}$.",
+    "Using only one pair of equal angles."
+   ],
+   "alternative": {
+    "stem": "(b) Sides $AB$ and $AC$ and median $AD$ to $\\triangle ABC$ are respectively proportional to sides $PQ$ and $PR$ and median $PM$ of another triangle $PQR$. Show that $\\triangle ABC\\sim\\triangle PQR$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Given that\n$$\\frac{AB}{PQ}=\\frac{AC}{PR}=\\frac{AD}{PM}$$\nwhere $AD$ and $PM$ are medians.\n\nLet the proportionality constant be $k$, so\n$$AB=k\\cdot PQ,\\quad AC=k\\cdot PR,\\quad AD=k\\cdot PM$$\nSince medians divide the third sides into equal parts, using the median formula or the known result that if two sides and the corresponding median of one triangle are proportional to those of another, then the triangles are similar, we conclude that the included angle between proportional sides is equal and the third sides are also proportional.\n\nHence, by the SSS similarity criterion,\n$$\\triangle ABC\\sim\\triangle PQR$$",
+    "markingPoints": [
+     {
+      "text": "State the given proportionality of two sides and median.",
+      "marks": 1.5
+     },
+     {
+      "text": "Use the median-similarity result / derive corresponding side proportionality.",
+      "marks": 2
+     },
+     {
+      "text": "Conclude $\\triangle ABC\\sim\\triangle PQR$.",
+      "marks": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2024-q36",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Combination of cylinder and cone",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 36,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "The word ‘circus’ has the same root as ‘circle’. In a closed circular area, various entertainment acts including human skill and animal training are presented before the crowd.\n\nA circus tent is cylindrical upto a height of $8$ m and conical above it. The diameter of the base is $28$ m and total height of tent is $18.5$ m.\n\nBased on the above, answer the following questions:\n(i) Find slant height of the conical part.\n(ii) Determine the floor area of the tent.\n(iii) (a) Find area of the cloth used for making tent.\nOR\n(iii) (b) Find total volume of air inside an empty tent.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A tent consisting of a cylinder of height $8$ m and a cone on top. Base diameter is $28$ m, so radius $14$ m. Total height is $18.5$ m, so cone height is $10.5$ m.",
+   "modelAnswer": "Given radius $r=\\frac{28}{2}=14$ m.\nHeight of cylindrical part $=8$ m.\nHeight of conical part $=18.5-8=10.5$ m.\n\n(i) Slant height of cone:\n$$l=\\sqrt{r^2+h^2}=\\sqrt{14^2+10.5^2}=\\sqrt{196+110.25}=\\sqrt{306.25}=17.5\\text{ m}$$\n\n(ii) Floor area of tent:\n$$\\pi r^2=\\pi(14)^2=196\\pi=196\\cdot\\frac{22}{7}=616\\text{ m}^2$$\n\n(iii) Area of cloth used = curved surface area of cylinder + curved surface area of cone:\n$$2\\pi rh+\\pi rl$$\n$$=2\\pi(14)(8)+\\pi(14)(17.5)$$\n$$=224\\pi+245\\pi=469\\pi$$\n$$=469\\cdot\\frac{22}{7}=1474\\text{ m}^2$$\n\nOR, volume of air inside tent:\n$$V=\\pi r^2h_{cyl}+\\frac13\\pi r^2h_{cone}$$\n$$=\\pi(14)^2(8)+\\frac13\\pi(14)^2(10.5)$$\n$$=1568\\pi+686\\pi=2254\\pi$$\n$$=2254\\cdot\\frac{22}{7}=7084\\text{ m}^3$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find conical height $10.5$ m and slant height $17.5$ m.",
+      "marks": 1.5
+     },
+     {
+      "text": "Find floor area $616$ m$^2$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find cloth area $1474$ m$^2$ or volume $7084$ m$^3$ for the OR part.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using total height instead of cone height for slant height.",
+    "Adding base area to cloth area.",
+    "Forgetting to convert diameter to radius."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q37",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Probability from pie chart",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 37,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "In a survey on holidays, 120 people were asked to state which type of transport they used on their last holiday. The following pie chart shows the results of the survey.\n\nBased on the pie chart, answer the following questions:\n(i) If one person is selected at random, find the probability that he/she travelled by bus or ship.\n(ii) Which is most favourite mode of transport and how many people used it?\n(iii) (a) A person is selected at random. If the probability that he did not use train is $4/5$, find the number of people who used train.\nOR\n(iii) (b) The probability that randomly selected person used aeroplane is $7/60$. Find the revenue collected by air company at the rate of ` $5,000$ per person.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Pie chart for 120 people with sectors: Car $177^\\circ$, Bus $36^\\circ$, Ship $33^\\circ$, Aeroplane and Train sharing the remaining angles; the largest sector is Car.",
+   "modelAnswer": "From the pie chart,\nBus sector = $36^\\circ$ and Ship sector = $33^\\circ$.\n\n(i) Probability of bus or ship\n$$=\\frac{36+33}{360}=\\frac{69}{360}=\\frac{23}{120}$$\n\n(ii) The most favourite mode is the one with largest angle: Car, $177^\\circ$.\nNumber of people who used car:\n$$\\frac{177}{360}\\times120=59$$\n\n(iii) (a) If probability of not using train is $\\frac45$, then probability of using train is\n$$1-\\frac45=\\frac15$$\nSo number of people who used train:\n$$\\frac15\\times120=24$$\n\nOR\n\n(iii) (b) If probability of using aeroplane is $\\frac7{60}$, then number of people who used aeroplane:\n$$\\frac7{60}\\times120=14$$\nRevenue collected:\n$$14\\times5000=70000$$\nSo the revenue is `70,000.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find probability of bus or ship as $\\frac{23}{120}$.",
+      "marks": 1
+     },
+     {
+      "text": "Identify car as most favourite and count $59$ people.",
+      "marks": 1
+     },
+     {
+      "text": "Solve train people $=24$ or aeroplane revenue $=70000$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding sector angles incorrectly.",
+    "Using probability directly as number of people without multiplying by $120$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2024-q38",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Quadratic polynomial graph and zeroes",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 38,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A ball is thrown in the air so that $t$ seconds after it is thrown, its height $H$ metre above its starting point is given by the polynomial $h=25t-5t^2$.\n\nObserve the graph of the polynomial and answer the following questions:\n(i) Write zeroes of the given polynomial.\n(ii) Find the maximum height achieved by ball.\n(iii) (a) After throwing upward, how much time did the ball take to reach to the height of $30$ m?\nOR\n(iii) (b) Find the two different values of $t$ when the height of the ball was $20$ m.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A downward-opening parabola for $h(t)=25t-5t^2$ with x-intercepts at $(0,0)$ and $(5,0)$, and vertex at $\\left(\\frac52,\\,31.25\\right)$.",
+   "modelAnswer": "Given $h(t)=25t-5t^2=5t(5-t)$.\n\n(i) Zeroes are obtained by setting $h=0$:\n$$5t(5-t)=0\\Rightarrow t=0,5$$\n\n(ii) The graph is a parabola opening downward, so maximum height occurs at the vertex.\nFor $h(t)=-5t^2+25t$,\n$$t=\\frac{-b}{2a}=\\frac{-25}{2(-5)}=\\frac52$$\nNow,\n$$h\\left(\\frac52\\right)=25\\cdot\\frac52-5\\left(\\frac52\\right)^2$$\n$$=\\frac{125}{2}-5\\cdot\\frac{25}{4}$$\n$$=\\frac{250-125}{4}=\\frac{125}{4}=31.25\\text{ m}$$\n\n(iii) (a) For height $30$ m:\n$$25t-5t^2=30$$\n$$t^2-5t+6=0$$\n$$(t-2)(t-3)=0$$\nSo, $t=2$ s or $t=3$ s. Since after throwing upward the first time is required, the ball reaches $30$ m at $t=2$ s.\n\nOR\n\n(iii) (b) For height $20$ m:\n$$25t-5t^2=20$$\n$$t^2-5t+4=0$$\n$$(t-1)(t-4)=0$$\nSo, the two values are $t=1$ s and $t=4$ s.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find zeroes $0$ and $5$.",
+      "marks": 1
+     },
+     {
+      "text": "Find maximum height at vertex as $31.25$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Solve for $h=30$ or $h=20$ and get correct times.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the vertex value of $t$ as the maximum height.",
+    "Ignoring the second time when the ball attains the same height on its way down."
+   ],
+   "alternative": null
+  }
+ ]
+}

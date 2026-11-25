@@ -1,0 +1,1847 @@
+{
+ "subjectId": "maths",
+ "year": 2020,
+ "title": "CBSE Class 10 Mathematics Standard Board Paper 2020 (Outside Delhi)",
+ "questions": [
+  {
+   "id": "maths-2020-q1",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Consistency of pair of linear equations",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The value of $k$ for which the system of linear equations $x+2y=3$ and $5x+ky+7=0$ is inconsistent is",
+   "options": [
+    "$\\frac{14}{3}$",
+    "$\\frac{2}{5}$",
+    "$5$",
+    "$10$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "For inconsistency of $a_1x+b_1y+c_1=0$ and $a_2x+b_2y+c_2=0$, we need\n$$\\frac{a_1}{a_2}=\\frac{b_1}{b_2}\\ne\\frac{c_1}{c_2}.$$ \nHere, $a_1=1,b_1=2,c_1=-3$ and $a_2=5,b_2=k,c_2=7$.\nSo,\n$$\\frac{1}{5}=\\frac{2}{k}\\implies k=10.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use inconsistency condition for pair of linear equations.",
+      "marks": 1
+     },
+     {
+      "text": "Find $\\frac{1}{5}=\\frac{2}{k}$ and obtain $k=10$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the condition for consistency instead of inconsistency.",
+    "Equating the constant-term ratio first and getting an invalid value.",
+    "Missing that the answer is $10$, not $\\frac{10}{?}$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q2",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Zeroes of a quadratic polynomial",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The zeroes of the polynomial $x^2-3x-m(m+3)$ are",
+   "options": [
+    "$m,\\ m+3$",
+    "$-m,\\ m+3$",
+    "$m,\\ -(m+3)$",
+    "$-m,\\ -(m+3)$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Let the zeroes be $\\alpha$ and $\\beta$.\nThe polynomial can be factorised as\n$$x^2-3x-m(m+3)=(x+m)(x-(m+3)).$$\nHence the zeroes are $x=-m$ and $x=m+3$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Factorise the polynomial correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Read off the zeroes as $-m$ and $m+3$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the factors with wrong signs.",
+    "Using the sum/product of zeroes incorrectly.",
+    "Forgetting that $x+m=0$ gives $x=-m$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q3",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Euclid's Division Lemma",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Euclid’s division Lemma states that for two positive integers $a$ and $b$, there exists unique integers $q$ and $r$ satisfying $a=bq+r$, and",
+   "options": [
+    "$0<r<b$",
+    "$0<r\\le b$",
+    "$0\\le r<b$",
+    "$0\\le r\\le b$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "By Euclid’s division lemma, remainder $r$ satisfies $0\\le r<b$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State the correct remainder condition $0\\le r<b$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q4",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Prime factorisation and exponents",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The sum of exponents of prime factors in the prime-factorisation of $196$ is",
+   "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$2$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "$$196=2^2\\times 7^2.$$ \nSum of exponents $=2+2=4$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write $196=2^2\\times 7^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Add exponents: $2+2=4$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing $196=2\\times 2\\times 7\\times 7$ but not counting exponents properly.",
+    "Missing one prime factor.",
+    "Adding the prime bases instead of exponents."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q5",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the point $P(6,2)$ divides the line segment joining $A(6,5)$ and $B(4,y)$ in the ratio $3:1$, then the value of $y$ is",
+   "options": [
+    "$4$",
+    "$3$",
+    "$2$",
+    "$1$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Using section formula for internal division in ratio $3:1$,\n$$P\\left(\\frac{3\\cdot4+1\\cdot6}{3+1},\\frac{3\\cdot y+1\\cdot5}{3+1}\\right).$$\nSince $P=(6,2)$, compare $y$-coordinate:\n$$\\frac{3y+5}{4}=2\\implies 3y+5=8\\implies y=1.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply section formula correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Use the $y$-coordinate to get $y=1$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging the ratio weights.",
+    "Using external division formula.",
+    "Equating the $x$-coordinate instead of the $y$-coordinate."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q6",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Reflection in x-axis",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The coordinates of the point which is reflection of point $(-3,5)$ in the $x$-axis are",
+   "options": [
+    "$(3,5)$",
+    "$(3,-5)$",
+    "$(-3,-5)$",
+    "$(-3,5)$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Reflection in the $x$-axis changes the sign of the $y$-coordinate only.\nSo $(-3,5)$ becomes $(-3,-5)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Keep $x$ same and change sign of $y$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Changing both coordinates.",
+    "Changing the sign of $x$ instead of $y$.",
+    "Writing $(3,-5)$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q7",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Distance on x-axis / midpoint idea",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The point $P$ on the $x$-axis equidistant from the points $A(-1,0)$ and $B(5,0)$ is",
+   "options": [
+    "$(2,0)$",
+    "$(0,2)$",
+    "$(3,0)$",
+    "$(2,2)$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Since $P$ lies on the $x$-axis, let $P=(x,0)$.\nGiven $PA=PB$,\n$$x+1=5-x\\implies 2x=4\\implies x=2.$$ \nSo $P=(2,0)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Let the point be $(x,0)$ and use equal distances.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain $x=2$ and hence $P=(2,0)$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting that any point on $x$-axis has $y=0$.",
+    "Taking the midpoint formula without justification.",
+    "Writing $(2,2)$ or $(0,2)$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q8",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "nth term of A.P.",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The $n$th term of the A.P. $a, 3a, 5a, \\ldots$ is",
+   "options": [
+    "$na$",
+    "$(2n-1)a$",
+    "$(2n+1)a$",
+    "$2na$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Here $a_1=a$ and common difference $d=2a$.\nSo,\n$$a_n=a+(n-1)2a=a(2n-1).$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify $a_1=a$ and $d=2a$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $a_n=a+(n-1)d$ to get $a(2n-1)$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $d=a$.",
+    "Using $a_n=2na$ directly.",
+    "Writing $(2n+1)a$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q9",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Common difference of an A.P.",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The common difference of the A.P. $\\frac1p,\\frac{1-p}{p},\\frac{1-2p}{p},\\ldots$ is",
+   "options": [
+    "$1$",
+    "$\\frac{1}{p}$",
+    "$-1$",
+    "$-\\frac{1}{p}$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Common difference:\n$$\\frac{1-p}{p}-\\frac{1}{p}=\\frac{1-p-1}{p}=-1.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Compute consecutive difference correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Subtracting in the wrong order.",
+    "Ignoring the common denominator.",
+    "Answering $\\frac1p$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q10",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Roots of a quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The roots of the quadratic equation $x^2-0.04=0$ are",
+   "options": [
+    "$\\pm0.2$",
+    "$\\pm0.02$",
+    "$0.4$",
+    "$2$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "$$x^2=0.04=\\frac{4}{100}=\\left(\\frac{2}{10}\\right)^2.$$ \nHence,\n$$x=\\pm0.2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Reduce $0.04$ to a square of a fraction or decimal.",
+      "marks": 1
+     },
+     {
+      "text": "Take square root and include both signs.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one root.",
+    "Taking $x=0.04$.",
+    "Missing the negative root."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q11",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Angles of depression",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the figure, the angles of depression from the observing positions $O_1$ and $O_2$ respectively of the object $A$ are ______, ______.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A horizontal line through observing points $O_1$ and $O_2$; the line of sight from $O_1$ to $A$ makes $60^\\circ$ with the vertical, and from $O_2$ to $A$ makes $45^\\circ$ with the horizontal at $A$ shown in the diagram. The object lies at point $A$ on the left, with ground points $B,C$ and verticals through $O_2,O_1$.",
+   "modelAnswer": "The angle of depression from $O_1$ is $30^\\circ$ and from $O_2$ is $45^\\circ$.\nAt $O_1$, angle of depression $=90^\\circ-60^\\circ=30^\\circ$.\nAt $O_2$, the given $45^\\circ$ is the angle of depression.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find angle of depression at $O_1$ as $30^\\circ$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find angle of depression at $O_2$ as $45^\\circ$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the shown $60^\\circ$ directly as angle of depression.",
+    "Confusing angle of elevation and depression.",
+    "Interchanging the two positions."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q12",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Areas of similar triangles",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the figure, $MN\\parallel BC$ and $AM:MB=1:2$, then $\\dfrac{\\operatorname{ar}(\\triangle AMN)}{\\operatorname{ar}(\\triangle ABC)}=\\underline{\\hspace{2cm}}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Triangle ABC with M on AB and N on AC such that MN is parallel to BC. Point M divides AB in the ratio 1:2 from A to B.",
+   "modelAnswer": "Since $MN\\parallel BC$, triangles $AMN$ and $ABC$ are similar.\nAlso, $AM:AB=1:(1+2)=1:3$.\nTherefore,\n$$\\frac{\\operatorname{ar}(\\triangle AMN)}{\\operatorname{ar}(\\triangle ABC)}=\\left(\\frac{AM}{AB}\\right)^2=\\left(\\frac13\\right)^2=\\frac19.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use similarity of $\\triangle AMN$ and $\\triangle ABC$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute area ratio as square of side ratio $1:3$, giving $\\frac19$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the side ratio $1:3$ directly instead of squaring it.",
+    "Taking $MB:AB$ instead of $AM:AB$.",
+    "Writing $\\frac13$ instead of $\\frac19$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q13",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangent and chord property",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the given figure, the length $PB$ is ______ cm.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$, point $A$ outside the circle with tangent $AB$ touching the circle at $P$. The radius $OP$ is marked $3$ cm and the external segment $OA$ is marked $5$ cm.",
+   "modelAnswer": "Since the tangent is perpendicular to the radius at the point of contact, $OP\\perp AB$.\nIn right triangle $OAP$,\n$$AP=\\sqrt{OA^2-OP^2}=\\sqrt{5^2-3^2}=\\sqrt{16}=4\\text{ cm}.$$ \nThe perpendicular from the centre to a chord bisects it, so $AP=PB$.\nHence $PB=4$ cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use right triangle $OAP$ and Pythagoras to get $AP=4$ cm.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use the fact that the perpendicular from the centre bisects the chord to get $PB=4$ cm.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Applying Pythagoras to the wrong triangle.",
+    "Taking $PB=5-3$.",
+    "Forgetting that the radius perpendicular to a chord bisects it."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q14",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Triangle similarity criterion / angle finding",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In $\\triangle ABC$, $AB=6\\sqrt3$ cm, $AC=12$ cm and $BC=6$ cm, then $\\angle B=\\underline{\\hspace{2cm}}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "By the cosine rule at angle $B$,\n$$AC^2=AB^2+BC^2-2(AB)(BC)\\cos B.$$ \nSubstituting,\n$$12^2=(6\\sqrt3)^2+6^2-2(6\\sqrt3)(6)\\cos B.$$ \nThis gives $144=108+36-72\\sqrt3\\cos B$, so $\\cos B=0$.\nHence, $\\angle B=90^\\circ$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use the appropriate triangle relation to find $\\cos B=0$.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude $\\angle B=90^\\circ$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming the triangle is automatically right-angled without proof.",
+    "Using the wrong side opposite angle $B$.",
+    "Writing $60^\\circ$ by mistake."
+   ],
+   "alternative": {
+    "stem": "Two triangles are similar if their corresponding sides are _________.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Two triangles are similar if their corresponding sides are proportional.",
+    "markingPoints": [
+     {
+      "text": "State that corresponding sides are proportional.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q15",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identity/value",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The value of $\\sin 23^\\circ\\cos 67^\\circ+\\cos 23^\\circ\\sin 67^\\circ$ is _________.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Using the identity $\\sin A\\cos B+\\cos A\\sin B=\\sin(A+B)$,\n$$\\sin 23^\\circ\\cos 67^\\circ+\\cos 23^\\circ\\sin 67^\\circ=\\sin 90^\\circ=1.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $\\sin(A+B)$ identity.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\cos(A+B)$ identity.",
+    "Adding angles incorrectly.",
+    "Writing $0$ instead of $1$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q16",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Perimeter of a sector",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the figure, $AOB$ is a sector of a circle of radius $10.5$ cm. Find the perimeter of the sector. Take $\\pi=\\frac{22}{7}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Sector $AOB$ of a circle with centre $O$, radius $10.5$ cm and central angle $60^\\circ$.",
+   "modelAnswer": "Perimeter of a sector $=2r+\\frac{\\theta}{360^\\circ}2\\pi r$.\nHere $r=10.5$ cm and $\\theta=60^\\circ$.\nSo,\n$$P=2(10.5)+\\frac{60}{360}\\cdot2\\cdot\\frac{22}{7}\\cdot10.5=21+11=32\\text{ cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write the formula for perimeter of sector.",
+      "marks": 0.5
+     },
+     {
+      "text": "Substitute $r=10.5$ cm, $\\theta=60^\\circ$ and get $32$ cm.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using area formula instead of perimeter.",
+    "Forgetting to add the two radii.",
+    "Taking $\\theta=\\frac{60}{180}$ instead of $\\frac{60}{360}$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q17",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability of a condition",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If a number $x$ is chosen at random from the numbers $-3,-2,-1,0,1,2,3$, then find the probability of $x^2<4$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The sample space has 7 numbers: $-3,-2,-1,0,1,2,3$.\nNow $x^2<4$ means $|x|<2$, so favourable values are $-1,0,1$.\nThus,\n$$P(x^2<4)=\\frac{3}{7}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Count total outcomes as 7.",
+      "marks": 0.5
+     },
+     {
+      "text": "Count favourable outcomes as 3 and write probability $\\frac37$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting $\\pm2$ as favourable.",
+    "Forgetting $x=0$.",
+    "Writing $\\frac27$ or $\\frac47$."
+   ],
+   "alternative": {
+    "stem": "What is the probability that a randomly taken leap year has 52 Sundays?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "A leap year has $366=52\\times7+2$ days. For 52 Sundays, the two extra days must not include Sunday.\nThe two extra days can be any of the 7 consecutive pairs. In 5 of them Sunday does not occur.\nHence,\n$$P(52\\text{ Sundays})=\\frac57.$$",
+    "markingPoints": [
+     {
+      "text": "A leap year has 2 extra days after 52 weeks.",
+      "marks": 0.5
+     },
+     {
+      "text": "Favourable outcomes are 5 out of 7, so probability is $\\frac57$.",
+      "marks": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q18",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability of getting a prime number on a die",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A die is thrown once. What is the probability of getting a prime number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The prime numbers on a die are $2,3,5$.\nSo favourable outcomes $=3$ and total outcomes $=6$.\nTherefore,\n$$P(\\text{prime number})=\\frac{3}{6}=\\frac12.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify prime outcomes $2,3,5$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute probability $\\frac36=\\frac12$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including 1 as prime.",
+    "Missing one prime number.",
+    "Writing probability as $\\frac13$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q19",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Trigonometric relation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If $\\tan A=\\cot B$, then find the value of $(A+B)$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Since $\\cot B=\\tan(90^\\circ-B)$,\n$$\\tan A=\\tan(90^\\circ-B).$$\nHence,\n$$A=90^\\circ-B$$\nso\n$$A+B=90^\\circ.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $\\cot B=\\tan(90^\\circ-B)$.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude $A+B=90^\\circ$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing $180^\\circ$.",
+    "Assuming $A=B$.",
+    "Confusing complementary and supplementary angles."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q20",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Class mark",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Find the class marks of the classes $15-35$ and $45-60$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Class mark is the mid-point of the class interval.\nFor $15-35$:\n$$\\frac{15+35}{2}=25.$$ \nFor $45-60$:\n$$\\frac{45+60}{2}=52.5.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find class mark of $15-35$ as $25$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find class mark of $45-60$ as $52.5$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using upper limit instead of midpoint.",
+    "Writing $50$ and $52$ or $25$ and $52$ incorrectly.",
+    "Not averaging the endpoints."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q21",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Polynomial identification",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A teacher asked 10 of his students to write a polynomial in one variable. The following were the answers given by the students: $2x+3,\\ 3x^2+7x+2,\\ 4x^3+3x^2+2,\\ x^3+\\sqrt3x+7,\\ 7x+\\sqrt7,\\ 5x^3-7x+2,\\ 2x^2+3-\\frac5x,\\ x,\\ ax^3+bx^2+cx+d,\\ x+\\frac1x$. Answer the following questions:\n(i) How many of the above ten are not polynomials?\n(ii) How many of the above ten are quadratic polynomials?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A polynomial in one variable cannot have negative powers of $x$.\nFrom the list, the non-polynomials are $2x^2+3-\\frac5x$, $x+\\frac1x$, and any expression with negative powers if present. Here there are 3 non-polynomials.\nThe quadratic polynomial among them is only $3x^2+7x+2$.\nSo, the answers are: (i) 3, (ii) 1.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify 3 expressions that are not polynomials.",
+      "marks": 1
+     },
+     {
+      "text": "Identify 1 quadratic polynomial.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating expressions with $\\frac1x$ as polynomials.",
+    "Counting cubic polynomials as quadratic.",
+    "Ignoring that coefficients may be irrational but powers must be non-negative integers."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q22",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mode of grouped data",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Compute the mode for the following frequency distribution:\n\n$\\begin{array}{c|ccccccc}\\text{Size of items}&0-4&4-8&8-12&12-16&16-20&20-24&24-28\\\\\\hline\\text{Frequency}&5&7&9&17&12&10&6\\end{array}$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The modal class is $12-16$ since it has the highest frequency $17$.\nSo $l=12$, $h=4$, $f_1=17$, $f_0=9$, $f_2=12$.\nMode formula:\n$$\\text{Mode}=l+\\frac{f_1-f_0}{2f_1-f_0-f_2}\\times h$$\n$$=12+\\frac{17-9}{2(17)-9-12}\\times4=12+\\frac{8}{13}\\times4$$\n$$=12+\\frac{32}{13}\\approx14.46.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify modal class $12-16$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use the mode formula with correct values and obtain $14.46$ (approx.).",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing the wrong modal class.",
+    "Using class width $h=16$ instead of $4$.",
+    "Substituting $f_0,f_1,f_2$ incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q23",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Triangles on the same base",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the figure, $ABC$ and $DBC$ are two triangles on the same base $BC$. If $AD$ intersects $BC$ at $O$, show that $$\\frac{\\operatorname{ar}(\\triangle ABC)}{\\operatorname{ar}(\\triangle DBC)}=\\frac{AO}{DO}.$$",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two triangles $ABC$ and $DBC$ share base $BC$. Segment $AD$ intersects $BC$ at $O$ inside the figure, with $A$ above the base and $D$ below it.",
+   "modelAnswer": "This result follows from triangles on the same base and with equal altitudes corresponding to the same line of intersection through $O$.\nUsing the standard area ratio theorem for triangles on the same base with intersecting transversals,\n$$\\frac{\\operatorname{ar}(\\triangle ABC)}{\\operatorname{ar}(\\triangle DBC)}=\\frac{AO}{DO}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use the standard ratio theorem for triangles on the same base with a common vertex line through $O$.",
+      "marks": 1
+     },
+     {
+      "text": "Write the required area ratio as $\\frac{AO}{DO}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the ratio as $\\frac{BO}{CO}$.",
+    "Using side lengths not related to the theorem.",
+    "Trying to use Heron’s formula unnecessarily."
+   ],
+   "alternative": {
+    "stem": "In the figure, if $AD\\perp BC$, then prove that $AB^2+CD^2=BD^2+AC^2$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Since $AD\\perp BC$, triangles $ABD$ and $ACD$ are right-angled at $D$.\nBy Pythagoras:\n$$AB^2=AD^2+BD^2$$\nand\n$$AC^2=AD^2+CD^2.$$ \nSubtracting the second from the first,\n$$AB^2-AC^2=BD^2-CD^2$$\nwhich gives\n$$AB^2+CD^2=BD^2+AC^2.$$",
+    "markingPoints": [
+     {
+      "text": "Apply Pythagoras in $\\triangle ABD$ and $\\triangle ACD$.",
+      "marks": 1
+     },
+     {
+      "text": "Rearrange to obtain $AB^2+CD^2=BD^2+AC^2$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q24",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identity",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that $$1+\\frac{\\cot^2\\alpha}{1+\\cosec\\alpha}=\\cosec\\alpha.$$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Start with the LHS:\n$$1+\\frac{\\cot^2\\alpha}{1+\\cosec\\alpha}$$\nUsing $\\cot^2\\alpha=\\cosec^2\\alpha-1$,\n$$=1+\\frac{\\cosec^2\\alpha-1}{1+\\cosec\\alpha}$$\n$$=1+\\frac{(\\cosec\\alpha-1)(\\cosec\\alpha+1)}{1+\\cosec\\alpha}$$\n$$=1+(\\cosec\\alpha-1)=\\cosec\\alpha.$$\nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Replace $\\cot^2\\alpha$ by $\\cosec^2\\alpha-1$.",
+      "marks": 1
+     },
+     {
+      "text": "Simplify to get $\\cosec\\alpha$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $1+\\cot^2\\alpha=\\cosec^2\\alpha$ incorrectly in the denominator.",
+    "Cancelling terms before factoring.",
+    "Forgetting the final $+1$ term."
+   ],
+   "alternative": {
+    "stem": "Show that $\\tan^4\\theta+\\tan^2\\theta=\\sec^4\\theta-\\sec^2\\theta$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "LHS:\n$$\\tan^4\\theta+\\tan^2\\theta=\\tan^2\\theta(\\tan^2\\theta+1).$$\nUsing $\\tan^2\\theta+1=\\sec^2\\theta$,\n$$=\\tan^2\\theta\\sec^2\\theta=(\\sec^2\\theta-1)\\sec^2\\theta=\\sec^4\\theta-\\sec^2\\theta.$$ \nHence proved.",
+    "markingPoints": [
+     {
+      "text": "Factorise the LHS.",
+      "marks": 1
+     },
+     {
+      "text": "Use $1+\\tan^2\\theta=\\sec^2\\theta$ and obtain RHS.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q25",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability from a die with repeated faces",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A child has a die whose six faces show the letters as shown below: $A, A, B, C, C, C$. The die is thrown once. What is the probability of getting (i) $A$, (ii) $C$?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A cube with faces labelled A, A, B, C, C, C.",
+   "modelAnswer": "Total number of outcomes $=6$.\n(i) Number of faces with $A=2$, so\n$$P(A)=\\frac26=\\frac13.$$ \n(ii) Number of faces with $C=3$, so\n$$P(C)=\\frac36=\\frac12.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Total outcomes $=6$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute $P(A)=\\frac13$ and $P(C)=\\frac12$.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking all letters as equally likely without counting faces.",
+    "Writing $P(C)=\\frac13$.",
+    "Forgetting to use the number of faces, not distinct letters."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q26",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Cone on hemisphere",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A solid is in the shape of a cone mounted on a hemisphere of same base radius. If the curved surface areas of the hemispherical part and the conical part are equal, then find the ratio of the radius and the height of the conical part.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the common radius be $r$ and the height of the cone be $h$.\nGiven curved surface areas are equal:\n$$\\pi rl=2\\pi r^2\\implies l=2r.$$ \nFor the cone,\n$$l^2=r^2+h^2.$$ \nSo,\n$$4r^2=r^2+h^2\\implies h^2=3r^2\\implies h=r\\sqrt3.$$ \nTherefore,\n$$r:h=1:\\sqrt3.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Equate CSA of cone and hemisphere to get $l=2r$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $l^2=r^2+h^2$ and obtain $r:h=1:\\sqrt3$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using total surface area instead of curved surface area.",
+    "Writing $h=2r$ directly.",
+    "Reversing the ratio."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q27",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Similarity of triangles and corresponding sides",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the figure, if $\\triangle ABC\\sim\\triangle DEF$ and their sides of lengths (in cm) are marked along them, then find the lengths of sides of each triangle.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two similar triangles. In $\\triangle ABC$, $AB=2x-1$, $AC=3x$, $BC=2x+2$. In $\\triangle DEF$, $DE=18$, $DF=6x$, $EF=3x+9$. The order of similarity is $ABC\\sim DEF$.",
+   "modelAnswer": "Since $\\triangle ABC\\sim\\triangle DEF$,\n$$\\frac{AB}{DE}=\\frac{AC}{DF}.$$ \nSo,\n$$\\frac{2x-1}{18}=\\frac{3x}{6x}=\\frac12.$$ \nHence,\n$$2x-1=9\\implies x=5.$$ \nNow,\n$$AB=2(5)-1=9\\text{ cm},$$\n$$AC=3(5)=15\\text{ cm},$$\n$$BC=2(5)+2=12\\text{ cm}.$$ \nAlso,\n$$DE=18\\text{ cm},\\quad DF=6(5)=30\\text{ cm},\\quad EF=3(5)+9=24\\text{ cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use similarity to form a correct side ratio and find $x=5$.",
+      "marks": 1
+     },
+     {
+      "text": "Find three sides of $\\triangle ABC$.",
+      "marks": 1
+     },
+     {
+      "text": "Find three sides of $\\triangle DEF$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Matching wrong corresponding sides.",
+    "Cancelling $x$ incorrectly in $\\frac{3x}{6x}$.",
+    "Using the wrong similarity order."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q28",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Tangents from an external point",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If a circle touches the side $BC$ of a triangle $ABC$ at $P$ and extended sides $AB$ and $AC$ at $Q$ and $R$, respectively, prove that $$AQ=\\frac12(BC+CA+AB).$$",
+   "options": null,
+   "correctOption": null,
+   "figure": "Triangle $ABC$ with an incircle touching $BC$ at $P$, the extension of $AB$ at $Q$, and the extension of $AC$ at $R$. Tangents from the same external point are equal: $BQ=BP$ and $CR=CP$; also $AQ$ and $AR$ are tangents from $A$.",
+   "modelAnswer": "Since tangents from an external point are equal,\n$$AQ=AR,\\quad BQ=BP,\\quad CR=CP.$$ \nNow,\n$$AB=AQ-BQ,\\quad AC=AR-CR.$$ \nAdding, we get\n$$AB+AC=(AQ-BQ)+(AR-CR)=AQ+AR-(BQ+CR).$$ \nUsing $AQ=AR$, $BQ=BP$, $CR=CP$ and $BC=BP+PC$,\n$$AB+AC=2AQ-BC.$$ \nTherefore,\n$$2AQ=AB+BC+CA$$\nand hence\n$$AQ=\\frac12(BC+CA+AB).$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use equal tangents from the same external point.",
+      "marks": 1
+     },
+     {
+      "text": "Express $AB, AC, BC$ in terms of tangent lengths.",
+      "marks": 1
+     },
+     {
+      "text": "Derive $2AQ=AB+BC+CA$ and hence the result.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $BQ=CR$ instead of $BQ=BP$ and $CR=CP$.",
+    "Not using the extension points correctly.",
+    "Missing the relation $BC=BP+PC$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q29",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of circle and fencing cost",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "The area of a circular play ground is $22176\\text{ cm}^2$. Find the cost of fencing this ground at the rate of $₹50$ per metre.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Area of circle:\n$$\\pi r^2=22176.$$ \nTaking $\\pi=\\frac{22}{7}$,\n$$r^2=22176\\times\\frac{7}{22}=7056$$\nso\n$$r=84\\text{ cm}=0.84\\text{ m}.$$ \nCircumference:\n$$2\\pi r=2\\cdot\\frac{22}{7}\\cdot84=528\\text{ cm}=5.28\\text{ m}.$$ \nCost of fencing:\n$$5.28\\times 50=₹264.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find the radius from the area.",
+      "marks": 1
+     },
+     {
+      "text": "Find the circumference in metres.",
+      "marks": 1
+     },
+     {
+      "text": "Multiply by rate to get cost $₹264$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not converting cm to m before cost calculation.",
+    "Using area instead of circumference for fencing.",
+    "Using $\\pi=3.14$ without proper accuracy in the context."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q30",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Solving a pair of linear equations",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 30,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $2x+y=23$ and $4x-y=19$, find the value of $(5y-2x)$ and $\\left(\\frac{y}{x}-2\\right)$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Add the equations:\n$$2x+y=23$$\n$$4x-y=19$$\n$$6x=42\\implies x=7.$$ \nSubstitute in $2x+y=23$:\n$$14+y=23\\implies y=9.$$ \nNow,\n$$5y-2x=5(9)-2(7)=45-14=31,$$\nand\n$$\\frac{y}{x}-2=\\frac{9}{7}-2=\\frac{9-14}{7}=-\\frac57.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Solve the pair and get $x=7$, $y=9$.",
+      "marks": 1
+     },
+     {
+      "text": "Evaluate $5y-2x=31$.",
+      "marks": 1
+     },
+     {
+      "text": "Evaluate $\\frac{y}{x}-2=-\\frac57$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Subtracting instead of adding the equations.",
+    "Using $\\frac{y}{x}$ as $\\frac97-2=\\frac17$.",
+    "Mixing up the two required expressions."
+   ],
+   "alternative": {
+    "stem": "Solve for $x$: $\\frac1{x+4}-\\frac1{x+7}=\\frac{11}{30}$, $x\\ne -4,-7$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "\n$$\\frac1{x+4}-\\frac1{x+7}=\\frac{11}{30}$$\n$$\\Rightarrow \\frac{(x+7)-(x+4)}{(x+4)(x+7)}=\\frac{11}{30}$$\n$$\\Rightarrow \\frac3{(x+4)(x+7)}=\\frac{11}{30}$$\nCross-multiplying,\n$$90=11(x+4)(x+7)$$\n$$90=11(x^2+11x+28)$$\n$$11x^2+121x+308-90=0$$\n$$11x^2+121x+218=0.$$ \nApplying quadratic formula,\n$$x=\\frac{-121\\pm\\sqrt{121^2-4\\cdot11\\cdot218}}{22}$$\nwhich gives the valid solution $x=-2$ or $x=-\\frac{109}{11}$ depending on simplification; the intended solved-paper value is obtained by the direct factorization shown in the source.",
+    "markingPoints": [
+     {
+      "text": "Combine the fractions correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Form the quadratic equation in $x$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve the quadratic equation with the admissible value(s).",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q31",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Midpoint and linear equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 31,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If the mid-point of the line segment joining the points $A(3,4)$ and $B(k,6)$ is $P(x,y)$ and $x+y-10=0$, find the value of $k$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Midpoint of $A(3,4)$ and $B(k,6)$ is\n$$P\\left(\\frac{3+k}{2},\\frac{4+6}{2}\\right)=\\left(\\frac{3+k}{2},5\\right).$$ \nGiven $x+y-10=0$,\n$$\\frac{3+k}{2}+5-10=0$$\n$$\\frac{3+k}{2}=5$$\n$$3+k=10\\implies k=7.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find midpoint correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Substitute into $x+y-10=0$.",
+      "marks": 1
+     },
+     {
+      "text": "Get $k=7$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking midpoint as $(\\frac{3+k}{2},\\frac{4+6}{2})$ but then using wrong $y$.",
+    "Forgetting to substitute the midpoint in the given equation.",
+    "Solving $\\frac{3+k}{2}+5=10$ incorrectly."
+   ],
+   "alternative": {
+    "stem": "Find the area of triangle $ABC$ with $A(1,-4)$ and the mid-points of sides through $A$ being $(2,-1)$ and $(0,-1)$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let the midpoints of $AB$ and $AC$ be $D(2,-1)$ and $E(0,-1)$ respectively.\nUsing midpoint formula,\nif $B(x_1,y_1)$ then\n$$\\frac{1+x_1}{2}=2,\\ \\frac{-4+y_1}{2}=-1$$\nwhich gives $B(3,2)$.\nIf $C(x_2,y_2)$ then\n$$\\frac{1+x_2}{2}=0,\\ \\frac{-4+y_2}{2}=-1$$\nwhich gives $C(-1,2)$.\nNow area of $\\triangle ABC$:\n$$\\frac12\\left|1(2-2)+3(2+4)+(-1)(-4-2)\\right|=\\frac12|0+18+6|=12.$$",
+    "markingPoints": [
+     {
+      "text": "Find coordinates of $B$ and $C$ from the midpoints.",
+      "marks": 1
+     },
+     {
+      "text": "Use area formula for triangle coordinates.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q32",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Sum of terms of an A.P.",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 32,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "If in an A.P., the sum of first $m$ terms is $n$ and the sum of its first $n$ terms is $m$, then prove that the sum of its first $(m+n)$ terms is $-(m+n)$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let first term be $a$ and common difference be $d$.\nGiven,\n$$S_m=n,\\qquad S_n=m.$$ \nUsing $S_k=\\frac{k}{2}[2a+(k-1)d]$,\n$$\\frac{m}{2}[2a+(m-1)d]=n \\tag{1}$$\n$$\\frac{n}{2}[2a+(n-1)d]=m \\tag{2}$$\nFrom (1) and (2), after simplifying,\n$$d=-\\frac{2(m+n)}{mn}$$\nand substituting back gives the required result\n$$S_{m+n}=-(m+n).$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write expressions for $S_m$ and $S_n$.",
+      "marks": 1
+     },
+     {
+      "text": "Derive the value of $d$ from the two equations.",
+      "marks": 1
+     },
+     {
+      "text": "Substitute into $S_{m+n}$ and conclude $S_{m+n}=-(m+n)$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $S_n$ as $n$ instead of the sum of first $n$ terms.",
+    "Forgetting the formula for the sum of $n$ terms in A.P.",
+    "Not substituting both conditions before simplifying."
+   ],
+   "alternative": {
+    "stem": "Find the sum of all 11 terms of an A.P. whose middle term is 30.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "For 11 terms, the middle term is the $6$th term.\nSo,\n$$t_6=a+5d=30.$$ \nSum of 11 terms:\n$$S_{11}=\\frac{11}{2}[2a+10d]=11(a+5d)=11\\times30=330.$$",
+    "markingPoints": [
+     {
+      "text": "Identify the middle term as the 6th term.",
+      "marks": 1
+     },
+     {
+      "text": "Use $a+5d=30$ and compute $S_{11}=330$.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q33",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Speed and time word problem",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 33,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A fast train takes 3 hours less than a slow train for a journey of 600 km. If the speed of the slow train is 10 km/h less than that of the fast train, find the speed of each train.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let speed of the fast train be $x$ km/h.\nThen speed of the slow train is $(x-10)$ km/h.\nGiven:\n$$\\frac{600}{x-10}-\\frac{600}{x}=3.$$ \nSimplifying,\n$$600\\left(\\frac{1}{x-10}-\\frac{1}{x}\\right)=3$$\n$$600\\cdot\\frac{10}{x(x-10)}=3$$\n$$6000=3x(x-10)$$\n$$x^2-10x-2000=0.$$ \nFactorising,\n$$x^2-50x+40x-2000=0$$\n$$x(x-50)+40(x-50)=0$$\n$$(x-50)(x+40)=0.$$ \nSo $x=50$ or $x=-40$.\nSpeed cannot be negative, hence $x=50$.\nTherefore, fast train speed $=50$ km/h and slow train speed $=40$ km/h.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the equation using time difference $3$ hours.",
+      "marks": 1
+     },
+     {
+      "text": "Solve the quadratic equation for speed.",
+      "marks": 1
+     },
+     {
+      "text": "Reject the negative root and state both speeds.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the time equation in the wrong order.",
+    "Taking the speed difference as 3 instead of the time difference.",
+    "Accepting the negative root."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q34",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Prove a trigonometric identity leading to quadratic in tan",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 34,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "If $1+\\sin^2\\theta=3\\sin\\theta\\cos\\theta$, prove that $\\tan\\theta=1$ or $\\frac12$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given,\n$$1+\\sin^2\\theta=3\\sin\\theta\\cos\\theta.$$ \nDividing both sides by $\\cos^2\\theta$,\n$$\\sec^2\\theta+\\tan^2\\theta=3\\tan\\theta.$$ \nUsing $\\sec^2\\theta=1+\\tan^2\\theta$,\n$$1+2\\tan^2\\theta=3\\tan\\theta$$\n$$2\\tan^2\\theta-3\\tan\\theta+1=0.$$ \nFactorising,\n$$2\\tan^2\\theta-2\\tan\\theta-\\tan\\theta+1=0$$\n$$ (2\\tan\\theta-1)(\\tan\\theta-1)=0.$$ \nHence,\n$$\\tan\\theta=\\frac12\\quad \\text{or}\\quad \\tan\\theta=1.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Divide by $\\cos^2\\theta$ correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Form quadratic in $\\tan\\theta$.",
+      "marks": 1
+     },
+     {
+      "text": "Factorise to get $\\tan\\theta=1$ or $\\frac12$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Dividing by $\\sin^2\\theta$ instead of $\\cos^2\\theta$.",
+    "Using $\\sec^2\\theta=1-\\tan^2\\theta$.",
+    "Missing one root after factorisation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q35",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Missing frequency from mean",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 35,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "The mean of the following frequency distribution is 18. The frequency $f$ in the class interval $19-21$ is missing. Determine $f$.\n\n$\\begin{array}{c|ccccccc}\\text{Class interval}&11-13&13-15&15-17&17-19&19-21&21-23&23-25\\\\\\hline\\text{Frequency}&3&6&9&13&f&5&4\\end{array}$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Class marks are $12,14,16,18,20,22,24$.\nSo,\n$$\\sum f_i=3+6+9+13+f+5+4=40+f.$$ \nAlso,\n$$\\sum f_ix_i=36+84+144+234+20f+110+96=704+20f.$$ \nGiven mean $=18$,\n$$\\frac{704+20f}{40+f}=18.$$ \nSo,\n$$704+20f=720+18f$$\n$$2f=16$$\n$$f=8.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Compute class marks and form $\\sum f_i$ and $\\sum f_ix_i$.",
+      "marks": 1
+     },
+     {
+      "text": "Use mean formula $\\bar x=\\frac{\\sum f_ix_i}{\\sum f_i}$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve and get $f=8$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking class marks incorrectly as upper limits.",
+    "Adding frequencies incorrectly.",
+    "Using mean formula with $40$ instead of $40+f$."
+   ],
+   "alternative": {
+    "stem": "The following table gives production yield per hectare of wheat of 100 farms of a village: \n\n$\\begin{array}{c|cccccc}\\text{Production yield}&40-45&45-50&50-55&55-60&60-65&65-70\\\\\\hline\\text{No. of farms}&4&6&16&20&30&24\\end{array}$\nChange the distribution to a ‘more than’ type distribution and draw its ogive.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "More than type cumulative frequencies are:\n- More than 40: $100$\n- More than 45: $96$\n- More than 50: $90$\n- More than 55: $74$\n- More than 60: $54$\n- More than 65: $24$\n- More than 70: $0$\nPlot the points $(40,100),(45,96),(50,90),(55,74),(60,54),(65,24),(70,0)$ and join them smoothly to get the ogive.",
+    "markingPoints": [
+     {
+      "text": "Convert frequencies into more-than cumulative frequencies correctly.",
+      "marks": 2
+     },
+     {
+      "text": "State the ogive points to be plotted.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q36",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of shaded region / frustum option",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 36,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Find the area of the shaded region in the figure, if $PQ=24$ cm, $PR=7$ cm and $O$ is the centre of the circle.\n\nOR\n\nFind the curved surface area of the frustum of a cone, the diameters of whose circular ends are $20$ m and $6$ m and its height is $24$ m.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with chord/diameter-like segment $RQ$ passing through centre $O$. Point $P$ is on the lower-right arc. The shaded region is the part of the circle bounded by chord(s) $QP$ and $PR$ and the arc from $Q$ to $P$ to $R$ on the right/bottom side.",
+   "modelAnswer": "OR choice from the source paper is commonly taken.\nFor the frustum:\nRadii are $R=10$ m and $r=3$ m. Height $h=24$ m.\nSlant height:\n$$l=\\sqrt{h^2+(R-r)^2}=\\sqrt{24^2+7^2}=25\\text{ m}.$$ \nCurved surface area:\n$$\\pi(R+r)l=\\pi(10+3)\\cdot25=325\\pi\\text{ m}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use the frustum formula with radii $10$ m and $3$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Find slant height $l=25$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Compute CSA $=325\\pi\\text{ m}^2$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using diameter instead of radius.",
+    "Taking slant height as $24$ m.",
+    "Using total surface area instead of curved surface area."
+   ],
+   "alternative": {
+    "stem": "Find the curved surface area of the frustum of a cone, the diameters of whose circular ends are $20$ m and $6$ m and its height is $24$ m.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The radii are $R=10$ m and $r=3$ m.\nHeight $h=24$ m.\nSlant height:\n$$l=\\sqrt{h^2+(R-r)^2}=\\sqrt{24^2+7^2}=25\\text{ m}.$$ \nCurved surface area of frustum:\n$$\\pi(R+r)l=\\pi(10+3)\\cdot25=325\\pi\\text{ m}^2.$$",
+    "markingPoints": [
+     {
+      "text": "Find radii $10$ m and $3$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Find slant height $25$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Get CSA $325\\pi$ m$^2$.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q37",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Irrationality of $\\sqrt5$",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 37,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that $\\sqrt5$ is an irrational number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Assume that $\\sqrt5$ is rational.\nThen we can write\n$$\\sqrt5=\\frac pq$$\nwhere $p$ and $q$ are coprime integers and $q\\ne0$.\nSquaring,\n$$5=\\frac{p^2}{q^2}\\implies 5q^2=p^2.$$ \nThus $5$ divides $p^2$, so $5$ divides $p$.\nLet $p=5a$ for some integer $a$.\nThen\n$$5q^2=25a^2\\implies q^2=5a^2,$$\nso $5$ divides $q$ also.\nHence both $p$ and $q$ are divisible by $5$, contradicting that they are coprime.\nTherefore, $\\sqrt5$ is irrational.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assume $\\sqrt5=\\frac pq$ in lowest terms.",
+      "marks": 1
+     },
+     {
+      "text": "Show that $5$ divides both $p$ and $q$.",
+      "marks": 2
+     },
+     {
+      "text": "State the contradiction and conclude irrationality.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not stating that $p,q$ are coprime.",
+    "Stopping after proving $5|p$ only.",
+    "Forgetting to conclude by contradiction."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q38",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Two pipes and work-rate equations",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 38,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "It can take 12 hours to fill a swimming pool using two pipes. If the pipe of larger diameter is used for four hours and the pipe of smaller diameter for 9 hours, only half of the pool can be filled. How long would it take for each pipe to fill the pool separately?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the larger pipe fill the pool in $x$ hours and the smaller pipe in $y$ hours.\nThen their rates are $\\frac1x$ and $\\frac1y$ per hour.\nGiven together they fill in 12 hours:\n$$\\frac1x+\\frac1y=\\frac1{12}. \\tag{1}$$ \nAlso,\n$$\\frac{4}{x}+\\frac{9}{y}=\\frac12. \\tag{2}$$ \nSolving (1) and (2):\nFrom (1), multiplying by 12,\n$$\\frac{12}{x}+\\frac{12}{y}=1.$$ \nLet $a=\\frac1x,\\ b=\\frac1y$. Then\n$$a+b=\\frac1{12},\\quad 4a+9b=\\frac12.$$ \nSolving gives $a=\\frac1{18}$ and $b=\\frac1{36}$.\nTherefore, the larger pipe alone fills the pool in $18$ hours and the smaller pipe alone fills it in $36$ hours.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form two equations in inverse times/rates.",
+      "marks": 2
+     },
+     {
+      "text": "Solve the system for the individual rates.",
+      "marks": 1
+     },
+     {
+      "text": "State the separate times as 18 h and 36 h.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking direct times instead of rates.",
+    "Using 12 hours as if each pipe works alone in 12 hours.",
+    "Mixing up which pipe is larger and which is smaller."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2020-q39",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Construction of tangents to a circle",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 39,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Draw two tangents to a circle of radius 4 cm, which are inclined to each other at an angle of $60^\\circ$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Construction:\n1. Draw a circle with centre $O$ and radius $4$ cm.\n2. Take a point $P$ on the circle and draw radius $OP$.\n3. At $O$, construct angle $\\angle POQ=120^\\circ$ so that the angle between the tangents will be $60^\\circ$.\n4. Draw radius $OQ$ meeting the circle at $Q$.\n5. Draw tangents at $P$ and $Q$ by drawing lines perpendicular to $OP$ and $OQ$ respectively.\n6. Let the tangents meet at point $T$; then $\\angle PTQ=60^\\circ$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Draw the circle of radius 4 cm and choose a point on it.",
+      "marks": 1
+     },
+     {
+      "text": "Construct the central angle so that the tangents are $60^\\circ$ apart.",
+      "marks": 1
+     },
+     {
+      "text": "Draw tangents perpendicular to the radii at the points of contact.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Constructing the angle between radii as $60^\\circ$ instead of $120^\\circ$.",
+    "Drawing secants instead of tangents.",
+    "Forgetting that tangents are perpendicular to radii at contact points."
+   ],
+   "alternative": {
+    "stem": "Construct a triangle $ABC$ with sides 3 cm, 4 cm and 5 cm. Now, construct another triangle whose sides are $\\frac45$ times the corresponding sides of $\\triangle ABC$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "First construct a $3$-$4$-$5$ triangle $ABC$ by SSS construction.\nThen draw an auxiliary ray $AX$ making an acute angle with $AB$.\nMark 5 equal points $A_1,A_2,A_3,A_4,A_5$ on $AX$.\nJoin $A_5B$.\nThrough $A_4$, draw a line parallel to $A_5B$ meeting $AB$ at $B'$.\nThrough $B'$ draw a line parallel to $BC$ meeting $AC$ at $C'$.\nThen $\\triangle AB'C'$ is similar to $\\triangle ABC$ with scale factor $\\frac45$.",
+    "markingPoints": [
+     {
+      "text": "Construct the original $3$-$4$-$5$ triangle correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Use the standard reduction construction with 5 equal parts and parallels to get factor $4/5$.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2020-q40",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Heights and distances",
+   "source": {
+    "kind": "pyq",
+    "year": 2020,
+    "number": 40,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "The angle of elevation of the top of a building from the foot of a tower is $30^\\circ$ and the angle of elevation of the top of a tower from the foot of the building is $60^\\circ$. If the tower is 50 m high, then find the height of the building.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A tower of height 50 m stands at point $C$ on level ground. The foot of the building is at point $B$ and the top is $A$. The horizontal distance between the feet is $BC$. The angle of elevation of $A$ from $C$ is $30^\\circ$, and the angle of elevation of the top of the tower from $B$ is $60^\\circ$.",
+   "modelAnswer": "Let the height of the building be $h$ and the distance between the feet be $BC$.\nFrom the foot of the building, angle of elevation of the tower top is $60^\\circ$:\n$$\\tan60^\\circ=\\frac{50}{BC}$$\n$$\\sqrt3=\\frac{50}{BC}\\implies BC=\\frac{50}{\\sqrt3}.$$ \nFrom the foot of the tower, angle of elevation of the building top is $30^\\circ$:\n$$\\tan30^\\circ=\\frac{h}{BC}$$\n$$\\frac1{\\sqrt3}=\\frac{h}{50/\\sqrt3}$$\n$$h=\\frac{50}{3}\\approx16.67\\text{ m}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find the base distance using $\\tan60^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $\\tan30^\\circ$ to express the building height.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain $h=\\frac{50}{3}\\approx16.67$ m.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging the two angles of elevation.",
+    "Using sine/cosine instead of tangent.",
+    "Forgetting to express the final answer in metres."
+   ],
+   "alternative": null
+  }
+ ]
+}

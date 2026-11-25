@@ -1,0 +1,316 @@
+{
+ "subject": {
+  "id": "english",
+  "name": "English Language & Literature",
+  "code": "184",
+  "blueprintId": "english",
+  "internal": 20,
+  "units": [
+   {
+    "name": "Reading",
+    "marks": 20
+   },
+   {
+    "name": "Grammar",
+    "marks": 10
+   },
+   {
+    "name": "Writing",
+    "marks": 10
+   },
+   {
+    "name": "Literature – First Flight (Prose)",
+    "marks": 14
+   },
+   {
+    "name": "Literature – First Flight (Poetry)",
+    "marks": 10
+   },
+   {
+    "name": "Literature – Footprints without Feet",
+    "marks": 16
+   }
+  ]
+ },
+ "chapters": [
+  {
+   "id": "en-reading",
+   "subjectId": "english",
+   "unit": "Reading",
+   "number": 1,
+   "title": "Unseen Passages (Reading Skills)",
+   "weightage": 20.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "en-grammar",
+   "subjectId": "english",
+   "unit": "Grammar",
+   "number": 2,
+   "title": "Grammar",
+   "weightage": 10.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "en-letter",
+   "subjectId": "english",
+   "unit": "Writing",
+   "number": 3,
+   "title": "Formal Letter Writing",
+   "weightage": 5.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "en-paragraph",
+   "subjectId": "english",
+   "unit": "Writing",
+   "number": 4,
+   "title": "Analytical Paragraph",
+   "weightage": 5.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-a-letter-to-god",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 1,
+   "title": "A Letter to God",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-nelson-mandela-long-walk-to-",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 2,
+   "title": "Nelson Mandela: Long Walk to Freedom",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-two-stories-about-flying",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 3,
+   "title": "Two Stories about Flying",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-from-the-diary-of-anne-frank",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 4,
+   "title": "From the Diary of Anne Frank",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-glimpses-of-india",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 5,
+   "title": "Glimpses of India",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-mijbil-the-otter",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 6,
+   "title": "Mijbil the Otter",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-madam-rides-the-bus",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 7,
+   "title": "Madam Rides the Bus",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-the-sermon-at-benares",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 8,
+   "title": "The Sermon at Benares",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "ff-the-proposal",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Prose)",
+   "number": 9,
+   "title": "The Proposal",
+   "weightage": 1.6,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-dust-of-snow",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 1,
+   "title": "Dust of Snow",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-fire-and-ice",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 2,
+   "title": "Fire and Ice",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-a-tiger-in-the-zoo",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 3,
+   "title": "A Tiger in the Zoo",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-how-to-tell-wild-animals",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 4,
+   "title": "How to Tell Wild Animals",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-the-ball-poem",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 5,
+   "title": "The Ball Poem",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-amanda",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 6,
+   "title": "Amanda!",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-the-trees",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 7,
+   "title": "The Trees",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-fog",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 8,
+   "title": "Fog",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-the-tale-of-custard-the-drag",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 9,
+   "title": "The Tale of Custard the Dragon",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "po-for-anne-gregory",
+   "subjectId": "english",
+   "unit": "Literature – First Flight (Poetry)",
+   "number": 10,
+   "title": "For Anne Gregory",
+   "weightage": 1.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "fp-a-triumph-of-surgery",
+   "subjectId": "english",
+   "unit": "Literature – Footprints without Feet",
+   "number": 1,
+   "title": "A Triumph of Surgery",
+   "weightage": 2.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "fp-the-thief-s-story",
+   "subjectId": "english",
+   "unit": "Literature – Footprints without Feet",
+   "number": 2,
+   "title": "The Thief's Story",
+   "weightage": 2.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "fp-the-midnight-visitor",
+   "subjectId": "english",
+   "unit": "Literature – Footprints without Feet",
+   "number": 3,
+   "title": "The Midnight Visitor",
+   "weightage": 2.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "fp-a-question-of-trust",
+   "subjectId": "english",
+   "unit": "Literature – Footprints without Feet",
+   "number": 4,
+   "title": "A Question of Trust",
+   "weightage": 2.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "fp-footprints-without-feet",
+   "subjectId": "english",
+   "unit": "Literature – Footprints without Feet",
+   "number": 5,
+   "title": "Footprints without Feet",
+   "weightage": 2.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "fp-the-making-of-a-scientist",
+   "subjectId": "english",
+   "unit": "Literature – Footprints without Feet",
+   "number": 6,
+   "title": "The Making of a Scientist",
+   "weightage": 2.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "fp-the-necklace",
+   "subjectId": "english",
+   "unit": "Literature – Footprints without Feet",
+   "number": 7,
+   "title": "The Necklace",
+   "weightage": 2.0,
+   "inSyllabus": true
+  },
+  {
+   "id": "fp-the-book-that-saved-the-eart",
+   "subjectId": "english",
+   "unit": "Literature – Footprints without Feet",
+   "number": 8,
+   "title": "The Book That Saved the Earth",
+   "weightage": 2.0,
+   "inSyllabus": true
+  }
+ ]
+}

@@ -1,0 +1,1675 @@
+{
+ "subjectId": "science",
+ "year": 2023,
+ "title": "CBSE Science Class 10 Board Paper 2023 (Outside Delhi)",
+ "questions": [
+  {
+   "id": "science-2023-q1",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Cyclic carbon compounds and identification of isomers",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Consider the structures of the three cyclic carbon compounds A, B and C given below and select the correct option from the following.",
+   "options": [
+    "A and C are isomers of hexane and B is benzene.",
+    "A is an isomer of hexane, B is benzene and C is an isomer of hexene.",
+    "A is a saturated cyclic hydrocarbon and B and C are unsaturated cyclic hydrocarbons.",
+    "A is cyclohexane and B and C are the isomers of benzene."
+   ],
+   "correctOption": 2,
+   "figure": "Three cyclic structures are shown: A is a six-carbon ring with only single bonds and two hydrogens attached to each carbon (cyclohexane); B is a six-carbon ring with alternating double bonds and one hydrogen attached to each carbon (benzene); C is another six-carbon ring with double bonds shown in the ring (unsaturated cyclic hydrocarbon).",
+   "modelAnswer": "Compound A is cyclohexane, a saturated cyclic hydrocarbon. Compounds B and C are unsaturated hydrocarbons, so the correct option is (c).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify A as cyclohexane / saturated cyclic hydrocarbon.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q2",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Washing soda",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Select washing soda from the following:",
+   "options": [
+    "NaHCO3",
+    "Na2CO3·5H2O",
+    "Na2CO3·10H2O",
+    "NaOH"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Washing soda is sodium carbonate decahydrate, $Na_2CO_3\\cdot 10H_2O$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct formula of washing soda: $Na_2CO_3\\cdot 10H_2O$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q3",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Properties of copper",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Copper is used for making cooking utensils. Which of the following physical properties of copper is NOT responsible for the same?",
+   "options": [
+    "Malleability",
+    "High melting point",
+    "Thermal conductivity",
+    "High reactivity"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "High reactivity is not desirable for cooking utensils; copper is preferred because of malleability, high melting point and good thermal conductivity.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Select high reactivity as the property not responsible.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q4",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "pH and nature of solutions",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The table below has information regarding pH and the nature (acidic/basic) of four different solutions. Which one of the options in the table is correct?",
+   "options": [
+    "Lemon juice; Orange; 3; Basic",
+    "Milk of magnesia; Blue; 10; Basic",
+    "Gastric juice; Red; 6; Acidic",
+    "Pure water; Yellow; 7; Neutral"
+   ],
+   "correctOption": 1,
+   "figure": "A table compares solution, colour of pH paper, approximate pH value and nature of solution for lemon juice, milk of magnesia, gastric juice and pure water.",
+   "modelAnswer": "Milk of magnesia is basic in nature with pH around 10 and turns pH paper blue. Hence option (b) is correct.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Milk of magnesia is basic and has pH around 10.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q5",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Balancing chemical equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "$MnO_2 + xHCl \\rightarrow MnCl_2 + yH_2O + zCl_2$ . In order to balance the above chemical equation, the values of $x$, $y$ and $z$ respectively are:",
+   "options": [
+    "6, 2, 2",
+    "4, 1, 2",
+    "4, 2, 1",
+    "2, 2, 1"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The balanced equation is $MnO_2 + 4HCl \\rightarrow MnCl_2 + 2H_2O + Cl_2$. Therefore, $x=4$, $y=2$, $z=1$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Balanced equation correct with coefficients $4,2,1$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q6",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Thermal decomposition of lead nitrate",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The emission of brown fumes in the given experimental set-up is due to",
+   "options": [
+    "thermal decomposition of lead nitrate which produces brown fumes of nitrogen dioxide.",
+    "thermal decomposition of lead nitrate which produces brown fumes of lead oxide.",
+    "oxidation of lead nitrate forming lead oxide and nitrogen dioxide.",
+    "oxidation of lead nitrate forming lead oxide and oxygen."
+   ],
+   "correctOption": 0,
+   "figure": "A test tube containing lead nitrate is heated with a burner and brown fumes are seen at the mouth of the test tube.",
+   "modelAnswer": "On heating lead nitrate, it undergoes thermal decomposition and brown fumes of nitrogen dioxide are produced.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Brown fumes are due to nitrogen dioxide formed during thermal decomposition of lead nitrate.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q7",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Carbon dioxide with lime water",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the experimental setup given below, it is observed that on passing the gas produced in the reaction in the solution ‘X’ the solution ‘X’ first turns milky and then colourless. The option that justifies the above stated observation is that ‘X’ is aqueous calcium hydroxide and",
+   "options": [
+    "it turns milky due to carbon dioxide gas liberated in the reaction and after sometime it becomes colourless due to formation of calcium carbonate.",
+    "it turns milky due to formation of calcium carbonate and on passing excess of carbon dioxide it becomes colourless due to formation of calcium hydrogen carbonate which is soluble in water.",
+    "it turns milky due to passing of carbon dioxide through it. It turns colourless as on further passing carbon dioxide, sodium hydrogen carbonate is formed which is soluble in water.",
+    "the carbon dioxide liberated during the reaction turns lime water milky due to formation of calcium hydrogen carbonate and after some time it turns colourless due to formation of calcium carbonate which is soluble in water."
+   ],
+   "correctOption": 1,
+   "figure": "A gas produced from reacting dilute hydrochloric acid with sodium carbonate is passed through solution X in a delivery tube; X is lime water / aqueous calcium hydroxide.",
+   "modelAnswer": "Lime water turns milky due to formation of calcium carbonate. On passing excess $CO_2$, soluble calcium hydrogen carbonate is formed and the solution becomes colourless again.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Milkiness due to formation of calcium carbonate.",
+      "marks": 1
+     },
+     {
+      "text": "Excess $CO_2$ forms soluble calcium hydrogen carbonate, making solution colourless.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing calcium carbonate with calcium hydrogen carbonate.",
+    "Writing sodium hydrogen carbonate instead of calcium hydrogen carbonate."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q8",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Endothermic reaction",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Select endothermic reaction from the following:",
+   "options": [
+    "Decomposition of vegetable matter into compost.",
+    "Decomposition of calcium carbonate to form quick lime and carbon dioxide.",
+    "Burning of a candle.",
+    "Process of respiration."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The decomposition of calcium carbonate requires heat, so it is an endothermic reaction.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify decomposition of calcium carbonate as endothermic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q9",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Tropic movement in plants",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Select from the following the correct statement about tropic movement in plants:",
+   "options": [
+    "It is due to stimulus of touch and temperature.",
+    "It does not depend upon the direction of stimulus received.",
+    "It is observed only in roots and not in stems.",
+    "It is a growth related movement."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Tropic movement is a directional growth movement in response to stimulus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Tropic movement is growth-related and directional.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q10",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Gene as unit of inheritance",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The statement that correctly describes the characteristic(s) of a gene is:",
+   "options": [
+    "In individuals of a given species, a specific gene is located on a particular chromosome.",
+    "A gene is not the information source for making proteins in the cell.",
+    "Each chromosome has only one-gene located all along its length.",
+    "All the inherited traits in human beings are not controlled by genes."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "A gene occupies a fixed position on a chromosome and carries information for traits.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "A gene is located on a particular chromosome in a species.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q11",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Small intestine",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Consider the following statements about small intestine and select the one which is NOT correct:",
+   "options": [
+    "The length of the small intestine in animals differs as it depends on the type of food they eat.",
+    "The small intestine is the site of complete digestion of food.",
+    "The small intestine receives secretions from liver and pancreas.",
+    "The villi of the small intestine absorb water from the unabsorbed food before it gets removed from the body via the anus."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Absorption of water from unabsorbed food occurs in the large intestine, not in the small intestine.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify statement about water absorption by villi in small intestine as incorrect.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q12",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Saprophytic nutrition",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "An organism which breaks down the food material outside the body and then absorbs it is",
+   "options": [
+    "a plant parasite, Cuscuta.",
+    "an animal parasite, Tapeworm.",
+    "a bacteria, Rhizobium.",
+    "a fungi, Rhizopus."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Fungi like Rhizopus digest food outside the body and absorb the soluble products.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify fungi, Rhizopus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q13",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Magnetic field between parallel wires",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The resultant magnetic field at point ‘P’ situated midway between two parallel wires (placed horizontally) each carrying a steady current $I$ is",
+   "options": [
+    "in the same direction as the current in the wires.",
+    "in the vertically upward direction.",
+    "zero",
+    "in the vertically downward direction."
+   ],
+   "correctOption": 2,
+   "figure": "Two horizontal parallel wires AB and CD carry equal current in the same left-to-right direction; point P lies midway between them.",
+   "modelAnswer": "At the midpoint, magnetic fields due to the two wires are equal in magnitude and opposite in direction, so they cancel and the resultant field is zero.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Fields at P due to both wires cancel out.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q14",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Fuse rating from current draw",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "An electric iron of 1500 W, 200 V and a flash light of 500 W, 200 V are used in homes. The rating of fuse to be used should be",
+   "options": [
+    "5 A",
+    "10 A",
+    "15 A",
+    "20 A"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Current drawn by iron $=\\frac{1500}{200}=7.5\\,A$ and by flashlight $=\\frac{500}{200}=2.5\\,A$. Total current is $10\\,A$, so a $10\\,A$ fuse is suitable.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Calculate total current as $10\\,A$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q15",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Domestic wiring and current rating",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In domestic electric circuits the wiring with 15 A current rating is for the electric devices which have",
+   "options": [
+    "higher power ratings such as geyser.",
+    "lower power ratings such as fan.",
+    "metallic bodies and low power ratings.",
+    "non-metallic bodies and low power ratings."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "15 A wiring is used for high-power appliances such as geysers because they draw larger current.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "15 A wiring is for high-power appliances.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q16",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Series and parallel resistance",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If four identical resistors, of resistance $8\\,\\Omega$, are first connected in series so as to give an effective resistance $R_S$, and then connected in parallel so as to give an effective resistance $R_P$, then the ratio $R_S/R_P$ is",
+   "options": [
+    "32",
+    "2",
+    "0.5",
+    "16"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "For four $8\\,\\Omega$ resistors, $R_S=4\\times 8=32\\,\\Omega$ and $R_P=\\frac{8}{4}=2\\,\\Omega$. Hence $\\frac{R_S}{R_P}=\\frac{32}{2}=16$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Compute $R_S=32\\,\\Omega$ and $R_P=2\\,\\Omega$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q17",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Magnetic field of a circular coil",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): The strength of the magnetic field produced at the centre of a current carrying circular coil increases on increasing the number of turns in it. Reason (R): The current in each circular turn has the same direction and the magnetic field due to each turn then just adds up.",
+   "options": null,
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Both Assertion and Reason are true, and the reason correctly explains the assertion. The fields due to each turn add up when the number of turns increases, so the magnetic field becomes stronger.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both A and R are true and R explains A.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q18",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Anaerobic respiration in yeast",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): The anaerobic respiration which takes place in yeast, has one of the end products as an acid. Reason (R): During anaerobic respiration, there is incomplete breakdown of glucose.",
+   "options": null,
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Assertion is false because yeast produces ethanol and carbon dioxide, not acid, during anaerobic respiration. Reason is true because glucose undergoes incomplete breakdown.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion is false but Reason is true.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q19",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Sex determination",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): Genes inherited from the parents decide the sex of a child. Reason (R): X chromosome in a male child is inherited from his father.",
+   "options": null,
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Assertion is true because sex is determined by sex chromosomes inherited from parents. Reason is false because a male child inherits the X chromosome from the mother and the Y chromosome from the father.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion true, Reason false.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q20",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Displacement reaction with lead and copper sulphate",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): The colour of aqueous solution of copper sulphate turns colourless when a piece of lead is added to it. Reason (R): Lead is more reactive than copper, and hence displaces copper from its salt solution.",
+   "options": null,
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Both Assertion and Reason are true and the Reason explains the Assertion. Lead displaces copper from copper sulphate solution, forming colourless lead sulphate.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both A and R are true and R explains A.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q21",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Role of decomposers",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "List two reasons to show that the existence of decomposers is essential in an ecosystem.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Decomposers are essential because they break down dead plants, dead animals and wastes, cleaning the environment. They also return nutrients to the soil by converting complex organic matter into simple inorganic substances, thereby recycling matter in the ecosystem.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "They decompose dead organisms and wastes, cleaning the ecosystem.",
+      "marks": 1
+     },
+     {
+      "text": "They recycle nutrients by converting complex organic matter into simple inorganic substances.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that decomposers are food for some animals.",
+    "Not mentioning nutrient recycling."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q22",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Dispersion of white light through a prism",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) A narrow beam XY of white light is passing through a glass prism ABC as shown in the diagram. Trace it on your answer sheet and show the path of the emergent beam as observed on the screen PQ. Name the phenomenon observed and state its cause.\n\nOR\n\n(b) It is observed that the power of an eye to see nearby objects as well as far off objects diminishes with age.\n\n(i) Give reason for the above statement.\n\n(ii) Name the defect that is likely to arise in the eyes in such a condition.\n\n(iii) Draw a labelled ray diagram to show the type of corrective lens used for restoring the vision of such an eye.",
+   "options": null,
+   "correctOption": null,
+   "figure": "(a) A triangular glass prism ABC is shown with white light beam XY entering from the left and screen PQ placed to the right. The emergent beam splits into VIBGYOR on the screen. (b) Internal ageing of the eye reduces accommodation power.",
+   "modelAnswer": "(a) The white light beam splits into its constituent colours on passing through the prism and forms a spectrum on screen PQ. This phenomenon is called dispersion of light. It occurs because different colours have different wavelengths and hence refract by different amounts in the prism.\n\nOR\n\n(b) (i) With age, the power of accommodation of the eye decreases due to weakening of ciliary muscles and loss of flexibility of the eye lens.\n(ii) The defect is presbyopia.\n(iii) It is corrected by using bifocal lenses or a combination of convex and concave lenses as required.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For part (a): show dispersion / spectrum on PQ and name the phenomenon as dispersion of light.",
+      "marks": 1
+     },
+     {
+      "text": "State cause: different colours refract by different amounts because of different wavelengths.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Drawing deviation without splitting into spectrum.",
+    "Calling the phenomenon refraction instead of dispersion."
+   ],
+   "alternative": {
+    "stem": "(b) It is observed that the power of an eye to see nearby objects as well as far off objects diminishes with age.\n\n(i) Give reason for the above statement.\n\n(ii) Name the defect that is likely to arise in the eyes in such a condition.\n\n(iii) Draw a labelled ray diagram to show the type of corrective lens used for restoring the vision of such an eye.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) The power of accommodation decreases with age due to weakening of ciliary muscles and reduced flexibility of the eye lens.\n(ii) The defect is presbyopia.\n(iii) It is corrected by using bifocal lenses or suitable combination of concave and convex lenses.",
+    "markingPoints": [
+     {
+      "text": "Reason: decreased accommodation with age.",
+      "marks": 1
+     },
+     {
+      "text": "Name the defect as presbyopia.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2023-q23",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Nephron structure and function",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Name the part of the human excretory system where nephrons are found. Write the structure and function of nephrons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Nephrons are found in the kidneys. A nephron has a cup-shaped Bowman’s capsule, a glomerulus, and a long renal tubule consisting of the proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct. Its function is to filter blood, remove nitrogenous wastes and maintain the water and electrolyte balance of the body.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State that nephrons are found in kidneys.",
+      "marks": 1
+     },
+     {
+      "text": "Describe the nephron as Bowman’s capsule + renal tubule / glomerulus and mention filtration of wastes and balance of water/salts.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying nephrons are found in bladder.",
+    "Not mentioning function of filtration and balance."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q24",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Acidic nature of fruit",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "A knife which is used to cut a fruit was immediately dipped into water containing drops of blue litmus solution. If the colour of the solution is changed to red, what inference can be drawn about the nature of the fruit and why?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The fruit is acidic in nature because acids turn blue litmus red.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Blue litmus turning red indicates acidity.",
+      "marks": 1
+     },
+     {
+      "text": "Hence the fruit is acidic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming red colour means basic.",
+    "Not stating the litmus rule."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q25",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Response to inhaled dust particle",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Write the sequence of events that involve response of a person when dust particle is inhaled through the nose by him.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "When dust enters through the nose, it gets trapped by the fine hairs and mucus in the nasal passage. The mucus pushes the dust towards the throat, and the person responds by sneezing or coughing to expel it.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Dust enters nasal passage and is trapped by hairs/mucus.",
+      "marks": 1
+     },
+     {
+      "text": "Sneezing/coughing occurs to remove the dust.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ignoring the role of mucus and nasal hairs.",
+    "Writing only that dust enters the nose."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q26",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Plaster of Paris; baking soda and baking powder; decomposition reactions",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 26,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) (i) A compound ‘X’ which is prepared from gypsum has the property of hardening when mixed with proper quantity of water. Identify ‘X’ and write its chemical formula.\n\n(ii) State the difference in chemical composition between baking soda and baking powder.\n\nOR\n\n(b) Write balanced chemical equation for the reaction that occurs when:\n\n(i) blue coloured copper sulphate crystals are heated and\n(ii) sodium hydrogen carbonate is heated during cooking.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) (i) The compound is plaster of Paris, $CaSO_4\\cdot \\frac{1}{2}H_2O$.\n(ii) Baking soda is sodium hydrogen carbonate, $NaHCO_3$, whereas baking powder is a mixture of baking soda, cream of tartar and starch.\n\nOR\n\n(b) (i) $CuSO_4\\cdot 5H_2O \\xrightarrow{heat} CuSO_4 + 5H_2O$\n(ii) $2NaHCO_3 \\rightarrow Na_2CO_3 + H_2O + CO_2$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify plaster of Paris and write correct formula.",
+      "marks": 1
+     },
+     {
+      "text": "Differentiate baking soda and baking powder by composition.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing gypsum instead of plaster of Paris.",
+    "Using wrong formula for plaster of Paris."
+   ],
+   "alternative": {
+    "stem": "(b) Write balanced chemical equation for the reaction that occurs when:\n\n(i) blue coloured copper sulphate crystals are heated and\n(ii) sodium hydrogen carbonate is heated during cooking.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) $CuSO_4\\cdot 5H_2O \\xrightarrow{heat} CuSO_4 + 5H_2O$\n(ii) $2NaHCO_3 \\rightarrow Na_2CO_3 + H_2O + CO_2$",
+    "markingPoints": [
+     {
+      "text": "Correct equation for heating copper sulphate crystals.",
+      "marks": 1
+     },
+     {
+      "text": "Correct equation for heating sodium hydrogen carbonate.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2023-q27",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Artificial and natural ecosystems / energy flow",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) (i) Why does a kitchen garden called an artificial ecosystem while a forest is considered to be a natural ecosystem?\n\n(ii) While designing an artificial ecosystem at home, write any two things to be kept in mind to convert it into a self-sustaining system. Give reason to justify your answer.\n\nOR\n\n(b) (i) Construct a food chain of four trophic levels comprising the following: Hawk, snake, plants, rat.\n\n(ii) 20,000 J of energy was transferred by the producers to the organism of second trophic level. Calculate the amount of energy that will be transferred by organisms of the third trophic level to the organisms of the fourth trophic level.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) (i) A kitchen garden is artificial because it is man-made and maintained by humans with selected crops and controlled conditions. A forest is natural because it develops on its own without human intervention and maintains itself.\n(ii) To make an artificial ecosystem self-sustaining, one should include diverse plant species and provide proper soil/water conditions, and maintain natural cycles such as water and nutrient cycling. These help in balance and recycling.\n\nOR\n\n(b) (i) The food chain is: Plants $\\rightarrow$ rat $\\rightarrow$ snake $\\rightarrow$ hawk.\n(ii) By the 10% law, energy at second trophic level = $20{,}000$ J, at third trophic level = $2000$ J, and at fourth trophic level = $200$ J.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explain kitchen garden as man-made/artificial and forest as natural.",
+      "marks": 1
+     },
+     {
+      "text": "State any two points for self-sustaining ecosystem with reason.",
+      "marks": 1
+     },
+     {
+      "text": "If OR chosen, correct food chain and 10% energy transfer calculation to 200 J.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing trophic level order in the food chain.",
+    "Applying 10% law only once."
+   ],
+   "alternative": {
+    "stem": "(b) (i) Construct a food chain of four trophic levels comprising the following: Hawk, snake, plants, rat.\n\n(ii) 20,000 J of energy was transferred by the producers to the organism of second trophic level. Calculate the amount of energy that will be transferred by organisms of the third trophic level to the organisms of the fourth trophic level.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The food chain is: Plants $\\rightarrow$ rat $\\rightarrow$ snake $\\rightarrow$ hawk.\nUsing the 10% law, energy transferred from second to third trophic level is $2000$ J, and from third to fourth trophic level is $200$ J.",
+    "markingPoints": [
+     {
+      "text": "Correct food chain.",
+      "marks": 1
+     },
+     {
+      "text": "Correct energy values using 10% law.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2023-q28",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Force on current carrying conductor and magnetic field lines",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) (i) State the rule used to find the force acting on a current carrying conductor placed in a magnetic field.\n\n(ii) Given below are three diagrams showing entry of an electron in a magnetic field. Identify the case in which the force will be (1) maximum and (2) minimum respectively. Give reason for your answer.\n\nOR\n\n(b) (i) Draw the pattern of magnetic field lines of (1) a current carrying solenoid (2) a bar magnet\n\n(ii) List two distinguishing features between the two fields.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Three cases are shown for an electron moving in a magnetic field: (i) electron moves perpendicular to field lines, (ii) electron moves at an angle to field lines, (iii) electron moves parallel to field lines.",
+   "modelAnswer": "(a) (i) Fleming’s left-hand rule is used to determine the direction of force on a current-carrying conductor placed in a magnetic field.\n(ii) The force is maximum in case (i) because the electron moves perpendicular to the magnetic field, so $\\sin 90^\\circ=1$. The force is minimum in case (iii) because the electron moves parallel to the magnetic field, so $\\sin 0^\\circ=0$.\n\nOR\n\n(b) (i) A current-carrying solenoid produces magnetic field lines similar to a bar magnet, with nearly parallel lines inside it. A bar magnet has field lines emerging from the north pole and entering the south pole.\n(ii) In a solenoid, magnetism exists only when current flows and poles can be interchanged; in a bar magnet, magnetism is permanent and poles cannot be interchanged.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Name Fleming’s left-hand rule.",
+      "marks": 1
+     },
+     {
+      "text": "Identify maximum force in perpendicular case and minimum in parallel case with reason.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using right-hand rule instead of Fleming’s left-hand rule.",
+    "Mixing up maximum and minimum cases."
+   ],
+   "alternative": {
+    "stem": "(b) (i) Draw the pattern of magnetic field lines of (1) a current carrying solenoid (2) a bar magnet\n\n(ii) List two distinguishing features between the two fields.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "A current-carrying solenoid produces field lines similar to those of a bar magnet. Two distinguishing features are: a solenoid has magnetic effect only when current flows, while a bar magnet is permanently magnetic; also, the poles of a solenoid can be interchanged by reversing current, unlike a bar magnet.",
+    "markingPoints": [
+     {
+      "text": "Draw/describe field pattern for both solenoid and bar magnet.",
+      "marks": 2
+     },
+     {
+      "text": "Give two differences between them.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2023-q29",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Myopia: causes and correction",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A person is suffering from an eye defect in which the far point of the eye is nearer than infinity. Identify the defect. List two main causes of this defect. Draw a ray diagram to show how this defect is corrected by using a suitable lens.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The defect is myopia. It is caused by an elongated eyeball and by excessive curvature or increased power of the eye lens. It is corrected by using a concave lens, which diverges the incoming rays so that the final image forms on the retina.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify the defect as myopia.",
+      "marks": 1
+     },
+     {
+      "text": "Write two causes: elongated eyeball and excessive curvature/power of eye lens.",
+      "marks": 1
+     },
+     {
+      "text": "State correction with concave lens and image on retina.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Naming presbyopia instead of myopia.",
+    "Using convex lens for correction."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q30",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Lens image formation and focal length",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 30,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) The image of an object formed by a lens is of same size but inverted. If the object distance is 30 cm, calculate (i) the distance between the object and its image and (ii) focal length of the lens.\n\n(b) Draw a ray diagram to show the image formed in above case.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Since the image is same size and inverted, the object is at $2F$ and the image is formed at $2F$ on the other side. With object distance $u=-30$ cm, the image distance is $v=+30$ cm, so the distance between object and image is $60$ cm. The focal length is $f=15$ cm.\n\nRay diagram: object at $2F_1$, image at $2F_2$, image real, inverted and same size.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Recognise object at $2F$ and image at $2F$ on the other side.",
+      "marks": 1
+     },
+     {
+      "text": "Distance between object and image is $60$ cm and focal length is $15$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Draw correct ray diagram showing image at $2F$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking image distance as 30 cm instead of separation 60 cm.",
+    "Using wrong sign convention."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q31",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Cellular respiration and gas exchange in plants",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 31,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) (i) State the role of ATP in cellular respiration.\n\n(ii) What ensures sufficient exchange of gases in plants?\n\n(iii) State the conditions on which the direction of diffusion of gases in plant depend upon.\n\nOR\n\n(b) (i) What is the internal energy reserve in plants and animals?\n\n(ii) How desert plants perform photosynthesis if their stomata remain closed during the day?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) (i) ATP stores and supplies energy for cellular processes.\n(ii) Sufficient gas exchange in plants is ensured by stomata.\n(iii) The direction of diffusion depends on the concentration gradient and on conditions such as temperature, pressure and membrane permeability.\n\nOR\n\n(b) (i) Plants store carbohydrates as starch, while animals store them as glycogen.\n(ii) Desert plants take in carbon dioxide at night when stomata are open and prepare an intermediate compound; during the day, this intermediate is used for photosynthesis even though stomata remain closed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State role of ATP.",
+      "marks": 1
+     },
+     {
+      "text": "State stomata ensure gas exchange.",
+      "marks": 1
+     },
+     {
+      "text": "State factors affecting diffusion or describe nocturnal CO2 uptake for desert plants.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying ATP is a food reserve.",
+    "Writing that gases diffuse only through roots."
+   ],
+   "alternative": {
+    "stem": "(b) (i) What is the internal energy reserve in plants and animals?\n\n(ii) How desert plants perform photosynthesis if their stomata remain closed during the day?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Plants store carbohydrates as starch and animals store them as glycogen. Desert plants fix $CO_2$ at night when stomata open and use the stored intermediate during daytime photosynthesis.",
+    "markingPoints": [
+     {
+      "text": "Starch in plants and glycogen in animals.",
+      "marks": 1
+     },
+     {
+      "text": "Nocturnal $CO_2$ fixation in desert plants.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2023-q32",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Tooth enamel, pH and tooth decay",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 32,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Write the chemical composition of tooth enamel. Under what conditions of pH it starts corroding? Explain the reason of tooth decay and suggest one method to prevent it.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Tooth enamel is made of calcium hydroxyapatite, a crystalline form of calcium phosphate. It starts corroding when the pH in the mouth falls below 5.5. Bacteria in the mouth break down sugar and food particles to form acids, which damage enamel and cause tooth decay. A preventive method is to clean the mouth after meals; basic toothpaste can neutralize excess acid.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State composition of enamel as calcium hydroxyapatite / calcium phosphate.",
+      "marks": 1
+     },
+     {
+      "text": "State that corrosion begins below pH 5.5.",
+      "marks": 1
+     },
+     {
+      "text": "Explain acid formation by bacteria and one preventive method.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing enamel as calcium carbonate.",
+    "Not mentioning pH 5.5.",
+    "Ignoring bacteria-produced acids."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q33",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Reducing agents and redox reaction",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 33,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Identify the reducing agent in the following reactions:\n\n(i) $4NH_3 + 5O_2 \\rightarrow 4NO + 6H_2O$\n(ii) $H_2O + F_2 \\rightarrow HF + HOF$\n(iii) $Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2$\n(iv) $2H_2 + O_2 \\rightarrow 2H_2O$\n\n(b) Define a redox reaction in terms of gain or loss of oxygen.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) The reducing agents are: (i) $NH_3$, (ii) $H_2O$, (iii) $CO$, and (iv) $H_2$.\nA redox reaction is one in which oxidation and reduction occur simultaneously. Oxidation means gain of oxygen and reduction means loss of oxygen.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify $NH_3$ as reducing agent.",
+      "marks": 1
+     },
+     {
+      "text": "Identify $H_2O$, $CO$, and $H_2$ as reducing agents in the remaining equations.",
+      "marks": 1
+     },
+     {
+      "text": "Define redox reaction in terms of oxidation and reduction / gain and loss of oxygen.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving oxidising agent instead of reducing agent.",
+    "Using only one of gain/loss of oxygen in the definition."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q34",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Heating effect of electric current",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 34,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) An electric iron consumes energy at a rate of 880 W when heating is at the maximum rate and 330 W when the heating is at the minimum. If the source voltage is 220 V, calculate the current and resistance in each case.\n(b) What is heating effect of electric current?\n(c) Find an expression for the amount of heat produced when a current passes through a resistor for some time.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For maximum heating: $P=880\\,W$, $V=220\\,V$.\nSo $I=\\frac{P}{V}=\\frac{880}{220}=4\\,A$ and $R=\\frac{V^2}{P}=\\frac{220^2}{880}=55\\,\\Omega$.\nFor minimum heating: $P=330\\,W$.\nSo $I=\\frac{330}{220}=1.5\\,A$ and $R=\\frac{220^2}{330}=146.67\\,\\Omega$.\n\nThe heating effect of current is the production of heat in a conductor when electric current passes through it due to resistance.\n\nIf current $I$ passes through resistance $R$ for time $t$, then heat produced is $H=Pt=VIt=I^2Rt$; this is Joule’s law of heating.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Calculate current and resistance for maximum power case.",
+      "marks": 2
+     },
+     {
+      "text": "Calculate current and resistance for minimum power case.",
+      "marks": 2
+     },
+     {
+      "text": "State heating effect and derive/quote Joule’s law $H=I^2Rt$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $P=IV$ but substituting wrong values.",
+    "Forgetting that resistance changes with heating setting."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q35",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Menstruation, gametes and contraceptive methods",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 35,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) What happens when the egg is not fertilised?\n(b) How is sperm genetically different from a human egg/ova?\n(c) List any three contraceptive methods practiced for family planning. Mention how these methods work.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "If the egg is not fertilised, it survives for about one day and then the thickened uterine lining breaks down and is expelled through the vagina as blood and mucus; this is menstruation.\nSperm carries $22$ autosomes and either $X$ or $Y$ chromosome, while the ovum carries $22$ autosomes and only an $X$ chromosome.\nThree contraceptive methods are: barrier methods such as condoms, which prevent sperm from reaching the egg; intrauterine devices such as Copper-T, which prevent pregnancy inside the uterus; and surgical methods such as vasectomy or tubectomy, which block the passage of gametes and prevent fertilisation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Describe menstruation when egg is not fertilised.",
+      "marks": 2
+     },
+     {
+      "text": "State genetic difference between sperm and ovum.",
+      "marks": 1
+     },
+     {
+      "text": "Mention three contraceptive methods and how they work.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the egg remains in the body indefinitely.",
+    "Mixing up sex chromosomes in sperm and ovum."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2023-q36",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Alcohol, dehydration, hydrogenation and soap/detergent hard water test",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 36,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "(a) A saturated organic compound ‘A’ belongs to the homologous series of alcohols. On heating ‘A’ with concentrated sulphuric acid at 443 K, it forms an unsaturated compound ‘B’ with molecular mass 28 u. The compound B on addition of one mole of hydrogen in the presence of Nickel, changes to a saturated hydrocarbon ‘C’.\n\n(i) Identify A, B and C.\n(ii) Write the chemical equations showing the conversion of A into B.\n(iii) What happens when compound C undergoes combustion?\n(iv) State one industrial application of hydrogenation reaction.\n(v) Name the products formed when compound A reacts with sodium.\n\nOR\n\n(b) (i) With the help of diagram, show the formation of micelles, when soap is applied on oily dirt.\n(ii) Take two test tubes X and Y with 10 mL of hard water in each. In test tube X, add few drops of soap solution and in test tube Y add a few drops of detergent solution. Shake both the test tubes for the same period.\n(1) In which test tube the formation of foam will be more? Why?\n(2) In which test tube is a curdy solid formed? Why?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) (i) A is ethanol, $CH_3CH_2OH$; B is ethene, $C_2H_4$; C is ethane, $C_2H_6$.\n(ii) $CH_3CH_2OH \\xrightarrow[443\\,K]{conc.\\ H_2SO_4} CH_2=CH_2 + H_2O$.\n(iii) Ethane burns in oxygen to form $CO_2$ and $H_2O$ with release of heat and light.\n(iv) Hydrogenation is used industrially in the hardening of vegetable oils using nickel catalyst.\n(v) When ethanol reacts with sodium, sodium ethoxide and hydrogen gas are formed.\n\nOR\n\n(b) Soap molecules form micelles around the oil droplet with hydrophobic tails inward and hydrophilic heads outward.\n(1) Foam will be more in test tube Y because detergent does not form insoluble precipitates with calcium and magnesium ions in hard water.\n(2) Curdy solid is formed in test tube X because soap reacts with calcium and magnesium ions to form insoluble scum.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify A, B, C correctly as ethanol, ethene and ethane.",
+      "marks": 1
+     },
+     {
+      "text": "Write dehydration equation of ethanol to ethene.",
+      "marks": 1
+     },
+     {
+      "text": "State combustion of ethane and one use of hydrogenation.",
+      "marks": 1
+     },
+     {
+      "text": "State products of ethanol + sodium, or explain micelles and hard water results if OR chosen.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Identifying B as ethyne instead of ethene.",
+    "Writing sodium acetate instead of sodium ethoxide."
+   ],
+   "alternative": {
+    "stem": "(b) (i) With the help of diagram, show the formation of micelles, when soap is applied on oily dirt.\n(ii) Take two test tubes X and Y with 10 mL of hard water in each. In test tube X, add few drops of soap solution and in test tube Y add a few drops of detergent solution. Shake both the test tubes for the same period.\n(1) In which test tube the formation of foam will be more? Why?\n(2) In which test tube is a curdy solid formed? Why?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Soap molecules form micelles around the oil droplet, with the hydrophobic tails inside the droplet and hydrophilic heads outside. Detergent gives more foam in hard water because it does not form insoluble salts with calcium/magnesium ions. Soap forms a curdy precipitate (scum) in hard water due to reaction with these ions.",
+    "markingPoints": [
+     {
+      "text": "Explain micelle formation around oily dirt.",
+      "marks": 2
+     },
+     {
+      "text": "Detergent forms more foam in hard water.",
+      "marks": 1
+     },
+     {
+      "text": "Soap forms curdy scum in hard water.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2023-q37",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Concave mirror: applications, focal length and image formation",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 37,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Hold a concave mirror in your hand and direct its reflecting surface towards the sun. Direct the light reflected by the mirror onto a white card-board held close to the mirror. Move the card-board back and forth gradually until you find a bright, sharp spot of light on the board. This spot of light is the image of the sun on the sheet of paper; which is also termed as “Principal Focus” of the concave mirror.\n\n(a) List two applications of concave mirror.\n(b) If the distance between the mirror and the principal focus is 15 cm, find the radius of curvature of the mirror.\n(c) Draw a ray diagram to show the type of image formed when an object is placed between pole and focus of a concave mirror.\n\nOR\n\n(c) An object 10 cm in size is placed at 100 cm in front of a concave mirror. If its image is formed at the same point where the object is located, find:\n(i) focal length of the mirror, and\n(ii) magnification of the image formed with sign as per Cartesian sign convention.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A concave mirror is shown with principal axis, pole O, principal focus F and rays converging at F when sunlight is reflected.",
+   "modelAnswer": "(a) Concave mirrors are used in shaving mirrors and in vehicle headlights/searchlights.\n(b) The distance between the pole and principal focus is the focal length. So $f=15$ cm and radius of curvature $R=2f=30$ cm.\n(c) When the object is placed between pole and focus, the image is formed behind the mirror. The image is virtual, erect and magnified.\n\nOR\n\n(c) If the object and image are at the same point, then $u=v=-100$ cm. Using mirror formula, $\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}=\\frac{-1}{100}+\\frac{-1}{100}=-\\frac{1}{50}$, so $f=-50$ cm. Magnification $m=-\\frac{v}{u}=-\\frac{-100}{-100}=-1$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Give any two applications of concave mirror.",
+      "marks": 1
+     },
+     {
+      "text": "Compute radius of curvature as $30$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Describe image as virtual, erect and magnified / or solve focal length and magnification in OR.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $R=f$ instead of $R=2f$.",
+    "Stating image is real when object is between pole and focus."
+   ],
+   "alternative": {
+    "stem": "(c) An object 10 cm in size is placed at 100 cm in front of a concave mirror. If its image is formed at the same point where the object is located, find:\n(i) focal length of the mirror, and\n(ii) magnification of the image formed with sign as per Cartesian sign convention.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Using the mirror formula with $u=v=-100$ cm, we get $\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}=-\\frac{1}{50}$, hence $f=-50$ cm. Magnification is $m=-\\frac{v}{u}=-1$.",
+    "markingPoints": [
+     {
+      "text": "Find focal length as $-50$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Find magnification as $-1$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2023-q38",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Mendel's experiments and heredity",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 38,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "In order to trace the inheritance of traits Mendel crossed pea plants having one contrasting character or a pair of contrasting characters. When he crossed pea plants having round and yellow seeds with pea plants having wrinkled and green seeds, he observed that no plants with wrinkled and green seeds were obtained in the F1 generation. When the F1 generation pea plants were cross-bred by self-pollination, the F2 generation had seeds with different combinations of shape and colour also.\n\n(a) Write any two pairs of contrasting characteristics of pea plant used by Mendel other than those mentioned above.\n(b) Differentiate between dominant and recessive traits.\n(c) State the ratio of the combinations observed in the seeds of F2 generation (in the above case). What do you interpret from this result?\n\nOR\n\n(c) Given below is a cross between a pure violet flowered pea plant (V) and a pure white flowered pea plant (v). Diagrammatically explain what type of progeny is obtained in F1 generation and F2 generation:\nPure violet flowered plant × Pure white flowered plant.\n(V V) (v v)",
+   "options": null,
+   "correctOption": null,
+   "figure": "A dihybrid cross is implied for seed shape and colour; in the OR part, a monohybrid cross between $VV$ and $vv$ is indicated.",
+   "modelAnswer": "(a) Two other contrasting characteristics are tall/dwarf and inflated/constricted pod.\n(b) Dominant traits are expressed in the heterozygous condition and are written with capital letters; recessive traits are expressed only in homozygous condition and are written with small letters.\n(c) The F2 ratio is $9:3:3:1$ for round-yellow, round-green, wrinkled-yellow and wrinkled-green seeds. This shows independent assortment of the genes controlling shape and colour.\n\nOR\n\n(c) In the cross $VV \\times vv$, all F1 plants are $Vv$ and violet. On selfing, F2 shows genotypic ratio $1:2:1$ and phenotypic ratio $3:1$ (violet:white).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State any two contrasting pea plant traits.",
+      "marks": 1
+     },
+     {
+      "text": "Differentiate dominant and recessive traits.",
+      "marks": 1
+     },
+     {
+      "text": "Give F2 ratio $9:3:3:1$ and mention independent assortment / or explain F1 and F2 ratios in OR.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one contrasting character.",
+    "Confusing genotypic and phenotypic ratios."
+   ],
+   "alternative": {
+    "stem": "(c) Given below is a cross between a pure violet flowered pea plant (V) and a pure white flowered pea plant (v). Diagrammatically explain what type of progeny is obtained in F1 generation and F2 generation:\nPure violet flowered plant × Pure white flowered plant.\n(V V) (v v)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The F1 generation will all be heterozygous violet plants ($Vv$). On self-pollination of F1, the F2 generation shows genotypic ratio $1VV:2Vv:1vv$ and phenotypic ratio $3$ violet : $1$ white.",
+    "markingPoints": [
+     {
+      "text": "All F1 are $Vv$ and violet.",
+      "marks": 1
+     },
+     {
+      "text": "F2 genotypic ratio $1:2:1$.",
+      "marks": 1
+     },
+     {
+      "text": "F2 phenotypic ratio $3:1$.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2023-q39",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Metal oxides, amphoteric oxides and reactions",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 39,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Almost all metals combine with oxygen to form metal oxides. Metal oxides are generally basic as nature. But some metal oxides show both basic as well as acidic behaviour. Different metals show different reactivities towards oxygen. Some react vigorously while some do not react at all.\n\n(a) What happens when copper is heated in air? (Give the equation of the reaction involved).\n(b) Why are some metal oxides categorized as amphoteric? Give one example.\n(c) Complete the following equations:\n(i) $Na_2O(s) + H_2O(l) \\rightarrow$\n(ii) $Al_2O_3 + 2NaOH \\rightarrow$\n\nOR\n\n(c) On burning Sulphur in oxygen a colourless gas is produced.\n(i) Write chemical equation for the reaction.\n(ii) Name the gas formed.\n(iii) State the nature of the gas.\n(iv) What will be the action of this on a dry litmus paper?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) When copper is heated in air, it combines with oxygen to form black copper(II) oxide: $2Cu + O_2 \\rightarrow 2CuO$.\n(b) Some metal oxides are amphoteric because they react with both acids and bases. One example is aluminium oxide.\n(c) (i) $Na_2O + H_2O \\rightarrow 2NaOH$\n(ii) $Al_2O_3 + 2NaOH \\rightarrow 2NaAlO_2 + H_2O$\n\nOR\n\n(c) (i) $S + O_2 \\rightarrow SO_2$\n(ii) The gas formed is sulphur dioxide.\n(iii) It is acidic in nature.\n(iv) It does not act on dry litmus paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write reaction of copper with oxygen.",
+      "marks": 1
+     },
+     {
+      "text": "Explain amphoteric nature with one example.",
+      "marks": 1
+     },
+     {
+      "text": "Complete both equations correctly or answer OR with correct gas, nature and litmus action.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing $Cu_2O$ instead of $CuO$.",
+    "Giving only one complete equation in part (c)."
+   ],
+   "alternative": {
+    "stem": "(c) On burning Sulphur in oxygen a colourless gas is produced.\n(i) Write chemical equation for the reaction.\n(ii) Name the gas formed.\n(iii) State the nature of the gas.\n(iv) What will be the action of this on a dry litmus paper?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Sulphur burns in oxygen to form $SO_2$: $S+O_2\\rightarrow SO_2$. The gas is sulphur dioxide. It is acidic in nature. It has no effect on dry litmus paper.",
+    "markingPoints": [
+     {
+      "text": "Correct equation for burning sulphur.",
+      "marks": 1
+     },
+     {
+      "text": "Name sulphur dioxide and state its acidic nature.",
+      "marks": 1
+     },
+     {
+      "text": "State no effect on dry litmus paper.",
+      "marks": 2
+     }
+    ]
+   }
+  }
+ ]
+}

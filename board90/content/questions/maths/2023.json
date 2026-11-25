@@ -1,0 +1,1760 @@
+{
+ "subjectId": "maths",
+ "year": 2023,
+ "title": "CBSE Class 10 Mathematics Standard Board Paper (2023) — Outside Delhi",
+ "questions": [
+  {
+   "id": "maths-2023-q1",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Zeros of a quadratic polynomial",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If the zeroes of the quadratic polynomial $x^2+(a+1)x+b$ are $2$ and $-3$, then",
+   "options": [
+    "$a=-7,\\ b=-1$",
+    "$a=5,\\ b=-1$",
+    "$a=2,\\ b=-6$",
+    "$a=0,\\ b=-6$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Let the zeroes be $\\alpha=2$ and $\\beta=-3$. For $x^2+(a+1)x+b$, sum of zeroes $=-(a+1)$ and product of zeroes $=b$.\n\nSo,\n$$2+(-3)=-1=-(a+1)$$\n$$a=0$$\nAnd,\n$$2\\times(-3)=-6=b$$\nHence, $a=0$ and $b=-6$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use sum of zeroes: $2+(-3)=-(a+1)$ to get $a=0$.",
+      "marks": 1
+     },
+     {
+      "text": "Use product of zeroes: $2\\cdot(-3)=b$ to get $b=-6$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $a+1$ as the sum instead of $-(a+1)$",
+    "Reversing the sign of product",
+    "Picking the option with $a=-7$ by expanding incorrectly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q2",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Number of quadratic polynomials with given zeroes",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The number of quadratic polynomials having zeroes $-5$ and $-3$ is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "More than 3"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Any quadratic polynomial with zeroes $-5$ and $-3$ is of the form\n$$k(x+5)(x+3)=k(x^2+8x+15),\\quad k\\neq 0.$$\nSince $k$ can be any non-zero real number, there are infinitely many such polynomials.\nHence, the number is more than 3.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Write general form $k(x+5)(x+3)$ with $k\\neq 0$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking only the monic polynomial counts",
+    "Choosing 1 because the zeroes are fixed",
+    "Forgetting the multiplier $k$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q3",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "First term from sum of an A.P.",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If the sum of the first $n$ terms of an A.P. is $3n^2+n$ and its common difference is $6$, then its first term is:",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Given $S_n=3n^2+n$.\nThe first term is $a=S_1=3(1)^2+1=4$.\nHence, the first term is $4$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Substitute $n=1$ in $S_n=3n^2+n$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the common difference to find the first term directly",
+    "Taking $S_n$ itself as the first term",
+    "Computing $S_2-S_1$ unnecessarily"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q4",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric simplification",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "$$\\frac{\\cos^2\\theta}{\\sin^2\\theta}-\\frac{1}{\\sin^2\\theta}$$ in simplified form, is:",
+   "options": [
+    "$\\tan^2\\theta$",
+    "$\\sec^2\\theta$",
+    "$1$",
+    "$-1$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "\n$$\\frac{\\cos^2\\theta}{\\sin^2\\theta}-\\frac{1}{\\sin^2\\theta}=\\frac{\\cos^2\\theta-1}{\\sin^2\\theta}$$\nUsing $\\sin^2\\theta+\\cos^2\\theta=1$, we get\n$$\\cos^2\\theta-1=-\\sin^2\\theta$$\nSo,\n$$\\frac{-\\sin^2\\theta}{\\sin^2\\theta}=-1$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Combine into one fraction and use $\\sin^2\\theta+\\cos^2\\theta=1$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing $\\tan^2\\theta$ from memory",
+    "Missing the minus sign",
+    "Treating $\\cos^2\\theta-1$ as $1-\\cos^2\\theta$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q5",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Basic proportionality theorem",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, $DE\\parallel BC$. If $AD=3$ cm, $AB=7$ cm and $EC=3$ cm, then the length of $AE$ is:",
+   "options": [
+    "2 cm",
+    "2.25 cm",
+    "3.5 cm",
+    "4 cm"
+   ],
+   "correctOption": 1,
+   "figure": "Triangle $ABC$ with $D$ on $AB$ and $E$ on $AC$, such that $DE\\parallel BC$. Given $AD=3$ cm, $AB=7$ cm, and $EC=3$ cm.",
+   "modelAnswer": "Since $DE\\parallel BC$, by BPT in $\\triangle ABC$,\n$$\\frac{AD}{AB}=\\frac{AE}{AC}$$\nLet $AE=x$ cm. Then $AC=x+3$ cm.\nSo,\n$$\\frac{3}{7}=\\frac{x}{x+3}$$\n$$3(x+3)=7x$$\n$$3x+9=7x$$\n$$4x=9$$\n$$x=\\frac{9}{4}=2.25\\text{ cm}$$\nHence, $AE=2.25$ cm.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply BPT correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $EC$ instead of $AE$ in the ratio",
+    "Taking $AC=3$ cm instead of $x+3$",
+    "Cross-multiplication error"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q6",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "LCM of numbers",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The LCM of smallest 2-digit number and smallest composite number is:",
+   "options": [
+    "12",
+    "4",
+    "20",
+    "40"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Smallest 2-digit number $=10$ and smallest composite number $=4$.\n$$10=2\\times 5,\\quad 4=2^2$$\nSo,\n$$\\text{LCM}=2^2\\times 5=20$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify numbers as $10$ and $4$.",
+      "marks": 0
+     },
+     {
+      "text": "Find LCM as $20$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using 2 as the smallest composite number",
+    "Finding HCF instead of LCM",
+    "Writing $40$ from multiplication only"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q7",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Distance from y-axis",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The distance of the point $(-4,3)$ from y-axis is:",
+   "options": [
+    "$-4$",
+    "$4$",
+    "$3$",
+    "$5$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Distance from the y-axis is the absolute value of the $x$-coordinate.\nSo distance $=| -4 |=4$ units.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $|x|$ for distance from y-axis.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the signed coordinate $-4$",
+    "Using the y-coordinate instead",
+    "Answering 3"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q8",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Value of constant term from zero",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If one zero of the polynomial $x^2+3x+k$ is $2$, then the value of $k$ is:",
+   "options": [
+    "$-10$",
+    "$10$",
+    "$5$",
+    "$-5$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Since $2$ is a zero,\n$$f(2)=0$$\n$$2^2+3(2)+k=0$$\n$$4+6+k=0$$\n$$k=-10$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Substitute $x=2$ in the polynomial and set equal to zero.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Substituting $x=-2$",
+    "Missing the square on $2$",
+    "Rearranging incorrectly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q9",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "x- and y-intercepts",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The point of intersection of the line $3x-y=3$ and y-axis is given by:",
+   "options": [
+    "$(0,-3)$",
+    "$(0,3)$",
+    "$(2,0)$",
+    "$(-2,0)$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "On the y-axis, $x=0$.\nSubstitute in $3x-y=3$:\n$$3(0)-y=3\\Rightarrow y=-3$$\nSo the point is $(0,-3)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Put $x=0$ for y-axis.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Putting $y=0$ instead of $x=0$",
+    "Ignoring the sign of $y$",
+    "Choosing the x-intercept"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q10",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Condition for equal roots",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If the quadratic equation $ax^2+bx+c=0$ has two real and equal roots, then $c$ is equal to:",
+   "options": [
+    "$-\\dfrac{b}{2a}$",
+    "$\\dfrac{b}{2a}$",
+    "$-\\dfrac{b^2}{4a}$",
+    "$\\dfrac{b^2}{4a}$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "For equal roots, discriminant $D=0$.\n$$b^2-4ac=0$$\n$$4ac=b^2$$\n$$c=\\frac{b^2}{4a}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $D=0$ for equal roots.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $b^2=4a$",
+    "Missing division by $4a$",
+    "Choosing the sign incorrectly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q11",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability of face cards",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 11,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A card is drawn at random from a well shuffled deck of 52 playing cards. The probability of getting a face card is:",
+   "options": [
+    "$\\dfrac{1}{2}$",
+    "$\\dfrac{3}{13}$",
+    "$\\dfrac{4}{13}$",
+    "$\\dfrac{1}{13}$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "There are $12$ face cards in a deck of $52$ cards.\nSo,\n$$P=\\frac{12}{52}=\\frac{3}{13}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Count 12 face cards.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting aces as face cards",
+    "Using 13 as favourable outcomes",
+    "Reducing $12/52$ incorrectly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q12",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Similarity and perimeters",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 12,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $\\triangle PQR\\sim\\triangle ABC$, $PQ=6$ cm, $AB=8$ cm and the perimeter of $\\triangle ABC$ is 36 cm, then the perimeter of $\\triangle PQR$ is:",
+   "options": [
+    "20.25 cm",
+    "27 cm",
+    "48 cm",
+    "64 cm"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Since the triangles are similar,\n$$\\frac{PQ}{AB}=\\frac{6}{8}=\\frac{3}{4}$$\nPerimeters are in the same ratio.\nSo,\n$$\\text{Perimeter of }\\triangle PQR=\\frac{3}{4}\\times 36=27\\text{ cm}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use similarity ratio of corresponding sides.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using inverse ratio",
+    "Multiplying by $8/6$ instead of $6/8$",
+    "Treating perimeter ratio differently from side ratio"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q13",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Volume of a cone",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 13,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The volume of a right circular cone whose area of the base is $156\\text{ cm}^2$ and the vertical height is $8\\text{ cm}$, is:",
+   "options": [
+    "$2496\\text{ cm}^3$",
+    "$1248\\text{ cm}^3$",
+    "$1664\\text{ cm}^3$",
+    "$416\\text{ cm}^3$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Volume of a cone:\n$$V=\\frac13\\times \\text{area of base}\\times h$$\n$$V=\\frac13\\times 156\\times 8=416\\text{ cm}^3$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $V=\\frac13Ah$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using cylinder formula $Ah$",
+    "Forgetting $\\frac13$",
+    "Writing units as $\\text{cm}^2$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q14",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Ratio of radii from circumferences",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 14,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The circumferences of two circles are in the ratio $4:5$. What is the ratio of their radii?",
+   "options": [
+    "$16:25$",
+    "$25:16$",
+    "$2:\\sqrt{5}$",
+    "$4:5$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Since circumference $C=2\\pi r$, circumferences are directly proportional to radii.\nHence, the ratio of radii is $4:5$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $C\\propto r$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Squaring the ratio unnecessarily",
+    "Using area ratio instead of circumference ratio",
+    "Choosing $2:\\sqrt5$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q15",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Angle in a circle with tangents",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 15,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, $PA$ and $PB$ are tangents from external point $P$ to a circle with centre $C$ and $Q$ is any point on the circle. Then the measure of $\\angle AQB$ is:",
+   "options": [
+    "$62\\dfrac12^\\circ$",
+    "$125^\\circ$",
+    "$55^\\circ$",
+    "$90^\\circ$"
+   ],
+   "correctOption": 0,
+   "figure": "Circle with centre $C$, tangents $PA$ and $PB$ from external point $P$ touching at $A$ and $B$; $\\angle APB=55^\\circ$ as shown; $Q$ is a point on the circle.",
+   "modelAnswer": "Radii to points of contact are perpendicular to tangents, so $\\angle PAC=90^\\circ$ and $\\angle PBC=90^\\circ$.\nIn quadrilateral $PACB$,\n$$\\angle APB+\\angle PAC+\\angle PBC+\\angle ACB=360^\\circ$$\n$$55^\\circ+90^\\circ+90^\\circ+\\angle ACB=360^\\circ$$\n$$\\angle ACB=125^\\circ$$\nThe angle subtended by the same chord at the centre is twice the angle at the circumference.\nThus,\n$$\\angle ACB=2\\angle AQB$$\n$$\\angle AQB=\\frac{125^\\circ}{2}=62\\frac12^\\circ$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use tangent-radius perpendicularity.",
+      "marks": 0
+     },
+     {
+      "text": "Find $\\angle ACB=125^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Use central angle is twice inscribed angle.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $\\angle AQB=125^\\circ$",
+    "Using $55^\\circ$ directly",
+    "Forgetting tangents are perpendicular to radii"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q16",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability from numbered discs",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 16,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A box contains 90 discs, numbered from 1 to 90. If one disc is drawn at random from the box, the probability that it bears a prime number less than 23 is:",
+   "options": [
+    "$\\dfrac{7}{90}$",
+    "$\\dfrac{1}{9}$",
+    "$\\dfrac{4}{45}$",
+    "$\\dfrac{9}{89}$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Prime numbers less than $23$ are $2,3,5,7,11,13,17,19$.\nSo favourable outcomes $=8$.\nTotal outcomes $=90$.\n$$P=\\frac{8}{90}=\\frac{4}{45}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "List primes less than 23 correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including 23 itself",
+    "Missing 19 or 17",
+    "Reducing $8/90$ wrongly"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q17",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "x-intercept of a line",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 17,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The coordinates of the point where the line $2y=4x+5$ crosses x-axis is:",
+   "options": [
+    "$\\left(0,-\\dfrac54\\right)$",
+    "$\\left(0,\\dfrac52\\right)$",
+    "$\\left(-\\dfrac54,0\\right)$",
+    "$\\left(-\\dfrac52,0\\right)$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "On the x-axis, $y=0$.\nSo,\n$$2(0)=4x+5$$\n$$4x=-5$$\n$$x=-\\frac54$$\nHence, the point is $\\left(-\\frac54,0\\right)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Set $y=0$ for x-axis.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Setting $x=0$",
+    "Writing point as $(0,-5/4)$",
+    "Solving $2y=4x+5$ as $y=4x+5$ without dividing by 2"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q18",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identity simplification",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 18,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "$(\\cos^4A-\\sin^4A)$ on simplification, gives:",
+   "options": [
+    "$2\\sin^2A-1$",
+    "$2\\sin^2A+1$",
+    "$2\\cos^2A+1$",
+    "$2\\cos^2A-1$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "\n$$\\cos^4A-\\sin^4A=(\\cos^2A-\\sin^2A)(\\cos^2A+\\sin^2A)$$\nSince $\\cos^2A+\\sin^2A=1$,\n$$=\\cos^2A-\\sin^2A$$\nAlso, $\\sin^2A=1-\\cos^2A$.\nSo,\n$$\\cos^2A-(1-\\cos^2A)=2\\cos^2A-1$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use difference of squares and Pythagorean identity.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Expanding as $(a-b)^2$",
+    "Writing $2\\sin^2A-1$",
+    "Missing the identity $\\cos^2A+\\sin^2A=1$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q19",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Reciprocal trigonometric identities",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 19,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Statement A (Assertion): For $0<\\theta\\le 90^\\circ$, $\\csc\\theta-\\cot\\theta$ and $\\csc\\theta+\\cot\\theta$ are reciprocal of each other.\nStatement R (Reason): $\\csc^2\\theta-\\cot^2\\theta=1$.",
+   "options": null,
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "We know that\n$$\\csc^2\\theta-\\cot^2\\theta=(\\csc\\theta-\\cot\\theta)(\\csc\\theta+\\cot\\theta)=1$$\nTherefore, the two expressions are reciprocals of each other. Both Assertion and Reason are true, and Reason correctly explains the Assertion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Show $(\\csc\\theta-\\cot\\theta)(\\csc\\theta+\\cot\\theta)=1$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\csc^2\\theta+\\cot^2\\theta$",
+    "Saying reciprocal means equal",
+    "Not linking the identity to the assertion"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q20",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Surd roots in quadratic equations",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 20,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Statement A (Assertion): If $5+\\sqrt7$ is a root of a quadratic equation with rational coefficients, then its other root is $5-\\sqrt7$.\nStatement R (Reason): Surd roots of a quadratic equation with rational co-efficients occur in conjugate pairs.",
+   "options": null,
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "For a quadratic equation with rational coefficients, irrational surd roots occur in conjugate pairs. So if one root is $5+\\sqrt7$, the other root must be $5-\\sqrt7$.\nThus, both Assertion and Reason are true, and Reason correctly explains the Assertion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State conjugate pair property for surd roots.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving $-5-\\sqrt7$ as the other root",
+    "Forgetting the rational part remains same",
+    "Assuming any root has negative conjugate"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q21",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Shadow length using tangent",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 21,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Find the length of the shadow on the ground of a pole of height $18$ m when angle of elevation $\\theta$ of the sun is such that $\\tan\\theta=\\dfrac67$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Right triangle with vertical pole of height 18 m and horizontal shadow on ground; angle of elevation at the tip of the shadow is $\\theta$ and $\\tan\\theta=6/7$.",
+   "modelAnswer": "Let the length of the shadow be $x$ m.\nIn the right triangle,\n$$\\tan\\theta=\\frac{\\text{height}}{\\text{shadow}}=\\frac{18}{x}$$\nGiven $\\tan\\theta=\\frac67$, so\n$$\\frac{18}{x}=\\frac67$$\n$$x=\\frac{18\\times 7}{6}=21$$\nHence, the length of the shadow is $21$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $\\tan\\theta=\\frac{\\text{height}}{\\text{shadow}}$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate shadow length as $21$ m.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $\\tan\\theta=\\frac{\\text{shadow}}{\\text{height}}$",
+    "Using $18\\times 6/7$",
+    "Forgetting units"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q22",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "BPT / similarity in triangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 22,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) In the given figure, $ABC$ is a triangle in which $DE\\parallel BC$. If $AD=x$, $DB=x-2$, $AE=x+2$ and $EC=x-1$, then find the value of $x$.\n\nOR\n\n(b) Diagonals $AC$ and $BD$ of trapezium $ABCD$ with $AB\\parallel DC$ intersect each other at point $O$. Show that $\\dfrac{OA}{OC}=\\dfrac{OB}{OD}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "For part (a): Triangle $ABC$ with $D$ on $AB$ and $E$ on $AC$, $DE\\parallel BC$. Labels: $AD=x$, $DB=x-2$, $AE=x+2$, $EC=x-1$.\nFor part (b): Trapezium $ABCD$ with $AB\\parallel DC$ and diagonals $AC$ and $BD$ intersecting at $O$.",
+   "modelAnswer": "(a) Since $DE\\parallel BC$, by BPT,\n$$\\frac{AD}{DB}=\\frac{AE}{EC}$$\nSo,\n$$\\frac{x}{x-2}=\\frac{x+2}{x-1}$$\nCross-multiplying,\n$$x(x-1)=(x+2)(x-2)$$\n$$x^2-x=x^2-4$$\n$$x=4$$\n\nOR\n\n(b) In trapezium $ABCD$, draw a line through $O$ parallel to the parallel sides. Using BPT in the two triangles formed by the diagonals, one gets the proportional division:\n$$\\frac{OA}{OC}=\\frac{OB}{OD}$$\nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply BPT and form the correct proportion.",
+      "marks": 1
+     },
+     {
+      "text": "Solve for $x=4$ / prove the proportionality in the alternative.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $AD/AE$ instead of $AD/DB$",
+    "Cross-multiplication errors",
+    "In part (b), not using the parallel lines property"
+   ],
+   "alternative": {
+    "stem": "Diagonals $AC$ and $BD$ of trapezium $ABCD$ with $AB\\parallel DC$ intersect each other at point $O$. Show that $\\dfrac{OA}{OC}=\\dfrac{OB}{OD}$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Since $AB\\parallel DC$ and diagonals $AC$ and $BD$ intersect at $O$, triangles formed by the diagonals are similar in the relevant pairs. This gives the proportional division of diagonals:\n$$\\frac{OA}{OC}=\\frac{OB}{OD}$$\nHence proved.",
+    "markingPoints": [
+     {
+      "text": "Use similarity/BPT on triangles formed by the diagonals and parallel sides.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain $\\frac{OA}{OC}=\\frac{OB}{OD}$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2023-q23",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Divisibility by 10",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 23,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Show that $6^n$ cannot end with digit $0$ for any natural number $n$.\n\nOR\n\n(b) Find the LCM and HCF of $72$ and $120$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) A number ending in $0$ must be divisible by $10$, hence by $5$.\nBut\n$$6^n=(2\\times 3)^n$$\nhas only prime factors $2$ and $3$, and no factor $5$.\nTherefore, $6^n$ is not divisible by $5$, so it cannot end with digit $0$ for any natural number $n$.\n\nOR\n\n(b) Prime factorisation:\n$$72=2^3\\times 3^2$$\n$$120=2^3\\times 3\\times 5$$\nHCF $=2^3\\times 3=24$\nLCM $=2^3\\times 3^2\\times 5=360$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For (a), connect ending in 0 with divisibility by 5.",
+      "marks": 1
+     },
+     {
+      "text": "For (b), correct HCF and LCM from prime factorisation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying $6^n$ is always even so it can end in 0",
+    "Using $6$ instead of $6^n$ in factorisation",
+    "Swapping HCF and LCM factors"
+   ],
+   "alternative": {
+    "stem": "Find the LCM and HCF of $72$ and $120$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Prime factorisation:\n$$72=2^3\\times 3^2,\\quad 120=2^3\\times 3\\times 5$$\nSo,\n$$\\text{HCF}=2^3\\times 3=24$$\n$$\\text{LCM}=2^3\\times 3^2\\times 5=360$$",
+    "markingPoints": [
+     {
+      "text": "Write prime factorisation of both numbers.",
+      "marks": 1
+     },
+     {
+      "text": "Find HCF and LCM correctly.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2023-q24",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Points on x-axis at a given distance",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 24,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the points on the x-axis, each of which is at a distance of $10$ units from the point $A(11,-8)$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the point on the x-axis be $(x,0)$.\nGiven distance from $A(11,-8)$ is $10$:\n$$\\sqrt{(x-11)^2+(0+8)^2}=10$$\n$$\\sqrt{(x-11)^2+64}=10$$\nSquaring,\n$$ (x-11)^2+64=100$$\n$$ (x-11)^2=36$$\n$$x-11=\\pm 6$$\nSo, $x=17$ or $x=5$.\nHence, the required points are $(17,0)$ and $(5,0)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Set point as $(x,0)$ and apply distance formula.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain both points $(17,0)$ and $(5,0)$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing one of the two points",
+    "Taking square root as only $+6$",
+    "Using $-8$ instead of $8$ in distance formula"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q25",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangents and secant angle",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 25,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, $PA$ is a tangent to the circle drawn from the external point $P$ and $PBC$ is the secant to the circle with $BC$ as diameter. If $\\angle AOC=130^\\circ$, then find the measure of $\\angle APB$, where $O$ is the centre of the circle.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Circle with centre $O$, diameter $BC$ on a line through external point $P$, secant $PBC$, and tangent $PA$ touching at $A$. Central angle $\\angle AOC=130^\\circ$.",
+   "modelAnswer": "Since $PA$ is tangent at $A$, $OA\\perp PA$.\nSo in triangle involving $A$ and $O$,\n$$\\angle PAO=90^\\circ$$\nThe angle at the centre is $\\angle AOC=130^\\circ$.\nUsing angle relation in the figure,\n$$\\angle PAO+\\angle APB=\\angle AOC$$\n$$90^\\circ+\\angle APB=130^\\circ$$\n$$\\angle APB=40^\\circ$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use tangent-radius perpendicularity.",
+      "marks": 1
+     },
+     {
+      "text": "Compute $\\angle APB=40^\\circ$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $130^\\circ$ directly as $\\angle APB$",
+    "Forgetting $OA\\perp PA$",
+    "Mixing up central and exterior angles"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q26",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of shaded region in a circle",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 26,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, $AB$ and $CD$ are diameters of a circle with centre $O$ perpendicular to each other. If $OA=7$ cm, find the area of shaded region.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Circle of radius $7$ cm with perpendicular diameters $AB$ (vertical) and $CD$ (horizontal). The shaded part is the two right-side quadrants between the vertical diameter and the right half of the circle.",
+   "modelAnswer": "Radius of the circle $r=OA=7$ cm.\nThe perpendicular diameters divide the circle into 4 equal quadrants. The shaded region consists of two quadrants, i.e. half the circle.\nSo, area of shaded region\n$$=\\frac12\\pi r^2$$\n$$=\\frac12\\times \\frac{22}{7}\\times 7^2$$\n$$=\\frac12\\times 154=77\\text{ cm}^2$$\nHence, area of shaded region is $77\\text{ cm}^2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify shaded part as half the circle.",
+      "marks": 1
+     },
+     {
+      "text": "Use area $\\frac12\\pi r^2$ with $r=7$.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain $77\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the shaded part as a quarter circle",
+    "Using diameter instead of radius",
+    "Incorrect use of $\\pi$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q27",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identity proof",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 27,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $\\sin\\theta+\\cos\\theta=p$ and $\\sec\\theta+\\cosec\\theta=q$, then prove that $q(p^2-1)=2p$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given\n$$p=\\sin\\theta+\\cos\\theta,\\qquad q=\\sec\\theta+\\csc\\theta$$\nNow,\n$$q(p^2-1)=(\\sec\\theta+\\csc\\theta)\\left[(\\sin\\theta+\\cos\\theta)^2-1\\right]$$\n$$=(\\sec\\theta+\\csc\\theta)(\\sin^2\\theta+\\cos^2\\theta+2\\sin\\theta\\cos\\theta-1)$$\nUsing $\\sin^2\\theta+\\cos^2\\theta=1$,\n$$=(\\sec\\theta+\\csc\\theta)(2\\sin\\theta\\cos\\theta)$$\n$$=2(\\sin\\theta+\\cos\\theta)$$\n$$=2p$$\nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Expand $p^2-1$.",
+      "marks": 1
+     },
+     {
+      "text": "Use $\\sin^2\\theta+\\cos^2\\theta=1$.",
+      "marks": 1
+     },
+     {
+      "text": "Arrive at $2p$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Expanding $(\\sin\\theta+\\cos\\theta)^2$ incorrectly",
+    "Forgetting to subtract 1",
+    "Not simplifying $\\sec\\theta+\\csc\\theta$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q28",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Forming quadratic equation from roots / word problem",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 28,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) The sum of two numbers is $15$. If the sum of their reciprocals is $\\dfrac{3}{10}$, find the two numbers.\n\nOR\n\n(b) If $\\alpha$ and $\\beta$ are roots of the quadratic equation $x^2-7x+10=0$, find the quadratic equation whose roots are $\\alpha^2$ and $\\beta^2$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Let the numbers be $x$ and $15-x$.\nGiven\n$$\\frac1x+\\frac1{15-x}=\\frac{3}{10}$$\n$$\\frac{15}{x(15-x)}=\\frac{3}{10}$$\n$$150=3x(15-x)$$\n$$150=45x-3x^2$$\n$$3x^2-45x+150=0$$\n$$x^2-15x+50=0$$\n$$x^2-10x-5x+50=0$$\n$$x(x-10)-5(x-10)=0$$\n$$(x-5)(x-10)=0$$\nSo, the numbers are $5$ and $10$.\n\nOR\n\n(b) For $x^2-7x+10=0$,\n$$x^2-5x-2x+10=0$$\n$$x(x-5)-2(x-5)=0$$\n$$(x-2)(x-5)=0$$\nHence $\\alpha=2,\\beta=5$.\nSo $\\alpha^2=4,\\beta^2=25$.\nRequired quadratic equation:\n$$x^2-(4+25)x+(4\\cdot 25)=0$$\n$$x^2-29x+100=0$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For (a), form equation using reciprocals and solve correctly.",
+      "marks": 1
+     },
+     {
+      "text": "For (a), get numbers $5$ and $10$.",
+      "marks": 1
+     },
+     {
+      "text": "For (b), obtain $x^2-29x+100=0$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $x$ and $15+x$ instead of $15-x$",
+    "Missing the reciprocal equation step",
+    "In part (b), squaring roots but not using sum/product"
+   ],
+   "alternative": {
+    "stem": "If $\\alpha$ and $\\beta$ are roots of the quadratic equation $x^2-7x+10=0$, find the quadratic equation whose roots are $\\alpha^2$ and $\\beta^2$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Factoring,\n$$x^2-7x+10=(x-2)(x-5)$$\nSo, $\\alpha=2$ and $\\beta=5$.\nThen roots required are $4$ and $25$.\nHence, the quadratic equation is\n$$x^2-(4+25)x+(4\\times 25)=0$$\n$$x^2-29x+100=0$$",
+    "markingPoints": [
+     {
+      "text": "Find the original roots as $2$ and $5$.",
+      "marks": 1
+     },
+     {
+      "text": "Form new quadratic from roots $4$ and $25$.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2023-q29",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula with x-axis",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 29,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the ratio in which the line segment joining the points $A(6,3)$ and $B(-2,-5)$ is divided by x-axis.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the x-axis intersect $AB$ at $P$, dividing it in the ratio $m:n$.\nSince $P$ lies on the x-axis, its y-coordinate is $0$.\nUsing section formula for the y-coordinate:\n$$0=\\frac{m(-5)+n(3)}{m+n}$$\n$$-5m+3n=0$$\n$$5m=3n$$\n$$m:n=3:5$$\nHence, the x-axis divides the line segment in the ratio $3:5$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use section formula for y-coordinate.",
+      "marks": 1
+     },
+     {
+      "text": "Set y-coordinate to 0 because the point lies on x-axis.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain ratio $3:5$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the x-coordinate as 0",
+    "Interchanging $m$ and $n$",
+    "Using distance formula instead of section formula"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q30",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Similarity of triangles in an isosceles triangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 30,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In the given figure, $E$ is a point on the side $CB$ produced of an isosceles triangle $ABC$ with $AB=AC$. If $AD\\perp BC$ and $EF\\perp AC$, then prove that $\\triangle ABD\\sim\\triangle ECF$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Isosceles triangle $ABC$ with $AB=AC$, base $BC$ extended to $E$ beyond $B$. $AD\\perp BC$ at $D$. $EF\\perp AC$ at $F$.",
+   "modelAnswer": "Given $AB=AC$ in isosceles triangle $ABC$.\nTherefore, base angles are equal:\n$$\\angle ABD=\\angle ACB$$\nSince $E$ lies on the extension of $CB$ and $F$ lies on $AC$ with $EF\\perp AC$ and $AD\\perp BC$,\n$$\\angle ADB=90^\\circ,\\quad \\angle EFC=90^\\circ$$\nAlso, because $E, B, C$ are collinear and $F$ lies on $AC$,\n$$\\angle ABD=\\angle ECF$$\nThus two angles of $\\triangle ABD$ and $\\triangle ECF$ are equal.\nHence,\n$$\\triangle ABD\\sim\\triangle ECF$$\nby AA similarity criterion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State $AB=AC$ implies equal base angles.",
+      "marks": 1
+     },
+     {
+      "text": "Show one pair of right angles equal.",
+      "marks": 1
+     },
+     {
+      "text": "Use AA similarity to conclude $\\triangle ABD\\sim\\triangle ECF$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the triangles in wrong corresponding order",
+    "Using SAS instead of AA",
+    "Not identifying the right angles"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q31",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "HCF and LCM by prime factorisation / irrationality proof",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 31,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Find the HCF and LCM of $26$, $65$ and $117$, using prime factorisation.\n\nOR\n\n(b) Prove that $\\sqrt2$ is an irrational number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Prime factorisation:\n$$26=2\\times 13,\\quad 65=5\\times 13,\\quad 117=9\\times 13$$\nSo the common factor with lowest power is $13$.\nHence,\n$$\\text{HCF}=13$$\nLCM is the product of all prime factors with highest powers:\n$$\\text{LCM}=2\\times 5\\times 9\\times 13=1170$$\n\nOR\n\n(b) Assume $\\sqrt2$ is rational.\nThen,\n$$\\sqrt2=\\frac{a}{b}$$\nwhere $a,b$ are coprime integers, $b\\ne 0$.\nSquaring,\n$$2=\\frac{a^2}{b^2}$$\n$$2b^2=a^2$$\nSo $a^2$ is even, hence $a$ is even.\nLet $a=2c$.\nThen\n$$2b^2=(2c)^2=4c^2$$\n$$b^2=2c^2$$\nSo $b^2$ is even, hence $b$ is even.\nThus $a$ and $b$ are both divisible by 2, contradicting that they are coprime.\nTherefore, $\\sqrt2$ is irrational.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For (a), factorize numbers correctly.",
+      "marks": 1
+     },
+     {
+      "text": "For (a), find HCF and LCM correctly.",
+      "marks": 2
+     },
+     {
+      "text": "For (b), use contradiction and show both $a$ and $b$ are even.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing $117=9\\times 13$ but forgetting $9=3^2$ when finding LCM",
+    "Taking HCF as 1",
+    "For irrationality proof, not stating coprime assumption"
+   ],
+   "alternative": {
+    "stem": "Prove that $\\sqrt2$ is an irrational number.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Assume $\\sqrt2$ is rational, so $\\sqrt2=\\frac{a}{b}$ where $a$ and $b$ are coprime integers and $b\\ne 0$.\nSquaring,\n$$2b^2=a^2$$\nHence $a^2$ is even, so $a$ is even. Let $a=2c$.\nSubstituting,\n$$2b^2=4c^2\\Rightarrow b^2=2c^2$$\nThus $b$ is even.\nSo $a$ and $b$ are both divisible by 2, contradicting that they are coprime.\nTherefore, $\\sqrt2$ is irrational.",
+    "markingPoints": [
+     {
+      "text": "Assume $\\sqrt2=\\frac ab$ in lowest terms.",
+      "marks": 1
+     },
+     {
+      "text": "Show $a$ and $b$ both even.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude contradiction, hence irrational.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2023-q32",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mean and mode of grouped data",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 32,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "$250$ apples of a box were weighed and the distribution of masses of the apples is given in the following table:\n\n| Mass (in grams) | 80–100 | 100–120 | 120–140 | 140–160 | 160–180 |\n|---|---:|---:|---:|---:|---:|\n| Number of apples | 20 | 60 | 70 | $x$ | 60 |\n\n(i) Find the value of $x$ and the mean mass of the apples.\n\n(ii) Find the modal mass of the apples.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Grouped frequency table with class intervals 80–100, 100–120, 120–140, 140–160, 160–180 and frequencies 20, 60, 70, x, 60.",
+   "modelAnswer": "Let class marks be $90,110,130,150,170$ respectively.\n\nCompute frequencies:\n$$\\sum f_i=20+60+70+x+60=210+x$$\nSince total apples $=250$,\n$$210+x=250\\Rightarrow x=40$$\n\nNow,\n$$\\sum f_ix_i=20(90)+60(110)+70(130)+40(150)+60(170)$$\n$$=1800+6600+9100+6000+10200=33700$$\nMean mass:\n$$\\bar x=\\frac{\\sum f_ix_i}{\\sum f_i}=\\frac{33700}{250}=134.8\\text{ g}$$\n\nFor mode, modal class is $120$–$140$ because it has the highest frequency $70$.\nHere $l=120$, $h=20$, $f_1=70$, $f_0=60$, $f_2=40$.\n\nMode formula:\n$$\\text{Mode}=l+\\frac{f_1-f_0}{2f_1-f_0-f_2}\\times h$$\n$$=120+\\frac{70-60}{2(70)-60-40}\\times 20$$\n$$=120+\\frac{10}{40}\\times 20$$\n$$=125\\text{ g}$$\nHence, $x=40$, mean mass $=134.8$ g and modal mass $=125$ g.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $x$ from total frequency.",
+      "marks": 1
+     },
+     {
+      "text": "Compute mean correctly as $134.8$ g.",
+      "marks": 2
+     },
+     {
+      "text": "Identify modal class and apply mode formula to get $125$ g.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding frequencies incorrectly",
+    "Using midpoint 140 instead of 130 for modal class calculations",
+    "Confusing mean with mode"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q33",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Two tangents from an external point",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 33,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Two tangents $TP$ and $TQ$ are drawn to a circle with centre $O$ from an external point $T$. Prove that $\\angle PTQ=2\\angle OPQ$.\n\nOR\n\n(b) A circle touches the side $BC$ of a $\\triangle ABC$ at a point $P$ and touches $AB$ and $AC$ when produced at $Q$ and $R$ respectively. Show that $AQ=\\dfrac12(\\text{Perimeter of }\\triangle ABC).$",
+   "options": null,
+   "correctOption": null,
+   "figure": "For (a): External point $T$ with tangents $TP$ and $TQ$ touching a circle at $P$ and $Q$; centre $O$ inside. For (b): Triangle $ABC$ with incircle touching $BC$ at $P$, and extended sides $AB, AC$ at $Q, R$ respectively.",
+   "modelAnswer": "(a) Since tangents from an external point are equal,\n$$TP=TQ$$\nSo in $\\triangle TPQ$, base angles are equal:\n$$\\angle TPQ=\\angle TQP$$\nLet $\\angle PTQ=x$.\nThen\n$$x+\\angle TPQ+\\angle TQP=180^\\circ$$\n$$x+2\\angle TPQ=180^\\circ$$\nAlso, radius is perpendicular to tangent at point of contact, so\n$$OP\\perp TP\\Rightarrow \\angle OPT=90^\\circ$$\nHence,\n$$\\angle OPQ+\\angle TPQ=90^\\circ$$\nCombining the angle relations gives\n$$2\\angle OPQ=x=\\angle PTQ$$\nTherefore,\n$$\\angle PTQ=2\\angle OPQ$$\n\nOR\n\n(b) Let the circle touch $AB$ and $AC$ produced at $Q$ and $R$, and $BC$ at $P$.\nBy equal tangents from an external point:\n$$AQ=AR$$\n$$BQ=BP$$\n$$CR=CP$$\nNow, perimeter of $\\triangle ABC$ is\n$$AB+BC+CA$$\n$$=(AQ-BQ)+(BP+PC)+(AR-CR)$$\nA cleaner way is:\n$$AB=AQ-BQ,\\quad AC=AR-CR,\\quad BC=BP+PC$$\nUsing $BQ=BP$ and $CR=CP$ and $AQ=AR$,\n$$\\text{Perimeter}=AQ+AQ=2AQ$$\nSo,\n$$AQ=\\frac12(\\text{Perimeter of }\\triangle ABC)$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For (a), use equal tangents and tangent-radius perpendicularity.",
+      "marks": 2
+     },
+     {
+      "text": "Derive $\\angle PTQ=2\\angle OPQ$.",
+      "marks": 3
+     },
+     {
+      "text": "For (b), use equal tangents from the same external point.",
+      "marks": 2
+     },
+     {
+      "text": "Express perimeter as $2AQ$.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing $\\angle OPQ$ with $\\angle OPT$",
+    "Not using equal tangents properly",
+    "In (b), forgetting that equal tangents from same external point are equal"
+   ],
+   "alternative": {
+    "stem": "A circle touches the side $BC$ of a $\\triangle ABC$ at a point $P$ and touches $AB$ and $AC$ when produced at $Q$ and $R$ respectively. Show that $AQ=\\dfrac12(\\text{Perimeter of }\\triangle ABC).$",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Using the property that tangents drawn from an external point are equal:\n$$AQ=AR,\\quad BQ=BP,\\quad CR=CP$$\nNow,\n$$AB=AQ-BQ,\\quad AC=AR-CR,\\quad BC=BP+PC$$\nTherefore,\n$$AB+BC+CA=(AQ-BQ)+(BP+PC)+(AR-CR)$$\nUsing $BQ=BP$, $CR=CP$ and $AQ=AR$,\n$$\\text{Perimeter}=AQ+AR=2AQ$$\nHence,\n$$AQ=\\frac12(\\text{Perimeter of }\\triangle ABC).$$",
+    "markingPoints": [
+     {
+      "text": "Apply tangent-length equalities.",
+      "marks": 2
+     },
+     {
+      "text": "Show perimeter equals $2AQ$.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2023-q34",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Volume of cone and hemisphere",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 34,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "A solid is in the shape of a right-circular cone surmounted on a hemisphere, the radius of each of them being $3.5$ cm and the total height of the solid is $9.5$ cm. Find the volume of the solid.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A solid made of a cone on top of a hemisphere, both with radius $3.5$ cm; total height $9.5$ cm, so cone height is $6$ cm.",
+   "modelAnswer": "Radius of hemisphere and cone is $r=3.5$ cm.\nTotal height of solid $=9.5$ cm.\nHeight of hemisphere $=r=3.5$ cm.\nTherefore, height of cone:\n$$h=9.5-3.5=6\\text{ cm}$$\nVolume of solid = volume of hemisphere + volume of cone.\n\nHemisphere:\n$$V_1=\\frac{2}{3}\\pi r^3$$\nCone:\n$$V_2=\\frac13\\pi r^2h$$\nSo,\n$$V=\\frac{2}{3}\\pi(3.5)^3+\\frac13\\pi(3.5)^2(6)$$\nUsing $\\pi=\\frac{22}{7}$,\n$$V=\\frac{2}{3}\\cdot\\frac{22}{7}\\cdot\\left(\\frac72\\right)^3+\\frac13\\cdot\\frac{22}{7}\\cdot\\left(\\frac72\\right)^2\\cdot 6$$\n$$=89.833\\ldots+77=166.83\\text{ cm}^3$$\nHence, the volume of the solid is $166.83\\text{ cm}^3$ (approximately).",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find cone height as $6$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Use correct formulas for hemisphere and cone.",
+      "marks": 2
+     },
+     {
+      "text": "Substitute $r=3.5$ and obtain total volume $166.83\\text{ cm}^3$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking total height as cone height",
+    "Using $\\frac{4}{3}\\pi r^3$ for hemisphere",
+    "Forgetting to add both volumes"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2023-q35",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Sum of integers in arithmetic progression",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 35,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "(a) Find the sum of integers between $100$ and $200$ which are (i) divisible by $9$ (ii) not divisible by $9$.\n\nOR\n\n(b) Solve the equation: $-4+(-1)+2+5+\\cdots+x=437$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Integers between $100$ and $200$ divisible by $9$ are:\n$$108,117,126,135,144,153,162,171,180,189,198$$\nThis is an A.P. with first term $a=108$, common difference $d=9$, last term $l=198$.\nNumber of terms:\n$$198=108+(n-1)9$$\n$$90=9(n-1)$$\n$$n=11$$\nSum:\n$$S=\\frac{n}{2}(a+l)=\\frac{11}{2}(108+198)=11\\times 153=1683$$\n\nTotal integers between 100 and 200 are $101$ to $199$, i.e. $99$ integers.\nSum of all integers from $101$ to $199$:\n$$S=\\frac{99}{2}(101+199)=\\frac{99}{2}\\times 300=14850$$\nSo sum of integers not divisible by $9$ is\n$$14850-1683=13167$$\n\nOR\n\n(b) The series $-4,-1,2,5,\\dots$ is an A.P. with first term $a=-4$ and common difference $d=3$.\nLet number of terms be $n$ and last term be $x$.\nGiven sum:\n$$S_n=437$$\nUsing\n$$S_n=\\frac{n}{2}[2a+(n-1)d]$$\n$$437=\\frac{n}{2}[2(-4)+(n-1)3]$$\n$$874=n(3n-11)$$\n$$3n^2-11n-874=0$$\nFactorising,\n$$3n^2-57n+46n-874=0$$\n$$3n(n-19)+46(n-19)=0$$\n$$(3n+46)(n-19)=0$$\nSo $n=19$.\nThen last term\n$$x=a+(n-1)d=-4+18\\cdot 3=50$$\nHence, $x=50$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For (a), list terms divisible by 9 and use AP sum.",
+      "marks": 2
+     },
+     {
+      "text": "For (a), compute sum divisible by 9 as 1683.",
+      "marks": 1
+     },
+     {
+      "text": "For (a), subtract to get 13167.",
+      "marks": 1
+     },
+     {
+      "text": "For (b), use AP sum formula and obtain $x=50$.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing endpoints 108 and 198",
+    "Counting 100 or 200 in the range",
+    "Using $n=100$ for integers between 100 and 200"
+   ],
+   "alternative": {
+    "stem": "Solve the equation: $-4+(-1)+2+5+\\cdots+x=437$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The series is an A.P. with first term $a=-4$ and common difference $d=3$.\nLet the number of terms be $n$.\nUsing the sum formula,\n$$437=\\frac{n}{2}[2(-4)+(n-1)3]$$\n$$874=n(3n-11)$$\n$$3n^2-11n-874=0$$\nFactorising:\n$$(3n+46)(n-19)=0$$\nSo $n=19$.\nNow the last term is\n$$x=a+(n-1)d=-4+18\\times 3=50$$\nHence, $x=50$.",
+    "markingPoints": [
+     {
+      "text": "Set up AP sum equation.",
+      "marks": 2
+     },
+     {
+      "text": "Find $n=19$.",
+      "marks": 2
+     },
+     {
+      "text": "Find last term $x=50$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2023-q36",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with pool balls",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 36,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "“Eight Ball” is a game played on a pool table with 15 balls numbered 1 to 15 and a cue ball. Of the 15 numbered balls, eight are solid (non-white) coloured and numbered 1 to 8 and seven are striped balls numbered 9 to 15. The 15 numbered pool balls are placed in a large bowl and mixed, then one ball is drawn out at random.\n\n(i) What is the probability that the drawn ball bears number 8?\n(ii) What is the probability that the drawn ball bears an even number?\nOR\nWhat is the probability that the drawn ball bears a number, which is a multiple of 3?\n(iii) What is the probability that the drawn ball is a solid coloured and bears an even number?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A bowl contains 15 balls numbered 1 to 15. Balls 1–8 are solid coloured, 9–15 are striped.",
+   "modelAnswer": "(i) Only one ball bears number $8$ out of $15$ balls.\nSo,\n$$P(8)=\\frac{1}{15}$$\n\n(ii) Even numbered balls are $2,4,6,8,10,12,14$.\nNumber of even balls $=7$.\nSo,\n$$P(\\text{even})=\\frac{7}{15}$$\n\nOR\n\nMultiples of 3 are $3,6,9,12,15$.\nNumber of favourable outcomes $=5$.\nSo,\n$$P(\\text{multiple of 3})=\\frac{5}{15}=\\frac13$$\n\n(iii) Solid coloured balls are numbered $1$ to $8$.\nAmong these, even numbers are $2,4,6,8$.\nNumber of favourable outcomes $=4$.\nSo,\n$$P(\\text{solid and even})=\\frac{4}{15}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "For (i), one favourable outcome out of 15.",
+      "marks": 1
+     },
+     {
+      "text": "For (ii), count even numbers correctly as 7.",
+      "marks": 1
+     },
+     {
+      "text": "For (iii), count solid and even balls as 4.",
+      "marks": 1
+     },
+     {
+      "text": "For OR in (ii), count multiples of 3 correctly as 5.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including the cue ball",
+    "Counting 10 as solid coloured in the last part without noticing it is striped",
+    "Forgetting that 15 is the total sample space"
+   ],
+   "alternative": {
+    "stem": "What is the probability that the drawn ball bears a number, which is a multiple of 3?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Multiples of 3 among 1 to 15 are $3,6,9,12,15$.\nFavourable outcomes $=5$.\nTotal outcomes $=15$.\nSo,\n$$P=\\frac{5}{15}=\\frac13$$",
+    "markingPoints": [
+     {
+      "text": "Identify favourable outcomes as 5.",
+      "marks": 1
+     },
+     {
+      "text": "Compute probability as $1/3$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2023-q37",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Heights and distances from a radio tower",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 37,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Radio towers are used for transmitting a range of communication services including radio and television. A radio station tower was built in two sections A and B. Tower is supported by wires from a point O. Distance between the base of the tower and point O is 36 cm. From point O, the angle of elevation of the top of Section B is $30^\\circ$ and the angle of elevation of the top of Section A is $45^\\circ$.\n\n(i) Find the length of the wire from the point O to the top of Section B.\n(ii) Find the distance AB.\nOR\nFind the area of $\\triangle OPB$.\n(iii) Find the height of the Section A from the base of the tower.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A vertical tower with base at $P$ and point $O$ on the ground 36 cm away from $P$. Point $B$ is the top of lower section, point $A$ is the top of upper section. Angle of elevation from $O$ to $B$ is $30^\\circ$ and to $A$ is $45^\\circ$.",
+   "modelAnswer": "Let $OP=36$ cm.\n\n(i) In right triangle $OPB$,\n$$\\cos 30^\\circ=\\frac{OP}{OB}$$\n$$\\frac{\\sqrt3}{2}=\\frac{36}{OB}$$\n$$OB=\\frac{36\\cdot 2}{\\sqrt3}=24\\sqrt3\\text{ cm}$$\n\n(ii) In $\\triangle OPB$,\n$$\\tan 30^\\circ=\\frac{BP}{OP}$$\n$$\\frac{1}{\\sqrt3}=\\frac{BP}{36}$$\n$$BP=12\\sqrt3\\text{ cm}$$\nIn $\\triangle OPA$,\n$$\\tan 45^\\circ=\\frac{PA}{OP}=1$$\nSo,\n$$PA=36\\text{ cm}$$\nTherefore,\n$$AB=PA-BP=36-12\\sqrt3\\text{ cm}$$\n\nOR\nArea of $\\triangle OPB$:\n$$\\frac12\\times OP\\times BP=\\frac12\\times 36\\times 12\\sqrt3=216\\sqrt3\\text{ cm}^2$$\n\n(iii) Height of Section A from the base of the tower is $PA$:\n$$PA=36\\text{ cm}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $OB=24\\sqrt3$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Find $BP=12\\sqrt3$ cm and $PA=36$ cm.",
+      "marks": 2
+     },
+     {
+      "text": "Hence compute $AB=36-12\\sqrt3$ cm or area $216\\sqrt3\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using sine instead of cosine for wire length",
+    "Taking $AB=BP-PA$",
+    "Mixing up the angles $30^\\circ$ and $45^\\circ$"
+   ],
+   "alternative": {
+    "stem": "Find the area of $\\triangle OPB$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "From part (i), $OB=24\\sqrt3$ cm and from part (ii), $BP=12\\sqrt3$ cm.\nArea of $\\triangle OPB$:\n$$\\frac12\\times OP\\times BP=\\frac12\\times 36\\times 12\\sqrt3=216\\sqrt3\\text{ cm}^2$$",
+    "markingPoints": [
+     {
+      "text": "Use base-height formula for area.",
+      "marks": 2
+     },
+     {
+      "text": "Obtain $216\\sqrt3\\text{ cm}^2$.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2023-q38",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Forming and solving linear equations",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 38,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A coaching institute of Mathematics conducts classes in two batches I and II and fees for rich and poor children are different. In batch I, there are 20 poor and 5 rich children, whereas in batch II, there are 5 poor and 25 rich children. The total monthly collection of fees from batch I is ₹9000 and from batch II is ₹26000. Assume that each poor child pays ₹x per month and each rich child pays ₹y per month.\n\n(i) Represent the information given above in terms of x and y.\n(ii) Find the monthly fee paid by a poor child.\nOR\nFind the difference in the monthly fee paid by a poor child and a rich child.\n(iii) If there are 10 poor and 20 rich children in batch II, what is the total monthly collection of fees from batch II?",
+   "options": null,
+   "correctOption": null,
+   "figure": "Two batches of students with different counts of poor and rich children. Batch I: 20 poor, 5 rich, total fees ₹9000. Batch II: 5 poor, 25 rich, total fees ₹26000.",
+   "modelAnswer": "Let the monthly fee paid by a poor child be $x$ and by a rich child be $y$.\n\n(i) For batch I:\n$$20x+5y=9000$$\nFor batch II:\n$$5x+25y=26000$$\n\n(ii) Multiply the second equation by 4:\n$$20x+100y=104000$$\nSubtract the first equation:\n$$95y=95000$$\n$$y=1000$$\nSubstitute in $20x+5y=9000$:\n$$20x+5000=9000$$\n$$20x=4000$$\n$$x=200$$\nSo, the monthly fee paid by a poor child is ₹200.\n\nOR\nDifference between rich and poor child fees:\n$$1000-200=800$$\nSo, the difference is ₹800.\n\n(iii) For 10 poor and 20 rich children in batch II:\n$$10x+20y=10(200)+20(1000)=2000+20000=22000$$\nHence, the total monthly collection is ₹22000.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the two equations correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Solve to get $x=200$ and $y=1000$.",
+      "marks": 2
+     },
+     {
+      "text": "Compute total collection as ₹22000.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging $x$ and $y$",
+    "Subtracting equations incorrectly",
+    "Using batch I numbers in part (iii)"
+   ],
+   "alternative": {
+    "stem": "Find the difference in the monthly fee paid by a poor child and a rich child.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "From the equations\n$$20x+5y=9000,\\qquad 5x+25y=26000$$\nSolving gives $x=200$ and $y=1000$.\nTherefore, the difference is\n$$1000-200=800$$\nHence, the difference in monthly fee is ₹800.",
+    "markingPoints": [
+     {
+      "text": "Solve the equations correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Find the difference ₹800.",
+      "marks": 2
+     }
+    ]
+   }
+  }
+ ]
+}

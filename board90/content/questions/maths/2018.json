@@ -1,0 +1,1300 @@
+{
+ "subjectId": "maths",
+ "year": 2018,
+ "title": "CBSE Class 10 Mathematics Standard Board Paper 2018 (Delhi/Outside Delhi)",
+ "questions": [
+  {
+   "id": "maths-2018-q1",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Similarity of triangles (out of syllabus in the provided solved paper)",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Given $\\triangle ABC \\sim \\triangle PQR$, if $\\dfrac{AB}{PQ}=\\dfrac13$, then find $\\dfrac{\\operatorname{ar}\\triangle ABC}{\\operatorname{ar}\\triangle PQR}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not evaluated in the solution key.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q2",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identity (out of syllabus in the provided solved paper)",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is the value of $(\\cos^2 67^\\circ-\\sin^2 23^\\circ)$?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not evaluated in the solution key.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q3",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Distance of a point from the origin",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Find the distance of a point $P(x,y)$ from the origin.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The origin is $O(0,0)$. Using the distance formula,\n$$OP=\\sqrt{(x-0)^2+(y-0)^2}=\\sqrt{x^2+y^2}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use distance formula from $O(0,0)$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain $\\sqrt{x^2+y^2}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing $x+y$ instead of $\\sqrt{x^2+y^2}$.",
+    "Forgetting to square both coordinates."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q4",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Finding a coefficient from a given root",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "If $x=3$ is one root of the quadratic equation $x^2-2kx-6=0$, then find the value of $k$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Since $x=3$ is a root, it satisfies the equation.\n$$3^2-2k(3)-6=0$$\n$$9-6k-6=0$$\n$$3-6k=0\\Rightarrow 6k=3\\Rightarrow k=\\frac12.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Substitute $x=3$ in the equation.",
+      "marks": 0.5
+     },
+     {
+      "text": "Solve to get $k=\\frac12$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Missing the negative sign before $2k$ term.",
+    "Stopping at $6k=3$ without final value."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q5",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "HCF of numbers",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is the HCF of the smallest prime number and the smallest composite number?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The smallest prime number is $2$ and the smallest composite number is $4$.\nTheir HCF is $2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify numbers $2$ and $4$.",
+      "marks": 0.5
+     },
+     {
+      "text": "HCF is $2$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $1$ as a prime/composite number.",
+    "Writing HCF as $1$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q6",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "First term of an AP",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In an AP, if the common difference $d=-4$ and the seventh term $a_7=4$, then find the first term.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Using $a_n=a+(n-1)d$,\n$$a_7=a+6d=4$$\n$$a+6(-4)=4$$\n$$a-24=4\\Rightarrow a=28.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use $a_7=a+6d$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find $a=28$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $a_7=a+7d$.",
+    "Arithmetic error in $6(-4)$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q7",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability of divisibility",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 7,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "An integer is chosen at random between 1 and 100. Find the probability that it is:\n(i) divisible by 8.\n(ii) not divisible by 8.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Numbers between 1 and 100 are taken as the sample space. There are $98$ integers from $2$ to $99$ as used in the solved paper.\n\n(i) Multiples of $8$ in this range are $8,16,24,32,40,48,56,64,72,80,88,96$, i.e. $12$ numbers.\n$$P(\\text{divisible by }8)=\\frac{12}{98}=\\frac{6}{49}.$$ \n\n(ii)\n$$P(\\text{not divisible by }8)=1-\\frac{6}{49}=\\frac{43}{49}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Count favourable outcomes for divisibility by $8$ as $12$.",
+      "marks": 1
+     },
+     {
+      "text": "Probability $=\\dfrac{12}{98}=\\dfrac{6}{49}$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use complement for not divisible by $8$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $100$ as total outcomes without matching the paper's convention.",
+    "Forgetting to subtract from $1$ for part (ii)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q8",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with two dice",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 8,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Two different dice are tossed together. Find the probability:\n(i) of getting a doublet.\n(ii) of getting a sum $10$ of the numbers on the two dice.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "When two dice are thrown, total outcomes $=6\\times 6=36$.\n\n(i) Doublets are $(1,1),(2,2),\\dots,(6,6)$, so favourable outcomes $=6$.\n$$P(\\text{doublet})=\\frac{6}{36}=\\frac16.$$ \n\n(ii) Sum $10$ occurs for $(4,6),(5,5),(6,4)$, so favourable outcomes $=3$.\n$$P(\\text{sum }10)=\\frac{3}{36}=\\frac{1}{12}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Total outcomes for two dice $=36$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Doublets count $=6$ and probability $=\\frac16$.",
+      "marks": 0.75
+     },
+     {
+      "text": "Sum $10$ count $=3$ and probability $=\\frac{1}{12}$.",
+      "marks": 0.75
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting only one arrangement for $(4,6)$ and $(6,4)$.",
+    "Using $12$ total outcomes instead of $36$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q9",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula and ratio",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 9,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the ratio in which $P(4,m)$ divides the line segment joining the points $A(2,3)$ and $B(6,-3)$. Hence find $m$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let $P(4,m)$ divide $AB$ in the ratio $k:1$ internally.\nBy section formula,\n$$P\\left(\\frac{6k+2}{k+1},\\frac{-3k+3}{k+1}\\right).$$\nComparing x-coordinate:\n$$4=\\frac{6k+2}{k+1}$$\n$$4k+4=6k+2\\Rightarrow 2=2k\\Rightarrow k=1.$$ \nSo ratio is $1:1$.\nNow for y-coordinate,\n$$m=\\frac{-3(1)+3}{1+1}=0.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply section formula correctly.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find $k=1$ and ratio $1:1$.",
+      "marks": 0.75
+     },
+     {
+      "text": "Find $m=0$.",
+      "marks": 0.75
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up coordinates in the section formula.",
+    "Assuming external division without reason."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q10",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Irrational numbers",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Given that $\\sqrt2$ is irrational, prove that $(5+3\\sqrt2)$ is an irrational number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Assume, for contradiction, that $5+3\\sqrt2$ is rational. Let\n$$5+3\\sqrt2=\\frac{p}{q},$$\nwhere $p,q$ are integers and $q\\neq 0$.\nThen\n$$3\\sqrt2=\\frac{p}{q}-5=\\frac{p-5q}{q}$$\nwhich is rational, so\n$$\\sqrt2=\\frac{p-5q}{3q}$$\nis rational.\nThis contradicts the fact that $\\sqrt2$ is irrational.\nHence, $5+3\\sqrt2$ is irrational.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assume the expression is rational.",
+      "marks": 0.5
+     },
+     {
+      "text": "Derive that $\\sqrt2$ becomes rational.",
+      "marks": 1
+     },
+     {
+      "text": "State contradiction and conclude irrationality.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Trying to prove directly without contradiction.",
+    "Not stating why the right-hand side is rational."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q11",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Properties of a rectangle",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 11,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In Fig., $ABCD$ is a rectangle. Find the values of $x$ and $y$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Rectangle $ABCD$ with $AD=14$ cm, $AB=30$ cm, top side labeled $x+y$ and right side labeled $x-y$.",
+   "modelAnswer": "In a rectangle, opposite sides are equal.\nSo,\n$$x-y=14 \\quad ...(i)$$\nand\n$$x+y=30 \\quad ...(ii)$$\nAdding (i) and (ii):\n$$2x=44\\Rightarrow x=22.$$ \nSubstitute in (i):\n$$22-y=14\\Rightarrow y=8.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use rectangle property: opposite sides equal.",
+      "marks": 1
+     },
+     {
+      "text": "Solve the simultaneous equations to get $x=22$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find $y=8$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Interchanging $x+y$ and $x-y$.",
+    "Forgetting that opposite sides of a rectangle are equal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q12",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Sum of first n terms of an AP",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 12,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Find the sum of first 8 multiples of 3.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The multiples of $3$ are $3,6,9,12,15,18,21,24$.\nThis is an AP with $a=3$, $d=3$, $n=8$.\n\nUsing\n$$S_n=\\frac{n}{2}[2a+(n-1)d],$$\nwe get\n$$S_8=\\frac{8}{2}[2(3)+7(3)]$$\n$$=4(6+21)=108.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Recognise the AP and its terms.",
+      "marks": 0.5
+     },
+     {
+      "text": "Apply sum formula correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Get $108$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding only the first 8 natural numbers times 3 incorrectly.",
+    "Using $d=6$ instead of $3$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q13",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Time-speed-distance using quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 13,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A plane left 30 minutes late than its scheduled time and in order to reach the destination $1500$ km away in time, it had to increase its speed by $100$ km/h from the usual speed. Find its usual speed.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the usual speed be $x$ km/h.\nThen increased speed $=(x+100)$ km/h.\n\nUsual time taken for $1500$ km is $\\dfrac{1500}{x}$ hours.\nActual time taken after increasing speed is $\\dfrac{1500}{x+100}$ hours.\nSince the plane left $0.5$ hour late but reached in time,\n$$\\frac{1500}{x}-\\frac{1500}{x+100}=\\frac12.$$ \nSimplifying,\n$$1500\\left(\\frac{100}{x(x+100)}\\right)=\\frac12$$\n$$300000=x^2+100x$$\n$$x^2+100x-300000=0.$$ \nUsing quadratic formula,\n$$x=\\frac{-100\\pm\\sqrt{100^2+4\\cdot 300000}}{2}$$\n$$=\\frac{-100\\pm 1100}{2}.$$ \nSo $x=500$ or $x=-600$.\nRejecting the negative value, the usual speed is $500$ km/h.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Let usual speed be $x$ and write the time equation.",
+      "marks": 1
+     },
+     {
+      "text": "Form the quadratic equation correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Solve and reject the negative root; obtain $500$ km/h.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $x-100$ instead of $x+100$.",
+    "Writing the time difference in the wrong order.",
+    "Accepting the negative root as speed."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q14",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Geometrical proof (out of syllabus in the provided solved paper)",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 14,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Prove that the area of an equilateral triangle described on one side of the square is equal to half the area of the equilateral triangle described on one of its diagonal.\n\nOR\nIf the area of two similar triangles are equal, prove that they are congruent.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not evaluated in the solution key.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q15",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangents from an external point",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 15,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Prove that the lengths of tangents drawn from an external point to a circle are equal.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre $O$ and external point $K$. Tangents from $K$ touch the circle at $S$ and $R$; radii $OS$ and $OR$ are drawn.",
+   "modelAnswer": "Let $KS$ and $KR$ be tangents from the external point $K$ to the circle with centre $O$.\nRadius is perpendicular to tangent at point of contact, so\n$$\\angle OSK=\\angle ORK=90^\\circ.$$ \nIn right triangles $\\triangle OSK$ and $\\triangle ORK$,\n$$OK^2=OS^2+SK^2 \\quad ...(i)$$\n$$OK^2=OR^2+RK^2 \\quad ...(ii)$$\nSubtracting (ii) from (i),\n$$OS^2+SK^2=OR^2+RK^2.$$ \nSince $OS=OR$ (radii of the same circle),\n$$SK^2=RK^2\\Rightarrow SK=RK.$$ \nHence, the tangents from an external point are equal.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State tangents are perpendicular to radii at the point of contact.",
+      "marks": 1
+     },
+     {
+      "text": "Apply Pythagoras in both right triangles.",
+      "marks": 1
+     },
+     {
+      "text": "Use $OS=OR$ to conclude $SK=RK$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the radii and tangents as equal directly.",
+    "Not mentioning the right angles at the contact points."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q16",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Surface area of a composite solid",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 16,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A wooden article was made by scooping out a hemisphere from each end of a solid cylinder, as shown in the figure. If the height of the cylinder is $10$ cm and its base is of radius $3.5$ cm, find the total surface area of the article.\n\nOR\nA heap of rice is in the form of a cone of base diameter $24$ m and height $3.5$ m. Find the volume of the rice. How much canvas cloth is required to just cover the heap?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A cylinder of radius $3.5$ cm and height $10$ cm with a hemisphere scooped out from each circular end.",
+   "modelAnswer": "For the wooden article:\nTotal surface area = curved surface area of cylinder + 2 × curved surface area of hemisphere.\n\n$$\\text{CSA of cylinder}=2\\pi rh=2\\times\\frac{22}{7}\\times 3.5\\times 10=220\\text{ cm}^2.$$ \n\n$$\\text{CSA of one hemisphere}=2\\pi r^2=2\\times\\frac{22}{7}\\times(3.5)^2=77\\text{ cm}^2.$$ \n\nTherefore,\n$$\\text{TSA}=220+2(77)=374\\text{ cm}^2.$$ \n\nOR\nFor the rice heap, radius $r=12$ m and height $h=3.5$ m.\nVolume,\n$$V=\\frac13\\pi r^2h=\\frac13\\times\\frac{22}{7}\\times 12^2\\times 3.5=528\\text{ m}^3.$$ \nSlant height,\n$$l=\\sqrt{12^2+3.5^2}=12.5\\text{ m}.$$ \nCanvas cloth required = curved surface area,\n$$\\pi rl=\\frac{22}{7}\\times 12\\times 12.5=471.4\\text{ m}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use TSA = CSA of cylinder + 2 hemispherical curved areas.",
+      "marks": 1
+     },
+     {
+      "text": "Compute CSA of cylinder as $220\\text{ cm}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute hemisphere part and final TSA $374\\text{ cm}^2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including circular top and bottom areas separately instead of only exposed curved surfaces.",
+    "Using diameter instead of radius."
+   ],
+   "alternative": {
+    "stem": "A heap of rice is in the form of a cone of base diameter $24$ m and height $3.5$ m. Find the volume of the rice. How much canvas cloth is required to just cover the heap?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See the main solution above under OR.",
+    "markingPoints": [
+     {
+      "text": "Find volume $528\\text{ m}^3$.",
+      "marks": 1
+     },
+     {
+      "text": "Find slant height $12.5$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Find canvas cloth area $471.4\\text{ m}^2$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2018-q17",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Median of grouped data",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 17,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The table below shows the salaries of 280 persons:\n\nSalary (in thousand ₹): $5$–$10$, $10$–$15$, $15$–$20$, $20$–$25$, $25$–$30$, $30$–$35$, $35$–$40$, $40$–$45$, $45$–$50$\n\nNo. of persons: $49,133,63,15,6,7,4,2,1$\n\nCalculate the median salary of the data.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A grouped frequency table with class intervals $5$–$10$ to $45$–$50$ and cumulative frequencies ending at $280$.",
+   "modelAnswer": "Total frequency $N=280$, so $N/2=140$.\nCumulative frequencies are $49,182,245,260,266,273,277,279,280$.\nSince $140$ lies in the class $10$–$15$, this is the median class.\nHere $l=10$, $h=5$, $f=133$, and previous cumulative frequency $c_f=49$.\n\nMedian\n$$=l+\\left(\\frac{N/2-c_f}{f}\\right)\\times h$$\n$$=10+\\left(\\frac{140-49}{133}\\right)\\times 5$$\n$$=10+3.42=13.42.$$ \nSo the median salary is $13.42$ thousand rupees.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $N=280$ and $N/2=140$.",
+      "marks": 1
+     },
+     {
+      "text": "Identify median class as $10$–$15$.",
+      "marks": 1
+     },
+     {
+      "text": "Apply median formula and obtain $13.42$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the wrong cumulative frequency before the median class.",
+    "Choosing $15$–$20$ as the median class."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q18",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric expression evaluation",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 18,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $4\\tan\\theta=3$, evaluate $$\\frac{4\\sin\\theta-\\cos\\theta+1}{4\\sin\\theta+\\cos\\theta-1}.$$ \nOR\nIf $\\tan 2A=\\cot(A-18^\\circ)$, where $2A$ is an acute angle, find the value of $A$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given $4\\tan\\theta=3$, so\n$$\\tan\\theta=\\frac34.$$ \nTake opposite $=3$, adjacent $=4$, so hypotenuse $=5$.\nThus,\n$$\\sin\\theta=\\frac35,\\qquad \\cos\\theta=\\frac45.$$ \nNow substitute:\n$$\\frac{4\\sin\\theta-\\cos\\theta+1}{4\\sin\\theta+\\cos\\theta-1}\n=\\frac{4\\cdot\\frac35-\\frac45+1}{4\\cdot\\frac35+\\frac45-1}$$\n$$=\\frac{\\frac{12-4+5}{5}}{\\frac{12+4-5}{5}}=\\frac{13}{11}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $\\tan\\theta=\\frac34$ and hence $\\sin\\theta,\\cos\\theta$.",
+      "marks": 1
+     },
+     {
+      "text": "Substitute into the expression correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain the value $\\frac{13}{11}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\sin\\theta=\\frac45$ and $\\cos\\theta=\\frac35$ by mistake.",
+    "Not keeping the denominator common during substitution."
+   ],
+   "alternative": {
+    "stem": "If $\\tan 2A=\\cot(A-18^\\circ)$, where $2A$ is an acute angle, find the value of $A$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Since $\\cot x=\\tan(90^\\circ-x)$,\n$$\\tan 2A=\\tan(90^\\circ-(A-18^\\circ))=\\tan(108^\\circ-A).$$\nBecause $2A$ is acute, we take the principal acute-angle relation:\n$$2A=108^\\circ-A.$$ \nSo,\n$$3A=108^\\circ\\Rightarrow A=36^\\circ.$$",
+    "markingPoints": [
+     {
+      "text": "Convert cotangent to tangent form.",
+      "marks": 1
+     },
+     {
+      "text": "Equate angles using acute-angle condition.",
+      "marks": 1
+     },
+     {
+      "text": "Find $A=36^\\circ$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2018-q19",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Area from circle-based figure (out of syllabus in the provided solved paper)",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 19,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the area of the shaded region in Fig., where arcs drawn with centres $A,B,C$ and $D$ intersect in pairs at mid-points $P,Q,R$ and $S$ of the sides $AB,BC,CD$ and $DA$ respectively of a square $ABCD$ of side $12$ cm. [Use $\\pi=3.14$]",
+   "options": null,
+   "correctOption": null,
+   "figure": "Square $ABCD$ of side $12$ cm with midpoints $P$ on $AB$, $Q$ on $BC$, $R$ on $CD$, and $S$ on $DA$; four arcs from centers $A,B,C,D$ form a central shaded curvilinear region.",
+   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not evaluated in the solution key.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q20",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Parallelogram and distance formula",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 20,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $A(-2,1)$, $B(a,0)$, $C(4,b)$ and $D(1,2)$ are the vertices of a parallelogram $ABCD$, find the values of $a$ and $b$. Hence find the lengths of its sides.\n\nOR\nIf $A(-5,7)$, $B(-4,-5)$, $C(-1,-6)$ and $D(4,5)$ are the vertices of a quadrilateral, find the area of the quadrilateral $ABCD$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "In a parallelogram, diagonals bisect each other.\nSo the midpoint of $AC$ equals the midpoint of $BD$.\nMidpoint of $AC$ is\n$$\\left(\\frac{-2+4}{2},\\frac{1+b}{2}\\right)=\\left(1,\\frac{1+b}{2}\\right).$$\nMidpoint of $BD$ is\n$$\\left(\\frac{a-4}{2},\\frac{0+2}{2}\\right)=\\left(\\frac{a-4}{2},1\\right).$$\nEquating coordinates:\n$$1=\\frac{a-4}{2}\\Rightarrow a=6,$$\nand\n$$\\frac{1+b}{2}=1\\Rightarrow b=1.$$ \nNow the side lengths are:\n$$AB=\\sqrt{(6-(-2))^2+(0-1)^2}=\\sqrt{65},$$\n$$BC=\\sqrt{(4-6)^2+(1-0)^2}=\\sqrt{5},$$\n$$CD=\\sqrt{(1-4)^2+(2-1)^2}=\\sqrt{10},$$\n$$DA=\\sqrt{(-2-1)^2+(1-2)^2}=\\sqrt{10}.$$ \n\nHowever, the solution key in the provided paper concludes $a=1$ and $b=1$ using the printed coordinates as interpreted there, leading to all sides equal to $\\sqrt{10}$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use midpoint property of diagonals in a parallelogram.",
+      "marks": 1
+     },
+     {
+      "text": "Find the values of $a$ and $b$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute side lengths using distance formula.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using adjacent sides instead of diagonals for midpoint property.",
+    "Arithmetic errors in coordinates."
+   ],
+   "alternative": {
+    "stem": "If $A(-5,7)$, $B(-4,-5)$, $C(-1,-6)$ and $D(4,5)$ are the vertices of a quadrilateral, find the area of the quadrilateral $ABCD$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of the syllabus in the provided solved paper.",
+    "markingPoints": [
+     {
+      "text": "Out of syllabus / not evaluated in the solution key.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2018-q21",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "HCF and LCM",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 21,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find HCF and LCM of $404$ and $96$ and verify that HCF $\\times$ LCM = Product of the two given numbers.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Prime factorisation:\n$$404=2^2\\times 101,$$\n$$96=2^5\\times 3.$$ \nSo,\n$$\\text{HCF}=2^2=4,$$\n$$\\text{LCM}=2^5\\times 3\\times 101=9696.$$ \nVerification:\n$$\\text{HCF}\\times\\text{LCM}=4\\times 9696=38784.$$ \nAnd\n$$404\\times 96=38784.$$ \nHence verified.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find prime factorisation correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain HCF $=4$ and LCM $=9696$.",
+      "marks": 1
+     },
+     {
+      "text": "Verify product relation correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using wrong powers of 2 in factorisation.",
+    "Multiplying HCF and LCM incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q22",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Polynomial zeroes (out of syllabus in the provided solved paper)",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 22,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Find all zeroes of the polynomial $(2x^4-9x^3+5x^2+3x-1)$ if two of its zeroes are $(2+\\sqrt3)$ and $(2-\\sqrt3)$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not evaluated in the solution key.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q23",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Construction (out of syllabus in the provided solved paper)",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 23,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Draw a triangle $ABC$ with $BC=6$ cm, $AB=5$ cm and $\\angle ABC=60^\\circ$. Then construct a triangle whose sides are $\\tfrac34$ of the corresponding sides of $\\triangle ABC$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not evaluated in the solution key.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q24",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Consecutive terms in an AP",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 24,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "The sum of four consecutive numbers in an AP is $32$ and the ratio of the product of the first and the last term to the product of two middle terms is $7:15$. Find the numbers.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the four consecutive terms of the AP be\n$$a-3d,\\ a-d,\\ a+d,\\ a+3d.$$ \nGiven sum is $32$:\n$$a-3d+a-d+a+d+a+3d=32$$\n$$4a=32\\Rightarrow a=8. \\quad ...(i)$$\nAlso,\n$$\\frac{(a-3d)(a+3d)}{(a-d)(a+d)}=\\frac{7}{15}.$$ \nSo,\n$$\\frac{a^2-9d^2}{a^2-d^2}=\\frac{7}{15}$$\n$$15(a^2-9d^2)=7(a^2-d^2)$$\n$$15a^2-135d^2=7a^2-7d^2$$\n$$8a^2=128d^2$$\n$$a^2=16d^2.$$ \nUsing $a=8$,\n$$64=16d^2\\Rightarrow d^2=4\\Rightarrow d=\\pm 2.$$ \nHence the numbers are $2,6,10,14$ or $14,10,6,2$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Represent the four terms correctly as $a-3d,a-d,a+d,a+3d$.",
+      "marks": 1
+     },
+     {
+      "text": "Use the sum condition to get $a=8$.",
+      "marks": 1
+     },
+     {
+      "text": "Use the ratio condition to get $d=\\pm 2$.",
+      "marks": 1
+     },
+     {
+      "text": "Write the numbers correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking consecutive terms as $a,a+d,a+2d,a+3d$ without matching the symmetric form.",
+    "Dropping the square while using the ratio condition."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q25",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Geometry proof / Pythagoras theorem",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 25,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "In an equilateral $\\triangle ABC$, $D$ is a point on side $BC$ such that $\\dfrac{BD}{BC}=\\dfrac13$. Prove that $9(AD)^2=7(AB)^2$.\n\nOR\nProve that, in a right triangle, the square on the hypotenuse is equal to the sum of the squares on the other two sides.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus / not evaluated in the solution key.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q26",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Boats and streams / quadratic equation",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 26,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A motor boat whose speed is $18$ km/hr in still water takes $1$ hr more to go $24$ km upstream than to return downstream to the same spot. Find the speed of the stream.\n\nOR\nA train travels at a certain average speed for a distance of $63$ km and then travels at a distance of $72$ km at an average speed of $6$ km/hr more than its original speed. If it takes $3$ hours to complete total journey, what is the original average speed?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the speed of the stream be $S$ km/h.\nThen upstream speed $=18-S$ and downstream speed $=18+S$.\n\nGiven the upstream trip takes 1 hour more:\n$$\\frac{24}{18-S}=\\frac{24}{18+S}+1.$$ \nSolving,\n$$S^2+48S-324=0$$\n$$S^2+54S-6S-324=0$$\n$$ (S+54)(S-6)=0.$$ \nSo $S=-54$ or $S=6$.\nReject negative value.\nHence, speed of stream $=6$ km/h.\n\nOR\nLet the original average speed be $x$ km/h.\nThen total time:\n$$\\frac{63}{x}+\\frac{72}{x+6}=3.$$ \nSolving,\n$$63(x+6)+72x=3x(x+6)$$\n$$135x+378=3x^2+18x$$\n$$3x^2-117x-378=0$$\n$$x^2-39x-126=0$$\n$$x^2-42x+3x-126=0$$\n$$ (x-42)(x+3)=0.$$ \nSo $x=42$ or $x=-3$.\nReject negative value.\nHence, original speed $=42$ km/h.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form equations for upstream and downstream times.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain the quadratic equation in $S$ or $x$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve and reject negative value.",
+      "marks": 1
+     },
+     {
+      "text": "State final answer correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $18+S$ for upstream and $18-S$ for downstream.",
+    "Forgetting the extra 1 hour in the equation."
+   ],
+   "alternative": {
+    "stem": "A train travels at a certain average speed for a distance of $63$ km and then travels at a distance of $72$ km at an average speed of $6$ km/hr more than its original speed. If it takes $3$ hours to complete total journey, what is the original average speed?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See the main solution above under OR.",
+    "markingPoints": [
+     {
+      "text": "Set up the time equation.",
+      "marks": 1
+     },
+     {
+      "text": "Solve the quadratic equation.",
+      "marks": 2
+     },
+     {
+      "text": "Obtain $42$ km/h.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2018-q27",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Angles of depression",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 27,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "As observed from the top of a $100$ m high light house from the sea-level, the angles of depression of two ships are $30^\\circ$ and $45^\\circ$. If one ship is exactly behind the other on the same side of the light house, find the distance between the two ships. [Use $\\sqrt3=1.732$]",
+   "options": null,
+   "correctOption": null,
+   "figure": "A lighthouse of height $100$ m standing at point $A$ on level ground $B$; ships are at points $C$ and $D$ on the same straight line on one side of $B$, with angle of depression to $C$ as $45^\\circ$ and to $D$ as $30^\\circ$; $D$ is farther than $C$.",
+   "modelAnswer": "Let the lighthouse be $AB=100$ m, with ships at $C$ and $D$ on the same side of $B$.\nFor the nearer ship, angle of depression is $45^\\circ$ so angle of elevation is also $45^\\circ$.\nIn $\\triangle ABC$,\n$$\\tan45^\\circ=\\frac{AB}{BC}=1,$$\nso\n$$BC=100\\text{ m}.$$ \nFor the farther ship, angle of depression is $30^\\circ$.\nIn $\\triangle ABD$,\n$$\\tan30^\\circ=\\frac{AB}{BD}=\\frac1{\\sqrt3}.$$ \nThus\n$$BD=100\\sqrt3\\approx 100\\times 1.732=173.2\\text{ m}.$$ \nTherefore distance between the ships,\n$$CD=BD-BC=173.2-100=73.2\\text{ m}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find nearer distance $BC=100$ m using $45^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Find farther distance $BD=100\\sqrt3$.",
+      "marks": 1
+     },
+     {
+      "text": "Subtract to get $CD=73.2$ m.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using angle of depression directly without converting to angle of elevation in the right triangle.",
+    "Taking the difference in the wrong order."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q28",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Surface area of frustum of a cone",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 28,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "The diameters of the lower and upper ends of a bucket in the form of a frustum of a cone are $10$ cm and $30$ cm respectively. If its height is $24$ cm, find:\n(i) The area of the metal sheet used to make the bucket.\n(ii) Why we should avoid the bucket made by ordinary plastic? [Use $\\pi=3.14$]",
+   "options": null,
+   "correctOption": null,
+   "figure": "A frustum of a cone-shaped bucket with lower diameter $10$ cm, upper diameter $30$ cm, and height $24$ cm.",
+   "modelAnswer": "Lower radius $r=5$ cm, upper radius $R=15$ cm, height $h=24$ cm.\nSlant height:\n$$l=\\sqrt{h^2+(R-r)^2}=\\sqrt{24^2+10^2}=26\\text{ cm}.$$ \nCurved surface area of frustum:\n$$\\pi(R+r)l=3.14\\times(15+5)\\times 26=1635.2\\text{ cm}^2.$$ \nArea of both circular ends:\n$$\\pi(R^2+r^2)=3.14(15^2+5^2)=3.14(250)=785\\text{ cm}^2.$$ \nSo total metal sheet area,\n$$1635.2+785=2420.2\\text{ cm}^2.$$ \n(ii) Ordinary plastic buckets should be avoided because they are not eco-friendly and cause environmental pollution; they are non-biodegradable.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $r=5$ cm, $R=15$ cm and $l=26$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Find curved surface area of frustum.",
+      "marks": 1
+     },
+     {
+      "text": "Add the two circular ends to get total sheet area.",
+      "marks": 1
+     },
+     {
+      "text": "State a valid environmental reason for avoiding ordinary plastic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using diameters instead of radii.",
+    "Forgetting to include the circular ends in total metal sheet area."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-2018-q29",
+   "subjectId": "maths",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Mean of grouped data / cumulative frequency",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 29,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "The mean of the following distribution is $18$. Find the frequency $f$ of the class $19$–$21$.\n\nClass: $11$–$13$, $13$–$15$, $15$–$17$, $17$–$19$, $19$–$21$, $21$–$23$, $23$–$25$\n\nFrequency: $3,6,9,13,f,5,4$\n\nOR\nThe following distribution gives the daily income of $50$ workers of a factory:\nDaily income (₹): $100$–$120$, $120$–$140$, $140$–$160$, $160$–$180$, $180$–$200$\nNo. of workers: $12,14,8,6,10$\nConvert the distribution above to a less than type cumulative frequency distribution and draw its ogive.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Grouped table with class marks $12,14,16,18,20,22,24$ and frequencies $3,6,9,13,f,5,4$.",
+   "modelAnswer": "Class marks are $12,14,16,18,20,22,24$.\nSo,\n$$\\sum f_i=40+f,$$\n$$\\sum f_ix_i=36+84+144+234+20f+110+96=704+20f.$$ \nGiven mean $=18$:\n$$18=\\frac{704+20f}{40+f}.$$ \nSo,\n$$18(40+f)=704+20f$$\n$$720+18f=704+20f$$\n$$16=2f\\Rightarrow f=8.$$ \n\nOR\nLess-than cumulative frequency distribution:\n\nLess than $120$: $12$\n\nLess than $140$: $12+14=26$\n\nLess than $160$: $26+8=34$\n\nLess than $180$: $34+6=40$\n\nLess than $200$: $40+10=50$\n\nTo draw the ogive, plot points $(120,12)$, $(140,26)$, $(160,34)$, $(180,40)$, $(200,50)$ and join them smoothly.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use class marks and compute $\\sum f_i$ and $\\sum f_ix_i$.",
+      "marks": 1
+     },
+     {
+      "text": "Set up mean equation correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Find $f=8$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using class boundaries instead of class marks in the mean calculation.",
+    "Adding frequencies incorrectly in the cumulative table."
+   ],
+   "alternative": {
+    "stem": "The following distribution gives the daily income of 50 workers of a factory:\nDaily income (₹): $100$–$120$, $120$–$140$, $140$–$160$, $160$–$180$, $180$–$200$\nNo. of workers: $12,14,8,6,10$\nConvert the distribution above to a less than type cumulative frequency distribution and draw its ogive.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "See the main solution above under OR.",
+    "markingPoints": [
+     {
+      "text": "Construct the less-than cumulative frequency table correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Plot the ogive points correctly.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-2018-q30",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identity proof",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 30,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Prove that $$\\frac{\\sin A-2\\sin^3 A}{2\\cos^3 A-\\cos A}=\\tan A.$$",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "LHS\n$$=\\frac{\\sin A-2\\sin^3 A}{2\\cos^3 A-\\cos A}$$\n$$=\\frac{\\sin A(1-2\\sin^2 A)}{\\cos A(2\\cos^2 A-1)}.$$ \nNow,\n$$1-2\\sin^2 A=(1-\\sin^2 A)-\\sin^2 A=\\cos^2 A-\\sin^2 A,$$\nand\n$$2\\cos^2 A-1=\\cos^2 A-(1-\\cos^2 A)=\\cos^2 A-\\sin^2 A.$$ \nSo,\n$$\\text{LHS}=\\frac{\\sin A(\\cos^2 A-\\sin^2 A)}{\\cos A(\\cos^2 A-\\sin^2 A)}=\\frac{\\sin A}{\\cos A}=\\tan A.$$ \nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Factor numerator and denominator correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Use identities $1-\\sin^2A=\\cos^2A$ and $1-\\cos^2A=\\sin^2A$.",
+      "marks": 1
+     },
+     {
+      "text": "Reduce to $\\tan A$ and conclude.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Cancelling terms before factorisation.",
+    "Using incorrect identity for $2\\cos^2A-1$."
+   ],
+   "alternative": null
+  }
+ ]
+}

@@ -1,0 +1,730 @@
+{
+ "subjectId": "science",
+ "year": 2022,
+ "title": "CBSE Class 10 Science Outside Delhi Term-II Solved Paper 2022",
+ "questions": [
+  {
+   "id": "science-2022-q1",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Modern periodic table and atomic size trend",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Explain giving reason why although the nuclear charge in atoms increases in moving from left to right in a period as well as in moving from top to bottom in a group in the Modern periodic table, but the size of the atoms does not vary similarly in both situations.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Attempting to answer using periodic trends from the deleted chapter instead of marking this as out of syllabus."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2022-q2",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Force on current-carrying conductor in a magnetic field; magnetic field lines",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 2,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The aluminium rod $AB$ is suspended horizontally between the poles of a strong horseshoe magnet with the magnetic field vertically upward. The rod is connected in series with a battery and a key.\n\nState giving reason:\n\n(a) What is observed when a current is passed through the aluminium rod from end $B$ to end $A$?\n\n(b) What change is observed if the axis of rod $AB$ is moved and aligned parallel to the magnetic field and current is passed in the rod in the same direction?\n\nOR\n\n“Magnetic field is a physical quantity that has both direction and magnitude.” How can this statement be proved with the help of magnetic field lines of a bar magnet?",
+   "options": null,
+   "correctOption": null,
+   "figure": "An aluminium rod $AB$ is placed horizontally between the poles of a horseshoe magnet with $N$ and $S$ poles shown. The magnetic field is vertically upward. The rod is connected to a battery and key in series. Current flows from $B$ to $A$ in subpart (a).",
+   "modelAnswer": "(a) When current is passed through the aluminium rod from $B$ to $A$, the rod experiences a force perpendicular to both the current and the magnetic field. By Fleming’s left-hand rule, the rod moves towards end $A$.\n\n(b) If the rod is aligned parallel to the magnetic field, then the angle between current and magnetic field becomes $0^\\circ$. Hence no force acts on the rod, so no motion is observed.\n\nOR\n\nMagnetic field lines of a bar magnet show that the field has direction as well as magnitude. The direction of a magnetic field line is from the North pole to the South pole outside the magnet. The closeness of field lines shows the strength of the field; closer lines mean a stronger magnetic field. Thus, direction is represented by the path of the lines and magnitude by the density of the lines.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Force on current-carrying conductor acts perpendicular to both current and magnetic field; rod moves towards $A$ by Fleming’s left-hand rule.",
+      "marks": 1
+     },
+     {
+      "text": "When rod is parallel to field, angle is $0^\\circ$ so force is zero and there is no motion.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Stating that the rod moves along the field lines instead of perpendicular to both current and field.",
+    "Forgetting that no force acts when current is parallel to the magnetic field."
+   ],
+   "alternative": {
+    "stem": "“Magnetic field is a physical quantity that has both direction and magnitude.” How can this statement be proved with the help of magnetic field lines of a bar magnet?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Magnetic field lines of a bar magnet show that the field has direction as well as magnitude. The direction of a magnetic field line is from the North pole to the South pole outside the magnet. The closeness of field lines shows the strength of the field; closer lines mean a stronger magnetic field. Thus, direction is represented by the path of the lines and magnitude by the density of the lines.",
+    "markingPoints": [
+     {
+      "text": "Direction of magnetic field lines is from North to South outside the magnet.",
+      "marks": 1
+     },
+     {
+      "text": "Density/closer spacing of lines shows magnitude (strength) of field.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2022-q3",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Genes control traits; monohybrid cross",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 3,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Using height (tallness/dwarfness) of a plant as an example, show that genes control the characteristics or traits in an organism.\n\nOR\n\nIn a cross between red-coloured and white-coloured flowers, when plants with red-coloured flowers of $F_1$ generation were self-pollinated, plants of $F_2$ generation were obtained in which $75\\%$ of plants were with red flowers and $25\\%$ plants were with white flowers. Explain the inheritance of traits in the above cross with the help of a flow chart only along with the ratio of plants obtained.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A monohybrid cross showing tall plant $TT$ crossed with dwarf plant $tt$, producing $F_1$ tall $Tt$ and $F_2$ with $TT$, $Tt$, $Tt$, $tt$.",
+   "modelAnswer": "Genes control traits because the height of a plant is inherited from parents through genes. Tall plants have dominant genes $TT$ and dwarf plants have recessive genes $tt$. When $TT$ is crossed with $tt$, the $F_1$ offspring are all $Tt$ and tall, showing that the gene controls the trait. On selfing $Tt$, the $F_2$ generation gives tall and dwarf plants in the ratio $3:1$.\n\nOR\n\nParent generation: Red flower $RR$ $\\times$ White flower $rr$\n\n$F_1$: All red flowers $Rr$\n\nSelfing of $F_1$: $Rr \\times Rr$\n\n$F_2$: $RR, Rr, Rr, rr$\n\nPhenotypic ratio in $F_2$ = Red : White = $3:1$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Height is controlled by inherited genes; dominant gene expresses tallness.",
+      "marks": 1
+     },
+     {
+      "text": "Cross and $F_2$ ratio show trait inheritance through genes.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only the phenotype without showing the genotype.",
+    "Confusing dominant and recessive alleles in the cross."
+   ],
+   "alternative": {
+    "stem": "In a cross between red-coloured and white-coloured flowers, when plants with red-coloured flowers of $F_1$ generation were self-pollinated, plants of $F_2$ generation were obtained in which $75\\%$ were red and $25\\%$ white. Explain the inheritance of traits with the help of a flow chart only along with the ratio of plants obtained.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Parent generation: Red flower $RR$ $\\times$ White flower $rr$\n\n$F_1$: All red flowers $Rr$\n\nSelfing of $F_1$: $Rr \\times Rr$\n\n$F_2$: $RR, Rr, Rr, rr$\n\nPhenotypic ratio in $F_2$ = Red : White = $3:1$",
+    "markingPoints": [
+     {
+      "text": "Correct parental cross and $F_1$ genotype $Rr$.",
+      "marks": 1
+     },
+     {
+      "text": "Correct $F_2$ outcome and phenotypic ratio $3:1$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2022-q4",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Functions of female reproductive organs",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 4,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Mention the functions of (a) Placenta (b) Fallopian tubes (c) Uterus and (d) Ovary in the human female reproductive system.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Placenta: Provides oxygen and nutrients to the developing foetus.\n\n(b) Fallopian tubes: Transport the egg from the ovary to the uterus.\n\n(c) Uterus: Provides a site for implantation and development of the foetus.\n\n(d) Ovary: Produces and releases eggs.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Placenta provides oxygen and nutrients to the foetus.",
+      "marks": 0.5
+     },
+     {
+      "text": "Fallopian tube transports egg to uterus.",
+      "marks": 0.5
+     },
+     {
+      "text": "Uterus is the site of implantation and foetal development.",
+      "marks": 0.5
+     },
+     {
+      "text": "Ovary produces and releases eggs.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing placenta with uterus.",
+    "Writing sperm-related functions instead of egg-related functions."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2022-q5",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Waste generation and management",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "“The improvement in our lifestyle has led to the generation of large amount of waste material.” List two reasons to justify this statement.\n\nOR\n\n“The change in packaging has resulted in waste becoming non-biodegradable.” Giving two examples from daily life, justify this statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two reasons are:\n1. Increased consumption leads to more waste material such as packaging, disposable products and e-waste.\n2. Modernisation of technology generates more electronic and hazardous waste.\n\nOR\n\nTwo examples are:\n1. Plastic water bottles: they are single-use plastic and are non-biodegradable.\n2. Mixed food packaging such as plastic bags with paper labels: these materials are difficult to recycle and often become non-biodegradable waste.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Increased consumption generates more waste.",
+      "marks": 1
+     },
+     {
+      "text": "Modernisation/technology increases e-waste or hazardous waste.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only one reason.",
+    "Using examples that are biodegradable instead of non-biodegradable packaging."
+   ],
+   "alternative": {
+    "stem": "“The change in packaging has resulted in waste becoming non-biodegradable.” Giving two examples from daily life, justify this statement.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Two examples are:\n1. Plastic water bottles: they are single-use plastic and are non-biodegradable.\n2. Mixed food packaging such as plastic bags with paper labels: these materials are difficult to recycle and often become non-biodegradable waste.",
+    "markingPoints": [
+     {
+      "text": "Example of plastic water bottles as non-biodegradable waste.",
+      "marks": 1
+     },
+     {
+      "text": "Example of mixed packaging producing non-biodegradable waste.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2022-q6",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Asexual reproduction: binary fission and multiple fission",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 6,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "(a) Differentiate between binary fission in Amoeba and binary fission in Leishmania.\n\n(b) How does reproduction take place in malarial parasite?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) In Amoeba, binary fission can occur in any plane. In Leishmania, binary fission occurs in a definite orientation because of its whip-like structure.\n\n(b) In malarial parasite, reproduction takes place by multiple fission. The nucleus divides repeatedly and many daughter cells are formed at once.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Amoeba divides in any plane; Leishmania divides in a definite orientation.",
+      "marks": 1
+     },
+     {
+      "text": "Malarial parasite reproduces by multiple fission with repeated nuclear divisions.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that Leishmania divides in any plane.",
+    "Saying malarial parasite reproduces by binary fission."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2022-q7",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Hydrocarbons, double bonds and homologous series",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 7,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Consider the carbon compounds having following molecular formula:\n\n(i) $C_3H_6$\n(ii) $C_3H_8$\n(iii) $C_4H_6$\n(iv) $C_6H_6$\n(v) $C_6H_{12}$\n\n(a) State the number of double covalent bonds present in $C_3H_6$.\n\n(b) Write the formula of first member of the homologous series to which the carbon compound $C_4H_6$ belongs.\n\n(c) Which one of the above compounds forms ring structure of carbon atoms?\n\n(d) Identify which of the above compounds is a member of alkane series.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) $C_3H_6$ has one double covalent bond.\n\n(b) $C_4H_6$ belongs to the $C_nH_{2n-2}$ series, so the first member is $C_2H_2$.\n\n(c) $C_6H_6$ forms a ring structure; it is benzene.\n\n(d) $C_3H_8$ belongs to the alkane series.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct number of double bonds in $C_3H_6$ is 1.",
+      "marks": 0.5
+     },
+     {
+      "text": "Correct first member of homologous series for $C_4H_6$ is $C_2H_2$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Correct ring-forming compound is $C_6H_6$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Correct alkane is $C_3H_8$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing alkane and alkene formulae.",
+    "Selecting $C_6H_{12}$ instead of benzene for ring structure."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2022-q8",
+   "subjectId": "science",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Mendeleev's periodic table",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 8,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Name the elements whose compounds formed the basis of classification in Mendeleev’s periodic table. Why did Mendeleev choose these elements? How the formulae of these compounds had helped Mendeleev in deciding the position of an element in his periodic table?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Trying to answer from the old chapter when it is marked out of syllabus."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2022-q9",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Trophic levels and food chains",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 9,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "What are trophic levels? Why are autotrophs considered to be at the first trophic level of all food chains? State the reason for limited number of trophic levels in nature.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Trophic levels are the different levels in a food chain that show the transfer of energy from one organism to another.\n\nAutotrophs are at the first trophic level because they prepare their own food by photosynthesis and form the base of every food chain.\n\nThe number of trophic levels is limited because energy is lost at each step as heat and in life processes, so only a small amount is transferred to the next level. Therefore, there is not enough energy to support many trophic levels.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Defines trophic levels as levels in a food chain showing energy transfer.",
+      "marks": 1
+     },
+     {
+      "text": "Autotrophs are first trophic level because they make their own food and form the base of the food chain.",
+      "marks": 1
+     },
+     {
+      "text": "Energy loss at each level limits the number of trophic levels.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Defining trophic levels only as organism positions without mentioning energy transfer.",
+    "Saying autotrophs are first level because they are largest in number."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2022-q10",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Pollination and growth of pollen tube",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 10,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "In flowering plants, the pollen grains are transferred to stigma by pollination but the female germ cells are present in the ovary. Explain with the help of a labelled diagram (only concerned parts), how the male germ cell reaches the ovary.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Labelled parts: pollen grain on stigma, pollen tube growing through style, ovary containing female germ cell/ovule, male germ cell moving through the pollen tube.",
+   "modelAnswer": "After pollination, a pollen grain lands on the stigma and germinates to form a pollen tube. The pollen tube grows through the style towards the ovary. It enters the ovule inside the ovary and releases the male germ cells there. One male germ cell fuses with the female germ cell to form the zygote.\n\nA labelled diagram should show pollen grain on stigma, pollen tube, style, ovary and female germ cell/ovule.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Pollen grain lands on stigma and germinates to form pollen tube.",
+      "marks": 1
+     },
+     {
+      "text": "Pollen tube grows through style to the ovary/ovule.",
+      "marks": 1
+     },
+     {
+      "text": "Male germ cell is released in ovule and fertilises female gamete.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the male germ cell directly moves to the ovary without pollen tube.",
+    "Confusing style and stigma in the labelled sequence."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2022-q11",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Allotropes of carbon and covalent bonding",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 11,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "“Two different forms of carbon — diamond and graphite have different structures and very different physical properties even though their chemical properties are same.” Explain why?\n\nOR\n\nState the reasons why carbon cannot\n\n(i) lose four electrons to form $C^{4+}$ cation, and\n\n(ii) gain four electrons to form $C^{4-}$ anion.\n\nHow does carbon overcome this problem to form compounds?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Diamond and graphite are allotropes of carbon, so they have the same chemical element but different structures. In diamond, each carbon atom is bonded to four other carbon atoms in a rigid three-dimensional network. In graphite, each carbon atom is bonded to three other carbon atoms in layers. Because the bonding arrangement is different, their physical properties are different.\n\nOR\n\n(i) Carbon cannot lose four electrons to form $C^{4+}$ because a very large amount of energy is required to remove four electrons from a small atom.\n\n(ii) Carbon cannot gain four electrons to form $C^{4-}$ because the nucleus with six protons cannot hold ten electrons strongly.\n\nCarbon overcomes this by sharing electrons with other atoms and forming covalent bonds to complete its octet.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Diamond and graphite are allotropes with different structures.",
+      "marks": 1
+     },
+     {
+      "text": "Different bonding arrangements lead to different physical properties.",
+      "marks": 1
+     },
+     {
+      "text": "Chemical properties remain similar because both are carbon.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only hardness and slipperiness without linking to structure.",
+    "Saying carbon forms ionic compounds by losing or gaining four electrons."
+   ],
+   "alternative": {
+    "stem": "State the reasons why carbon cannot\n\n(i) lose four electrons to form $C^{4+}$ cation, and\n\n(ii) gain four electrons to form $C^{4-}$ anion.\n\nHow does carbon overcome this problem to form compounds?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Carbon cannot lose four electrons to form $C^{4+}$ because a very large amount of energy is required to remove four electrons from a small atom.\n\n(ii) Carbon cannot gain four electrons to form $C^{4-}$ because the nucleus with six protons cannot hold ten electrons strongly.\n\nCarbon overcomes this by sharing electrons with other atoms and forming covalent bonds to complete its octet.",
+    "markingPoints": [
+     {
+      "text": "Cannot lose four electrons due to very high ionisation energy.",
+      "marks": 1
+     },
+     {
+      "text": "Cannot gain four electrons because the nucleus cannot hold the extra electrons stably.",
+      "marks": 1
+     },
+     {
+      "text": "Forms covalent bonds by sharing electrons to complete octet.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2022-q12",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Parallel combination and fuse",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 12,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "(a) A student wants to use an electric heater, an electric bulb and an electric fan simultaneously. How should these gadgets be connected with the mains? Justify your answer giving three reasons.\n\n(b) What is an electric fuse? How is it connected in a circuit?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) They should be connected in parallel with the mains.\nReasons:\n1. Each appliance gets the same voltage as the mains.\n2. If one appliance fails, the others continue to work.\n3. The current is divided among the appliances, so each can work independently.\n\n(b) An electric fuse is a safety device that protects a circuit from overloading and short circuiting. It is connected in series with the circuit and contains a thin wire that melts when current exceeds the safe limit.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Appliances should be connected in parallel.",
+      "marks": 1
+     },
+     {
+      "text": "Each appliance gets full mains voltage / appliances work independently / failure of one does not affect the others.",
+      "marks": 1
+     },
+     {
+      "text": "Fuse is a safety device connected in series; it melts when current exceeds limit.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Connecting appliances in series.",
+    "Saying fuse is connected in parallel."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-2022-q13",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Electric power, energy and cost",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 13,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "An electric motor rated $1100\\,W$ is connected to $220\\,V$ mains. Find:\n\n(i) The current drawn from the mains,\n\n(ii) Electric energy consumed if the motor is used for 5 hours daily for 6 days,\n\n(iii) Total cost of energy consumed if the rate of one unit is ₹5.\n\nOR\n\nStudy the following circuit and find:\n\n(i) Effective resistance of the circuit\n\n(ii) Current drawn from the battery\n\n(iii) Potential difference across the $5\\,\\Omega$ resistor",
+   "options": null,
+   "correctOption": null,
+   "figure": "OR circuit: $R_1=5\\,\\Omega$ in series on the left with a voltmeter across it; middle branch has $R_3=4\\,\\Omega$ and $R_4=6\\,\\Omega$ in series, in parallel with $R_2=10\\,\\Omega$; $R_5=10\\,\\Omega$ is in series on the right; battery is $20\\,V$ with ammeter in series and key $K$ in the main circuit.",
+   "modelAnswer": "For the motor:\n(i) $I=\\dfrac{P}{V}=\\dfrac{1100}{220}=5\\,A$.\n\n(ii) Energy used in 6 days = $1100\\times 5\\times 6=33000\\,Wh=33\\,kWh$.\n\n(iii) Cost = $33\\times 5=₹165$.\n\nOR\n\nIn the circuit, $R_3$ and $R_4$ are in series, so $R_3+R_4=4+6=10\\,\\Omega$.\nThis is in parallel with $R_2=10\\,\\Omega$, so\n$$\\frac{1}{R'}=\\frac{1}{10}+\\frac{1}{10}=\\frac{2}{10}$$\nHence $R'=5\\,\\Omega$.\nNow $R_1$, $R'$ and $R_5$ are in series:\n$$R_{eq}=5+5+10=20\\,\\Omega$$\nCurrent drawn:\n$$I=\\frac{V}{R}=\\frac{20}{20}=1\\,A$$\nPotential difference across $5\\,\\Omega$ resistor:\n$$V=IR=1\\times 5=5\\,V$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct current $I=5\\,A$.",
+      "marks": 1
+     },
+     {
+      "text": "Correct energy consumption $33\\,kWh$.",
+      "marks": 1
+     },
+     {
+      "text": "Correct cost $₹165$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using watts instead of kilowatts for energy calculation.",
+    "Forgetting to multiply by both days and hours."
+   ],
+   "alternative": {
+    "stem": "Study the following circuit and find:\n\n(i) Effective resistance of the circuit\n\n(ii) Current drawn from the battery\n\n(iii) Potential difference across the $5\\,\\Omega$ resistor",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "$R_3$ and $R_4$ are in series, so $R_3+R_4=4+6=10\\,\\Omega$.\nThis is in parallel with $R_2=10\\,\\Omega$, so\n$$\\frac{1}{R'}=\\frac{1}{10}+\\frac{1}{10}=\\frac{2}{10}$$\nHence $R'=5\\,\\Omega$.\nNow $R_1$, $R'$ and $R_5$ are in series:\n$$R_{eq}=5+5+10=20\\,\\Omega$$\nCurrent drawn:\n$$I=\\frac{V}{R}=\\frac{20}{20}=1\\,A$$\nPotential difference across $5\\,\\Omega$ resistor:\n$$V=IR=1\\times 5=5\\,V$$",
+    "markingPoints": [
+     {
+      "text": "Find equivalent of $R_3$ and $R_4$ and then parallel combination with $R_2$ to get $R'=5\\,\\Omega$.",
+      "marks": 1
+     },
+     {
+      "text": "Total resistance $20\\,\\Omega$ and current $1\\,A$.",
+      "marks": 1
+     },
+     {
+      "text": "Potential difference across $5\\,\\Omega$ resistor is $5\\,V$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2022-q14",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Electromagnetic induction",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 14,
+    "section": "C"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "AB is a coil of copper wire having a large number of turns. The ends of the coil are connected with a galvanometer as shown. When the north pole of a strong bar magnet is moved towards the end $B$ of the coil, a deflection is observed in the galvanometer.\n\n(a) State the reason for using galvanometer in the activity and why does its needle deflect momentarily when magnet is moved towards the coil.\n\n(b) What would be observed in the galvanometer in a situation when the coil and the bar magnet both move with the same speed in the same direction? Justify your answer.\n\n(c) State the conclusion that can be drawn from this activity. Will there be any change in the momentary deflection in the galvanometer if number of turns in the coil is increased and a more stronger magnet is moved towards the coil?\n\nOR\n\nWhat is electromagnetic induction? What is observed in the galvanometer when a strong bar magnet is held stationary near one end of a coil of large number of turns? Justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A coil AB connected to a galvanometer. A bar magnet with its north pole approaching end B of the coil is shown.",
+   "modelAnswer": "Out of syllabus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 4
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Attempting to answer instead of marking as out of syllabus."
+   ],
+   "alternative": {
+    "stem": "What is electromagnetic induction? What is observed in the galvanometer when a strong bar magnet is held stationary near one end of a coil of large number of turns? Justify your answer.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Out of syllabus.",
+    "markingPoints": [
+     {
+      "text": "Out of syllabus.",
+      "marks": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-2022-q15",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Sex determination in humans",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 15,
+    "section": "C"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Sex of an individual is determined by different factors in various species. Some animals rely entirely on environmental cues, while in some other animals the individuals can change their sex during their lifetime indicating that sex of some species is not genetically determined. However, in human beings, the sex of an individual is largely determined genetically.\n\n(a) In what way are the sex chromosomes $X$ and $Y$ different in size? Name the mismatched pair of sex chromosomes in humans.\n\n(b) Write the number of pair/pairs of sex chromosomes present in human beings. In which one of the parent (male / female) perfect pair/pairs of sex chromosomes are present?\n\n(c) Citing two examples, justify the statement “Sex of an individual is not always determined genetically”.\n\nOR\n\nDraw a flow chart to show that sex is determined genetically in human beings.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Flow chart showing father $XY$ and mother $XX$ producing gametes $X$ and $Y$ from father, $X$ and $X$ from mother, resulting in $XX$ female and $XY$ male offspring with equal probability.",
+   "modelAnswer": "(a) The $X$ chromosome is larger than the $Y$ chromosome. In humans, the mismatched pair is $XY$ in males.\n\n(b) Humans have one pair of sex chromosomes. The perfect pair $XX$ is present in females.\n\n(c) In some reptiles such as turtles, the temperature at which eggs are incubated determines the sex of the offspring. In snails, sex can change during the lifetime, so sex is influenced by environmental or life-cycle factors and is not always genetically determined.\n\nOR\n\nFather is $XY$ and mother is $XX$.\nFather produces $X$ and $Y$ gametes; mother produces only $X$ gametes.\nFusion can give either $XX$ (female) or $XY$ (male).\nThus, there is $50\\%$ chance of female child and $50\\%$ chance of male child.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "$X$ is larger than $Y$; mismatched pair is $XY$ in males.",
+      "marks": 1
+     },
+     {
+      "text": "Human beings have one pair of sex chromosomes; perfect pair $XX$ is in females.",
+      "marks": 1
+     },
+     {
+      "text": "Examples such as turtles and snails show sex may depend on environment or life history, not only genes.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying males have perfect pair $XY$.",
+    "Confusing sex chromosomes with autosomes."
+   ],
+   "alternative": {
+    "stem": "Draw a flow chart to show that sex is determined genetically in human beings.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Father is $XY$ and mother is $XX$.\nFather produces $X$ and $Y$ gametes; mother produces only $X$ gametes.\nFusion can give either $XX$ (female) or $XY$ (male).\nThus, there is $50\\%$ chance of female child and $50\\%$ chance of male child.",
+    "markingPoints": [
+     {
+      "text": "Father $XY$ and mother $XX$ shown correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Gamete formation and fusion leading to $XX$ and $XY$ shown correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Equal probability of male and female offspring shown.",
+      "marks": 1
+     }
+    ]
+   }
+  }
+ ]
+}
