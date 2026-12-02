@@ -19,6 +19,7 @@ import { Plan } from '../features/Plan';
 import { Parent } from '../features/Parent';
 import { SettingsPage } from '../features/Settings';
 import { StudyTimer } from '../features/StudyTimer';
+import { Doubts } from '../features/Doubts';
 
 export const NAV = [
   { to: '/', idx: '01', label: 'Today' },
@@ -31,6 +32,7 @@ export const NAV = [
   { to: '/plan', idx: '08', label: 'Study plan' },
   { to: '/parent', idx: '09', label: 'Parent' },
   { to: '/settings', idx: '10', label: 'Settings' },
+  { to: '/doubts', idx: '11', label: 'Ask a doubt' },
 ];
 
 function Shell() {
@@ -98,9 +100,13 @@ function Shell() {
           <Route path="/plan" element={<Plan />} />
           <Route path="/parent" element={<Parent />} />
           <Route path="/settings" element={<SettingsPage />} />
+          <Route path="/doubts" element={<Doubts />} />
           <Route path="*" element={<Today />} />
         </Routes>
       </main>
+      {!exam && !loc.pathname.startsWith('/doubts') && !loc.pathname.startsWith('/mark/') && (
+        <NavLink to="/doubts" className="fab no-print" aria-label="Ask a doubt">Ask a doubt</NavLink>
+      )}
       {palette && <Palette onClose={() => setPalette(false)} go={(to) => { setPalette(false); nav(to); }} />}
     </div>
   );

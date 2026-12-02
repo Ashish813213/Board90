@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie';
-import type { ActivityEvent, Attempt, Mastery, Paper, PlanDay, Response, Settings, StudySession } from './types';
+import type { ActivityEvent, Attempt, DoubtThread, Mastery, Paper, PlanDay, Response, Settings, StudySession } from './types';
 import { examConfig } from './content';
 
 export class Board90DB extends Dexie {
@@ -11,6 +11,7 @@ export class Board90DB extends Dexie {
   plan!: Table<PlanDay, string>;
   sessions!: Table<StudySession, string>;
   events!: Table<ActivityEvent, string>;
+  doubts!: Table<DoubtThread, string>;
 
   constructor() {
     super('board90');
@@ -24,6 +25,7 @@ export class Board90DB extends Dexie {
       sessions: 'id, date, subjectId, start',
       events: 'id, at, date, kind, subjectId',
     });
+    this.version(2).stores({ doubts: 'id, updatedAt, subjectId, chapterId' });
   }
 }
 
@@ -65,7 +67,7 @@ export async function logEvent(e: Omit<ActivityEvent, 'id' | 'at' | 'date'>) {
   await db.events.add({ id: uid(), at: Date.now(), date: todayISO(), ...e });
 }
 
-const USER_TABLES = ['settings', 'papers', 'attempts', 'responses', 'mastery', 'plan', 'sessions', 'events'] as const;
+const USER_TABLES = ['settings', 'papers', 'attempts', 'responses', 'mastery', 'plan', 'sessions', 'events', 'doubts'] as const;
 
 export async function exportBackup(): Promise<string> {
   const out: Record<string, unknown> = { app: 'board90', version: 1, exportedAt: new Date().toISOString() };
@@ -78,8 +80,10 @@ export async function importBackup(json: string) {
   if (data.app !== 'board90') throw new Error('Not a Board90 backup file');
   await db.transaction('rw', USER_TABLES.map((t) => db.table(t)), async () => {
     for (const t of USER_TABLES) {
+      // Older backups have no 'doubts' table: keep the device's doubts rather than wiping them.
+      if (!Array.isArray(data[t])) continue;
       await db.table(t).clear();
-      if (Array.isArray(data[t])) await db.table(t).bulkPut(data[t]);
+      await db.table(t).bulkPut(data[t]);
     }
   });
 }

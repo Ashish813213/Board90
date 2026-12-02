@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DEFAULT_MODEL, openaiChat, runTask } from './tasks.mjs';
+import { DEFAULT_MODEL, openaiChat, runTask, transcribeAudio } from './tasks.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const MODEL = process.env.BOARD90_MODEL || DEFAULT_MODEL;
@@ -37,5 +37,10 @@ async function chat(messages, json = false) {
 /** Fixed tasks only, no free passthrough of prompts. */
 export async function handleAI(req) {
   if (req?.task === 'status') return { ok: !!readKey(), model: MODEL };
+  if (req?.task === 'transcribe') {
+    const key = readKey();
+    if (!key) throw new Error('AI is not configured: add OPENAI_API_KEY to .env');
+    return transcribeAudio(key, req.payload?.audio);
+  }
   return runTask(req, chat);
 }

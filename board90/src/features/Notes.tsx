@@ -78,7 +78,8 @@ export function ChapterNote() {
       <div className="row no-print" style={{ marginBottom: 40 }}>
         <Link className="btn" to={`/tests?chapter=${ch.id}`}>Take chapter test</Link>
         <Link className="btn secondary" to={`/bank?chapter=${ch.id}`}>{pyqs.length} past questions</Link>
-        <button className="btn secondary" onClick={() => setAskOpen((v) => !v)}>Ask the tutor</button>
+        <Link className="btn secondary" to={`/doubts?chapter=${ch.id}`}>Ask a doubt</Link>
+        <button className="btn link" onClick={() => setAskOpen((v) => !v)}>Quick question</button>
         <button className="btn link" onClick={() => printPage(`${ch.title}.pdf`)}>Print</button>
       </div>
       {askOpen && <AskTutor context={`${ch.title} (${subjectById.get(subjectId)?.name})\n${note?.sections.find((s) => s.kind === 'concept')?.body.slice(0, 3000) ?? ''}`} />}

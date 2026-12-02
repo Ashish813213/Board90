@@ -95,3 +95,16 @@ export interface Settings {
   planStart: string;
   onboarded: boolean;
 }
+
+export type DoubtMode = 'full' | 'hint';
+export interface DoubtMessage {
+  id: string; role: 'user' | 'assistant'; text: string; at: number;
+  images?: string[]; viaVoice?: boolean; mode?: DoubtMode;
+  chapterId?: string | null; followUps?: string[]; error?: string;
+}
+export interface DoubtThread {
+  id: string; title: string; subjectId: SubjectId | null; chapterId: string | null;
+  createdAt: number; updatedAt: number; context?: string; messages: DoubtMessage[];
+  /** true while the tutor is answering (survives navigation) */
+  pending?: boolean;
+}

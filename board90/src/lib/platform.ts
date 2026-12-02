@@ -1,6 +1,6 @@
 // Bridge to Electron (window.board90), the Android app (Capacitor) and plain-browser fallbacks.
 import { Capacitor } from '@capacitor/core';
-import { DEFAULT_MODEL, openaiChat, runTask } from '../../server/tasks.mjs';
+import { DEFAULT_MODEL, openaiChat, runTask, transcribeAudio } from '../../server/tasks.mjs';
 
 interface Bridge {
   printToPDF(name?: string): Promise<string | null>;
@@ -82,7 +82,12 @@ export async function ai<T = any>(task: string, payload: unknown = {}): Promise<
     const key = getDeviceKey();
     if (task === 'status') out = { ok: !!key, model: DEFAULT_MODEL };
     else if (!key) out = { error: 'AI is off: add your OpenAI key in Settings' };
-    else out = await runTask({ task, payload }, (m, json) => openaiChat(key, DEFAULT_MODEL, m, json)).catch((e) => ({ error: String(e.message || e) }));
+    else if (task === 'transcribe') {
+      // Multipart upload: use the WebView's own fetch, not Capacitor's patched one (OpenAI allows CORS).
+      const w = window as unknown as { CapacitorWebFetch?: typeof fetch };
+      const webFetch = (w.CapacitorWebFetch ?? fetch).bind(window);
+      out = await transcribeAudio(key, (payload as { audio?: string })?.audio ?? '', webFetch).catch((e) => ({ error: String(e.message || e) }));
+    } else out = await runTask({ task, payload }, (m, json) => openaiChat(key, DEFAULT_MODEL, m, json)).catch((e) => ({ error: String(e.message || e) }));
   } else {
     const r = await fetch('./api/ai', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ task, payload }) });
     out = await r.json().catch(() => ({ error: `AI unavailable (${r.status})` }));

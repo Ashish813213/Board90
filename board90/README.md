@@ -14,6 +14,7 @@ An offline-first study app, available as an Electron desktop app and a web app f
 | 08 | Study plan | Planned backwards from the exam dates within your daily minutes. Phases, spaced revision, weekend mocks, buffer days, replan with a diff of what changed |
 | 09 | Parent | PIN-protected marking, results, study hours, backup and restore |
 | 10 | Settings | Exam dates, subjects, theme, target, internal marks, AI status |
+| 11 | Ask a doubt | AI doubt solver: typed, photo or voice questions, hint or full explanation, linked chapter and similar board questions |
 
 ## Run it
 
@@ -28,6 +29,36 @@ npm test               # engine unit tests
 ```
 
 **AI key:** put `OPENAI_API_KEY=...` in `../.env` or `board90/.env`. The key is only read server-side (Vite dev server, `server/serve.mjs`, or the Electron main process) and is never bundled into the browser code. For the installed desktop app, put the `.env` in `%APPDATA%/Board90/`. The model defaults to `gpt-5.4-mini`; override it with `BOARD90_MODEL`.
+
+## Ask a doubt (11)
+
+An AI doubt solver, on its own screen and behind the floating **Ask a doubt** button on every screen except during an exam.
+
+**Three ways to ask:**
+- **Type it:** English, Hindi or Hinglish.
+- **Photo:** a textbook question, a worksheet, or the student's own working. Up to 4 photos. The tutor finds the first mistake.
+- **Voice:** record up to 2 minutes. The app transcribes it so the student can check the words before sending.
+
+**Two modes:**
+- **Explain:** a full, CBSE-style step-by-step answer.
+- **Hint only:** just the next step and a guiding question.
+
+**Each answer comes with:**
+- the chapter it belongs to, linking to its notes and to "Practise this chapter";
+- 2–3 suggested follow-up questions;
+- the most similar past board questions from the question bank, with model answers.
+
+**Shortcuts:** chapter notes → **Ask a doubt** and result → **Ask a doubt about this question** open it with that chapter or question as context.
+
+**Saved:** doubts are stored on the device (Dexie table `doubts`) and included in backups.
+
+**Voice on each platform:**
+| Where | How voice works |
+|---|---|
+| Android app, desktop app, `localhost` | Live microphone recording |
+| Plain-http LAN address | Opens the phone's own recorder (browsers block the mic on non-https pages). m4a, mp3, webm, ogg and wav all work |
+
+**Transcription model:** `gpt-4o-mini-transcribe`, falling back to `whisper-1`.
 
 ## Share on your home Wi-Fi (LAN)
 

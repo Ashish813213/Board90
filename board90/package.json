@@ -1,7 +1,7 @@
 {
   "name": "board90",
   "productName": "Board90",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "CBSE Class 10 exam prep: notes, tests, predicted papers, analysis, growth tracking and study plan.",
   "main": "electron/main.cjs",

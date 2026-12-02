@@ -127,6 +127,7 @@ export function ReviewPanel({ r }: { r: Response }) {
           } catch (e) { setErr((e as Error).message); }
           setBusy(false);
         }}>{busy ? 'Thinking…' : 'Explain my mistake (AI)'}</button>
+        <Link className="btn link small" style={{ marginLeft: 16 }} to={`/doubts?q=${encodeURIComponent(q.id)}`}>Still confused? Ask a doubt</Link>
         {err && <p className="small accent">{err}</p>}
         {exp && <div style={{ marginTop: 16 }}><Markdown text={exp} /></div>}
       </div>
@@ -182,6 +183,7 @@ function AnswerRow({ r, n }: { r: Response; n: number }) {
         <div style={{ borderLeft: '3px solid var(--rule-strong)', paddingLeft: 16 }}>
           <div className="label" style={{ marginBottom: 8 }}>Correct answer</div>
           <Solution q={q} alt={alt} />
+          <Link className="btn link small no-print" style={{ marginTop: 8, display: 'inline-block' }} to={`/doubts?q=${encodeURIComponent(q.id)}`}>Ask a doubt about this question</Link>
         </div>
       </div>
     </details>
