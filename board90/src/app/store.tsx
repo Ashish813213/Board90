@@ -20,7 +20,8 @@ const TIMER_KEY = 'board90.timer';
 
 export function AppProvider({ children }: { children: ReactNode }) {
   const stored = useLiveQuery(() => db.settings.get('settings'), []);
-  const settings: Settings = { ...defaultSettings(), ...(stored ?? {}) };
+  const base = defaultSettings();
+  const settings: Settings = { ...base, ...(stored ?? {}), examDates: { ...base.examDates, ...(stored?.examDates ?? {}) } };
   useEffect(() => { void getSettings(); }, []);
   const [msg, setMsg] = useState<string | null>(null);
   const [parentUnlocked, setParentUnlocked] = useState(false);

@@ -94,6 +94,8 @@ export interface Settings {
   targetPercent: number;
   planStart: string;
   onboarded: boolean;
+  /** Subjects the app has already switched on automatically once (so removing them later sticks). */
+  autoAdded?: string[];
 }
 
 export type DoubtMode = 'full' | 'hint';

@@ -158,6 +158,18 @@ export async function toggleTask(date: string, taskId: string) {
   if (t.done) await logEvent({ kind: 'task_done', subjectId: t.subjectId, refId: t.id, detail: t.title, minutes: t.estMin });
 }
 
+/** One-time upgrade: switch French on for existing profiles (it is the second language), then rebuild the plan. */
+export async function ensureFrench() {
+  const s = await getSettings();
+  if (s.autoAdded?.includes('french') || !subjects.some((x) => x.id === 'french')) return;
+  const add = !s.subjects.includes('french');
+  await db.settings.update('settings', {
+    autoAdded: [...(s.autoAdded ?? []), 'french'],
+    ...(add ? { subjects: [...s.subjects, 'french'], secondLanguage: 'french' as const } : {}),
+  });
+  if (add && s.onboarded) await generatePlan();
+}
+
 export async function saveSettings(patch: Partial<Settings>) {
   await getSettings();
   await db.settings.update('settings', patch);

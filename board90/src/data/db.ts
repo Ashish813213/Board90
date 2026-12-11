@@ -42,10 +42,10 @@ export function defaultSettings(): Settings {
     id: 'settings',
     studentName: '',
     examDates: { ...examConfig.examDates },
-    subjects: ['maths', 'science', 'english', 'sst'],
+    subjects: ['maths', 'science', 'english', 'sst', 'french'],
     dailyMinutes: { weekday: 180, weekend: 300 },
     mathsLevel: 'standard',
-    secondLanguage: 'hindi',
+    secondLanguage: 'french',
     parentPin: null,
     theme: 'system',
     internalMarks: 19,
@@ -57,7 +57,12 @@ export function defaultSettings(): Settings {
 
 export async function getSettings(): Promise<Settings> {
   const s = await db.settings.get('settings');
-  if (s) return { ...defaultSettings(), ...s };
+  if (s) {
+    // Profiles saved before a subject existed lack its exam date; fill gaps from the config (user edits win).
+    const examDates = { ...examConfig.examDates, ...s.examDates };
+    if (Object.keys(examDates).length !== Object.keys(s.examDates ?? {}).length) await db.settings.update('settings', { examDates });
+    return { ...defaultSettings(), ...s, examDates };
+  }
   const d = defaultSettings();
   await db.settings.put(d);
   return d;
