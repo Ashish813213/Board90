@@ -1,0 +1,1792 @@
+{
+ "subjectId": "science",
+ "year": 2026,
+ "title": "CBSE Sample Paper 2025-26 (official answers)",
+ "statedQuestionCount": 39,
+ "statedMaxMarks": 80,
+ "kind": "sqp",
+ "session": "2025-26",
+ "officialScheme": "MS_sample_2025_26.pdf",
+ "questions": [
+  {
+   "id": "science-sqp2025_26-q1",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Modes of nutrition",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Select the group in which all organisms have the same mode of nutrition.",
+   "options": [
+    "Cuscuta, yeast, legumes, leeches and tapeworm",
+    "Cactus, ticks, lice, leeches and cow",
+    "Cuscuta, ticks, lice, leeches and tapeworm",
+    "Cactus, grass, lice, lion and tapeworm"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "All the organisms in option C are parasites.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies option C as correct because all listed organisms are parasitic.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing option A because yeast is also heterotrophic, ignoring that legumes are autotrophs",
+    "Confusing saprophytic nutrition of yeast with parasitism"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q2",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Anaerobic respiration in muscles",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following options indicates the products formed after breakdown of the glucose in our muscle cells when there is lack of oxygen?",
+   "options": [
+    "Ethanol + carbon dioxide + Energy",
+    "Lactic acid + Energy",
+    "Lactic acid + carbon monoxide + Energy",
+    "Carbon dioxide + Water + Energy"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "In the absence of oxygen in muscle cells, glucose breaks down into lactic acid and releases energy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Marks option B: lactic acid + energy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing ethanol and carbon dioxide, which occurs in yeast not muscle cells",
+    "Mentioning carbon dioxide and water, which is aerobic respiration"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q3",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Functions of hindbrain and midbrain",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following is a correct combination of function and part of the brain?",
+   "options": [
+    "Posture and balance: Cerebrum",
+    "Salivation: Medulla in midbrain",
+    "Hunger: Pons in hindbrain",
+    "Blood pressure: Medulla in hindbrain"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Blood pressure is controlled by the medulla oblongata in the hindbrain.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option D.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing medulla with midbrain",
+    "Attributing posture and balance to cerebrum"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q4",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Hormonal control of blood glucose",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The blood glucose level in a patient was very high. It may be due to inadequate secretion of:",
+   "options": [
+    "growth hormone from pituitary gland",
+    "oestrogen from ovary",
+    "insulin from pituitary gland",
+    "insulin from pancreas"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "High blood glucose level may be due to insufficient insulin secretion by the pancreas.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies insulin from pancreas.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing pituitary gland as source of insulin",
+    "Confusing insulin with growth hormone"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q5",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Mendelian inheritance in rabbits",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In a cross between black furred rabbit (B) and white furred rabbit (b), all offspring were found to have black fur. What can be inferred about the genetic makeup of the parent rabbits?",
+   "options": [
+    "BB × bb",
+    "Bb × Bb",
+    "Bb × bb",
+    "bb × bb"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "For all offspring to be black, the black parent must be homozygous dominant and the white parent homozygous recessive: $BB \\times bb$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Chooses $BB \\times bb$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing heterozygous black parent and predicting a 3:1 ratio",
+    "Ignoring that all offspring are black"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q6",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Ozone layer and ozone depletion",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which are the correct statements related to ozone?\n(i) Ozone layer helps in increasing the UV radiations reaching earth.\n(ii) Ozone is a deadly poison.\n(iii) Ozone layer shields the earth from UV radiations.\n(iv) Ozone layer prevents UV rays which cause skin cancer.\n(v) Ozone is formed with the help of Chloroflurocarbons.",
+   "options": [
+    "(i), (ii), (iii)",
+    "(ii), (iii), (iv)",
+    "(iii), (iv), (v)",
+    "(i), (iv), (v)"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Statements (ii), (iii) and (iv) are correct.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option B.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming ozone layer increases UV radiation",
+    "Thinking CFCs form ozone instead of destroying it"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q7",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Non-biodegradable substances",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following human activities has resulted in an increase of non-biodegradable substances?",
+   "options": [
+    "Organic farming",
+    "Increase in tree plantation",
+    "Use of plastic as packaging material",
+    "Composting of kitchen waste"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Use of plastic as packaging material increases non-biodegradable waste.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option C.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing composting, which reduces waste",
+    "Confusing organic farming with plastic use"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q8",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Gene controls enzyme/protein",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 8,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): Tallness of a pea plant is controlled by an enzyme.\nReason (R): The gene for that enzyme makes proteins which help the plant to be tall.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, and R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Tallness is controlled by a gene that codes for an enzyme. The enzyme helps in the formation of protein needed for plant height, so both statements are true and R explains A.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Both assertion and reason are true.",
+      "marks": 1
+     },
+     {
+      "text": "Reason correctly explains how genes control tallness through proteins/enzymes.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying genes directly make the trait without proteins",
+    "Marking the reason as false"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q9",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Biomagnification and trophic level",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 9,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): Vulture will always have the least amount of pesticides in a food chain.\nReason (R): Vulture occupies the last trophic level and it gets only 10% of energy of the previous trophic level.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, and R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The assertion is false because pesticides biomagnify and the top trophic level generally has the maximum concentration. The reason is true in terms of energy transfer.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion is false due to biomagnification.",
+      "marks": 0
+     },
+     {
+      "text": "Reason is true because only about 10% energy is transferred at each trophic level.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming top consumers always have the least pesticides",
+    "Mixing up energy transfer and pesticide concentration"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q10",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Excretion in plants",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 10,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Unlike animals, plants do not have any excretory products as they do not eat food. Comment upon the statement with justification.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The statement is wrong. Plants do produce excretory products, but they remove them differently from animals. For example, oxygen is removed through stomata, excess water is removed by transpiration, and other wastes are stored in vacuoles or in dead tissues as resins and gums, or removed when old leaves fall.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that the statement is गलत/wrong.",
+      "marks": 1
+     },
+     {
+      "text": "Explains any one or two methods of excretion in plants such as stomata, vacuoles, resins/gums, falling leaves, transpiration.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that plants have no wastes",
+    "Mentioning only one excretory method without explanation"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q11",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Circulation in fish and humans OR transport in plants",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 11,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Students to attempt either option A or B.\n\nA. How many chambers are there in the heart of the following organisms? How is mixing of oxygenated and deoxygenated blood prevented in their body?\n(i) Fishes\n(ii) Humans\n\nOR\n\nB. Explain the mechanism by which the water is transported in plants?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. (i) Fish have a two-chambered heart. Blood flows from the heart to the gills for oxygenation and then directly to the body, so there is no mixing inside a four-chambered heart. (ii) Humans have a four-chambered heart. The septum separates the right and left sides of the heart and prevents mixing of oxygenated and deoxygenated blood.\n\nOR\n\nB. Water is transported through xylem in an upward direction. Transpiration from leaves creates transpiration pull, and roots actively absorb ions which cause water to move into root xylem by osmosis. This continuous pull lifts water to the stem and leaves.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Fish: two chambers and single circulation/direct flow prevents mixing.",
+      "marks": 1
+     },
+     {
+      "text": "Humans: four chambers and septum prevents mixing.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing fish have four chambers",
+    "Saying xylem transport is both upward and downward"
+   ],
+   "alternative": {
+    "stem": "Explain the mechanism by which the water is transported in plants.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Water is transported through xylem vessels and tracheids. Transpiration from leaves causes a transpiration pull that lifts water upward. Root pressure and active absorption of ions also help water enter the xylem and move to the aerial parts of the plant.",
+    "markingPoints": [
+     {
+      "text": "Mentions xylem as conducting tissue.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions transpiration pull/root pressure/osmosis as mechanism.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2025_26-q12",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Food web in ecosystem",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 12,
+    "section": "A"
+   },
+   "type": "case",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "About 100 acres of forest land was declared as Natural reserve park. The following organisms were predominant in the Natural reserve park: rabbit, frog, grass, fish, fox, water insects, zebra, peacock, snake, trees, bird, owl, insects, tiger, vulture, duck.\nCreate a food web comprising two separate food chains with different producers by using the above data.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two possible food chains are:\n- Tree $\\rightarrow$ zebra $\\rightarrow$ tiger\n- Grass $\\rightarrow$ rabbit $\\rightarrow$ fox\nThese can be joined to form a food web by connecting common consumers such as zebra, rabbit, fox, tiger, owl, snake, peacock, etc., according to prey-predator relations.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Forms at least two valid food chains with different producers.",
+      "marks": 1
+     },
+     {
+      "text": "Shows proper trophic order with arrows from food to consumer.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Placing arrows in the wrong direction",
+    "Using organisms in impossible feeding relationships"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q13",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Transmission of nerve impulse",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 13,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Draw and explain how the nerve cells help in transmission of impulses.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A nerve cell receives information at the dendritic tip. This triggers a chemical reaction that creates an electrical impulse. The impulse travels from dendrite to cell body and then along the axon to its end. At the axon terminal, chemicals are released into the synapse. These chemicals start a new electrical impulse in the dendrite of the next neuron. Thus impulses pass from one neuron to another.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Impulse received at dendrite and converted to electrical signal.",
+      "marks": 1
+     },
+     {
+      "text": "Signal travels through cell body and axon to axon terminal.",
+      "marks": 1
+     },
+     {
+      "text": "Neurotransmitters cross synapse and start impulse in next neuron.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying impulse jumps directly without synapse",
+    "Not mentioning dendrite, axon and synapse"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q14",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Dihybrid cross",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 14,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In a genetic experiment, plants with pure round green seeds (RRyy) were crossed with plants with wrinkled yellow seeds (rrYY).\n(i) Show the gametes formed when F1 was self-pollinated.\n(ii) A total of 144 seeds were produced which developed into saplings. Show the ratio in which these traits are independently inherited in these 144 saplings.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Cross: $RRyy \\times rrYY$ gives F1 plants with genotype $RrYy$.\n(i) On self-pollination, the F1 forms four types of gametes: $RY$, $Ry$, $rY$, $ry$.\n(ii) The phenotypic ratio in a dihybrid cross is $9:3:3:1$.\nOut of 144 saplings:\n- Tall round? Here traits are round/yellow etc. The ratio remains $9:3:3:1$ for the four combinations.\nSo the numbers are $81, 27, 27, 9$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct gametes of F1: $RY$, $Ry$, $rY$, $ry$.",
+      "marks": 1
+     },
+     {
+      "text": "States independent assortment gives $9:3:3:1$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculates numbers out of 144 as $81,27,27,9$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only two gametes",
+    "Using monohybrid ratio $3:1$"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q15",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Digestion of proteins, starch and fats",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 15,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Neha consumed boiled sweet potatoes and boiled eggs for breakfast. Help her to understand some steps in the process of digestion of the food taken by her by answering the questions given below.\nAttempt either subpart A or B.\nA. Which of these food items is rich in proteins? In which part of the alimentary canal is the digestion of this component initiated? Name the enzymes, conditions required and the glands associated with the digestion here.\nOR\nB. Which of these food items contains fats? How is it digested?\nC. Which of these food items is rich in starch? How is its digestion initiated?\nD. The figure given below represents parts of the human alimentary canal. Which of these parts will have the maximum amount of digested food as soon as the process of digestion is completed?",
+   "options": null,
+   "correctOption": null,
+   "figure": "Human alimentary canal diagram with labels: L near mouth/buccal cavity, M on oesophagus, N on stomach, O on small intestine, P on large intestine/rectum region.",
+   "modelAnswer": "Eggs are rich in proteins. Protein digestion is initiated in the stomach. Gastric glands in the stomach wall secrete hydrochloric acid, pepsin and mucus. HCl provides an acidic medium for pepsin to act.\n\nOR\n\nEggs contain fats. Bile juice from the liver emulsifies fats into smaller droplets. Then pancreatic lipase digests the emulsified fats.\n\nSweet potatoes are rich in starch. Starch digestion starts in the mouth by salivary amylase present in saliva secreted by salivary glands.\n\nThe small intestine will have the maximum amount of digested food because digestion is completed there.\n\nFor the figure, the part with maximum digested food is the small intestine, labelled O.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies eggs as protein-rich or fats depending on the chosen alternative.",
+      "marks": 1
+     },
+     {
+      "text": "Names correct site of initiation and relevant enzyme(s)/condition(s)/glands.",
+      "marks": 2
+     },
+     {
+      "text": "Identifies sweet potato as starch-rich and salivary amylase in mouth.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying protein digestion starts in the mouth",
+    "Confusing bile with an enzyme",
+    "Choosing the stomach instead of small intestine as final site of maximum digested food"
+   ],
+   "alternative": {
+    "stem": "Which of these food items contains fats? How is it digested?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Eggs contain fats. Bile juice emulsifies fats into tiny droplets, increasing surface area. Then lipase from the pancreas digests the fats into fatty acids and glycerol.",
+    "markingPoints": [
+     {
+      "text": "Identifies eggs as containing fats.",
+      "marks": 1
+     },
+     {
+      "text": "States that bile juice emulsifies fats into tiny droplets.",
+      "marks": 1
+     },
+     {
+      "text": "States that emulsification increases surface area.",
+      "marks": 1
+     },
+     {
+      "text": "States that lipase from the pancreas digests the fats into fatty acids and glycerol.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2025_26-q16",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Asexual reproduction and fertilisation",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 16,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Attempt either option A or B.\nA. Puneet wanted to grow banana plants.\n(i) Based on your knowledge on plant reproduction should he opt for seeds or any alternate method of reproduction. Justify your answer.\n(ii) Offsprings of a banana plant usually show very little variation. What causes variation and are variations good or bad? Justify.\nOR\nB. Annie was conducting research on the number of fruits produced by watermelon under different conditions. She grew 25 watermelon plants each in both glass house A and B. She introduced pollinators in glass house A only.\n(i) What difference will she observe in the number of fruits produced in the two glass houses? Explain with reason.\n(ii) List 3 changes that will occur in a flower once it gets fertilized.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. Puneet should opt for vegetative propagation rather than seeds because banana plants usually do not produce viable seeds. Vegetative propagation gives new plants faster and preserves desirable characters.\n(ii) Variation is caused by errors in DNA copying and recombination. Variation is beneficial because it helps some individuals survive unfavourable conditions, but it can also be harmful if the new variant is less fit.\n\nOR\n\nB. Glass house A will produce more fruits because pollinators help in pollination and hence fertilisation. In glass house B, fewer fruits will form because pollination chances are lower.\n(ii) After fertilisation: ovule becomes seed, ovary develops into fruit, and petals/sepals/stigma/style/stamens usually wither and fall off.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Banana: chooses vegetative propagation, not seeds, with justification.",
+      "marks": 1
+     },
+     {
+      "text": "Explains variation due to DNA copying errors/recombination.",
+      "marks": 1
+     },
+     {
+      "text": "Judges variation as useful and/or harmful with reason.",
+      "marks": 1
+     },
+     {
+      "text": "Watermelon: pollinators increase fruits via pollination/fertilisation OR lists changes after fertilisation.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Suggesting seed propagation for banana",
+    "Saying variation is always bad",
+    "Confusing pollination with fertilisation"
+   ],
+   "alternative": {
+    "stem": "Annie was conducting research on the number of fruits produced by watermelon under different conditions. She grew 25 watermelon plants each in both glass house A and B. She introduced pollinators in glass house A only.\n(i) What difference will she observe in the number of fruits produced in the two glass houses? Explain with reason.\n(ii) List 3 changes that will occur in a flower once it gets fertilized.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Glass house A will produce more fruits because pollinators aid pollination and fertilisation. Glass house B will produce fewer fruits.\nThree changes after fertilisation are: ovule becomes seed, ovary becomes fruit, and floral parts such as petals, sepals, stamens, style and stigma wither and fall off.",
+    "markingPoints": [
+     {
+      "text": "States more fruits in A than B with reason.",
+      "marks": 2
+     },
+     {
+      "text": "Lists three post-fertilisation changes.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2025_26-q17",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Redox reaction and balancing equations",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 17,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following equations represent redox reactions and what are the values for ‘p’ and ‘q’ in these equations?\nEquation 1: $Fe_2O_3(s) + 2Al(s) \\rightarrow Al_2O_3(s) + pFe(l) + heat$\nEquation 2: $2C_4H_{10}(g) + 13O_2(g) \\rightarrow 8CO_2(g) + qH_2O(g)$",
+   "options": [
+    "Only equation 1 is a redox reaction, p = 1 and q = 3",
+    "Both equations 1 and 2 are redox reactions, p = 2 and q = 4",
+    "Only equation 2 is a redox reaction, p = 2 and q = 10",
+    "Both equations 1 and 2 are redox reactions, p = 2 and q = 10"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Both equations are redox reactions. Balancing gives $p=2$ and $q=10$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option D.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Balancing only one equation",
+    "Writing $q=4$ for butane combustion"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q18",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Amphoteric oxides",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 18,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Four statements about the reactions of oxides with dilute hydrochloric acid and aqueous sodium hydroxide are listed.\nI. Aluminium oxide reacts with both dilute hydrochloric acid and aqueous sodium hydroxide.\nII. Calcium oxide reacts with dilute hydrochloric acid and aqueous sodium hydroxide.\nIII. Zinc oxide reacts with both dilute hydrochloric acid and aqueous sodium hydroxide.\nIV. Sulphur dioxide does not react with either dilute hydrochloric acid or aqueous sodium hydroxide.\nWhich statements are correct?",
+   "options": [
+    "I and II",
+    "I and III",
+    "II and IV",
+    "III and IV"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Aluminium oxide and zinc oxide are amphoteric and react with both acids and bases. Calcium oxide is basic and sulphur dioxide is acidic, so the correct statements are I and III.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option B.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking calcium oxide reacts with sodium hydroxide",
+    "Not knowing amphoteric oxides"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q19",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Displacement reactions",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 19,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "An iron nail is added to each of the two test tubes ‘P’ and ‘Q’ containing aqueous copper(II) sulphate and aqueous silver nitrate respectively. Which of the following observation is correct?",
+   "options": [
+    "In test tube ‘P’ iron nail is coated with a blue coating and in test tube ‘Q’ there is no reaction.",
+    "Iron nail is coated with a brown coating in test tube ‘P’ and silver coating in test tube ‘Q’.",
+    "There is no reaction in either of the test tubes ‘P’ or ‘Q’.",
+    "There is no reaction in test tube ‘P’ but a silver coating on iron nail is seen in test tube ‘Q’."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Iron displaces copper from copper sulphate, giving a brown copper coating. It also displaces silver from silver nitrate, giving a silver coating.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option B.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying no reaction with copper sulphate",
+    "Confusing copper and silver coatings"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q20",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Indicators",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 20,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Methyl orange is added to dilute hydrochloric acid and to aqueous sodium hydroxide. What is the colour of the methyl orange in each solution?\nSample colour in dilute hydrochloric acid / colour in aqueous sodium hydroxide",
+   "options": [
+    "Orange / Red",
+    "Red / Yellow",
+    "Red / Orange",
+    "Yellow / Red"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Methyl orange turns red in acid and yellow in base.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Chooses red in HCl and yellow in NaOH.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing the colours",
+    "Confusing methyl orange with phenolphthalein"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q21",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "pH and strength of solutions",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 21,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following substances when dissolved in equal volume of water, will have the highest pH value?",
+   "options": [
+    "Sulphuric acid",
+    "Acetic acid",
+    "Magnesium hydroxide",
+    "Sodium hydroxide"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Sodium hydroxide is a strong base and gives the highest pH among the options.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects sodium hydroxide.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing magnesium hydroxide because it is a base but weaker than NaOH",
+    "Confusing pH with concentration"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q22",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Carbon dioxide and lime water",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 22,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "When excess of carbon dioxide is passed through lime water, the milkiness disappears because",
+   "options": [
+    "water soluble calcium carbonate converts to water soluble calcium bicarbonate.",
+    "insoluble calcium carbonate converts to water soluble calcium bicarbonate.",
+    "water soluble calcium carbonate converts to insoluble calcium bicarbonate.",
+    "insoluble calcium carbonate converts to insoluble calcium bicarbonate."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Excess $CO_2$ converts insoluble calcium carbonate into soluble calcium bicarbonate, so milkiness disappears.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option B.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying calcium carbonate is water soluble",
+    "Using calcium carbonate and bicarbonate interchangeably"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q23",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Double displacement and precipitation",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 23,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the reaction of aqueous solution of barium chloride with aqueous solution of sodium sulphate, the aqueous solution formed will be:",
+   "options": [
+    "BaCl2",
+    "BaSO4",
+    "Na2SO4",
+    "NaCl"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The reaction is $BaCl_2 + Na_2SO_4 \\rightarrow BaSO_4\\downarrow + 2NaCl$. The aqueous solution formed is sodium chloride.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies NaCl as aqueous solution formed.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing barium sulphate, which is the precipitate",
+    "Forgetting the product is 2NaCl"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q24",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Homologous series",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 24,
+    "section": "B"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): $C_4H_8$, $C_4H_6$ and $C_4H_{10}$ are members of the same homologous series.\nReason (R): $C_4H_8$, $C_4H_6$, $C_3H_4$, $C_3H_6$, $C_2H_4$, $C_2H_2$ are unsaturated hydrocarbons.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, and R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The assertion is false because these formulas belong to different homologous series. The reason is true because the listed compounds are unsaturated hydrocarbons.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion is false; compounds are not in the same homologous series.",
+      "marks": 0
+     },
+     {
+      "text": "Reason is true.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming same number of carbon atoms means same homologous series",
+    "Ignoring different general formulae"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q25",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Heat conduction in metals",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 25,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The following activity is set-up in the science lab by the teacher.\nHe clamped an aluminium wire on a stand and fixed a pin to the free end of the wire using wax. Then he heated the wire with a burner from the end where the wire is clamped. Students observed the pin fall off.\nA. If the teacher replaces aluminium wire by silver wire, will the students’ observation change? Justify your answer.\nB. Will the aluminium wire melt? Give reason for your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Metal wire clamped on stand, pin fixed with wax at free end, burner heating clamped end; pin falls when wax melts.",
+   "modelAnswer": "A. The pin will still fall off, but in less time, because silver is a better conductor of heat than aluminium.\nB. No, the aluminium wire will not melt because metals generally have high melting points; heat only melts the wax.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Silver also conducts heat and pin falls sooner.",
+      "marks": 1
+     },
+     {
+      "text": "Aluminium wire does not melt; wax melts first due to lower melting point.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying observation will not change",
+    "Saying aluminium melts before wax"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q26",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Reactivity of metals and corrosion",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 26,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Attempt either option A or B.\nA. An element ‘X’ is stored in kerosene, and cannot be extracted from its ore using a reducing agent. ‘X’ forms an ionic compound on reaction with chlorine.\n(i) Can we store ‘X’ in water? Give reason to support your answer.\n(ii) Identify element ‘X’. Name the process used and write the equation for extraction of ‘X’ from its ore.\nOR\nB. The domes of many building in Europe are made of copper. These domes now appear greenish in colour.\n(i) Why do the domes appear greenish though copper is orange-red in colour?\n(ii) In your opinion, should the copper domes be replaced by iron domes to overcome the problem of change of colour of copper domes?\n(iii) Domes used to be made from thin sheets of metals. Why did the ancient architects use copper to make domes?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. No, X cannot be stored in water because it is highly reactive and may react violently with water.\n(ii) X is sodium (potassium is also acceptable in the scheme). It is extracted by electrolytic reduction of molten sodium chloride.\nCathode: $Na^+ + e^- \\rightarrow Na$\nAnode: $2Cl^- \\rightarrow Cl_2 + 2e^-$\n\nOR\n\nB. Copper domes appear greenish due to corrosion and formation of basic copper carbonate.\n(ii) No. Iron would rust, and rust flakes off, exposing fresh iron, so the dome would not remain protected. Copper forms a protective layer.\n(iii) Copper is highly malleable, so thin sheets can be shaped into domes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States sodium is highly reactive and cannot be stored in water OR gives correct corrosion explanation.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies sodium and electrolytic extraction OR explains basic copper carbonate formation.",
+      "marks": 1
+     },
+     {
+      "text": "Gives correct equation/process or reasoning about copper's malleability/protective layer.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Naming calcium instead of sodium",
+    "Saying iron is better because it does not change colour",
+    "Forgetting electrolytic reduction"
+   ],
+   "alternative": {
+    "stem": "The domes of many building in Europe are made of copper. These domes now appear greenish in colour.\n(i) Why do the domes appear greenish though copper is orange-red in colour?\n(ii) In your opinion, should the copper domes be replaced by iron domes to overcome the problem of change of colour of copper domes?\n(iii) Domes used to be made from thin sheets of metals. Why did the ancient architects use copper to make domes?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Copper is oxidised/corroded to basic copper carbonate, which is greenish in colour. No, the domes should not be replaced by iron because iron rusts and the rust layer is not protective. Copper is malleable, so it can be beaten into thin sheets and shaped into domes.",
+    "markingPoints": [
+     {
+      "text": "Explains green colour due to basic copper carbonate.",
+      "marks": 1
+     },
+     {
+      "text": "Rejects iron due to rusting/non-protective nature.",
+      "marks": 1
+     },
+     {
+      "text": "States copper is malleable and suitable for thin sheets/domes.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2025_26-q27",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Electrolysis of water and reaction types",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 27,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Amrita electrolysed distilled water using the set-up shown in figure 1. She was expecting two gases to be evolved at the anode and cathode respectively. Suddenly, she realised that the bulb in the circuit did not glow when she used distilled water (figure 2). After this realization, she added a substance to the distilled water for electrolysis to take place. Answer the following questions based on the information given above:\nA. Which gas was she expecting to be formed at the anode and which one at the cathode respectively?\nB. Why did the bulb not glow when Amrita passed electricity through distilled water?\nC. Which substance was added by Amrita to distilled water to get the expected result?\n\nFor visually impaired students\nIdentify the type of reaction:\nA. $ZnO + C \\rightarrow Zn + CO$\nB. $ZnCO_3 \\xrightarrow{heat} ZnO + CO_2$\nC. $2Mg + O_2 \\rightarrow 2MgO + heat$",
+   "options": null,
+   "correctOption": null,
+   "figure": "Electrolysis setup with two graphite electrodes in water connected to a 6 V battery; bulb does not glow in distilled water.",
+   "modelAnswer": "A. Oxygen gas is expected at the anode and hydrogen gas at the cathode.\nB. Distilled water is a poor conductor of electricity because it does not contain enough ions, so the bulb does not glow.\nC. She added a few drops of dilute sulphuric acid or some sodium chloride to provide ions.\n\nFor visually impaired students:\nA. $ZnO + C \\rightarrow Zn + CO$ is a redox reaction.\nB. $ZnCO_3 \\xrightarrow{heat} ZnO + CO_2$ is a decomposition reaction and also endothermic.\nC. $2Mg + O_2 \\rightarrow 2MgO + heat$ is a combination reaction and exothermic.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Names oxygen at anode and hydrogen at cathode.",
+      "marks": 1
+     },
+     {
+      "text": "States distilled water does not conduct due to lack of ions.",
+      "marks": 1
+     },
+     {
+      "text": "Names added electrolyte such as dilute $H_2SO_4$ or NaCl.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing gases at anode and cathode",
+    "Saying distilled water conducts well",
+    "Naming sugar as electrolyte"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q28",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Neutralisation and indicators",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 28,
+    "section": "B"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Sara took 2 mL of dilute NaOH solution in a test tube and added two drops of phenolphthalein solution to it. The solution turned pink in colour. She added dilute $H_2SO_4$ to the above solution drop by drop until the solution in the test tube became colourless. 40 drops of dilute $H_2SO_4$ were used for the change in colour from pink to colourless. When Sara added a drop of NaOH to the solution, the colour changed back to pink again. Sara now tried the activity with different volumes of NaOH and recorded her observation in the table given below.\n\nA. If Sara used concentrated $H_2SO_4$ in place of dilute $H_2SO_4$, how many drops will be required for the change in colour to be observed? (a) 40 (b) < 40 (c) > 40 Justify your answer.\nB. Sara measured 20 drops of dilute $H_2SO_4$ and found its volume to be 1 mL. If Sara observed a change in colour of NaOH solution by using 3 mL of $H_2SO_4$, how many mL of NaOH did she add to the test tube initially?\nOR\nSara takes 10 drops of dilute $H_2SO_4$ in the test tube and adds two drops of phenolphthalein solution to it. Then she adds NaOH dropwise. Sara observes a change in colour after adding 20 drops of NaOH. What change in colour would she observe and why?\nC. Write a balanced chemical equation for the reaction taking place in the above experiment. Which of the following is true and why? The reaction is a (a) neutralisation and double displacement reaction (b) neutralisation and precipitation reaction (c) precipitation and double displacement reaction (d) neutralisation, double displacement as well as precipitation reaction.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Table shows proportional relation: 2 mL NaOH needs 20 drops acid; 3 mL needs 30 drops; 4 mL needs 40 drops.",
+   "modelAnswer": "A. Option (b) $<40$. Concentrated acid has more $H^+$ ions than dilute acid, so fewer drops are needed.\nB. 3 mL of acid equals 60 drops. From the table, 20 drops acid neutralise 2 mL NaOH, so 60 drops acid will neutralise 6 mL NaOH.\nOR: The colour will change from colourless to pink because phenolphthalein is colourless in acid and pink in a basic solution.\nC. Balanced equation: $2NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + 2H_2O$.\nThis is a neutralisation and double displacement reaction. It is not a precipitation reaction because sodium sulphate is soluble in water.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Chooses fewer than 40 drops for concentrated acid with reason.",
+      "marks": 1
+     },
+     {
+      "text": "Calculates 6 mL NaOH or gives OR colour change correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Writes balanced equation.",
+      "marks": 1
+     },
+     {
+      "text": "Identifies neutralisation and double displacement, not precipitation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying concentrated acid needs more drops",
+    "Forgetting phenolphthalein is pink in base and colourless in acid",
+    "Calling the reaction a precipitation reaction"
+   ],
+   "alternative": {
+    "stem": "Sara takes 10 drops of dilute $H_2SO_4$ in the test tube and adds two drops of phenolphthalein solution to it. Then she adds NaOH dropwise. Sara observes a change in colour after adding 20 drops of NaOH. What change in colour would she observe and why?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The colour changes from colourless to pink because phenolphthalein is colourless in acid and turns pink in a basic solution when enough NaOH is added.",
+    "markingPoints": [
+     {
+      "text": "States correct colour change: from colourless to pink.",
+      "marks": 1
+     },
+     {
+      "text": "States that phenolphthalein is colourless in acidic solution.",
+      "marks": 1
+     },
+     {
+      "text": "States that phenolphthalein turns pink in basic solution.",
+      "marks": 1
+     },
+     {
+      "text": "States that enough NaOH is added so the solution becomes basic / the acid is neutralised.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2025_26-q29",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Hydrocarbons and combustion / ionic bonding",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 29,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Attempt either option A or B.\nA. A hydrocarbon with the formula $C_xH_y$ undergoes complete combustion as shown in the following equation:\n$2C_xH_y + 9O_2 \\rightarrow 6CO_2 + 6H_2O$\n(a) What are the values of ‘x’ and ‘y’?\n(b) Give the chemical (IUPAC) name of the hydrocarbon.\n(c) Draw its electron dot structure.\n(d) Name the alcohol which on heating with conc. $H_2SO_4$ will produce the above hydrocarbon $C_xH_y$.\n(e) Write a balanced chemical equation for the reaction of $C_xH_y$ with hydrogen gas in presence of Nickel.\nOR\nB. The electronic structures of atoms P and Q are shown below. Based on the information given above, answer the following questions:\n(a) If P and Q combine to form a compound, what type of bond is formed between them?\n(b) Give the chemical formula of the compound formed.\n(c) The compound so formed is dissolved in water. Is the resultant solution acidic or basic in nature? Justify your answer.\n(d) Write the chemical equation for the reaction between ‘Q’ and ethanol.\n(e) What will be the formula of the compound formed when ‘P’ undergoes bonding with carbon?\n\nFor visually impaired students\nA. Same as above, with part (c) asking whether $C_xH_y$ is saturated or unsaturated.\nOR\nB. Oxygen can combine with both metals and non-metals. It combines with Calcium to form CaO and with carbon to form CO2. (a) What type of bond is formed between carbon and oxygen? (b) Identify the type of bond formed between Calcium and oxygen. (c) Which of the above compounds will be a good conductor of electricity in molten state and why? (d) Comment on the physical state (solid, liquid or gas) of CaO and CO2. (e) What is the valency of carbon in CO2?",
+   "options": null,
+   "correctOption": null,
+   "figure": "For option B, Bohr diagrams show P with electronic configuration $2,6$ and Q with $2,8,1$ (as represented in the figure).",
+   "modelAnswer": "A. From the combustion equation, $x=3$ and $y=6$, so the hydrocarbon is $C_3H_6$, propene.\n(c) The electron dot structure is that of propene, $CH_2=CH-CH_3$.\n(d) Propanol on heating with concentrated $H_2SO_4$ gives propene by dehydration.\n(e) The hydrogenation reaction is $C_3H_6 + H_2 \\xrightarrow{Ni} C_3H_8$.\n\nOR\n\nB. P and Q form an ionic bond.\n(b) The compound formed is $Q_2P$.\n(c) The solution is basic because metallic oxides are basic in nature.\n(d) $2C_2H_5OH + 2Q \\rightarrow 2C_2H_5OQ + H_2$.\n(e) The formula formed when P bonds with carbon is $CP_2$.\n\nFor visually impaired students:\nA. $x=3$, $y=6$; propene; unsaturated hydrocarbon; propanol; $C_3H_6 + H_2 \\xrightarrow{Ni} C_3H_8$.\nOR\nB. Covalent bond between carbon and oxygen, ionic bond between calcium and oxygen; CaO conducts in molten state because it has free ions; CaO is solid and CO2 is gas; valency of carbon in CO2 is 4.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Finds $x=3$, $y=6$ and identifies propene.",
+      "marks": 1
+     },
+     {
+      "text": "Names dehydration alcohol and hydrogenation product equation OR answers bonding questions correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Completes remaining parts correctly with appropriate formulas/reasoning.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Making the hydrocarbon propane instead of propene",
+    "Using wrong valency/formula in option B",
+    "Confusing ionic and covalent bonds"
+   ],
+   "alternative": {
+    "stem": "The electronic structures of atoms P and Q are shown below. Based on the information given above, answer the following questions:\n(a) If P and Q combine to form a compound, what type of bond is formed between them?\n(b) Give the chemical formula of the compound formed.\n(c) The compound so formed is dissolved in water. Is the resultant solution acidic or basic in nature? Justify your answer.\n(d) Write the chemical equation for the reaction between ‘Q’ and ethanol.\n(e) What will be the formula of the compound formed when ‘P’ undergoes bonding with carbon?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "P and Q form an ionic bond. The compound is $Q_2P$. On dissolving in water, it gives a basic solution because it is a metal oxide/basic compound. The reaction of Q with ethanol is $2C_2H_5OH + 2Q \\rightarrow 2C_2H_5OQ + H_2$. When P bonds with carbon, the formula formed is $CP_2$.",
+    "markingPoints": [
+     {
+      "text": "Identifies ionic bond and correct formula.",
+      "marks": 2
+     },
+     {
+      "text": "States basic nature with justification and writes ethanol reaction.",
+      "marks": 2
+     },
+     {
+      "text": "Gives correct formula with carbon.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2025_26-q30",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Reflection from curved mirrors",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 30,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Arnav was making notes and he wrote down the following statements from his understanding of reflection from curved surfaces.\nI. Concave mirrors can produce both real and virtual images depending on the position of the object.\nII. Convex mirrors always produce real, inverted images regardless of the object’s position.\nIII. In both concave and convex mirrors, the image location can be determined using the mirror formula $\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}$ where $f$ is the focal length, $v$ is the image distance, and $u$ is the object distance.\nChoose from the following the correct option that lists the correct statements about reflection from curved surfaces.",
+   "options": [
+    "I and II",
+    "I, II and III",
+    "II and III",
+    "I and III"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Statements I and III are correct. Convex mirrors do not form real inverted images.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option D.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Believing convex mirrors form real images",
+    "Accepting all three statements"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q31",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Scattering of light",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 31,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Choose the correct option from the below which explains the reason for us to perceive the day sky as blue.",
+   "options": [
+    "As sunlight passes through the atmosphere, shorter wavelengths, such as blue are scattered more than other colors.",
+    "The sky appears blue because all colors are scattered equally, but blue light is stronger and more visible to the human eye.",
+    "The blue color of the sky is due to longer wavelengths like red and orange scattering more than shorter wavelengths, making blue stand out more.",
+    "The atmosphere contains blue-colored particles that give the sky its blue appearance."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Shorter wavelengths of sunlight scatter more in the atmosphere, so the sky appears blue.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects option A.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking all colours scatter equally",
+    "Attributing blue sky to blue particles"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q32",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Convex mirror image formation",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 32,
+    "section": "C"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): A point object is placed at a distance of 26 cm from a convex mirror of focal length 26 cm. The image will not form at infinity.\nReason (R): For above given system the equation $\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}$ gives $v=\\infty$.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, and R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The assertion is true, but the reason is false. For a convex mirror, an object at $26$ cm with $f=26$ cm does not produce an image at infinity; the standard mirror sign convention does not lead to $v=\\infty$ here.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assertion is true.",
+      "marks": 0
+     },
+     {
+      "text": "Reason is false.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Applying mirror formula with wrong sign convention",
+    "Assuming any object at focal length gives image at infinity for convex mirror"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q33",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Concave lens and ray diagram",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 33,
+    "section": "C"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The above image shows the formation of an image with an optical instrument.\nA. Identify the optical instrument (shown schematically as a rectangle) in the image.\nB. What type of image is formed in this case?\nC. Based on the measurements given in the image, calculate the focal length of the instrument.\n\nFor visually impaired students\nA. Under what conditions can a convex lens form a virtual image?\nB. Why does a piece of paper catch fire if we allow sunlight to pass through a convex lens onto the paper?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A concave lens is shown as a rectangular lens symbol; object is 20 cm to the left, image is 10 cm to the left on the same side as the object; rays diverge after refraction.",
+   "modelAnswer": "A. The instrument is a concave lens.\nB. The image formed is virtual, erect and diminished.\nC. Using the lens formula, with $u=-20$ cm and $v=-10$ cm, we get $\\frac{1}{f}=\\frac{1}{v}-\\frac{1}{u}$, giving $f=-20$ cm.\n\nFor visually impaired students:\nA. A convex lens forms a virtual image when the object is placed between the lens and its focal point.\nB. A convex lens converges sunlight to its focus, concentrating energy at a small point and raising the temperature enough to ignite paper.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies concave lens.",
+      "marks": 1
+     },
+     {
+      "text": "States image is virtual, erect and diminished.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it a convex lens",
+    "Writing the image as real and inverted"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q34",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Series-parallel resistance and current",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 34,
+    "section": "C"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Attempt either option A or B.\nA. Find out the following in the electric circuit given in the figure:\n(i) Effective resistance of two 8 ohm resistors in the combination.\n(ii) Current flowing through the 4-ohm resistor\nOR\nB. Study the circuit and find out:\n(i) Current in 12 ohm resistor\n(ii) Difference in the readings of ammeter A1 and A2 if any\n\nFor visually impaired students\nA. You are given four resistors each having resistance of R ohm. Find the maximum and minimum resistance that can be made with these four resistors.\nOR\nB. A copper wire has a length L=2 m, a cross-sectional area A=0.5 mm2, and resistivity $\\rho=1.7\\times10^{-8}\\ \\Omega$m. Calculate the resistance of another wire made of the same material whose length is twice the length of the wire but has the same cross-sectional area.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Option A: 4 ohm resistor in series with two 8 ohm resistors in parallel across an 8 V source. Option B: two 24 ohm resistors in parallel, in series with a 12 ohm resistor across a 6 V source.",
+   "modelAnswer": "A. Two 8 ohm resistors in parallel give $R_p=\\frac{8\\times 8}{8+8}=4\\ \\Omega$.\nTotal resistance $=4+4=8\\ \\Omega$, so current through the 4 ohm resistor is $I=\\frac{V}{R}=\\frac{8}{8}=1\\ \\text{A}$.\n\nOR\n\nB. Two 24 ohm resistors in parallel give $R_p=12\\ \\Omega$. Total resistance is $12+12=24\\ \\Omega$. Current through the 12 ohm resistor is $I=\\frac{6}{24}=0.25\\ \\text{A}$. Ammeter A1 and A2 show the same reading because it is a series circuit after the parallel combination.\n\nFor visually impaired students:\nMaximum resistance is $4R$ when all four are in series. Minimum resistance is $\\frac{R}{4}$ when all four are in parallel.\nOR\nFor the same material and same area, resistance is directly proportional to length. Doubling the length doubles the resistance.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Finds equivalent resistance of parallel branch correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Finds current or ammeter reading correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding parallel resistors directly",
+    "Thinking series circuit current changes at A1 and A2"
+   ],
+   "alternative": {
+    "stem": "Study the circuit and find out:\n(i) Current in 12 ohm resistor\n(ii) Difference in the readings of ammeter A1 and A2 if any",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Two 24 ohm resistors in parallel combine to 12 ohm. In series with the 12 ohm resistor, total resistance is 24 ohm. Current in the 12 ohm resistor is $I=\\frac{6}{24}=0.25$ A. Ammeter A1 and A2 read the same current.",
+    "markingPoints": [
+     {
+      "text": "Calculates current as 0.25 A.",
+      "marks": 1
+     },
+     {
+      "text": "States no difference between A1 and A2.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2025_26-q35",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Defect of vision and correction",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 35,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The above image shows a corrective measure for a particular defect of vision.\n(i) Identify the defect of vision and state what kind of lens is used to correct this deficiency.\n(ii) Draw and label a ray diagram that shows the defect of vision in the above case before correction.\n\nFor visually impaired students\n(i) What is dispersion of light?\n(ii) Explain the condition under which dispersion happens?\n(iii) Give one reason that causes presbyopia.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A convex spectacle lens is placed in front of the eye so that rays from a near object converge on the retina.",
+   "modelAnswer": "(i) The defect is hypermetropia and it is corrected using a convex lens.\n(ii) Before correction, rays from a near object would focus behind the retina. The ray diagram should show the object, eye lens, and image formed behind the retina; after correction, a convex lens helps form the image on the retina.\n\nFor visually impaired students:\n(i) Dispersion of light is the splitting of white light into its constituent colours.\n(ii) Dispersion occurs when light passes through a medium in which different colours travel at different speeds, such as a prism.\n(iii) Presbyopia is caused by ageing and the loss of elasticity/power of accommodation of the eye lens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies hypermetropia and convex lens.",
+      "marks": 1
+     },
+     {
+      "text": "Explains image formation behind retina before correction / ray diagram idea.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing myopia and concave lens",
+    "Not mentioning image behind the retina"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q36",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Resistance of wire",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 36,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A student needs to make a 0.12 $\\Omega$ resistor. She has some copper wire of 0.80 mm diameter. Resistivity of copper is $1.8\\times10^{-8}\\ \\Omega$m.\n(i) Determine the cross-sectional area of the wire.\n(ii) Calculate the length of wire required for the 0.12 $\\Omega$ resistor.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Diameter $d=0.80$ mm $=0.80\\times10^{-3}$ m.\nCross-sectional area:\n$$A=\\pi\\left(\\frac d2\\right)^2=\\pi(0.4\\times10^{-3})^2\\approx5.0\\times10^{-7}\\ \\text{m}^2.$$ \nUsing $R=\\rho\\frac lA$,\n$$l=\\frac{RA}{\\rho}=\\frac{0.12\\times5.0\\times10^{-7}}{1.8\\times10^{-8}}\\approx3.33\\ \\text{m}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Calculates cross-sectional area correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Uses $R=\\rho l/A$ correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Finds length about 3.33 m.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using diameter instead of radius in area formula",
+    "Forgetting to convert mm to m"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q37",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Magnetic field strength and direction",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 37,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Magnetic field lines are shown in the given diagram. A student makes a statement that the magnetic field at X is stronger than at Y.\n(i) Explain with reason if the student’s claim is correct.\n(ii) Also redraw the diagram and mark the direction of magnetic field lines.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Bar magnet with N on the left and S on the right; point X is near the north pole, point Y is above the magnet at the top of curved field lines.",
+   "modelAnswer": "Yes, the claim is correct. Magnetic field is stronger where field lines are closer together. At X, near the pole, the field lines are more crowded than at Y, so the field is stronger at X.\nThe direction of magnetic field lines outside the magnet is from North to South; arrows should be marked from N to S outside the magnet and from S to N inside the magnet.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States field is stronger where lines are closer together.",
+      "marks": 1
+     },
+     {
+      "text": "Applies this to X and Y correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Marks correct direction N to S outside the magnet.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking field is stronger where lines are farther apart",
+    "Reversing magnetic field direction"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2025_26-q38",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Lens in DSLR and image formation",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 38,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "The above image is that of a Digital Single Lens Reflex (DSLR) Camera which are used to take high resolution photographs by professional photographers. The second image of the above two is a schematic diagram of how an image is formed on the sensor of the camera. Based on your understanding of the lenses, answer the following questions.\nA. What type of lens is used in the DSLR camera shown in the image?\nB. What type of image is formed on the sensor?\nAttempt either subpart C or D.\nC. A photographer is using a DSLR camera with a lens of focal length $f=50$ mm to take a close-up photograph of a small object. The lens projects an image onto the camera sensor that is located 60 mm behind the lens. Calculate the object distance (i.e., the distance between the object and the lens).\nOR\nD. A photographer is using a DSLR camera to take a picture of a flower. The flower is positioned 150 mm away from the camera lens. The actual height of the flower is 80 mm, and the image height formed on the camera’s sensor is measured to be 20 mm. Calculate the focal length of the camera lens.\n\nFor visually impaired students\nZarina worked as an apprentice in a factory where flashlights and solar cookers are made. She learnt to make the circuits, the design of the light-box and light concentrators of the solar cookers as well. She learnt the uses of lenses in making all those tools. Based on your understanding of lenses, answer the following questions.\nA. What kind of lenses are used in the flashlight and light concentrator of the solar-cooker?\nB. Give reasons for your choices in your answer for part A.\nAttempt either subpart C or D.\nC. An object is placed 40 cm away from a lens which is normally used in a solar-cooker. The image formed is twice the size of the object. Calculate the focal length of the lens.\nOR\nD. An object is placed 20 cm in front of a lens which is used in a flashlight, and the image is formed 10 cm away from the lens on the same side as the object. Calculate the focal length of the lens.",
+   "options": null,
+   "correctOption": null,
+   "figure": "DSLR camera with convex lens focusing an image on the sensor; second schematic shows object, lens, and inverted image on the sensor.",
+   "modelAnswer": "A. A convex lens is used in a DSLR camera.\nB. The image formed on the sensor is real and inverted.\nC. Using lens formula and $v=60$ mm, $f=50$ mm, the object distance comes out to $u=-300$ mm; hence the object is 300 mm in front of the lens.\n\nOR\nD. Using magnification and lens formula, the focal length is 30 mm.\n\nFor visually impaired students:\nA. Flashlight uses a concave lens and solar cooker uses a convex lens.\nB. Concave lens spreads light rays for wider reach; convex lens concentrates rays to produce high temperature.\nC. For the solar-cooker lens, $f\\approx26.67$ cm.\nOR\nD. The focal length is $-20$ cm, indicating a concave lens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies convex lens and real, inverted image.",
+      "marks": 2
+     },
+     {
+      "text": "Solves either C or D correctly with formula and units.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling the DSLR lens concave",
+    "Forgetting that image on sensor is real and inverted",
+    "Using incorrect sign convention in lens formula"
+   ],
+   "alternative": {
+    "stem": "A photographer is using a DSLR camera to take a picture of a flower. The flower is positioned 150 mm away from the camera lens. The actual height of the flower is 80 mm, and the image height formed on the camera’s sensor is measured to be 20 mm. Calculate the focal length of the camera lens.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Magnification $m=\\frac{h_i}{h_o}=\\frac{-20}{80}=-\\frac14$. Since $m=\\frac{v}{u}$ and $u=-150$ mm, $v=37.5$ mm. Using the lens formula, the focal length is $30$ mm.",
+    "markingPoints": [
+     {
+      "text": "Uses magnification correctly to find image distance.",
+      "marks": 2
+     },
+     {
+      "text": "Applies lens formula to obtain $f=30$ mm.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2025_26-q39",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Power, current, voltmeter readings / heater circuit",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 39,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Attempt either option A or B.\nA. The arrangement of resistors shown in the above figure is connected to a battery. The power dissipation in the 100 $\\Omega$ resistor is 81 W. Calculate:\n(i) the current in the circuit\n(ii) the reading in the voltmeter $V_2$\n(iii) the reading in the voltmeter $V_1$\nOR\nB. An electric heater consists of three similar heating elements A, B and C, connected as shown in the figure above. Each heating element is rated as 1.2 kW, 240 V and has constant resistance. $S_1$, $S_2$ and $S_3$ are respective switches. The circuit is connected to a 240 V supply.\n(i) Calculate the resistance of one heating element.\n(ii) Calculate the current in each resistor when only $S_1$ and $S_3$ are closed.\n(iii) Calculate the power dissipated across A when $S_1$, $S_2$ and $S_3$ are closed.\n\nFor visually impaired students\nA.\n(i) Explain why in household circuits only the fuse is connected in series with all the rest of the appliances but all appliances are connected in parallel to each other.\n(ii) In a household circuit, an electric heater of power 1500 W and a fan of power 500 W are connected in parallel to a 220 V supply. A fuse rated for 10 A is connected to the circuit to protect it from excessive current.\n(a) Calculate the total current drawn by the heater and the fan.\n(b) Determine whether the 10 A fuse is appropriate for this circuit or if it will blow.\nOR\nB. Two resistors, $R_1=6\\ \\Omega$ and $R_2=12\\ \\Omega$, are connected in parallel to a 24 V battery. The circuit operates for 5 minutes.\n(i) Calculate the total heat generated in both resistors.\n(ii) If each resistor has a power rating of 100 W, determine whether it is safe to use these resistors in the circuit.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Option A: a 100 ohm resistor in series with two 25 ohm resistors in parallel; voltmeter V1 across the source and V2 across the 25 ohm parallel branch. Option B: three heating elements A, B, C with switches S1, S2, S3 in the heater circuit.",
+   "modelAnswer": "A. Given power in the 100 ohm resistor is 81 W,\n$P=I^2R \\Rightarrow I^2=\\frac{81}{100}$, so $I=0.9$ A.\nThe two 25 ohm resistors are in parallel, so $R_{eq}=\\frac{25\\times25}{25+25}=12.5\\ \\Omega$.\nThus $V_2=IR_{eq}=0.9\\times12.5=11.25$ V.\nVoltage across 100 ohm resistor is $V=IR=0.9\\times100=90$ V.\nTherefore $V_1=90+11.25=101.25$ V.\n\nOR\n\nB. Resistance of one element: $R=\\frac{V^2}{P}=\\frac{240^2}{1200}=48\\ \\Omega$.\n(i) When only $S_1$ and $S_3$ are closed, the current through C is $I=\\frac{240}{48}=5$ A. The current through A and B together is $I=\\frac{240}{96}=2.5$ A.\n(iii) When all switches are closed, power across A is $P=I^2R=5^2\\times48=1200$ W $=1.2$ kW.\n\nFor visually impaired students:\nFuse is in series to protect the whole circuit by breaking excessive current; appliances are in parallel so each gets the same voltage and works independently.\nTotal current = $\\frac{1500}{220}+\\frac{500}{220}=9.09$ A, so the 10 A fuse is appropriate and will not blow.\nOR\nFor $6\\ \\Omega$ and $12\\ \\Omega$ in parallel at 24 V, total heat in 5 min is 43200 J. Power in each resistor is 96 W and 48 W, both within 100 W, so it is safe.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Option A: calculates circuit current from power in 100 ohm resistor.",
+      "marks": 1
+     },
+     {
+      "text": "Finds V2 correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Finds V1 correctly.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $P=VI$ incorrectly for the 100 ohm resistor without first finding current",
+    "Adding voltmeter readings incorrectly",
+    "For option B, treating the heater elements as series when switches change the circuit"
+   ],
+   "alternative": {
+    "stem": "An electric heater consists of three similar heating elements A, B and C, connected as shown in the figure above. Each heating element is rated as 1.2 kW, 240 V and has constant resistance. S1, S2 and S3 are respective switches. The circuit is connected to a 240 V supply.\n(i) Calculate the resistance of one heating element.\n(ii) Calculate the current in each resistor when only S1 and S3 are closed.\n(iii) Calculate the power dissipated across A when S1, S2 and S3 are closed.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Resistance of one element is $R=\\frac{V^2}{P}=\\frac{240^2}{1200}=48\\ \\Omega$. When only $S_1$ and $S_3$ are closed, the current through C is $240/48=5$ A and through the A-B branch is $240/96=2.5$ A. When all switches are closed, the power dissipated across A is $I^2R=5^2\\times48=1200$ W = 1.2 kW.",
+    "markingPoints": [
+     {
+      "text": "Finds resistance 48 ohm.",
+      "marks": 1
+     },
+     {
+      "text": "Finds currents correctly for switch arrangement.",
+      "marks": 2
+     },
+     {
+      "text": "Finds power across A as 1.2 kW.",
+      "marks": 2
+     }
+    ]
+   }
+  }
+ ]
+}

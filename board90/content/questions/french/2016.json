@@ -1,0 +1,909 @@
+{
+ "subjectId": "french",
+ "year": 2016,
+ "title": "CBSE Summative Assessment-II — French (018), Set-4, Code No. 20, 2016",
+ "questions": [
+  {
+   "id": "french-2016-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : Le Gouffre de Padirac",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 1,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "1. Lisez bien le texte et répondez aux questions qui suivent :\n\nLe Gouffre de Padirac est une entrée monumentale de cavité naturelle, situé dans le Lot en France, d’une dimension d’environ 35 mètres de diamètre. Au fond de la cavité, à 103 mètres de profondeur, coule une rivière souterraine qui parcourt une partie d’un grand réseau de plus de 40 kilomètres de développement.\n\nLe spéléologue Édouard-Alfred Martel a été le découvreur de la rivière souterraine du gouffre de Padirac. La longueur de la rivière souterraine est de 20 kilomètres et sa profondeur varie de 50 cm à 6 m sur la partie visitée, la température de l’eau est constante à 12°C, celle de la grotte est toujours de 13°C.\n\nPadirac a le record de fréquentation pour le tourisme souterrain en France : plus de 400 000 visiteurs par an avec un record de 460 000 entrées en 1991. 85 personnes, en majorité des saisonniers, sont employées par la société d’exploitation spéléologique du gouffre de Padirac. Aujourd’hui, le Gouffre de Padirac se classe dans les cent plus longues cavités souterraines naturelles.\n\n1.1 Choisissez la bonne réponse :\n(a) Le Gouffre de Padirac est une ...\n(i) rivière souterraine.\n(ii) cavité naturelle.\n(iii) une ville française.\n(b) Au fond de la cavité, il y a ...\n(i) une rivière souterraine.\n(ii) une ville française.\n(iii) société d’exploitation spéléologue.\n(c) La longueur de la rivière souterraine est de ...\n(i) 50 kilomètres.\n(ii) 85 kilomètres.\n(iii) 20 kilomètres.\n(d) Padirac a plus de ______ visiteurs par an.\n(i) 460 000\n(ii) 500 000\n(iii) 400 000\n\n1.2 Dites « Vrai » ou « Faux » :\n(a) Le Gouffre de Padirac est situé dans le Lot en France.\n(b) Le spéléologue Édouard-Alfred Martel a découvert la rivière souterraine.\n(c) La température de l’eau est toujours plus que celle de la grotte.\n(d) Le Gouffre de Padirac se classe dans les cent plus longues cavités souterraines naturelles.\n\n1.3 Complétez les phrases avec les mots du texte :\n(a) Allons au bord de la petite rivière qui ______ (varie, coule, visite) derrière la maison.\n(b) Sahil a beaucoup de fièvre. Sa température ______ (constante, varie, située) de 102°F à 104°. Il doit aller chez le médecin.\n(c) Ce matin, le ______ (record, tourisme, réseau) télématique est en panne. On ne peut pas envoyer un mél.\n(d) Il y a trop de monde devant le musée; en ______ (saisonnier, fond, majorité) des élèves étrangers !\n\n1.4 Cherchez dans le texte :\n(a) le contraire de « artificielle ».\n(b) la forme nominale de « développer ».\n(c) un autre mot pour « énorme ».\n(d) la forme verbale de « la variété ».",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1.1\n(a) **(ii) cavité naturelle**\n(b) **(i) une rivière souterraine**\n(c) **(iii) 20 kilomètres**\n(d) **(iii) 400 000**\n\n1.2\n(a) **Vrai** : « Le Gouffre de Padirac est situé dans le Lot en France. »\n(b) **Vrai** : « Le spéléologue Édouard-Alfred Martel a été le découvreur de la rivière souterraine du gouffre de Padirac. »\n(c) **Faux** : la température de l’eau est de 12°C, tandis que celle de la grotte est de 13°C.\n(d) **Vrai** : « Aujourd’hui, le Gouffre de Padirac se classe dans les cent plus longues cavités souterraines naturelles. »\n\n1.3\n(a) **coule**\n(b) **varie**\n(c) **réseau**\n(d) **majorité**\n\n1.4\n(a) **naturelle**\n(b) **développement**\n(c) **monumentale**\n(d) **varie**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "1.1 (a) (ii) cavité naturelle — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1 (b) (i) une rivière souterraine — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1 (c) (iii) 20 kilomètres — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1 (d) (iii) 400 000 — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2 (a) Vrai — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2 (b) Vrai — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2 (c) Faux — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2 (d) Vrai — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3 (a) coule — 1",
+      "marks": 1
+     },
+     {
+      "text": "1.3 (b) varie — 1",
+      "marks": 1
+     },
+     {
+      "text": "1.3 (c) réseau — 1",
+      "marks": 1
+     },
+     {
+      "text": "1.3 (d) majorité — 1",
+      "marks": 1
+     },
+     {
+      "text": "1.4 (a) naturelle — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4 (b) développement — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4 (c) monumentale — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4 (d) varie — 0,5",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « cavité naturelle » avec « rivière souterraine ».",
+    "Écrire « développe » au lieu de « développement ».",
+    "Confondre la température de l’eau (12°C) avec celle de la grotte (13°C)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : encourager un cousin malade / décrire les moyens de transport en France",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 2,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "2. Écrivez une lettre d’environ 80 mots :\n(a) À votre cousin / cousine qui est malade. Encouragez-le/la !\nOU\n(b) Daniel écrit à sa grand-mère pour lui décrire le moyen de transport en France.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Paris, le 12 juin 2026\n\nCher cousin,\n\nJ’ai appris que tu es malade. Ne t’inquiète pas, ce n’est pas grave. Repose-toi bien, prends tes médicaments à l’heure et mange des fruits. Bois beaucoup d’eau et garde le moral. Si tu suis les conseils du médecin, tu guériras vite. Nous pensons tous à toi. Dès que tu iras mieux, nous irons nous promener ensemble. Écris-moi vite. Comment te sens-tu aujourd’hui ?\n\nAmitiés,\nRohan\n\nIdées pour l’autre sujet :\n- citer le métro, le bus, le train et le TGV ;\n- parler de la rapidité et du confort ;\n- mentionner la carte de transport ;\n- dire que les transports sont pratiques mais parfois chers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction — 2",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature — 2",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités — 4",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence — 2",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, la salutation ou la formule finale.",
+    "Ne pas traiter tous les points du sujet.",
+    "Écrire une lettre trop courte ou sans cohérence."
+   ],
+   "alternative": {
+    "stem": "2. Écrivez une lettre d’environ 80 mots :\n(b) Daniel écrit à sa grand-mère pour lui décrire le moyen de transport en France.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Paris, le 12 juin 2026\n\nChère grand-mère,\n\nJ’espère que tu vas bien. Je t’écris pour te parler des moyens de transport en France. Dans les grandes villes, les gens prennent surtout le métro, le bus et le RER. Pour voyager entre les villes, ils utilisent le train ou le TGV. Les Français aiment aussi faire du vélo. Les transports sont propres et rapides, mais ils sont parfois chers. Ici, on peut acheter une carte de transport pour voyager facilement. J’espère que cette description te plaît. Réponds-moi vite.\n\nAmitiés,\nDaniel",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction — 2",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature — 2",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités — 4",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence — 2",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2016-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Dialogue à remettre en ordre",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 3,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "3. Mettez ce dialogue en ordre :\n- Je parle Mandarin, Français et Anglais. Aujourd’hui c’est mon premier jour au lycée.\n- Bien sûr ! Apprendre une nouvelle langue nous enrichit.\n- Bonjour tout le monde ! Je suis Lin Ling. Je viens de Beijing.\n- Bienvenue Lin Ling. Il faut que tu nous enseignes le Mandarin.\n- Salut Lin Ling ! Quelles langues parles-tu ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. Bonjour tout le monde ! Je suis Lin Ling. Je viens de Beijing.\n2. Salut Lin Ling ! Quelles langues parles-tu ?\n3. Je parle Mandarin, Français et Anglais. Aujourd’hui c’est mon premier jour au lycée.\n4. Bienvenue Lin Ling. Il faut que tu nous enseignes le Mandarin.\n5. Bien sûr ! Apprendre une nouvelle langue nous enrichit.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Introduction correcte de Lin Ling — 1",
+      "marks": 1
+     },
+     {
+      "text": "Question sur les langues — 1",
+      "marks": 1
+     },
+     {
+      "text": "Réponse sur les langues et le premier jour — 1",
+      "marks": 1
+     },
+     {
+      "text": "Bienvenue et demande d’enseigner le Mandarin — 1",
+      "marks": 1
+     },
+     {
+      "text": "Réplique finale correcte — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas reconnaître que l’introduction vient en premier.",
+    "Inverser l’ordre de la question et de la réponse.",
+    "Oublier la ponctuation et les accents."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q4",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message personnel",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 4,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "4. (a) Votre ami vous invite pour regarder un bon film avec lui. Mais vous ne pouvez pas y aller. Laissez un message d’environ 30 mots pour lui :\nOU\n(b) Invitez votre ami(e) pour une soirée musicale dans votre quartier. Écrivez ce message (30 mots).",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "12 juin 2026, 18 h 30\n\nCher ami,\n\nMerci pour ton invitation. Je suis désolé, je ne peux pas aller voir le film avec toi ce soir parce que j’ai beaucoup de devoirs à finir. Amuse-toi bien et à bientôt.\n\nAmitiés,\nRahul",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : date/heure, destinataire, signature, encadré — 2",
+      "marks": 2
+     },
+     {
+      "text": "Contenu : raison de l’absence, lieu/détail, grammaire — 3",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date/heure, le destinataire ou la signature.",
+    "Ne pas donner de raison claire pour refuser.",
+    "Écrire beaucoup plus ou beaucoup moins que 30 mots."
+   ],
+   "alternative": {
+    "stem": "4. (b) Invitez votre ami(e) pour une soirée musicale dans votre quartier. Écrivez ce message (30 mots).",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "12 juin 2026, 18 h 30\n\nChère Anita,\n\nJe t’invite à une soirée musicale dans notre quartier samedi à 19 h. Il y aura des chansons, de la danse et beaucoup de plaisir. J’espère que tu viendras.\n\nAmitiés,\nRahul",
+    "markingPoints": [
+     {
+      "text": "Format : date/heure, destinataire, signature, encadré — 2",
+      "marks": 2
+     },
+     {
+      "text": "Contenu : événement, lieu, détails, grammaire — 3",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2016-q5",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Texte à compléter avec des mots donnés",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 5,
+    "section": "B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "5. Complétez le texte à l’aide des mots/des expressions donnés :\n(gagné, Wimbledon, joueur, différentes, meilleur)\n\nRaphael Nadal Parera est un ______ de tennis espagnol : Il est considéré par de nombreux spécialistes comme le ______ joueur de terre battue de l’histoire du tennis. Il a remporté quatorze tournois du Grand Chelem. Il a remporté également le tournoi de ______ en 2008 et 2010, l’Open d’Australie 2009 et l’US Open 2010 et 2013. Il est aussi le seul joueur de l’histoire à avoir ______ 3 titres du grand Chelem sur 3 types de surface ______ la même année (gazon, terre battue, dur).",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Raphael Nadal Parera est un **joueur** de tennis espagnol : il est considéré par de nombreux spécialistes comme le **meilleur** joueur de terre battue de l’histoire du tennis. Il a remporté également le tournoi de **Wimbledon** en 2008 et 2010. Il est aussi le seul joueur de l’histoire à avoir **gagné** 3 titres du Grand Chelem sur 3 types de surface **différentes** la même année.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "joueur — 1",
+      "marks": 1
+     },
+     {
+      "text": "meilleur — 1",
+      "marks": 1
+     },
+     {
+      "text": "Wimbledon — 1",
+      "marks": 1
+     },
+     {
+      "text": "gagné — 1",
+      "marks": 1
+     },
+     {
+      "text": "différentes — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire « gager » ou « gagner » au lieu de « gagné ».",
+    "Oublier l’accord de « différentes ».",
+    "Mal orthographier « Wimbledon »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q6",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Les articles définis, indéfinis, partitifs et contractés",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 6,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "6. Complétez avec les articles définis, indéfinis, partitifs ou contractés (le, la, l’, les, un, une, des, au, aux, du, de la, de l’, des) :\nSi vous voulez aider votre mère vous pourrez aller faire ______ course ______ marché. Vous achèterez ______ fruits et ______ légumes. Puis vous irez acheter ______ pain à ______ boulangerie. Ensuite vous entrerez acheter ______ lait et ______ œufs dans ______ crèmerie. Enfin vous pourrez manger ______ glace !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Si vous voulez aider votre mère vous pourrez aller faire **une** course **au** marché.\n\n(b) Vous achèterez **des** fruits et **des** légumes.\n\n(c) Puis vous irez acheter **du** pain à **la** boulangerie.\n\n(d) Ensuite vous entrerez acheter **du** lait et **des** œufs dans **la** crèmerie.\n\n(e) Enfin vous pourrez manger **une** glace !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) une / au — 1",
+      "marks": 1
+     },
+     {
+      "text": "(b) des / des — 1",
+      "marks": 1
+     },
+     {
+      "text": "(c) du / la — 1",
+      "marks": 1
+     },
+     {
+      "text": "(d) du / des / la — 1",
+      "marks": 1
+     },
+     {
+      "text": "(e) une — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la contraction « au » avec « à + le ».",
+    "Employer « de la » au lieu de « du » devant « pain ».",
+    "Confondre l’article partitif et l’article défini."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Les pronoms relatifs simples et composés",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 7,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "7. Complétez les phrases avec les pronoms relatifs simples ou composés :\n(a) Le parc ______ (sur lequel, dans laquelle, près duquel) vous habitez est grand.\n(b) L’image ______ (que, qui, laquelle) nous regardons est jolie.\n(c) Je viens d’acheter le roman ______ (que, dont, auquel) tu m’as parlé.\n(d) Les questions ______ (desquels, auxquelles, que) il me donne les réponses sont faciles.\n(e) Voici mon ami ______ (qui, que, lequel) vient de l’Angleterre.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Le parc **près duquel** vous habitez est grand. [Le nom est masculin singulier et l’idée est « near which ».]\n\n(b) L’image **que** nous regardons est jolie. [« Image » est le COD du verbe « regarder ».]\n\n(c) Je viens d’acheter le roman **dont** tu m’as parlé. [« Parler de » → dont.]\n\n(d) Les questions **auxquelles** il me donne les réponses sont faciles. [« Donner une réponse à » → auquel / auxquelles.]\n\n(e) Voici mon ami **qui** vient de l’Angleterre. [Sujet du verbe « vient ».]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) près duquel — 1",
+      "marks": 1
+     },
+     {
+      "text": "(b) que — 1",
+      "marks": 1
+     },
+     {
+      "text": "(c) dont — 1",
+      "marks": 1
+     },
+     {
+      "text": "(d) auxquelles — 1",
+      "marks": 1
+     },
+     {
+      "text": "(e) qui — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir « qui » alors qu’il faut un COD (« que »).",
+    "Oublier la préposition dans « dont » et « auquel ».",
+    "Ne pas accorder le relatif composé avec le nom repris."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Les adjectifs et pronoms possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 8,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "8. Complétez les phrases avec les adjectifs ou les pronoms possessifs :\n(a) Je ne trouve pas mes lunettes. Puis-je me servir ______ (des tiens, du tiens, tes) s’il te plaît ?\n(b) Ces images ne sont pas claires. Comment sont ______ (nos, vos, les nôtres) ?\n(c) Mes élèves, rédigez bien ______ (nos, vos, les vôtres) réponses, s’il vous plaît !\n(d) Sita va envoyer les cartes à ses cousins. Et eux, les enverront-ils ______ (les leurs, leurs, aux leurs) ?\n(e) L’aveugle traverse la rue avec ______ (le sien, le tien, son) chien.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Je ne trouve pas mes lunettes. Puis-je me servir **des tiens** s’il te plaît ? [Pronom possessif au pluriel.]\n\n(b) Ces images ne sont pas claires. Comment sont **les nôtres** ? [Pronom possessif après un nom omis.]\n\n(c) Mes élèves, rédigez bien **vos** réponses, s’il vous plaît ! [Adjectif possessif avec « vos réponses ».]\n\n(d) Sita va envoyer les cartes à ses cousins. Et eux, les enverront-ils **les leurs** ? [Pronom possessif pluriel.]\n\n(e) L’aveugle traverse la rue avec **son** chien. [Adjectif possessif devant un nom. ]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) des tiens — 1",
+      "marks": 1
+     },
+     {
+      "text": "(b) les nôtres — 1",
+      "marks": 1
+     },
+     {
+      "text": "(c) vos — 1",
+      "marks": 1
+     },
+     {
+      "text": "(d) les leurs — 1",
+      "marks": 1
+     },
+     {
+      "text": "(e) son — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer un adjectif possessif à la place d’un pronom possessif.",
+    "Écrire « du tiens » au lieu de « des tiens ».",
+    "Confondre « leurs » et « les leurs »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-pronoms",
+   "inSyllabus": true,
+   "topic": "Les pronoms personnels (COD, COI, y, en)",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 9,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "9. Remplacez les noms avec les pronoms personnels :\n(a) As-tu complété les exercices de grammaire ? (les, lui, y)\n(b) Padma n’ira pas à Marseille. (la, lui, y)\n(c) Montre ta photo, s’il te plaît ! (la, lui, en)\n(d) Souvenez-vous de votre séjour en France ? (lui, en, votre)\n(e) Je passerai le week-end avec ma grand-mère. (elle, moi, lui)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Les** as-tu complétés ? [COD placé avant le verbe, donc accord du participe passé.]\n\n(b) Padma n’ira pas **y**. [« Aller à » → y.]\n\n(c) Montre-**la**, s’il te plaît ! [« ta photo » est COD féminin singulier.]\n\n(d) Souvenez-vous-**en** ? [« de votre séjour » → en.]\n\n(e) Je passerai le week-end avec **elle**. [Pronom tonique après « avec ».]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) les — 1",
+      "marks": 1
+     },
+     {
+      "text": "(b) y — 1",
+      "marks": 1
+     },
+     {
+      "text": "(c) la — 1",
+      "marks": 1
+     },
+     {
+      "text": "(d) en — 1",
+      "marks": 1
+     },
+     {
+      "text": "(e) elle — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre COD et COI après « aller à » ou « se souvenir de ».",
+    "Oublier l’accord du participe passé avec un COD placé avant le verbe.",
+    "Employer un pronom non tonique après « avec »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Les verbes et les temps",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 10,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "10. Complétez en mettant les verbes aux temps convenables :\n(a) Il est nécessaire que vous ______ (faites, fassiez, faisiez) bien le travail.\n(b) Nous gagnerions de bons points si nous ______ (étudiions, études, avons étudié) dur.\n(c) ______ (As, Ait, Aie) de la patience, s’il te plaît !\n(d) Le concours ______ (commencera, commencerait, va commencer) dans cinq minutes !\n(e) Quand je ______ (apprends, apprendrai, apprenais) les verbes, mon ami a téléphoné.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Il est nécessaire que vous **fassiez** bien le travail. [Après « il est nécessaire que » : subjonctif.]\n\n(b) Nous gagnerions de bons points si nous **étudiions** dur. [« Si » + imparfait → conditionnel présent.]\n\n(c) **Aie** de la patience, s’il te plaît ! [Impératif de « avoir ».]\n\n(d) Le concours **commencera** dans cinq minutes ! [Futur simple avec indication de temps futur.]\n\n(e) Quand j’**apprenais** les verbes, mon ami a téléphoné. [Action à l’imparfait, interrompue par le passé composé.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) fassiez — 1",
+      "marks": 1
+     },
+     {
+      "text": "(b) étudiions — 1",
+      "marks": 1
+     },
+     {
+      "text": "(c) Aie — 1",
+      "marks": 1
+     },
+     {
+      "text": "(d) commencera — 1",
+      "marks": 1
+     },
+     {
+      "text": "(e) apprenais — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre l’indicatif après « il est nécessaire que » au lieu du subjonctif.",
+    "Employer le futur après « si ».",
+    "Oublier l’accent de l’impératif « Aie »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q11",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Le discours direct et indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 11,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "11. Changez au discours direct ou indirect selon le cas :\n(a) Ma tante me conseille : « Ne conduis pas trop vite quand il pleut ! »\n(b) Le professeur déclare que la fête de la musique aura lieu la semaine prochaine.\n(c) Le garçon du restaurant nous demande ce que nous voulons boire.\n(d) Le médecin demande à la petite : « As-tu mal au dos ? »\n(e) Je lui demande : « Quand es-tu rentrée du Japon ? »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Ma tante me conseille de ne pas conduire trop vite quand il pleut. [Discours indirect après « conseiller de ».]\n\n(b) Le professeur déclare : « La fête de la musique aura lieu la semaine prochaine. » [Discours direct d’une déclaration future.]\n\n(c) Le garçon du restaurant nous demande : « Qu’est-ce que vous voulez boire ? » [Question indirecte transformée en question directe.]\n\n(d) Le médecin demande à la petite si elle a mal au dos. [Question fermée → « si ».]\n\n(e) Je lui demande quand elle est rentrée du Japon. [Question ouverte au discours indirect.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) de ne pas conduire trop vite quand il pleut — 1",
+      "marks": 1
+     },
+     {
+      "text": "(b) discours direct correct — 1",
+      "marks": 1
+     },
+     {
+      "text": "(c) Qu’est-ce que vous voulez boire ? — 1",
+      "marks": 1
+     },
+     {
+      "text": "(d) si elle a mal au dos — 1",
+      "marks": 1
+     },
+     {
+      "text": "(e) quand elle est rentrée du Japon — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer les pronoms et les marqueurs temporels.",
+    "Employer « que » au lieu de « si » pour une question fermée.",
+    "Oublier la négation « ne... pas » dans la transformation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q12",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Le participe présent et le gérondif",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 12,
+    "section": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "12. Mettez les verbes au participe présent ou au gérondif selon le cas :\n(a) Je ferais mes devoirs ______ (écoutant, en écoutant) la musique.\n(b) Le vieil homme regardait le grand chien ______ (jouant, en jouant) dans le jardin.\n(c) Maman a aperçu les enfants ______ (dansant, en dansant) sur le lit, et elle s’est fâchée.\n(d) Ne parlez pas au téléphone portable ______ (conduisant, en conduisant), s’il vous plaît !\n(e) La petite a blessé sa jambe ______ (sautant, en sautant) de l’escalier.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Je ferais mes devoirs **en écoutant** la musique. [Gérondif pour exprimer la manière.]\n\n(b) Le vieil homme regardait le grand chien **jouant** dans le jardin. [Participe présent qui qualifie le nom.]\n\n(c) Maman a aperçu les enfants **dansant** sur le lit, et elle s’est fâchée. [Participe présent après le COD.]\n\n(d) Ne parlez pas au téléphone portable **en conduisant**, s’il vous plaît ! [Gérondif avec le même sujet.]\n\n(e) La petite a blessé sa jambe **en sautant** de l’escalier. [Gérondif pour une action simultanée.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) en écoutant — 1",
+      "marks": 1
+     },
+     {
+      "text": "(b) jouant — 1",
+      "marks": 1
+     },
+     {
+      "text": "(c) dansant — 1",
+      "marks": 1
+     },
+     {
+      "text": "(d) en conduisant — 1",
+      "marks": 1
+     },
+     {
+      "text": "(e) en sautant — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier « en » devant le gérondif.",
+    "Employer le gérondif quand le participe présent est demandé, ou inversement.",
+    "Utiliser une forme verbale avec un sujet différent de celui de la principale."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q13",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Culture et civilisation : droits humains, Président français, carte Orange, économie d’eau, santé",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 13,
+    "section": "D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "13. Répondez à cinq des questions suivantes :\n(a) Qu’est-ce que c’est « un droit humain fondamental » ?\n(b) À quel problème peut-on faire face quand on vérifie ses nouveaux mels ?\n(c) Où est-ce que le Président français vit et travaille ?\n(d) À quoi sert la carte Orange ?\n(e) Comment conserver l’eau ? Donnez deux exemples.\n(f) Que faut-il faire quand on est malade ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Un droit humain fondamental est un droit essentiel que tout être humain possède dès sa naissance, par exemple le droit à la vie, à la liberté et à l’égalité.\n\n(b) On peut faire face à des messages indésirables, c’est-à-dire à des spams, quand on vérifie ses nouveaux mels.\n\n(c) Le Président français vit et travaille au palais de l’Élysée, à Paris.\n\n(d) La carte Orange sert à voyager facilement en métro, en bus et en RER à Paris.\n\n(e) On peut conserver l’eau en fermant le robinet quand on se brosse les dents et en réparant les fuites.\n\n(f) Quand on est malade, il faut aller chez le médecin, suivre son ordonnance et se reposer.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Définition d’un droit humain fondamental — 2",
+      "marks": 2
+     },
+     {
+      "text": "(b) Problème de messages indésirables / spams — 2",
+      "marks": 2
+     },
+     {
+      "text": "(c) Le palais de l’Élysée, à Paris — 2",
+      "marks": 2
+     },
+     {
+      "text": "(d) Utilité de la carte Orange pour les transports — 2",
+      "marks": 2
+     },
+     {
+      "text": "(e) Deux exemples de conservation de l’eau — 2",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre le palais de l’Élysée avec l’Assemblée nationale.",
+    "Répondre trop vaguement à la question sur la carte Orange.",
+    "Oublier de donner deux exemples pour économiser l’eau."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q14",
+   "subjectId": "french",
+   "chapterId": "fr-l7",
+   "inSyllabus": true,
+   "topic": "Associez les expressions",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 14,
+    "section": "D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "14. Reliez les colonnes A et B et réécrivez :\nColonne A\n(a) problème de cœur\n(b) réchauffement\n(c) répétition\n(d) répondeur\n(e) confirmation\n(f) diversité\n\nColonne B\n(1) billet\n(2) crise cardiaque\n(3) culturelle\n(4) terre\n(5) concert\n(6) message",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) problème de cœur — crise cardiaque\n(b) réchauffement — terre\n(c) répétition — concert\n(d) répondeur — message\n(e) confirmation — billet\n(f) diversité — culturelle",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "problème de cœur — crise cardiaque — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "réchauffement — terre — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "répétition — concert — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "répondeur — message — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "confirmation — billet — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "diversité — culturelle — 0,5",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « crise cardiaque » avec un simple mal de cœur.",
+    "Associer « répondeur » à « billet » au lieu de « message ».",
+    "Oublier l’adjectif « culturelle » dans « diversité culturelle »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q15",
+   "subjectId": "french",
+   "chapterId": "fr-l8",
+   "inSyllabus": true,
+   "topic": "Vrai / Faux : citoyenneté, culture, environnement",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 15,
+    "section": "D"
+   },
+   "type": "vsa",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "15. Dites « Vrai » ou « Faux » :\n(a) Il faut utiliser les transports en commun pour économiser l’essence.\n(b) Un bon citoyen n’élit pas son candidat préféré aux élections présidentielles.\n(c) Connaître une autre culture nous enrichit.\n(d) Les usines qui polluent aident l’environnement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Vrai** — Il faut utiliser les transports en commun pour économiser l’essence.\n\n(b) **Faux** — Un bon citoyen élit son candidat préféré aux élections présidentielles.\n\n(c) **Vrai** — Connaître une autre culture nous enrichit.\n\n(d) **Faux** — Les usines qui polluent nuisent à l’environnement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Vrai — 1",
+      "marks": 1
+     },
+     {
+      "text": "(b) Faux — 1",
+      "marks": 1
+     },
+     {
+      "text": "(c) Vrai — 1",
+      "marks": 1
+     },
+     {
+      "text": "(d) Faux — 1",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre sans indiquer clairement Vrai ou Faux.",
+    "Ne pas corriger la phrase fausse après avoir répondu.",
+    "Confondre citoyenneté et environnement dans les justifications."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2016-q16",
+   "subjectId": "french",
+   "chapterId": "fr-l7",
+   "inSyllabus": true,
+   "topic": "Complétez avec la bonne réponse : santé, transport et vie quotidienne",
+   "source": {
+    "kind": "pyq",
+    "year": 2016,
+    "number": 16,
+    "section": "D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "16. Complétez ces phrases avec la bonne réponse :\n(a) Le médecin prescrit des ______ (ordonnance, médicaments, sécu)\n(b) Bengaluru est une ville de la ______ (technologie de l’information, mode, architecture).\n(c) En France, on doit prendre le ______ (taxi, bateau, métro) pour aller au lycée.\n(d) On doit découvrir la ______ (richesse, mode, faiblesse) de la diversité des autres cultures.\n(e) Les jeunes Français ne peuvent pas rencontrer les amis sauf le ______ (jeudi, vendredi, week-end).\n(f) Il faut boire beaucoup ______ (de coca, d’eau, de bière) car c’est bon pour la santé.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Le médecin prescrit des **médicaments**.\n\n(b) Bengaluru est une ville de la **technologie de l’information**.\n\n(c) En France, on doit prendre le **métro** pour aller au lycée.\n\n(d) On doit découvrir la **richesse** de la diversité des autres cultures.\n\n(e) Les jeunes Français ne peuvent pas rencontrer les amis sauf le **week-end**.\n\n(f) Il faut boire beaucoup **d’eau** car c’est bon pour la santé.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) médicaments — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) technologie de l’information — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) métro — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) richesse — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) week-end — 0,5",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) d’eau — 0,5",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire « ordonnance » au lieu de « médicaments ».",
+    "Choisir « taxi » au lieu de « métro ».",
+    "Oublier l’apostrophe dans « d’eau »."
+   ],
+   "alternative": null
+  }
+ ]
+}

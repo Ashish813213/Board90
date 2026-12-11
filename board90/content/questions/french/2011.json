@@ -1,0 +1,757 @@
+{
+ "subjectId": "french",
+ "year": 2011,
+ "title": "Évaluation sommative II — Français (série RHB/1, code 20/1)",
+ "questions": [
+  {
+   "id": "french-2011-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : Les Antilles",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 1,
+    "section": "Section A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez le texte suivant et répondez aux questions qui suivent :\n\n**Les Antilles**\n\nLes grandes Antilles : Cuba, Haïti, la Jamaïque et Porto Rico.\n\nLes petites Antilles : La Guadeloupe et la Martinique sont des DOM (départements d’outre-mer avec des représentants dans les institutions de la République française) depuis 1946.\n\nUn Antillais sur quatre vit en France. Après une période de forte immigration, on assiste aujourd’hui à des retours de plus en plus nombreux à cause du taux de chômage en France métropolitaine. Pour les Français métropolitains, les Antilles représentent la première destination lointaine de vacances. L’économie des Antilles est fondée sur l’agriculture (banane et canne à sucre) et sur le tourisme.\n\nAujourd’hui, la musique et la danse antillaises, la biguine, le zouk, sont connues partout. Connaissez-vous les Antilles ? Avez-vous envie d’y aller et vous bronzer sur ses belles plages ?\n\n(a) Dites vrai ou faux :\n- (i) Beaucoup d’Antillais vivent en France.\n- (ii) Les Français n’aiment pas aller aux Antilles.\n- (iii) Les Antilles, c’est connu pour le tourisme.\n- (iv) Les Antillais aiment bien danser et chanter.\n\n(b) Cochez la bonne réponse :\n- Les DOM : (i) sont francophones. (ii) sont anglophones. (iii) sont étrangers.\n- Le zouk est : (i) lié à la cuisine antillaise. (ii) lié à l’immigration antillaise. (iii) lié à la danse et à la musique antillaise.\n- Les Antillais retournent chez eux car : (i) ils n’aiment pas la France. (ii) il y a de plus en plus de chômage en France. (iii) ils veulent faire du tourisme.\n\n(c) Trouvez dans le texte :\n- (i) Un mot pour « de la grande ville ».\n- (ii) Un mot pour « partir vivre dans un autre pays ».\n\n(d) Donnez le contraire des mots suivants :\n- (i) après\n- (ii) fort\n- (iii) partout\n- (iv) nombreux\n\n(e) Donnez la forme verbale de :\n- (i) l’assistance\n- (ii) la vie",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Vrai — « Un Antillais sur quatre vit en France. »\n(ii) Faux — « Pour les Français métropolitains, les Antilles représentent la première destination lointaine de vacances. »\n(iii) Vrai — « L’économie des Antilles est fondée sur l’agriculture (...) et sur le tourisme. »\n(iv) Vrai — « Aujourd’hui, la musique et la danse antillaises, la biguine, le zouk, sont connues partout. »\n\n(b)\n(i) Les DOM sont francophones.\n(ii) Le zouk est lié à la danse et à la musique antillaise.\n(iii) Les Antillais retournent chez eux car il y a de plus en plus de chômage en France.\n\n(c)\n(i) « métropolitains »\n(ii) « immigration »\n\n(d)\n(i) avant\n(ii) faible\n(iii) nulle part\n(iv) peu nombreux\n\n(e)\n(i) assister\n(ii) vivre",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Vrai/Faux justes avec citation du texte. (2)",
+      "marks": 2
+     },
+     {
+      "text": "(b) QCM justes. (2)",
+      "marks": 2
+     },
+     {
+      "text": "(c) Mots exacts du texte. (2)",
+      "marks": 2
+     },
+     {
+      "text": "(d) Contraires corrects. (2)",
+      "marks": 2
+     },
+     {
+      "text": "(e) Formes verbales correctes. (2)",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « immigration » et « émigration » alors qu’il faut reprendre le mot du texte.",
+    "Oublier de justifier le vrai/faux avec une phrase du passage.",
+    "Donner un contraire hors contexte, par exemple « loin » au lieu de « nulle part »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : trouver un emploi en France / maladie et rétablissement",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 2,
+    "section": "Section B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une lettre d’environ 80 mots :\n(a) à votre famille en Inde leur décrivant comment vous avez pu trouver un emploi en France.\n\nou\n\n(b) à vos parents leur disant que vous étiez tombé malade il y a une semaine, mais maintenant vous êtes guéri.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Paris, le 12 mars 2026\n\nChère famille,\n\nJ’espère que vous allez tous bien. Je vous écris pour vous raconter comment j’ai trouvé un emploi en France. D’abord, j’ai consulté les annonces dans un quotidien et sur Internet. Ensuite, j’ai préparé mon CV et j’ai rédigé une lettre de candidature soignée. J’ai été convoqué à un entretien où j’ai parlé de mes études et de mes compétences. Heureusement, le patron m’a embauché et j’ai commencé à travailler la semaine dernière.\n\nNe vous inquiétez pas pour moi. J’ai un logement convenable et de bons collègues. Écrivez-moi vite.\n\nAmitiés,\nRavi",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités. (4)",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence. (2)",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le lieu, la date ou la formule finale.",
+    "Ne pas traiter tous les points demandés.",
+    "Écrire un texte trop long ou mélanger le registre familier et le registre soutenu."
+   ],
+   "alternative": {
+    "stem": "à vos parents leur disant que vous étiez tombé malade il y a une semaine, mais maintenant vous êtes guéri.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Paris, le 12 mars 2026\n\nChers parents,\n\nJe vous écris pour vous rassurer. Il y a une semaine, je suis tombé malade : j’avais de la fièvre et un gros rhume. Je suis allé chez le médecin, j’ai pris les médicaments et je me suis bien reposé pendant trois jours. Maintenant, je suis complètement guéri et je vais beaucoup mieux. J’ai même repris mes repas normalement et je sors un peu chaque jour.\n\nNe vous faites pas de souci pour moi. Je reprends mes cours demain et tout ira bien.\n\nJe vous embrasse,\nAnita",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités. (4)",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence. (2)",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2011-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Remettre le dialogue en ordre : cadeaux de Noël",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 3,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Remettez le dialogue en ordre :\n- Et pour ta petite sœur ?\n- Oui, j’ai déjà trouvé pour mon frère : je lui ai acheté un jeu vidéo.\n- Offre-leur des livres tout simplement.\n- Tu as déjà acheté tes cadeaux de Noël ?\n- Eh bien, un chèque-cadeau, je suis sûr que ça leur fera plaisir !\n- Je pense que je vais lui acheter une poupée mais je ne sais pas quel cadeau faire à mes parents.\n- Non, je les offre ça chaque année, je voudrais changer un peu.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "- Tu as déjà acheté tes cadeaux de Noël ?\n- Oui, j’ai déjà trouvé pour mon frère : je lui ai acheté un jeu vidéo.\n- Et pour ta petite sœur ?\n- Je pense que je vais lui acheter une poupée mais je ne sais pas quel cadeau faire à mes parents.\n- Offre-leur des livres tout simplement.\n- Non, je leur offre ça chaque année, je voudrais changer un peu.\n- Eh bien, un chèque-cadeau, je suis sûr que ça leur fera plaisir !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ordre correct de l’ouverture et de la réponse sur le frère. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Bonne place de la question sur la petite sœur. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Bonne place de la phrase sur les parents et le cadeau. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Bonne place du conseil sur les livres. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Bonne place de la conclusion avec le chèque-cadeau. (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre la proposition du chèque-cadeau avant le refus de changer le cadeau.",
+    "Oublier la logique des pronoms « lui », « leur » et « ça ».",
+    "Ne pas garder l’échange conversationnel entre les deux interlocuteurs."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q4",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Recette d’un plat français / message à un ami",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 4,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Donnez la recette d’un plat français (30 mots).",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Prenez de la farine, deux œufs, du lait, du sucre et une pincée de sel. Mélangez bien, faites cuire la pâte dans une poêle chaude et servez les crêpes chaudes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Plat français clairement identifiable. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Ingrédients mentionnés correctement. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Étapes de préparation présentes. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Cuisson et service indiqués. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Texte bref, cohérent et proche du nombre demandé. (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire une histoire au lieu d’une recette.",
+    "Oublier les ingrédients ou les verbes d’action.",
+    "Dépasser beaucoup le nombre de mots demandé."
+   ],
+   "alternative": {
+    "stem": "Vous avez les billets pour un concert ce soir. Vous allez chez votre ami. Il n’est pas là. Vous lui laissez un message (30 mots).",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Le 12 mars 2026, 17 h 00\n\nÀ Paul\n\nSalut Paul,\nJ’ai les billets pour le concert de ce soir. Je suis passé chez toi, mais tu n’étais pas là. Retrouve-moi devant la salle à 19 h.\n\nMarc",
+    "markingPoints": [
+     {
+      "text": "Format : date/heure, destinataire, signature, encadré. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Contenu : billet, absence de l’ami, heure/lieu du rendez-vous et bonne grammaire. (3)",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2011-q5",
+   "subjectId": "french",
+   "chapterId": "fr-l8",
+   "inSyllabus": true,
+   "topic": "Compléter un texte sur les transports et la pollution",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 5,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Remplissez les blancs avec les mots donnés ci-dessous :\n(commun, fonctionnent, accueillantes, pollution, véritables)\n\nLes transports en ............ sont une solution pour contrôler la ............ .\nÀ Paris, on trouve les autobus et le métro modernes. Les stations sont ............ . Certaines sont de ............ musées. À Lille, quelques bus ............ au méthane, un carburant écologique.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Les transports en **commun** sont une solution pour contrôler la **pollution**. À Paris, on trouve les autobus et le métro modernes. Les stations sont **accueillantes**. Certaines sont de **véritables** musées. À Lille, quelques bus **fonctionnent** au méthane, un carburant écologique.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "commun (1)",
+      "marks": 1
+     },
+     {
+      "text": "pollution (1)",
+      "marks": 1
+     },
+     {
+      "text": "accueillantes (1)",
+      "marks": 1
+     },
+     {
+      "text": "véritables (1)",
+      "marks": 1
+     },
+     {
+      "text": "fonctionnent (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’accord de « accueillantes » ou « véritables ».",
+    "Écrire un mot qui ne fait pas partie de la liste donnée.",
+    "Confondre « commun » avec une forme plurielle inutile."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-negation",
+   "inSyllabus": true,
+   "topic": "Mettre les phrases à la forme négative",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 6,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les phrases à la forme négative :\n(ne ... pas, encore, ne ... ni ... ni ..., personne ne ..., ne ... pas, ne plus)\n\n(i) Nous irons au parc et au zoo.\n(ii) Mon frère parle toujours l’italien.\n(iii) J’ai déjà visité le marché à côté de chez moi.\n(iv) Quelqu’un a voulu nous parler.\n(v) Il y a des fruits dans le réfrigérateur.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Nous **n’irons ni au parc ni au zoo**. [Négation avec « ni...ni »]\n\n(ii) Mon frère **ne parle plus** l’italien. [Négation avec « ne...plus »]\n\n(iii) Je **n’ai pas encore visité** le marché à côté de chez moi. [Négation de « déjà »]\n\n(iv) **Personne n’a voulu nous parler**. [Négation avec « personne ne »]\n\n(v) Il **n’y a pas** de fruits dans le réfrigérateur. [Négation simple]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Phrase (i) à la forme négative correcte. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Phrase (ii) à la forme négative correcte. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Phrase (iii) à la forme négative correcte. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Phrase (iv) à la forme négative correcte. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Phrase (v) à la forme négative correcte. (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la place de « ne » et du deuxième élément négatif.",
+    "Employer « encore » seul au lieu de « pas encore ».",
+    "Confondre « ne ... plus » et « ne ... pas »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Adjectifs et pronoms possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 7,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Remplissez avec un adjectif et un pronom possessif :\n(ses, son, vos, ma, ses, leur, la sienne, la tienne, le vôtre, les miens)\n\n(i) J’ai reçu ______ lettre, as-tu reçu ______ ?\n(ii) Je préfère Goa : ______ plages sont tranquilles et ______ villages sont formidables.\n(iii) Faites bien ______ devoirs, je ne vous passerai pas ______.\n(iv) Regarde ______ villa, elle est plus luxueuse que ______.\n(v) La secrétaire a fini ______ travail elle attend que vous, vous terminez ______.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) J’ai reçu **ma** lettre, as-tu reçu **la tienne** ? [Accord avec « lettre » et pronom possessif féminin singulier]\n\n(ii) Je préfère Goa : **ses** plages sont tranquilles et **ses** villages sont formidables. [Possessif pluriel]\n\n(iii) Faites bien **vos** devoirs, je ne vous passerai pas **les miens**. [Possessif pluriel]\n\n(iv) Regarde **ma** villa, elle est plus luxueuse que **la sienne**. [Accord avec « villa »]\n\n(v) La secrétaire a fini **son** travail ; elle attend que vous **terminiez** **le vôtre**. [Possessif et subjonctif après « attendre que »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) ma / la tienne. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) ses / ses. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) vos / les miens. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) ma / la sienne. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) son / le vôtre. (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre adjectif possessif et pronom possessif.",
+    "Oublier d’accorder le possessif avec le nom possédé.",
+    "Employer « la tienne » ou « le vôtre » avec le mauvais genre ou le mauvais nombre."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-pronoms",
+   "inSyllabus": true,
+   "topic": "Pronoms personnels convenables",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 8,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Remplissez avec des pronoms convenables :\n\n- C’est joli ton manteau ! Où ______ as-tu acheté ? (me / la / l’)\n- D’un magasin près de chez moi. On ______ (en, y, lui) trouve des choses de bonne qualité.\n- Je peux ______ (y, en, eux) aller avec ______ ? (moi / elle / toi)\n- Bien, ______ va demain ! (ils / on / nous) (lui, y, en)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "- C’est joli ton manteau ! Où **l’** as-tu acheté ?\n- D’un magasin près de chez moi. On **y** trouve des choses de bonne qualité.\n- Je peux **y** aller avec **toi** ?\n- Bien, **on y** va demain !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "l’ (1)",
+      "marks": 1
+     },
+     {
+      "text": "y (1)",
+      "marks": 1
+     },
+     {
+      "text": "y ... toi (1,5)",
+      "marks": 1.5
+     },
+     {
+      "text": "on y (1,5)",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « y » et « en ».",
+    "Employer « me » au lieu de « l’ » avec « ton manteau ».",
+    "Oublier le pronom tonique après « avec »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Corriger les fautes dans un texte",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 9,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Corrigez les fautes dans le texte :\n\nTous les jours, elle va cherchez les enfants à l’école au midi. Souvent, elle doit courir pour prendre le bus. Elle revient à la maison avec les enfants et ils dînons à 19heures.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Tous les jours, elle va **chercher** **ses enfants** à l’école **à midi**. Souvent, elle doit courir pour prendre le bus. Elle revient à la maison avec ses enfants et ils **dînent** à **19 heures**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "va chercher (1)",
+      "marks": 1
+     },
+     {
+      "text": "ses enfants (1)",
+      "marks": 1
+     },
+     {
+      "text": "à midi (1)",
+      "marks": 1
+     },
+     {
+      "text": "dînent (1)",
+      "marks": 1
+     },
+     {
+      "text": "19 heures / texte entièrement corrigé. (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Laisser « va cherchez » inchangé.",
+    "Oublier l’espace dans « 19 heures » ou l’accent sur « dînent ».",
+    "Corriger une seule partie du texte sans réécrire la phrase entière."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Mettre les verbes aux temps convenables",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 10,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les verbes aux temps convenables :\n\n(i) Nous regrettons que vous ne (pouvez / pourriez / puissiez) pas assister au mariage.\n(ii) Je ne vous (auriez / aurais / avais) pas donné la lettre si j’avais su la vérité.\n(iii) Dès que Florence les (aurais terminé, avais terminé, aura terminés) je te les enverrai.\n(iv) Henri souhaite que tu (viennes, viens, venais) pour le film.\n(v) Sean arrive (chanter, chantant, en chantant) dans la chambre.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Nous regrettons que vous ne **puissiez** pas assister au mariage. [Subjonctif après « regretter que »]\n\n(ii) Je ne vous **aurais** pas donné la lettre si j’avais su la vérité. [Conditionnel présent dans la principale]\n\n(iii) Dès que Florence les **aura terminés**, je te les enverrai. [Futur antérieur après « dès que »]\n\n(iv) Henri souhaite que tu **viennes** pour le film. [Subjonctif après « souhaiter que »]\n\n(v) Sean arrive **en chantant** dans la chambre. [Gérondif pour exprimer la manière]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) puissiez (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) aurais (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) aura terminés (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) viennes (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) en chantant (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif après « que ».",
+    "Oublier l’accord du participe passé dans « aura terminés ».",
+    "Confondre le gérondif « en chantant » avec l’infinitif « chanter »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q11",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Style direct et style indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 11,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Transformez les phrases en style direct ou indirect selon le cas :\n\n(i) Il me dit, « Je ne veux pas y aller sans toi. »\n(ii) Nicole me demande si je lui donne son passeport.\n(iii) Nous leur disons, « Apportez-nous de bons fromages ! »\n(iv) Je te dis que tu peux emprunter mon portable.\n(v) Maman demande à mon frère ce qu’il voudrait faire pour son anniversaire.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Il me dit qu’il **ne veut pas y aller sans moi**. [Changement des pronoms au discours indirect]\n\n(ii) Nicole me demande : **« Est-ce que tu me donnes mon passeport ? »** [Passage du discours indirect au discours direct]\n\n(iii) Nous leur disons **de nous apporter de bons fromages**. [Impératif transformé en infinitif]\n\n(iv) Je te dis : **« Tu peux emprunter mon portable. »** [Passage du discours indirect au discours direct]\n\n(v) Maman demande à mon frère : **« Qu’est-ce que tu voudrais faire pour ton anniversaire ? »** [Changement des pronoms et maintien du conditionnel]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) qu’il ne veut pas y aller sans moi. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) « Est-ce que tu me donnes mon passeport ? » (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) de nous apporter de bons fromages. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) « Tu peux emprunter mon portable. » (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) « Qu’est-ce que tu voudrais faire pour ton anniversaire ? » (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer les pronoms personnels (je/tu/moi/toi) dans le passage au discours rapporté.",
+    "Oublier de transformer l’impératif en infinitif avec « dire de ». ",
+    "Employer un mauvais temps verbal après un verbe introducteur au présent."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Les médias, la télévision et les communications",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 12,
+    "section": "Section D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Répondez à cinq des questions suivantes :\n\na. À quels problèmes peut-on faire face quand on téléphone ?\nb. Que comprenez-vous par les TIC ?\nc. Quel quotidien lisez-vous ? Qu’est-ce qu’un quotidien ?\nd. Qu’est-ce que c’est « zapper » ? Nommez deux chaînes de télévision françaises.\ne. À quoi faut-il faire attention quand on conduit une voiture ?\nf. Qu’est-ce qu’un « studio » ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Quand on téléphone, on peut faire face à une ligne occupée, à une mauvaise communication ou à une coupure de ligne.\n\n(b) Les TIC sont les technologies de l’information et de la communication.\n\n(c) Je lis Le Monde. Un quotidien est un journal qui paraît tous les jours.\n\n(d) Zapper, c’est passer rapidement d’une chaîne à l’autre avec la télécommande. Deux chaînes françaises : TF1 et France 2.\n\n(e) Il faut faire attention au code de la route, aux panneaux, aux feux et à la vitesse.\n\n(f) Un studio est une salle où l’on enregistre ou présente une émission de radio ou de télévision.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Problèmes au téléphone. (2)",
+      "marks": 2
+     },
+     {
+      "text": "(b) Définition correcte des TIC. (2)",
+      "marks": 2
+     },
+     {
+      "text": "(c) Quotidien + définition. (2)",
+      "marks": 2
+     },
+     {
+      "text": "(d) Définition de zapper + deux chaînes françaises. (2)",
+      "marks": 2
+     },
+     {
+      "text": "(e) Attention à la conduite. (2)",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre les TIC avec Internet seul.",
+    "Oublier qu’un quotidien paraît tous les jours.",
+    "Définir « zapper » comme « surfer sur Internet »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q13",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Associations de culture générale",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 13,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Reliez les colonnes A et B et réécrivez :\n\nA\n- i. Perrault\n- ii. CV\n- iii. Télécarte\n- iv. La Fontaine\n- v. Minitel\n- vi. Internet\n\nB\n- réseau télématique\n- Les Fables\n- Le Petit Chaperon Rouge\n- renseignements personnels et professionnels\n- carte de téléphone\n- s’est installé en 1984",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "i. Perrault — Le Petit Chaperon Rouge\n\nii. CV — renseignements personnels et professionnels\n\niii. Télécarte — carte de téléphone\n\niv. La Fontaine — Les Fables\n\nv. Minitel — s’est installé en 1984\n\nvi. Internet — réseau télématique",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Perrault — Le Petit Chaperon Rouge. (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "CV — renseignements personnels et professionnels. (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Télécarte — carte de téléphone. (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "La Fontaine — Les Fables. (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Minitel — s’est installé en 1984. (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Internet — réseau télématique. (0,5)",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre Perrault et La Fontaine.",
+    "Associer Minitel à Internet.",
+    "Oublier que CV veut dire curriculum vitae."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2011-q14",
+   "subjectId": "french",
+   "chapterId": "fr-l8",
+   "inSyllabus": true,
+   "topic": "Transport et circulation",
+   "source": {
+    "kind": "pyq",
+    "year": 2011,
+    "number": 14,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Complétez :\n\ni. La limitation de vitesse sur les ______ est 50 km/h.\nii. L’Eurostar passe par l’ ______.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "i. La limitation de vitesse sur les **routes** est de 50 km/h.\n\nii. L’Eurostar passe par l’**Eurotunnel**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "routes (1)",
+      "marks": 1
+     },
+     {
+      "text": "Eurotunnel (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire « autoroutes » au lieu de « routes ».",
+    "Oublier l’article contracté dans « l’Eurotunnel ».",
+    "Confondre l’Eurostar avec le tunnel lui-même."
+   ],
+   "alternative": null
+  }
+ ]
+}

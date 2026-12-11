@@ -74,18 +74,25 @@ export function generatePaper(inp: GenInput): GenResult {
 
   const missing: GenResult['missing'] = [];
   const sections: Paper['sections'] = [];
+  const usedCh = new Set<string>();
   for (const sec of blueprint.sections) {
     const ids: string[] = [];
     for (const slot of sec.slots) {
       for (let i = 0; i < slot.count; i++) {
-        let candidates = pool.filter((q) => !used.has(q.id) && slot.types.includes(q.type) && q.marks === slot.marks);
-        if (!candidates.length) candidates = pool.filter((q) => !used.has(q.id) && q.marks === slot.marks && q.type !== 'mcq' === !slot.types.includes('mcq'));
+        const inSlot = (q: Question) => !slot.chapters?.length || slot.chapters.includes(q.chapterId!);
+        let candidates = pool.filter((q) => !used.has(q.id) && inSlot(q) && slot.types.includes(q.type) && q.marks === slot.marks);
+        if (!candidates.length) candidates = pool.filter((q) => !used.has(q.id) && inSlot(q) && q.marks === slot.marks && q.type !== 'mcq' === !slot.types.includes('mcq'));
+        if (slot.distinct) {
+          // e.g. French grammar: each question tests a different topic, as in the board paper
+          const other = candidates.filter((q) => !usedCh.has(q.chapterId!));
+          if (other.length) candidates = other;
+        }
         const fresh = candidates.filter((q) => !usedFp.has(q.stem.slice(0, 60)));
         if (fresh.length) candidates = fresh;
         if (!candidates.length) { missing.push({ section: sec.label, marks: slot.marks, types: slot.types }); continue; }
         let best = candidates[0], bestS = -Infinity, why = { freq: 0, gap: 0, weak: 0, ch: chById.get(best.chapterId!)! };
         for (const q of candidates) { const r = score(q); if (r.s > bestS) { bestS = r.s; best = q; why = r; } }
-        used.add(best.id); usedFp.add(best.stem.slice(0, 60));
+        used.add(best.id); usedFp.add(best.stem.slice(0, 60)); usedCh.add(best.chapterId!);
         ids.push(best.id);
         picked++; diffCount[best.difficulty]++; totalPicked += best.marks; if (best.competency) competencyMarks += best.marks;
         unitUsed.set(why.ch.unit, (unitUsed.get(why.ch.unit) ?? 0) + best.marks);
@@ -145,13 +152,22 @@ export function buildPracticeTest(opts: {
   };
 }
 
-/** Rebuild an actual past paper in its original order and sections. */
-export function pyqPaper(subject: Subject, year: number, pool: Question[], title?: string, durationMin = 180): Paper {
-  const qs = pool.filter((q) => q.subjectId === subject.id && q.source.year === year).sort((a, b) => (a.source.number ?? 0) - (b.source.number ?? 0));
+/** A paper's key: the board year ("2024") or the official sample paper session ("sqp2026_27"). Safe inside ids (no hyphens). */
+export const paperKeyOf = (q: Question) => (q.source.kind === 'sqp' ? `sqp${(q.source.session ?? '').replace(/-/g, '_')}` : String(q.source.year ?? ''));
+/** Human label for where a question comes from. */
+export const sourceLabel = (q: Question) => (q.source.kind === 'sqp' ? `CBSE Sample Paper ${q.source.session}` : q.source.year ? `CBSE ${q.source.year}` : 'Practice');
+
+/** Rebuild an actual past paper (or an official sample paper) in its original order and sections. */
+export function pyqPaper(subject: Subject, year: number | string, pool: Question[], title?: string, durationMin = 180): Paper {
+  const key = String(year);
+  // Questions on chapters CBSE has deleted are skipped: they are not examinable in 2027.
+  const qs = pool.filter((q) => q.subjectId === subject.id && q.inSyllabus && paperKeyOf(q) === key).sort((a, b) => (a.source.number ?? 0) - (b.source.number ?? 0));
+  const isSqp = key.startsWith('sqp');
   const bySec = new Map<string, string[]>();
   for (const q of qs) { const k = (q.source.section || 'A').replace(/^section\s*/i, '').trim().toUpperCase().slice(0, 2) || 'A'; (bySec.get(k) ?? bySec.set(k, []).get(k)!).push(q.id); }
   return {
-    id: `pyq-${subject.id}-${year}`, subjectId: subject.id, kind: 'pyq', title: title ?? `${subject.name} · Board paper ${year}`,
+    id: `pyq-${subject.id}-${key}`, subjectId: subject.id, kind: 'pyq',
+    title: title ?? (isSqp ? `${subject.name} · CBSE Sample Paper ${key.slice(3).replace('_', '-')}` : `${subject.name} · Board paper ${key}`),
     durationMin, createdAt: Date.now(), sections: [...bySec.entries()].map(([label, questionIds]) => ({ label, title: `Section ${label}`, questionIds })),
   };
 }

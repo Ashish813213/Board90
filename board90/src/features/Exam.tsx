@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate, useParams } from 'react-router-dom';
+import { Navigate, useNavigate, useParams } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '../data/db';
 import { questionById } from '../data/content';
@@ -59,7 +59,7 @@ export function Exam() {
   }, [order.length, r, opts]);
 
   if (!attempt || !paper) return <div className="page"><Empty>Loading test…</Empty></div>;
-  if (attempt.status !== 'in_progress') { nav(attempt.status === 'marked' ? `/result/${attemptId}` : `/mark/${attemptId}`, { replace: true }); return null; }
+  if (attempt.status !== 'in_progress') return <Navigate to={attempt.status === 'marked' ? `/result/${attemptId}` : `/mark/${attemptId}`} replace />;
   if (!q || !r) return <div className="page"><Empty>This test has no questions.</Empty></div>;
 
   const elapsed = Math.floor((now - attempt.startedAt) / 1000);
@@ -104,7 +104,7 @@ export function Exam() {
               <div className="callout small">Write this answer on paper as you would in the board exam (steps, units, diagrams), then take a photo of it, or type it below. The AI examiner marks it against the CBSE marking scheme when you submit.</div>
               <AnswerPhotos r={r} />
               <label className="field"><span className="label">Or type your answer</span>
-                <textarea key={r.id} className="input" value={r.typedAnswer ?? ''} onChange={(e) => updateResponse(r.id, { typedAnswer: e.target.value })} placeholder="Type key steps or the full answer…" />
+                <AnswerText key={r.id} r={r} />
               </label>
             </div>
           )}
@@ -190,5 +190,15 @@ export function AnswerPhotos({ r }: { r: Response }) {
         </div>
       )}
     </div>
+  );
+}
+
+/** The answer box keeps its own text and saves every change in the background. Binding it to the
+ *  database value made fast typing (and phone keyboards that insert whole words) drop or scramble text. */
+function AnswerText({ r }: { r: Response }) {
+  const [text, setText] = useState(r.typedAnswer ?? '');
+  return (
+    <textarea className="input" value={text} placeholder="Type key steps or the full answer…"
+      onChange={(e) => { setText(e.target.value); updateResponse(r.id, { typedAnswer: e.target.value }); }} />
   );
 }

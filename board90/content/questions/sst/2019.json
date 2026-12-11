@@ -616,16 +616,28 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the Syllabus.",
+   "modelAnswer": "**Every social difference does not lead to social division** because social differences become dangerous only when they are combined with **inequality** and **political manipulation**.\n\n- In many cases, people belonging to different social groups have **overlapping identities**. For example, a person may be **poor, Dalit, and Muslim** at the same time, so their identity does not fit into only one group. This creates **common interests** rather than division.\n- Social differences lead to division only when they become **cross-cutting** and are used to create **political rivalry**. If people share common economic and social concerns, they remain united despite differences of caste, religion, language or gender.\n- Therefore, social difference by itself is not harmful. It becomes a **social division** only when it is linked with **discrimination**, **inequality**, and **politicisation**.\n\nSo, social differences do not automatically divide society; many times they exist along with unity and shared interests.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of the Syllabus",
-      "marks": 3
+      "text": "Explains that social differences do not necessarily create division; they matter only when linked with **inequality** or **political manipulation**.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions **overlapping identities** / **cross-cutting social differences** with a relevant example or explanation.",
+      "marks": 1
+     },
+     {
+      "text": "Concludes that social difference becomes a social division only when it leads to **discrimination** or **politicisation**.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing only that social differences are always harmful or always create conflict, without qualification.",
+    "Giving vague examples without using NCERT ideas like **overlapping identities** or **cross-cutting differences**.",
+    "Confusing **social difference** with **social division** and not explaining how one can exist without the other."
+   ],
    "alternative": null
   },
   {

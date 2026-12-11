@@ -446,16 +446,28 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the syllabus.",
+   "modelAnswer": "We are not able to perform to our **full potential** in the production of **iron and steel** in India because of the following reasons:\n\n1. **Limited availability of coking coal**: Iron and steel production needs good quality **coking coal** as a major raw material, but it is not available in sufficient quantity in India.\n\n2. **Poor infrastructure and power supply**: The industry faces problems of **irregular power supply**, inadequate transport facilities, and other infrastructural bottlenecks, which reduce production efficiency.\n\n3. **Low productivity and high production cost**: The industry suffers from **low productivity of labour**, outdated technology in some plants, and **high cost of production**, which makes it difficult to compete fully at the global level.\n\nThus, due to these constraints, India is unable to achieve its full potential in iron and steel production.",
    "markingScheme": {
     "points": [
      {
-      "text": "Question is out of the syllabus.",
-      "marks": 3
+      "text": "Any one valid reason explained: **limited availability of coking coal** required for steel production.",
+      "marks": 1
+     },
+     {
+      "text": "Any one valid reason explained: **irregular power supply / poor infrastructure** affects production.",
+      "marks": 1
+     },
+     {
+      "text": "Any one valid reason explained: **low productivity of labour / high cost of production / outdated technology** reduces output and efficiency.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing only the names of reasons without explaining them.",
+    "Mentioning irrelevant points such as lack of demand or climate instead of production constraints.",
+    "Giving more than three reasons but not explaining any of them clearly."
+   ],
    "alternative": null
   },
   {

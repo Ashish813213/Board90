@@ -1,0 +1,1747 @@
+{
+ "subjectId": "sst",
+ "year": 2027,
+ "title": "CBSE Sample Paper 2026-27 (official answers)",
+ "statedQuestionCount": 38,
+ "statedMaxMarks": 80,
+ "kind": "sqp",
+ "session": "2026-27",
+ "officialScheme": "MS_sample_2026_27.pdf",
+ "questions": [
+  {
+   "id": "sst-sqp2026_27-q1",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Censorship laws in conservative regimes after 1815",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Most conservative regimes set up in 1815 introduced strict censorship laws. What was the primary purpose of these laws?",
+   "options": [
+    "Only a and b",
+    "Only a and c",
+    "Only b and d",
+    "Only c and d"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The correct option is **B. Only a and c**.\n\nCensorship laws were meant to control what was published about rulers and their policies and to restrict the spread of ideas of liberty and freedom through newspapers and other publications.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies that censorship aimed to regulate information about rulers and policies.",
+      "marks": 0.5
+     },
+     {
+      "text": "Identifies that censorship aimed to restrict ideas of liberty and freedom in print.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q2",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Movement shown in the procession; Swaraj Party for visual impairment alternative",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The picture shows a procession from which of the following movements? Choose the correct option:",
+   "options": [
+    "Non-Cooperation Movement",
+    "Civil Disobedience Movement",
+    "Khilafat Movement",
+    "Quit India Movement"
+   ],
+   "correctOption": 3,
+   "figure": "A black-and-white photograph of a large crowd in a street procession, with people marching closely together in a mass demonstration.",
+   "modelAnswer": "The correct option is **D. Quit India Movement**.\n\nThe procession shown represents the mass public mobilization associated with the Quit India Movement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies Quit India Movement as the correct movement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing the image with the Non-Cooperation Movement because of the large crowd.",
+    "Choosing Khilafat Movement without linking it to the specific historical context."
+   ],
+   "alternative": {
+    "stem": "Who among the following people established the 'Swaraj Party'?",
+    "options": [
+     "Sardar Vallabhbhai Patel and Bipin Chandra Pal",
+     "Bal Gangadhar Tilak and Lala Lajpat Rai",
+     "Jawaharlal Nehru and Subhash Chandra Bose",
+     "C.R. Das and Motilal Nehru"
+    ],
+    "correctOption": 3,
+    "modelAnswer": "The Swaraj Party was established by **C.R. Das and Motilal Nehru**.\n\nThey founded it in 1923 after the withdrawal of the Non-Cooperation Movement, to enter the legislative councils and oppose colonial policies from within.",
+    "markingPoints": [
+     {
+      "text": "Names C.R. Das and Motilal Nehru as founders of the Swaraj Party.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2026_27-q3",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Silk routes as pre-modern commercial and cultural links",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Read the statements given below and choose the correct answer:\n\nStatement I: A good example of thriving pre-modern commercial and cultural ties connecting far flung regions of the world are silk routes.\n\nStatement II: The significance of Chinese silk cargoes traveling the silk route to the west is indicated by the term \"silk routes\".",
+   "options": [
+    "Statement (I) is correct and (II) is incorrect",
+    "Statement (I) is incorrect and (II) is correct",
+    "Both (I) and (II) are correct",
+    "Both (I) and (II) are incorrect"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The correct option is **C. Both (I) and (II) are correct**.\n\nSilk routes connected distant regions through trade and cultural exchange, and the term \"silk routes\" reflects the importance of Chinese silk in westward trade.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Recognises that Statement I is correct.",
+      "marks": 0.5
+     },
+     {
+      "text": "Recognises that Statement II is correct.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating silk routes as only trade routes and ignoring cultural exchange.",
+    "Misreading the term \"silk routes\" as referring to all goods equally, not silk's importance."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q4",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Chronology of developments in print culture",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Arrange the following events in chronological order, from the earliest to the latest.\n\nI. Print culture created the conditions for the French Revolution.\nII. Martin Luther’s writings led to the beginning of the Protestant Reformation.\nIII. Menocchio reinterpreted the message of the Bible.\nIV. Johann Gutenberg invented the Printing press.\n\nChoose the correct option-",
+   "options": [
+    "III II I IV",
+    "I II III IV",
+    "IV III II I",
+    "IV II III I"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The correct sequence is **IV, II, III, I**.\n\nJohann Gutenberg invented the printing press first, followed by Martin Luther’s writings, then Menocchio’s reinterpretation of the Bible, and finally print culture contributing to the French Revolution.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Places Gutenberg first.",
+      "marks": 0.25
+     },
+     {
+      "text": "Places Martin Luther second.",
+      "marks": 0.25
+     },
+     {
+      "text": "Places Menocchio third.",
+      "marks": 0.25
+     },
+     {
+      "text": "Places the French Revolution-related print culture event last.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Starting with the French Revolution event because it is mentioned first in the list.",
+    "Confusing Menocchio with Martin Luther in chronology."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q5",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Spanish conquest and germs as a weapon",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 5,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "‘Most powerful weapon of the Spanish conqueror was not a conventional military weapon at all.’ Justify the statement by giving two reasons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Spanish conquerors’ most powerful weapon was germs, especially smallpox, not guns or swords.\n\nFirst, these diseases spread deep into the continent before the Europeans themselves reached many places.\nSecond, the native people of America had no immunity against these Old World diseases, so large numbers died. This weakened the indigenous population and made conquest easier.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions germs such as smallpox as the real weapon.",
+      "marks": 1
+     },
+     {
+      "text": "Explains lack of immunity and massive deaths among indigenous people.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only about military strength and ignoring disease.",
+    "Failing to explain why the diseases were so devastating to the natives."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q6",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Female allegories of nations in 19th-century Europe",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 6,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A. ‘The female figures become an allegory of the nation during the 19th century in Europe.’ Elaborate on the statement with examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "In 19th-century Europe, nations were often represented through female figures to personify abstract ideas like liberty, nationhood and republicanism.\n\nFor example, France was represented by Marianne, a female figure wearing the red cap, the tricolour and the cockade. She symbolised the Republic and liberty.\n\nSimilarly, Germany was represented by Germania, who wore a crown of oak leaves, since oak symbolised heroism. These female allegories gave the nation a visible and emotional form.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains that female figures were used to personify the nation.",
+      "marks": 1
+     },
+     {
+      "text": "Gives the example of Marianne and her symbols.",
+      "marks": 1
+     },
+     {
+      "text": "Gives the example of Germania and its symbolism.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Describing women in society instead of allegorical national figures.",
+    "Giving examples without explaining their symbolic meaning."
+   ],
+   "alternative": {
+    "stem": "Assess the role of the Greek War of Independence in shaping nationalist consciousness among educated Europeans in the nineteenth century.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The Greek War of Independence played an important role in awakening nationalist consciousness in Europe.\n\nGreece had been under Ottoman rule since the fifteenth century. The struggle for independence began in 1821 and attracted wide support from educated Europeans. Poets, artists and intellectuals glorified Greece as the cradle of European civilisation, and this stirred public opinion in favour of Greek freedom. Lord Byron’s involvement further inspired sympathy for the Greek cause. Finally, the Treaty of Constantinople in 1832 recognised Greece as an independent nation, making it a powerful symbol for nationalist movements elsewhere in Europe.",
+    "markingPoints": [
+     {
+      "text": "Mentions Greek struggle against Ottoman rule.",
+      "marks": 1
+     },
+     {
+      "text": "Explains support from educated Europeans and cultural appeal.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions Lord Byron/Treaty of Constantinople and the impact on nationalism.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2026_27-q7",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Economic consequences of the Non-Cooperation Movement",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 7,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A. Evaluate the economic consequences of the Non-Cooperation Movement for colonial rule in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The Non-Cooperation Movement had significant economic consequences for colonial rule.\n\nForeign goods were boycotted, liquor shops were picketed, and foreign cloth was burnt in public bonfires. The import of foreign cloth fell sharply between 1921 and 1922. Merchants and traders in many places refused to trade in foreign goods or finance foreign trade. As the boycott spread, people began giving up imported clothes and using Indian-made cloth instead. Indian textile mills and handlooms expanded, and khadi became popular.\n\nThese developments hurt colonial commercial interests and reduced the economic advantages of British rule in India.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions boycott of foreign goods, liquor shops and foreign cloth.",
+      "marks": 1
+     },
+     {
+      "text": "States that import of foreign cloth fell sharply.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions merchants/traders refusing foreign trade or finance.",
+      "marks": 1
+     },
+     {
+      "text": "Explains growth of Indian cloth, mills and khadi.",
+      "marks": 1
+     },
+     {
+      "text": "Links these effects to weakening colonial economic interests.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Only describing political effects and ignoring economic changes.",
+    "Writing generic points without mentioning boycott and khadi."
+   ],
+   "alternative": {
+    "stem": "B. Analyse how Indian merchants and industrialists associated themselves with the Civil Disobedience Movement, highlighting the forms of support they extended and the reasons for their participation.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Indian merchants and industrialists supported the Civil Disobedience Movement because they wanted to protect and expand Indian business interests.\n\nDuring the First World War, many of them had earned huge profits and become influential. They opposed colonial restrictions on business, wanted protection from foreign imports, and desired a favourable rupee-sterling exchange ratio. They formed organisations such as the Indian Industrial and Commercial Congress and FICCI to coordinate business interests.\n\nThey supported the movement by giving financial help, refusing to buy or sell imported goods, and by attacking colonial control over the Indian economy. However, their support weakened later when they feared prolonged disruption and the spread of socialism.",
+    "markingPoints": [
+     {
+      "text": "Explains why industrialists and merchants supported the movement.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions forms of support such as finance and boycott of imported goods.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions later apprehensions/fears and limits to support.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2026_27-q8",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Print comes to India and spread of knowledge",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 8,
+    "section": "A"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the following text and answer the questions that follow:\n\nPrint comes to India\nThe printing press first came to Goa with Portuguese missionaries in the mid-sixteenth century. Jesuit priests learnt Konkani and printed several tracts. By 1674, about 50 books had been printed in the Konkani and Kanara languages. Catholic priests printed the first Tamil book in 1579 at Cochin, and in 1713 the first Malayalam book was printed by them. By 1710, Dutch Protestant missionaries had printed 32 Tamil texts, many of them translations of older works.\nThe English language press did not grow in India till quite late. From 1780, James Augustus Hickey edited the Bengal Gazette, a weekly magazine that claimed to be independent of colonial influence. This marked the beginning of English newspaper printing in India.\n\n(Source: India and the Contemporary World – II, NCERT. Class 10, Chapter 5)\n\n(i) Identify the newspaper that marked the beginning of English newspaper printing in India.\n(ii) Explain how James Augustus Hickey demonstrated independence through his newspaper.\n(iii) Evaluate how the early printing activities contributed to the spread of knowledge in India before English newspapers became popular.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The newspaper was the **Bengal Gazette**.\n\n(ii) James Augustus Hickey demonstrated independence by publishing a weekly newspaper that claimed to be independent of colonial influence and not controlled by the British authorities.\n\n(iii) Early printing activities spread knowledge by printing books and tracts in local languages such as Konkani, Kanara, Tamil and Malayalam. This made written material accessible to a larger local readership and helped circulate ideas before English newspapers became popular.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies Bengal Gazette.",
+      "marks": 1
+     },
+     {
+      "text": "Explains Hickey's independence from colonial influence.",
+      "marks": 1
+     },
+     {
+      "text": "Explains early printing in regional languages and spread of knowledge.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Bengal Gazette with a later Indian newspaper.",
+    "Writing only that books were printed without linking them to wider access and spread of ideas."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q9",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map locations: Amritsar and Champaran; alternative Dandi and Ahmedabad for visually impaired",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 9,
+    "section": "A"
+   },
+   "type": "map",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "MAP SKILL-BASED QUESTION (Map is given at page no. 12)\n\nTwo places A and B have been marked on the given outline map of India. Identify them and write their correct names on the lines marked on the map.\n\n(i) The place where a violent massacre took place on 13th April, 1919.\n(ii) The place where Gandhi ji led indigo peasants against the oppressive plantation system.\n\nNote: The following question is for Candidates with Visual Impairment only in lieu of Q. No. 9\n\n(i) The place where the Civil Disobedience Movement was launched.\n(ii) The place where Gandhiji organised ‘Satyagraha’ in favour of cotton mill workers.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Outline map of India with two marked locations: one in northwestern Punjab for the Jallianwala Bagh massacre site, and one in north Bihar for the Champaran indigo satyagraha site. Visual impairment alternative asks for Dandi and Ahmedabad.",
+   "modelAnswer": "The marked places are:\n\n(i) **Amritsar** — where the Jallianwala Bagh massacre took place on 13 April 1919.\n(ii) **Champaran** — where Gandhiji led the indigo peasants against the oppressive plantation system.\n\nFor visually impaired candidates:\n(i) **Dandi** — where the Civil Disobedience Movement was launched.\n(ii) **Ahmedabad** — where Gandhiji organised Satyagraha for cotton mill workers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly identifies Amritsar / Dandi for the first location as applicable.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly identifies Champaran / Ahmedabad for the second location as applicable.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up Champaran with Kheda or Ahmedabad.",
+    "Naming Punjab generically instead of Amritsar."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q10",
+   "subjectId": "sst",
+   "chapterId": "g-resources",
+   "inSyllabus": true,
+   "topic": "Potential resources",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 10,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A mineral deposit, that is known but cannot be used currently due to lack of technology, fits into which category of resources?",
+   "options": [
+    "Renewable resource",
+    "Developed resource",
+    "Potential resource",
+    "Reserve"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The correct option is **C. Potential resource**.\n\nA known resource that cannot be used at present because of lack of technology is a potential resource.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies potential resource.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q11",
+   "subjectId": "sst",
+   "chapterId": "g-resources",
+   "inSyllabus": true,
+   "topic": "Resource planning, sustainable existence, equitable distribution",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 11,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following options is the correct match?\n\nColumn I\n1. Equitable distribution of resources\n2. Sustainable existence\n3. Resource planning\n\nColumn II\nX. Ensures long-term survival of all life forms\nY. Prevents concentration of resources in a few hands\nZ. Balances current development with conservation for the future",
+   "options": [
+    "1-Y, 2-X, 3-Z",
+    "1-Z, 2-Y, 3-X",
+    "1-X, 2-Z, 3-Y",
+    "1-Y, 2-Z, 3-X"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The correct option is **A. 1-Y, 2-X, 3-Z**.\n\nEquitable distribution prevents concentration of resources, sustainable existence ensures long-term survival, and resource planning balances development with conservation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Matches equitable distribution with preventing concentration of resources.",
+      "marks": 0.33
+     },
+     {
+      "text": "Matches sustainable existence with long-term survival of life forms.",
+      "marks": 0.33
+     },
+     {
+      "text": "Matches resource planning with balancing development and conservation.",
+      "marks": 0.34
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing sustainable existence with equitable distribution.",
+    "Matching resource planning only with development and ignoring conservation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q12",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Placer deposits",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 12,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following statements about placer deposits are correct?\n\n(a) They are commonly found in valley floors and at the base of hills\n(b) They mainly contain minerals that easily dissolve in water\n(c) Gold and platinum are typical minerals found in such deposits\n(d) They are formed due to deposition by running water\n\nChoose the correct option as answer-",
+   "options": [
+    "(a), (b), (d)",
+    "(b), (c), (d)",
+    "(a), (b), (c)",
+    "(a), (c), (d)"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The correct option is **D. (a), (c), (d)**.\n\nPlacer deposits are found in valley floors and at the base of hills. They usually contain minerals such as gold and platinum, and they are formed by deposition through running water.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies that (a) is correct.",
+      "marks": 0.33
+     },
+     {
+      "text": "Identifies that (c) is correct.",
+      "marks": 0.33
+     },
+     {
+      "text": "Identifies that (d) is correct.",
+      "marks": 0.34
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting statement (b) because of confusion with soluble minerals.",
+    "Ignoring the role of running water in forming placer deposits."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q13",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Best quality iron ore belt",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 13,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A steel company requires iron ore with the best physical properties for high-quality steel production. Which mining region would be the most suitable choice, based on the nature of iron ore found there?",
+   "options": [
+    "Maharashtra–Goa belt",
+    "Odisha–Jharkhand belt",
+    "Durg–Bastar–Chandrapur belt",
+    "Ballari–Chitradurga belt"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The correct option is **C. Durg–Bastar–Chandrapur belt**.\n\nThis belt has the best physical properties of iron ore and is most suitable for high-quality steel production.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies Durg–Bastar–Chandrapur belt.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing Odisha–Jharkhand belt due to its large production.",
+    "Confusing quantity of ore with its quality."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q14",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Weaving sector quality and decentralised structure",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 14,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Despite India’s strong capacity in spinning, the weaving sector continues to produce relatively lower-quality fabric. Which of the following is the most appropriate reason?",
+   "options": [
+    "Overdependence on imported cotton yarn",
+    "Limited use of high-quality yarn due to decentralised weaving structure",
+    "Excessive mechanisation of weaving mills",
+    "Decline in traditional weaving skills"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The correct option is **B. Limited use of high-quality yarn due to decentralised weaving structure**.\n\nThe weaving sector is largely decentralised, which results in limited use of high-quality yarn and affects the quality of fabric produced.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies decentralised weaving structure as the reason.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Blaming imports of yarn without evidence.",
+    "Confusing weaving with spinning and mechanisation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q15",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Bengaluru as an IT and electronics centre",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 15,
+    "section": "B"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the following question, a statement of Assertion (A) is followed by a statement of Reason(R). Choose the appropriate answer from the options given below as the correct answer:\n\nAssertion (A): Bengaluru has developed as one of the leading centres of the Information Technology and electronics industry in India.\nReason (R): The city is located close to major ports, which has been the primary factor encouraging the growth of electronics and IT industries there.\n\nChoose the correct option-",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A",
+    "Both A and R are true, but R is not the correct explanation of A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The correct option is **C. A is true, but R is false**.\n\nBengaluru is a major IT and electronics hub, but its growth is not mainly due to proximity to ports. Other factors such as skilled labour, educational institutions, and favourable climate played a more important role.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that Assertion is true.",
+      "marks": 0.5
+     },
+     {
+      "text": "States that Reason is false.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming port location is the main reason for Bengaluru’s IT growth.",
+    "Marking both statements true because Bengaluru is an industrial centre."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q16",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Rainwater harvesting practices",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 16,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A drought-prone district wants to adopt a sustainable water conservation method using traditional knowledge. Suggest two suitable rainwater harvesting practices that could be implemented.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two suitable rainwater harvesting practices are:\n\n1. **Rooftop rainwater harvesting** — rainwater collected from rooftops can be stored in tanks for later use.\n2. **Johads or khadins** — these traditional structures store rainwater and help it seep into the ground, recharging groundwater and supporting irrigation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Suggests rooftop rainwater harvesting or an equivalent practice.",
+      "marks": 1
+     },
+     {
+      "text": "Suggests johads/khadins or an equivalent traditional practice.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one method.",
+    "Naming modern dams instead of traditional conservation practices."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q17",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Tea and coffee; or rice and wheat conditions",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 17,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A. A farmer plans to shift from food crops to plantation crops and is to choose between tea and coffee. Highlight the difference in the conditions associated with their growth.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Tea and coffee differ in their growth conditions.\n\nTea needs high rainfall distributed throughout the year and a frost-free tropical or sub-tropical climate. It also requires a lot of labour and can be grown in several suitable regions.\n\nCoffee, especially Arabica, prefers moderate temperatures, seasonal rainfall and well-drained slopes such as those in the Western Ghats. It is more geographically restricted and needs comparatively less labour than tea.\n\nThus, tea is suited to humid, frost-free regions with abundant rainfall, while coffee grows best in moderate climatic conditions on slopes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States tea requires high rainfall and frost-free climate.",
+      "marks": 2
+     },
+     {
+      "text": "States coffee requires moderate temperatures, seasonal rainfall and well-drained slopes.",
+      "marks": 2
+     },
+     {
+      "text": "Gives at least one comparative point between tea and coffee growth conditions.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up tea and coffee climate requirements.",
+    "Saying both crops need the same type of climate."
+   ],
+   "alternative": {
+    "stem": "B. Farmers in a region experiencing moderate rainfall, cool winters, and assured irrigation plan to move from mixed cropping to the cultivation of a single cereal crop. Should they opt for rice or wheat? Support your answer with appropriate reasons based on crop requirements.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "They should opt for **wheat**.\n\nWheat grows well in cool temperatures during the growing season, requires moderate rainfall of about 50–75 cm, and needs bright sunshine at the time of ripening. Since the region has cool winters and assured irrigation, the conditions are suitable for wheat. Rice, on the other hand, needs higher temperatures, more water, and a warm humid climate.",
+    "markingPoints": [
+     {
+      "text": "Chooses wheat as the suitable crop.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions cool temperature and moderate rainfall requirement of wheat.",
+      "marks": 2
+     },
+     {
+      "text": "Mentions bright sunshine at ripening and suitability of irrigation; contrasts with rice if needed.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2026_27-q18",
+   "subjectId": "sst",
+   "chapterId": "g-forest",
+   "inSyllabus": true,
+   "topic": "Role of communities in forest conservation",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 18,
+    "section": "B"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given text and answer the following questions:\n\nRole of Communities in Forest Conservation\n\nIn many parts of India, especially in tribal and mountainous regions, local communities depend on forests for fuel, fodder, and livelihood. Over time, people realised that uncontrolled exploitation by contractors and commercial interests was destroying forests and threatening their survival. This led to community-led conservation efforts where people actively protected forests through traditional practices and movements. One such movement began in the Himalayan region, where villagers protected trees by hugging them, highlighting the importance of people’s participation in conservation.\n\n(Source: Contemporary India – II, NCERT, Chapter 2)\n\n(i) State any one objective of community-based forest conservation.\n(ii) How does people’s participation lead to more effective forest resource management? Elaborate with the help of two examples.\n(iii) Name the forest conservation movement referred to in the given source.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) One objective is to ensure the protection and sustainable use of forest resources with the involvement of local communities.\n\n(ii) People’s participation makes forest management more effective because local communities know the forest well and feel responsible for protecting it. This prevents over-exploitation and encourages sustainable use.\nExamples include Joint Forest Management, where communities and the government jointly protect forests, and the Beej Bachao Andolan or Navdanya, which promote sustainable resource use.\n\n(iii) The movement referred to is the **Chipko Movement**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States one objective of community-based forest conservation.",
+      "marks": 1
+     },
+     {
+      "text": "Explains how participation improves management and gives two examples.",
+      "marks": 2
+     },
+     {
+      "text": "Names the Chipko Movement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only general conservation slogans without community involvement.",
+    "Naming the wrong movement such as Appiko or Bishnoi."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q19",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Map locations: Sardar Sarovar/Salal, Iron and steel plant, cotton textile industry, airport; visual impairment alternative",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 19,
+    "section": "B"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "MAP SKILL-BASED QUESTION\n\nOn the outline map of India locate and label the following with suitable symbols\n\nI (a) One of the largest water resource projects of India, built over the Narmada River in Gujarat.\nOR\n(b) The dam in the Sutluj-Beas river basin being used both for hydel power production and irrigation.\n\nII Any two of the following:\n(i) An Iron and steel plant in Tamil Nadu\n(ii) A cotton textile industry in the capital city of Maharashtra\n(iii) Meenambakkam international airport\n\nNote: The following question is for Candidates with Visual Impairment only in lieu of Q. No. 19.\n\nAnswer any three of the following questions:\n(i) Name one of the largest water resource projects of India, built over the Narmada River in Gujarat.\n(ii) Specify the name of an Iron and Steel plant in Tamil Nadu.\n(iii) State the location of the cotton textile industry in the capital city of Maharashtra.\n(iv) Where is the Meenambakkam international airport located?",
+   "options": null,
+   "correctOption": null,
+   "figure": "Outline map of India. The map question asks for one major dam/project on the Narmada in Gujarat or a dam in the Sutlej-Beas basin, plus any two locations among an iron and steel plant in Tamil Nadu, a cotton textile industry in Mumbai, and Meenambakkam international airport in Chennai.",
+   "modelAnswer": "For Part I, either:\n\n(a) **Sardar Sarovar Project** on the Narmada River in Gujarat\nOR\n(b) **Bhakra Nangal Dam** in the Sutlej-Beas river basin\n\nFor Part II, any two of the following:\n- **Iron and steel plant in Tamil Nadu:** Salem Steel Plant\n- **Cotton textile industry in Maharashtra’s capital:** Mumbai\n- **Meenambakkam international airport:** Chennai\n\nFor visually impaired candidates, any three of the above may be answered in place of map labeling.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly identifies the dam/project on the map or in the alternative question.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly identifies any two of the three locations in Part II, or any three in the visual impairment alternative.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing Bhakra Nangal with Salal or Tehri.",
+    "Writing state names instead of the exact locations asked for."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q20",
+   "subjectId": "sst",
+   "chapterId": "p-power",
+   "inSyllabus": true,
+   "topic": "Power sharing and influence of parties and movements",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 20,
+    "section": "C"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the following question, a statement of Assertion (A) is followed by a statement of Reason(R). Choose the appropriate answer from the options given below as the correct answer:\n\nAssertion (A): Power sharing arrangements can also be seen in the way political parties, pressure groups and movements control or influence those in power.\nReason (R): It ensures that power does not remain in one hand.\n\nChoose the correct option-",
+   "options": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true and (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The correct option is **A**.\n\nBoth statements are true, and Reason (R) correctly explains Assertion (A) because political parties, pressure groups and movements help distribute and check power so that it does not remain concentrated in one hand.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Recognises both statements as true and linked.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating power sharing only as constitutional division between governments.",
+    "Ignoring the role of pressure groups and movements in influencing power."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q21",
+   "subjectId": "sst",
+   "chapterId": "p-power",
+   "inSyllabus": true,
+   "topic": "Prudential argument for power sharing",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 21,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "From a prudential viewpoint, which of the following arguments best supports the idea of power sharing?",
+   "options": [
+    "It is morally correct",
+    "It upholds democratic ideals",
+    "It reduces the chances of social unrest",
+    "It guarantees equal economic growth for all sections."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The correct option is **C. It reduces the chances of social unrest**.\n\nFrom a prudential viewpoint, power sharing is useful because it helps maintain peace and reduces the possibility of conflict.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies reduction of social unrest as the prudential argument.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting moral correctness instead of practical usefulness.",
+    "Assuming power sharing guarantees equal economic growth."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q22",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Internal democracy in political parties",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 22,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A political party conducts regular elections, yet the same leaders continue to hold power for decades and key decisions are made by a small group. This situation best reflects:\n\nChoose the correct option-",
+   "options": [
+    "A federal party structure",
+    "Lack of internal democracy",
+    "Dynastic succession",
+    "Strong ideological unity"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The correct option is **B. Lack of internal democracy**.\n\nAlthough elections are held, real power remains with a small group of leaders, showing that the party is not democratic internally.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies lack of internal democracy.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing dynastic succession without evidence of family inheritance.",
+    "Assuming regular elections automatically mean internal democracy."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q23",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "World resources cartoon; visual impairment alternative",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 23,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following options best signifies the cartoon given below-?",
+   "options": [
+    "Most of the resources are utilised by the poor countries.",
+    "Most of the resources are utilised by the developing countries.",
+    "Most of the resources are utilised by the developed countries",
+    "Most of the resources are utilised by the land owners."
+   ],
+   "correctOption": 2,
+   "figure": "A cartoon showing the world labelled as 'world's wealth' with a very large portion symbolising a rich/developed world and a very small portion symbolising the poorer world, suggesting uneven distribution of resources.",
+   "modelAnswer": "The correct option is **C. Most of the resources are utilised by the developed countries**.\n\nThe cartoon shows that a small number of developed countries use a much larger share of global resources than poorer countries.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies developed countries as using most resources.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reading the cartoon as showing equality of resource use.",
+    "Confusing developed countries with developing countries."
+   ],
+   "alternative": {
+    "stem": "Which of the following has been successfully eliminated by democracies?",
+    "options": [
+     "Economic inequalities among people.",
+     "The idea of political inequality",
+     "Conflicts among people.",
+     "Differences of opinion about how marginalised sections are to be treated."
+    ],
+    "correctOption": 1,
+    "modelAnswer": "The correct option is **B. The idea of political inequality**.\n\nDemocracies have established the principle that all citizens are politically equal, even though economic or social inequalities may continue.",
+    "markingPoints": [
+     {
+      "text": "Identifies political inequality as eliminated by democracies.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2026_27-q24",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Power sharing in Belgium",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 24,
+    "section": "C"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How the powers were shared between the central and state government in Belgium to avoid the division of the country? Explain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "In Belgium, power was shared in a way that ensured equal representation of the Dutch- and French-speaking communities.\n\nThe Constitution required that the number of Dutch and French-speaking ministers in the central government be equal. Many powers of the central government were given to the state governments of the two regions, and Brussels had a separate government in which both communities had equal representation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions equal number of Dutch and French-speaking ministers in the central government.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions devolution of powers to state governments and separate Brussels government/equal representation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that Belgium is a federal country without explaining the arrangement.",
+    "Confusing language-based power sharing with division into provinces only."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q25",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Why democracy is the best form of government",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 25,
+    "section": "C"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Why is a democratic system of government regarded as the best form of governance in terms of involving the maximum number of citizens as stakeholders in political power? Explain with suitable arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Democracy is regarded as the best form of governance because the people are the source of political power. Citizens participate through elections and other democratic institutions, so power is not concentrated in a few hands.\n\nIt also ensures representation, accountability and public participation in decision-making. This makes citizens stakeholders in political power.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that people are the source of political power and participate in governance.",
+      "marks": 1
+     },
+     {
+      "text": "Explains representation/accountability/public participation as reasons.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering only that democracy is the best without explanation.",
+    "Writing about elections alone and ignoring broader participation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q26",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Caste in politics beyond electoral determinism",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 26,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "The focus on caste in politics can sometimes give an impression that elections are all about caste and nothing else. However, that is far from true. Analyze this statement by giving three valid arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Caste is only one factor in elections, not the only one.\n\nFirst, no parliamentary constituency has a clear majority of one single caste, so candidates must seek support from more than one caste and community.\nSecond, no party wins the votes of all voters from a caste; a caste may become a vote bank only when a large section supports one party.\nThird, many parties field candidates from the same caste in the same constituency, and voters from that caste may still be divided. Also, ruling parties and sitting representatives often lose elections, showing that voters consider many issues besides caste.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains that no constituency has a clear majority of one caste.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that no party gets the entire caste vote and vote banks are partial.",
+      "marks": 1
+     },
+     {
+      "text": "Explains competition among candidates, and that elections depend on more than caste.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying caste decides everything in elections.",
+    "Giving examples without explaining why caste alone cannot determine outcomes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q27",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "73rd and 74th constitutional amendments; or features of federalism in India",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 27,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "A. Explain any five provisions of the constitutional amendments of 1992 which strengthened the third tier of democracy in India?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The constitutional amendments of 1992 strengthened local self-government in India in the following ways:\n\n1. Regular elections to local government bodies became constitutionally mandatory.\n2. Seats were reserved for Scheduled Castes, Scheduled Tribes and Other Backward Classes in elected bodies and executive positions.\n3. At least one-third of all seats were reserved for women.\n4. State Election Commissions were created in each state to conduct panchayat and municipal elections.\n5. State governments were required to share powers and revenue with local government bodies.\n\nThese provisions made the third tier of democracy more effective and democratic.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States mandatory regular elections to local bodies.",
+      "marks": 1
+     },
+     {
+      "text": "States reservation for SC/ST/OBC in elected bodies and executive posts.",
+      "marks": 1
+     },
+     {
+      "text": "States one-third reservation for women.",
+      "marks": 1
+     },
+     {
+      "text": "States creation of State Election Commissions.",
+      "marks": 1
+     },
+     {
+      "text": "States devolution of powers/revenue to local bodies.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning only two or three amendments instead of five.",
+    "Confusing local body reforms with state-level federal changes."
+   ],
+   "alternative": {
+    "stem": "B. ‘The Constitution declared India as a Union of States. Although it did not use the word federation, the Indian Union is based on the principles of federalism.’ What makes India a federal country?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "India is a federal country because power is divided between the Union and the States.\n\nThe Constitution divides powers through the Union List, State List and Concurrent List. India has a written and supreme Constitution that cannot be changed easily in matters affecting federalism. There is an independent judiciary to settle disputes between the Centre and the States. India also has two levels of government with their own areas of authority and financial resources.",
+    "markingPoints": [
+     {
+      "text": "Mentions division of powers through Union, State and Concurrent Lists.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions written and supreme Constitution with rigidity/federal protection.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions independent judiciary and dual government/financial autonomy.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2026_27-q28",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Need for political parties",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 28,
+    "section": "C"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given text and answer the following questions:\n\nNeed for political parties\nPolitical parties are easily one of the most visible institutions in a democracy. For most ordinary citizens, democracy is equal to political parties. If you travel to remote parts of our country and speak to the less educated citizens, you could come across people who may not know anything about our Constitution or about the nature of our government. But chances are that they would know something about our political parties. At the same time, this visibility does not mean popularity. Most people tend to be very critical of political parties. They tend to blame parties for all that is wrong with our democracy and our political life. Parties have become identified with social and political divisions. Therefore, it is natural to ask if we need political parties at all? About a hundred years ago, there were few countries in the world that had any political party. Now there are few that do not have parties.\n\n(Source: NCERT. Democratic Politics–II. Class X)\n\n(i) Modern democracies cannot exist without political parties. Analyse the given statement by giving one reason to support your answer.\n(ii) Highlight any two functions of a political party.\n(iii) Why has India opted for a Multi-Party System? Give any one reason to support your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Modern democracies cannot function effectively without political parties because parties help contest elections and make government formation possible. Without them, candidates would be independent and voters would not have organised choices or stable governments.\n\n(ii) Two functions of a political party are:\n- They contest elections and select candidates.\n- They form and run governments, or act as the opposition and hold the government accountable.\n\n(iii) India has opted for a multi-party system because of its vast social, cultural, linguistic and regional diversity. Different groups and interests need representation, which a multi-party system can provide better than a single or two-party system.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Gives one reason why democracies need political parties.",
+      "marks": 1
+     },
+     {
+      "text": "States any two functions of political parties.",
+      "marks": 2
+     },
+     {
+      "text": "Gives one reason for India's multi-party system based on diversity/representation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Explaining only the problems of political parties instead of their necessity.",
+    "Listing functions without linking them to political parties in democracy."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q29",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Different people, different development goals",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 29,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why do citizens of a country often hold different opinions about the goals of national development?",
+   "options": [
+    "People living in different conditions may prioritise different needs and goals.",
+    "Many citizens fail to understand how development plans are made.",
+    "National development follows only one universally accepted definition.",
+    "Everyone is expected to agree with a single idea of development."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The correct option is **A. People living in different conditions may prioritise different needs and goals**.\n\nDifferent groups may value different things such as employment, education, health, or infrastructure depending on their circumstances.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies differing conditions and priorities as the reason.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing a vague explanation about ignorance of plans.",
+    "Assuming development has one universal meaning for everyone."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q30",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Primary, secondary and tertiary sector interdependence",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 30,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Recognise and choose the correct entries to fill in the blanks in the table that show economic activities, examples, and interdependence.\n\nColumn A (Economic Activity)\nPrimary\n1 _____________\nProvides inputs for secondary activities\nSecondary\nManufacturing of garments\n2 _________________\nTertiary\nBanking, transport, communication\nSupports both primary and secondary sectors\n\nChoose the correct option-",
+   "options": [
+    "1: Manufacturing of furniture, 2: Supports tertiary sector",
+    "1: IT services, 2: Provides raw materials to secondary sector",
+    "1: Farming/mining, 2: Relies on raw materials from primary sector",
+    "1: Banking/transport, 2: Relies on outputs from tertiary sector"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The correct option is **C. 1: Farming/mining, 2: Relies on raw materials from primary sector**.\n\nPrimary activities such as farming or mining provide inputs, and the secondary sector depends on raw materials from the primary sector.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies farming/mining as a primary activity example.",
+      "marks": 0.5
+     },
+     {
+      "text": "Identifies that the secondary sector relies on raw materials from the primary sector.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Putting manufacturing under primary sector.",
+    "Confusing the tertiary sector with the secondary sector."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q31",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "GDP contribution by sectors",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 31,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A country’s GDP is ₹900 crores. The primary sector contributes ₹300 crores, and the tertiary sector contributes ₹400 crores. What is the contribution of the secondary sector, and which sector contributes the most to GDP?\n\nChoose the correct option-",
+   "options": [
+    "₹200 crore, tertiary sector",
+    "₹200 crore, primary sector",
+    "₹300 crore, tertiary sector",
+    "₹200 crore, secondary sector"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The correct option is **A. ₹200 crore, tertiary sector**.\n\nSecondary sector contribution = ₹900 crore - ₹300 crore - ₹400 crore = ₹200 crore.\nThe tertiary sector contributes the most with ₹400 crore.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Calculates secondary sector contribution as ₹200 crore.",
+      "marks": 0.5
+     },
+     {
+      "text": "Identifies tertiary sector as the largest contributor.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding sector values incorrectly.",
+    "Choosing the primary sector as the largest contributor because it is mentioned first."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q32",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Money as medium of exchange",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 32,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Why is money described as a medium of exchange?",
+   "options": [
+    "It is used to compare the value of different goods.",
+    "People accept it in return for goods and services, making trade easier.",
+    "Money helps individuals save their wealth safely for the future.",
+    "It enables record-keeping of every transaction made in the economy."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The correct option is **B. People accept it in return for goods and services, making trade easier**.\n\nMoney acts as a medium of exchange because it is widely accepted for buying and selling goods and services.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that money is accepted in exchange for goods and services.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing medium of exchange with store of value.",
+    "Selecting the definition of unit of account instead."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q33",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Terms of credit",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 33,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following factors is NOT included in the terms of credit?",
+   "options": [
+    "Interest rate",
+    "Mode of repayment",
+    "Collateral",
+    "Inflation rate"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The correct option is **D. Inflation rate**.\n\nInterest rate, mode of repayment and collateral are terms of credit, while inflation rate is not one of them.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies inflation rate as not part of terms of credit.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing inflation with interest rate.",
+    "Including collateral as an optional extra rather than a term of credit."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q34",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Multi-National Companies and global production",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 34,
+    "section": "D"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In the following question, a statement of Assertion (A) is followed by a statement of Reason(R). Choose the appropriate answer from the options given below as the correct answer:\n\nAssertion (A): Multi-National Companies help in integrating production and markets across countries.\nReason (R): They set up production units in one country and export goods and components to other countries.\n\nChoose the correct option-",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A",
+    "Both A and R are true, but R is not the correct explanation of A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The correct option is **A**.\n\nBoth statements are true, and the reason correctly explains the assertion because MNCs produce in one country and connect production and markets across several countries.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Recognises that both statements are true and the reason explains the assertion.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking MNCs only sell products and do not integrate markets.",
+    "Treating the reason as unrelated to global integration."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q35",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Disguised unemployment in agriculture",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 35,
+    "section": "D"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Ravi noticed that in many villages of India, more people are working on farms than actually needed, and yet many of them do not get proper wages or regular work. What could be the reason behind such a situation? Suggest any two ways to tackle this problem effectively.\n\n(1+2=3)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "This situation is called **disguised unemployment**.\n\nIt happens because there is excess labour in agriculture, along with poverty, lack of alternative employment opportunities, and low levels of skills.\n\nTwo ways to tackle it are:\n1. Diversify rural employment by promoting dairy, poultry, small-scale industries and other non-farm activities.\n2. Improve skills and education so that surplus workers can move into better non-agricultural jobs.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies disguised unemployment or equivalent cause.",
+      "marks": 1
+     },
+     {
+      "text": "Suggests one valid solution such as diversification of activities.",
+      "marks": 1
+     },
+     {
+      "text": "Suggests one valid solution such as skill development, education or land reforms.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it open unemployment.",
+    "Suggesting only one solution or repeating the cause as a solution."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q36",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Self-Help Groups and reducing bank risk",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 36,
+    "section": "D"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Explain how Self-Help Groups (SHGs) help banks to minimize risk when providing loans to poor women, who do not have any collateral.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Self-Help Groups reduce bank risk in several ways.\n\nFirst, SHG members save regularly and hold meetings, which shows discipline and financial responsibility. Second, the group is collectively responsible for repayment, so members monitor each other. Third, banks can trust the group more because if one member fails to repay, others help ensure repayment. This collective guarantee reduces the need for collateral and lowers the bank’s risk.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that SHG members save regularly and show discipline/reliability.",
+      "marks": 1
+     },
+     {
+      "text": "States that the group is collectively responsible for repayment.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that this collective system reduces bank risk and substitutes for collateral.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying SHGs eliminate the need for any repayment discipline.",
+    "Ignoring the collective responsibility of the group."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q37",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Technology, liberalisation and globalisation",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 37,
+    "section": "D"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Improvements in technology and liberalization together have accelerated globalization. Evaluate.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Technology and liberalisation have together accelerated globalisation.\n\nImprovements in transport, communication, computers and the internet have made it faster and cheaper to move goods, services, information and capital across countries. Liberalisation has reduced trade barriers and restrictions on foreign investment, making it easier for firms to operate internationally. Together, these changes have integrated markets and expanded global trade and production networks.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains the role of technology in speeding up movement of goods, services and information.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the role of liberalisation in reducing barriers and encouraging foreign investment.",
+      "marks": 1
+     },
+     {
+      "text": "Shows how both together integrate markets and accelerate globalisation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Discussing only technology or only liberalisation.",
+    "Failing to connect the two factors with global market integration."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2026_27-q38",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Comparison of development indicators; alternatives A and B",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 38,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A. While studying the table given below for their Social Science project, two classmates A and B, notice significant differences in the Literacy Rate and Infant Mortality Rate while comparing the development indicators of three states. Analyse how the development levels of these states differ and suggest the inferences A and B can draw. What areas should each state focus on to improve their overall development?\n\nTable: Comparison of Development Indicators\n\nState | Infant Mortality Rate (per 1,000 live births) (2020) | Literacy Rate (%) (2017–18) | Net Attendance Ratio (Secondary Stage) (%) 2017–18\nH | 28 | 82 | 73\nK | 6 | 94 | 94\nB | 27 | 62 | 69\n\n(1+2+2=5)",
+   "options": null,
+   "correctOption": null,
+   "figure": "A table comparing three states H, K and B on Infant Mortality Rate, Literacy Rate and Net Attendance Ratio. H: IMR 28, literacy 82, NAR 73. K: IMR 6, literacy 94, NAR 94. B: IMR 27, literacy 62, NAR 69.",
+   "modelAnswer": "State K is clearly the most developed among the three on these indicators, while state B is the weakest and H lies in between.\n\nK has the lowest infant mortality rate and the highest literacy rate and net attendance ratio, showing better health and education outcomes. H has moderate literacy and attendance but a high infant mortality rate, so it needs stronger healthcare. B has low literacy and high infant mortality, indicating weaker overall development.\n\nA should infer that higher literacy is linked with better health and education outcomes. B should infer that development is uneven across states.\n\nTo improve overall development, H should focus on reducing infant mortality and strengthening health services, while B should improve both literacy and access to schooling as well as healthcare.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies K as best developed and B as weakest, with H in between.",
+      "marks": 1
+     },
+     {
+      "text": "Draws inference that better literacy is linked with better health/education outcomes and that development is uneven.",
+      "marks": 2
+     },
+     {
+      "text": "Suggests focus areas such as healthcare for H and literacy/health for B.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Judging development using only one indicator.",
+    "Ignoring the relation between education and health outcomes."
+   ],
+   "alternative": {
+    "stem": "B. Study the table given above and answer:\n\nWhich of the three states is likely to have a better human development standard than the others? Justify explaining any two reasons for your answer. Why is it important to pay attention to indicators like Infant Mortality Rate (IMR), Literacy Rate, and Net Attendance Ratio to bring about an overall development of any state.\n\n(1+2+2=5)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "State K is likely to have the best human development standard.\n\nTwo reasons are:\n1. It has the lowest infant mortality rate of 6, which shows better healthcare and survival of children.\n2. It has the highest literacy rate of 94% and net attendance ratio of 94%, showing better education and school participation.\n\nThese indicators matter because IMR reflects health conditions, literacy shows the level of education, and net attendance shows participation in schooling. Together, they give a fuller picture of social and economic progress and help governments plan better development policies.",
+    "markingPoints": [
+     {
+      "text": "Identifies state K as having the best human development standard.",
+      "marks": 1
+     },
+     {
+      "text": "Gives two valid reasons based on IMR, literacy and attendance.",
+      "marks": 2
+     },
+     {
+      "text": "Explains why these indicators are important for overall development.",
+      "marks": 2
+     }
+    ]
+   }
+  }
+ ]
+}

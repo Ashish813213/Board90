@@ -1,0 +1,897 @@
+{
+ "subjectId": "french",
+ "year": 2019,
+ "title": "CBSE Class 10 French 2019 – Set 4 (Code 20)",
+ "questions": [
+  {
+   "id": "french-2019-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite sur Stan Lee",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 1,
+    "section": "Section A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez le texte :\n\nStanley Lieber, plus connu comme Stan Lee, est le créateur de beaucoup de super-héros connus. Il a débuté sa carrière de dessinateur dans les années 1940, alors qu’il n’avait pas encore 20 ans.\n\nIl a dessiné pour « Timely » en 1941. Cette société américaine éditait plusieurs comics [bande-dessinée qui met en scène des super-héros], dont Captain America. Il est devenu très vite scénariste [il écrit les histoires].\n\n« Timely » a changé ensuite le nom pour devenir « Marvel ». C’est à ce moment-là, au début des années 1960, que Stan Lee a créé la plupart des super-héros connus. Hulk, Thor, X-Men, Iron-Man et Spider-Man en font partie.\n\nDans les années 1980, il a commencé une carrière à la télévision et au cinéma. Il a adapté sur écran les super-héros qu’il a créés.\n\nC’est en 1989 qu’il a apparu pour la première fois dans un film. Stan Lee a eu le temps de tourner quelques films avant de s’éteindre. Il devait notamment apparaître dans « Avengers 4 » en 2019.\n\nIl nous a quittés lundi 12 novembre 2018 à l’âge de 95 ans.\n\n(a) Répondez :\n(i) Nommez quelques super-héros que Stanley Lieber a créés ?\n(ii) Qu’est-ce qu’il avait fait quand il était très jeune ?\n\n(b) Trouvez les contraires du texte :\n(i) inconnu\n(ii) lentement\n(iii) dernière\n(iv) déjà\n\n(c) Trouvez dans le texte :\n(i) la forme verbale de « commencement » ______\n(ii) la forme verbale de « édition » ______\n(iii) la forme nominale de « dessiner » ______\n(iv) la forme nominale de « nommer » ______\n\n(d) Écrivez « vrai » ou « faux » :\n(i) « Timely » était une société américaine.\n(ii) « Captain America » était scénariste.\n(iii) « Marvel » était le nouveau nom de « Timely ».\n(iv) Stan Lee a apparu pour la première fois dans « Avengers 4 ».\n\n(e) Trouvez dans le texte :\n(i) un mot pour « renommer » :\n(ii) une expression pour « au commencement » :",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a)**\n\n(i) Il a créé **Hulk, Thor, X-Men, Iron-Man et Spider-Man**.\n\n(ii) Il a commencé sa carrière de dessinateur alors qu’il n’avait pas encore 20 ans.\n\n**(b)**\n\n(i) inconnu → **connu**\n\n(ii) lentement → **vite**\n\n(iii) dernière → **première**\n\n(iv) déjà → **pas encore**\n\n**(c)**\n\n(i) **commencer** *(dans le texte : **a commencé**)*\n\n(ii) **éditer** *(dans le texte : **éditait**)*\n\n(iii) **dessinateur**\n\n(iv) **nom**\n\n**(d)**\n\n(i) « Timely » était une société américaine. — **Vrai**\n\n(ii) « Captain America » était scénariste. — **Faux**\n\n(iii) « Marvel » était le nouveau nom de « Timely ». — **Vrai**\n\n(iv) Stan Lee a apparu pour la première fois dans « Avengers 4 ». — **Faux**\n\n**(e)**\n\n(i) un mot pour « renommer » : **changer**\n\n(ii) une expression pour « au commencement » : **au début**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Donne au moins deux super-héros cités et indique qu’il a commencé sa carrière très jeune.",
+      "marks": 2
+     },
+     {
+      "text": "(b) Contraires corrects : connu / vite / première / pas encore.",
+      "marks": 2
+     },
+     {
+      "text": "(c) Formes verbales et nominales correctes : commencer / éditer / dessinateur / nom.",
+      "marks": 2
+     },
+     {
+      "text": "(d) Vrai/Faux corrects pour les quatre affirmations.",
+      "marks": 2
+     },
+     {
+      "text": "(e) Trouve correctement le mot « changer » et l’expression « au début ».",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier de citer des super-héros présents dans le texte et donner des noms inventés.",
+    "Confondre le mot du texte et son contraire, surtout pour « déjà » et « lentement ».",
+    "Écrire des formes dérivées approximatives au lieu des mots exacts du texte."
+   ],
+   "alternative": {
+    "stem": "(b) Jean-Pierre vous parle du système politique de la France dans sa lettre. Rédigez la lettre qu’il vous écrit.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "**Idées pour ce sujet**\n\n- Le Président est le chef de l’État.\n- Il nomme le Premier ministre.\n- Le Parlement comprend l’Assemblée nationale et le Sénat.\n- Les lois sont votées par le Parlement.",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2019-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : conseiller un ami malade / système politique de la France",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 2,
+    "section": "Section B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une lettre d’environ 80 mots :\n\n(a) Votre ami/amie est malade. Dites-lui ce qu’il/elle doit faire pour être en forme.\n\nOU\n\n(b) Jean-Pierre vous parle du système politique de la France dans sa lettre. Rédigez la lettre qu’il vous écrit.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 mars 2026\n\nCher Paul,\n\nJ’ai appris que tu es malade. Ne t’inquiète pas, tu vas vite te rétablir. Pour être en forme, il faut manger équilibré : des fruits, des légumes, des céréales et éviter la malbouffe. Il faut aussi boire beaucoup d’eau, faire du sport régulièrement et dormir suffisamment. N’oublie pas de prendre l’air chaque jour et de te laver les mains. Évite aussi les boissons gazeuses et les plats trop gras. Si tu suis ces conseils, tu te sentiras mieux très vite. Écris-moi quand tu iras mieux.\n\nAmitiés,\nRahul\n\n**Idées pour l’autre sujet**\n- Le Président est le chef de l’État.\n- Il nomme le Premier ministre.\n- Le Parlement comprend l’Assemblée nationale et le Sénat.\n- Les lois sont votées par les députés et les sénateurs.\n\n**Mots utiles**\n- prendre soin de soi\n- manger équilibré\n- faire du sport\n- boire beaucoup d’eau\n- dormir suffisamment\n- éviter la malbouffe",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le lieu/date ou la salutation d’ouverture.",
+    "Écrire une lettre trop courte et ne pas donner des conseils précis pour rester en forme.",
+    "Terminer sans formule finale correcte ou avec une signature absente."
+   ],
+   "alternative": {
+    "stem": "(b) Jean-Pierre vous parle du système politique de la France dans sa lettre. Rédigez la lettre qu’il vous écrit.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "**Idées pour rédiger ce sujet**\n\n- Le Président est le chef de l’État.\n- Il nomme le Premier ministre.\n- Le Parlement comprend l’Assemblée nationale et le Sénat.\n- Les lois sont votées par le Parlement.",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2019-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Dialogue, texte à compléter et message",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 3,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Faites deux des questions suivantes :\n\n(a) Mettez en ordre le dialogue suivant et réécrivez :\nPatrick : Moi, je viens à pied ou à vélo. Ça dépend des jours. Le cinéma est près de chez moi.\nCaroline : C’est vrai ? Tu habites où ?\nPatrick : Tu viens en train ou en bus ?\nCaroline : À ce soir Patrick !\nCaroline : Pas exactement ! Mais en métro, c’est à 10 minutes d’ici.\nPatrick : Bonjour ! alors on se rencontre au cinéma à 5h ?\nCaroline : Oui, j’y serai à l’heure.\nPatrick : Je dois me dépêcher. J’ai du travail à terminer . . . À ce soir !\nCaroline : En général, je prends le métro. Et toi ?\nPatrick : Dans le quinzième arrondissement. Ma maison est à 20 minutes à pied. Et toi ? Tu habites loin ?\n\nOU\n\n(b) Complétez le texte en utilisant les mots / les expressions donnés :\n(apparaît / rôle / actrice / plus / énorme / née / obtient / téléfilms / joue / film)\n\nAudrey Tautou est ______ le 9 août 1978 à Beaumont en Auvergne. Elle commence sa carrière d’actrice dans des ______ et ses courts métrages, puis elle ______ dans des films ; en 2000 ; elle ______ le César du meilleur espoir féminin pour son ______ dans le ______ « Venus Beauté ».\n\nMais c’est surtout grâce à l’______ succès du film « Le Fabuleux Destin d’Amélie Poulain », où elle ______ le rôle principal, qu’elle devient une ______ connue de tous les français et l’une des ______ appréciées.\n\nOU\n\n(c) Écrivez un message à votre ami/amie pour lui dire de venir chez vous pour vous aider à organiser la soirée d’anniversaire de votre frère cadet.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(a) Dialogue réécrit**\n\nPatrick : Bonjour ! alors on se rencontre au cinéma à 5h ?\n\nCaroline : Oui, j’y serai à l’heure.\n\nCaroline : C’est vrai ? Tu habites où ?\n\nPatrick : Dans le quinzième arrondissement. Ma maison est à 20 minutes à pied. Et toi ? Tu habites loin ?\n\nCaroline : Pas exactement ! Mais en métro, c’est à 10 minutes d’ici.\n\nPatrick : Tu viens en train ou en bus ?\n\nCaroline : En général, je prends le métro. Et toi ?\n\nPatrick : Moi, je viens à pied ou à vélo. Ça dépend des jours. Le cinéma est près de chez moi.\n\nPatrick : Je dois me dépêcher. J’ai du travail à terminer . . . À ce soir !\n\nCaroline : À ce soir Patrick !\n\n**(b) Texte complété**\n\nAudrey Tautou est **née** le 9 août 1978 à Beaumont en Auvergne. Elle commence sa carrière d’actrice dans des **téléfilms** et ses courts métrages, puis elle **apparaît** dans des films ; en 2000 ; elle **obtient** le César du meilleur espoir féminin pour son **rôle** dans le **film** « Venus Beauté ».\n\nMais c’est surtout grâce à l’**énorme** succès du film « Le Fabuleux Destin d’Amélie Poulain », où elle **joue** le rôle principal, qu’elle devient une **actrice** connue de tous les français et l’une des **plus** appréciées.\n\n**(c) Message**\n\n┌────────────────────────────────────────┐\nDate : Aujourd’hui\nHeure : 18 h\nÀ : Mon ami\nMessage : Viens chez moi ce soir pour m’aider à organiser la soirée d’anniversaire de mon frère cadet. Nous devons préparer la décoration, le gâteau et les jeux.\nSignature : [Ton prénom]\n└────────────────────────────────────────┘",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Réécriture correcte de deux productions au choix parmi les trois proposées, avec format et contenu justes.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas remettre les répliques dans un ordre logique.",
+    "Oublier de placer tous les mots donnés dans le texte à compléter.",
+    "Ne pas respecter le format du message (date, destinataire, signature, encadré)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q4",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Les prépositions",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 4,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Complétez avec des prépositions :\n(avec / par / avant / à / pour / en face de)\n\n(a) Tu n’écouteras pas de musique ______ de finir ton travail.\n(b) Va jouer ______ tes amis !\n(c) Je n’aime pas la maison ______ la nôtre.\n(d) Êtes-vous passé ______ ces routes ______ arriver à ce village ?\n(e) C’est le mois d’avril et il a commencé ______ faire très chaud.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Tu n’écouteras pas de musique **avant** de finir ton travail. [before]\n\n(b) Va jouer **avec** tes amis ! [with]\n\n(c) Je n’aime pas la maison **en face de** la nôtre. [opposite]\n\n(d) Êtes-vous passé **par** ces routes **pour** arriver à ce village ? [through / to]\n\n(e) C’est le mois d’avril et il a commencé **à** faire très chaud. [verb pattern]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) avant",
+      "marks": 0.6
+     },
+     {
+      "text": "(b) avec",
+      "marks": 0.6
+     },
+     {
+      "text": "(c) en face de",
+      "marks": 0.6
+     },
+     {
+      "text": "(d) par et pour",
+      "marks": 0.6
+     },
+     {
+      "text": "(e) à",
+      "marks": 0.6
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire « après » au lieu de « avant » ou oublier « de » après le verbe.",
+    "Confondre « par » et « pour » dans la même phrase.",
+    "Omettre « en face de » et mettre seulement « face » ou « devant »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Les verbes et les temps",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 5,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Mettez les verbes aux temps convenables :\n\n(a) Demain, vous ______ vos amis chez Paul pour regarder un film. (avez emmené / emmènerez / emmeniez)\n(b) Hier, il ______ quand je suis sorti faire une promenade. (pleut / pleuvra / pleuvait)\n(c) Montre-moi la lettre que ton ami ______ hier. (envoie / enverra / a envoyée)\n(d) ______ à l’heure mes enfants ! Le match commence à 6 h. (Etes / Soyez / Serez)\n(e) Dans quelques mois, nous ______ un nouvel appartement à Mumbai. (avons acheté / achèteront / achèterons)\n(f) Si tu veux, nous ______ t’aider. (pourrons / puissions / avons pu)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Demain, vous **emmènerez** vos amis chez Paul pour regarder un film. [future]\n\n(b) Hier, il **pleuvait** quand je suis sorti faire une promenade. [imparfait for background]\n\n(c) Montre-moi la lettre que ton ami **a envoyée** hier. [past with agreement]\n\n(d) **Soyez** à l’heure mes enfants ! Le match commence à 6 h. [imperative]\n\n(e) Dans quelques mois, nous **achèterons** un nouvel appartement à Mumbai. [future]\n\n(f) Si tu veux, nous **pourrons** t’aider. [si + présent → futur]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) emmènerez",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) pleuvait",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) a envoyée",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) Soyez",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) achèterons",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) pourrons",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre le futur après « hier » ou l’imparfait après « demain ».",
+    "Oublier l’accord du participe passé avec le COD placé avant le verbe.",
+    "Choisir l’indicatif après « si tu veux » au lieu du futur."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-pronoms",
+   "inSyllabus": true,
+   "topic": "Les pronoms personnels (COD, COI, y, en, nous, lui, les, leur)",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 6,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Remplacez les noms soulignés par :\n(en / nous / y / lui / les / leur)\n\n(a) Mon père il n’aime pas sortir sans moi et ma mère.\n(b) Il a mis les photos dans le tiroir.\n(c) Ma sœur n’aime pas manger de bonbons.\n(d) Tu as montré tes achats à tes parents.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Mon père n’aime pas sortir sans **nous**. [we]\n\n(b) Il **les y a mises**. [COD + place pronoun + agreement]\n\n(c) Ma sœur n’aime pas **en** manger. [de + noun]\n\n(d) Tu **leur** as montré tes achats. [to them]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) nous",
+      "marks": 0.75
+     },
+     {
+      "text": "(b) les y a mises",
+      "marks": 0.75
+     },
+     {
+      "text": "(c) en",
+      "marks": 0.75
+     },
+     {
+      "text": "(d) leur",
+      "marks": 0.75
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Placer le pronom après le verbe au lieu de le mettre avant l’auxiliaire.",
+    "Oublier l’accord de « mises » avec le COD féminin pluriel.",
+    "Employer « à tes parents » au lieu de « leur »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-demonstratifs",
+   "inSyllabus": true,
+   "topic": "Les adjectifs et pronoms démonstratifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 7,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Complétez avec les adjectifs ou les pronoms démonstratifs :\n\n(a) ______ peintures sont plus belles que ______.\n(b) Regarde ______ arbre sans fruits. Mais ______ qui est devant nous en a beaucoup.\n(c) Quels romans veux-tu emprunter ? ______ ou ______.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Ces** peintures sont plus belles que **celles-là**. [demonstrative adjective / pronoun]\n\n(b) Regarde **cet** arbre sans fruits. Mais **celui** qui est devant nous en a beaucoup. [before vowel / pronoun]\n\n(c) Quels romans veux-tu emprunter ? **ceux-ci** ou **ceux-là**. [plural demonstrative pronouns]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Ces / celles-là",
+      "marks": 1
+     },
+     {
+      "text": "(b) cet / celui",
+      "marks": 1
+     },
+     {
+      "text": "(c) ceux-ci / ceux-là",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « ce, cet, cette, ces » avec « celui, celle, ceux, celles ».",
+    "Oublier l’élision devant voyelle : « cet arbre ».",
+    "Employer un démonstratif singulier alors que le nom est au pluriel."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Le discours direct et indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 8,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Mettez au discours direct ou rapporté selon le cas :\n\n(a) Paul me dit de venir chez lui pour l’aider.\n(b) Elle me demande ce que je fais ce week-end avec mes parents.\n(c) Mes parents me demandent : « À quelle heure vas-tu aller à la piscine ? »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Paul me dit : « **Viens chez moi pour m’aider.** » [direct speech]\n\n(b) Elle me demande : « **Qu’est-ce que tu fais ce week-end avec tes parents ?** » [direct question]\n\n(c) Mes parents me demandent à quelle heure **je vais aller à la piscine**. [reported question]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Réécriture correcte au discours direct.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Réécriture correcte au discours direct.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Réécriture correcte au discours indirect.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer les pronoms personnels (je/tu, me/te).",
+    "Oublier les guillemets ou l’inversion dans la question directe.",
+    "Conserver le discours indirect au lieu de transformer la phrase."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-negation",
+   "inSyllabus": true,
+   "topic": "La négation",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 9,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Mettez au négatif :\n\n(a) Vous êtes déjà allé en France.\n(b) Vous avez rencontré quelqu’un dans le centre commercial.\n(c) Quelque chose est tombé de mon sac.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Vous n’êtes **pas encore** allé en France. [already → not yet]\n\n(b) Vous n’avez rencontré **personne** dans le centre commercial. [someone → nobody]\n\n(c) **Rien** n’est tombé de mon sac. [something → nothing]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) pas encore",
+      "marks": 1
+     },
+     {
+      "text": "(b) personne",
+      "marks": 1
+     },
+     {
+      "text": "(c) rien",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire « pas déjà » au lieu de « pas encore ».",
+    "Oublier le « ne » dans la négation.",
+    "Utiliser « quelque chose » ou « quelqu’un » au lieu de « rien » / « personne »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Le subjonctif",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 10,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Mettez au subjonctif :\n\n(a) Il faut que vous ______ (apprendre) les conjugaisons chaque soir.\n(b) J’aimerais que tu ______ (avoir) du courage pour confronter les obstacles dans la vie.\n(c) Mes parents veulent que nous ______ (rire) beaucoup. C’est bon pour la santé.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Il faut que vous **appreniez** les conjugaisons chaque soir. [after « il faut que »]\n\n(b) J’aimerais que tu **aies** du courage pour confronter les obstacles dans la vie. [after « j’aimerais que »]\n\n(c) Mes parents veulent que nous **riions** beaucoup. C’est bon pour la santé. [after « vouloir que »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) appreniez",
+      "marks": 1
+     },
+     {
+      "text": "(b) aies",
+      "marks": 1
+     },
+     {
+      "text": "(c) riions",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif.",
+    "Oublier les terminaisons correctes : -e / -es / -e / -ions / -iez / -ent.",
+    "Conjuguer « rire » comme un verbe régulier du premier groupe."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q11",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Les pronoms relatifs composés",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 11,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Reliez en utilisant les pronoms relatifs composés :\n\n(a) Posez-leur cette question ! Vous voulez une réponse à cette question.\n(b) Rencontrer maintenant vos amis ! Vous n’avez pas pu aller chez vos amis.\n(c) Ma mère est très gentille. J’achète toujours des fleurs pour elle.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Posez-leur cette question **à laquelle** vous voulez une réponse. [à + chose]\n\n(b) Rencontrez maintenant vos amis **chez lesquels** vous n’avez pas pu aller. [chez + personnes]\n\n(c) Ma mère, **pour laquelle** j’achète toujours des fleurs, est très gentille. [pour + personne]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) à laquelle",
+      "marks": 1
+     },
+     {
+      "text": "(b) chez lesquels",
+      "marks": 1
+     },
+     {
+      "text": "(c) pour laquelle",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Utiliser un pronom simple au lieu du pronom composé demandé.",
+    "Oublier la préposition devant lequel / laquelle / lesquels / lesquelles.",
+    "Confondre « chez qui » et « chez lesquels » dans ce type d’exercice."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q12",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 12,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Trouvez la question :\n\n(a) J’ai besoin des stylos.\n(b) Ces hommes parlent sans cesse.\n(c) Il fera beau demain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **De quoi avez-vous besoin ?** [asking for the object]\n\n(b) **Quels hommes parlent sans cesse ?** [asking the subject]\n\n(c) **Quel temps fera-t-il demain ?** [weather]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Question correcte sur le besoin.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Question correcte sur les hommes qui parlent.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Question correcte sur le temps qu’il fera.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’inversion ou le mot interrogatif.",
+    "Poser une question trop vague qui ne correspond pas au sens de la phrase.",
+    "Employer un mauvais article ou un pronom interrogatif inadapté."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q13",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Les adjectifs et pronoms possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 13,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Complétez avec les adjectifs ou les pronoms possessifs :\n(nos / leurs / mes / les nôtres / les leurs / les tiens)\n\n(a) J’ai fait ______ devoirs. Et toi, as-tu fait ______ ?\n(b) Les enfants ont rencontré ______ amies. Nous avons rencontré ______.\n(c) ______ étudiants sont ponctuels. Mais, ______ sont toujours en retard. Donc, ils sont mécontents.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) J’ai fait **mes** devoirs. Et toi, as-tu fait **les tiens** ? [possessive adjective / pronoun]\n\n(b) Les enfants ont rencontré **leurs** amies. Nous avons rencontré **les nôtres**. [plural possessive adjective / pronoun]\n\n(c) **Nos** étudiants sont ponctuels. Mais, **les leurs** sont toujours en retard. Donc, ils sont mécontents. [adjective vs pronoun]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) mes / les tiens",
+      "marks": 1
+     },
+     {
+      "text": "(b) leurs / les nôtres",
+      "marks": 1
+     },
+     {
+      "text": "(c) nos / les leurs",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre l’adjectif possessif et le pronom possessif.",
+    "Oublier l’article « les » devant le pronom possessif : les tiens, les nôtres, les leurs.",
+    "Faire l’accord incorrect avec le nom remplacé."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q14",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Culture générale sur la France",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 14,
+    "section": "Section D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Répondez aux questions suivantes : (cinq au choix)\n\n(a) Quels sont les différents niveaux du système d’éducation en France ?\n(b) Où se trouve la grande pyramide dans le Louvre ? Qui a construit la pyramide ?\n(c) Connaissez-vous les responsabilités du Président français ? Citez-en deux.\n(d) Quelle est l’importance du 21 mai ? Citez un objectif de cette journée.\n(e) Qu’est-ce que c’est que la Sécurité Sociale ?\n(f) Que doit-on faire pour conserver l’environnement ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) (L.2) Le système d’éducation en France comprend l’école maternelle, l’école primaire, le collège, le lycée et l’université.\n\n(b) La grande pyramide se trouve dans la cour Napoléon du Louvre. Elle a été construite par l’architecte Ieoh Ming Pei.\n\n(c) (L.10) Le Président français nomme le Premier ministre et préside le Conseil des ministres.\n\n(d) Le 21 mai est la Journée mondiale de la diversité culturelle pour le dialogue et le développement. Son objectif est de promouvoir le dialogue entre les cultures.\n\n(e) La Sécurité sociale est un système de protection sociale qui rembourse une partie des frais médicaux et protège les citoyens.\n\n(f) (L.8) Pour conserver l’environnement, il faut économiser l’eau et l’électricité, recycler les déchets, planter des arbres et utiliser les transports en commun.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Toute réponse correcte à cinq sous-questions au choix, 2 points chacune.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre à seulement une sous-question au lieu d’en citer deux quand c’est demandé.",
+    "Confondre la cour Napoléon avec l’intérieur du musée du Louvre.",
+    "Donner des réponses vagues sur l’environnement sans citer de mesures concrètes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q15",
+   "subjectId": "french",
+   "chapterId": "fr-l2",
+   "inSyllabus": true,
+   "topic": "Reliez et réécrivez",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 15,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Reliez et réécrivez :\n\n(a) Baccalauréat\n(b) Quittance de loyer\n(c) Bavella\n(d) Ville de la technologie de l’information\n(e) Fast-food\n(f) Chercher un emploi\n\n(i) pôle-emploi.fr\n(ii) Bengaluru\n(iii) Lycée\n(iv) Collines en Corse\n(v) Bibliothèque\n(vi) Les chips",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Baccalauréat — **Lycée**\n\n(b) Quittance de loyer — **Bibliothèque**\n\n(c) Bavella — **Collines en Corse**\n\n(d) Ville de la technologie de l’information — **Bengaluru**\n\n(e) Fast-food — **Les chips**\n\n(f) Chercher un emploi — **pôle-emploi.fr**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Lycée",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) Bibliothèque",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) Collines en Corse",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) Bengaluru",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) Les chips",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) pôle-emploi.fr",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre les villes et les catégories culturelles ou éducatives.",
+    "Associer « Quittance de loyer » à un emploi au lieu de la bibliothèque.",
+    "Inverser « Bavella » et « Bengaluru »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q16",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Choisissez la bonne réponse",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 16,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Choisissez la bonne réponse :\n(Palais Bourbon / crudités / fait divers / connexion / Antoine de Saint-Exupéry / zapper)\n\n(a) Il faut avoir une bonne ______ pour le Wi-fi.\n(b) « ______ » veut dire passer d’une chaîne à l’autre.\n(c) Le Petit Prince est un roman d’______.\n(d) « ______ » est une rubrique d’un journal.\n(e) Le ______ est le siège de l’Assemblée Nationale.\n(f) Pour être en bonne forme, il faut manger des ______.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Il faut avoir une bonne **connexion** pour le Wi-fi.\n\n(b) **Zapper** veut dire passer d’une chaîne à l’autre.\n\n(c) *Le Petit Prince* est un roman d’**Antoine de Saint-Exupéry**.\n\n(d) **Faits divers** est une rubrique d’un journal.\n\n(e) Le **Palais Bourbon** est le siège de l’Assemblée nationale.\n\n(f) Pour être en bonne forme, il faut manger des **crudités**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) connexion",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) zapper",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) Antoine de Saint-Exupéry",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) faits divers",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) Palais Bourbon",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) crudités",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire « connexion » avec une mauvaise orthographe ou choisir « palais bourbon » sans majuscules.",
+    "Confondre « fait divers » avec une rubrique politique ou sportive.",
+    "Oublier que *Le Petit Prince* est de Saint-Exupéry."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q17",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Vrai ou faux",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 17,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Dites « Vrai » ou « Faux » :\n\n(a) La diversité culturelle est un droit humain fondamental.\n(b) Pour conserver de l’eau, on doit arroser les plantes le soir.\n(c) Les médias jouent un rôle important dans la formation de l’opinion publique.\n(d) Après avoir tapé le mot de passe, il n’est pas nécessaire de valider.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Vrai**\n\n(b) **Vrai**\n\n(c) **Vrai**\n\n(d) **Faux**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Vrai",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) Vrai",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) Vrai",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) Faux",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre selon son opinion personnelle au lieu du fait donné.",
+    "Oublier qu’il faut valider après avoir tapé le mot de passe.",
+    "Confondre les pratiques pour économiser l’eau."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2019-q18",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Chassez l’intrus",
+   "source": {
+    "kind": "pyq",
+    "year": 2019,
+    "number": 18,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Chassez l’intrus :\n\n(a) public / brevet / gratuit / obligatoire.\n(b) cuisine / ménage / lessive / promenade.\n(c) TF 1 / France 2 / Canal+ / Europe.\n(d) Assemblée Nationale / citoyens / Sénat / Parlement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **brevet**\n\n(b) **promenade**\n\n(c) **Europe**\n\n(d) **citoyens**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) brevet",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) promenade",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) Europe",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) citoyens",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir le mot qui paraît le plus différent au hasard, sans regarder la catégorie grammaticale ou le sens.",
+    "Confondre les chaînes de télévision avec la radio dans la question (c).",
+    "Prendre « citoyens » pour une institution au lieu d’un groupe de personnes."
+   ],
+   "alternative": null
+  }
+ ]
+}

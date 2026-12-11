@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { chapterById, chaptersOf, questionById, questionsOf, subjectById, subjects } from '../data/content';
+import { paperKeyOf, sourceLabel } from '../engine/generator';
 import { TYPE_LABEL, type QType } from '../data/types';
 import { useApp } from '../app/store';
 import { startAttempt } from '../data/actions';
@@ -26,7 +27,8 @@ export function Bank() {
   const [picked, setPicked] = useState<string[]>([]);
 
   const pool = useMemo(() => questionsOf(sid), [sid]);
-  const years = useMemo(() => [...new Set(pool.map((q) => q.source.year))].filter(Boolean).sort((a, b) => b! - a!), [pool]);
+  const years = useMemo(() => [...new Set(pool.map(paperKeyOf))].filter(Boolean)
+    .sort((a, b) => (a.startsWith('sqp') ? 1 : 0) - (b.startsWith('sqp') ? 1 : 0) || b.localeCompare(a)), [pool]);
   const typeOpts = useMemo(() => [...new Set(pool.map((q) => q.type))].map((t) => ({ id: t, label: TYPE_LABEL[t] ?? t })), [pool]);
   const markOpts = useMemo(() => [...new Set(pool.map((q) => q.marks))].sort((a, b) => a - b), [pool]);
 
@@ -34,7 +36,7 @@ export function Bank() {
     const s = text.toLowerCase().trim();
     return pool.filter((q) =>
       (!chapter || q.chapterId === chapter) && (!types.length || types.includes(q.type)) && (!marks || q.marks === Number(marks)) &&
-      (!year || q.source.year === Number(year)) &&
+      (!year || paperKeyOf(q) === year) &&
       (!flags.includes('syllabus') || q.inSyllabus) && (!flags.includes('competency') || q.competency) &&
       (!flags.includes('repeat') || (q.repeatCount ?? 1) >= 2) && (!flags.includes('hard') || q.difficulty === 3) &&
       (!s || q.stem.toLowerCase().includes(s) || q.topic.toLowerCase().includes(s)),
@@ -65,7 +67,7 @@ export function Bank() {
             <select className="input" value={marks} onChange={(e) => setMarks(e.target.value)}><option value="">Any</option>{markOpts.map((m) => <option key={m}>{m}</option>)}</select>
           </div>
           <div className="c-3 field"><span className="label">Year</span>
-            <select className="input" value={year} onChange={(e) => setYear(e.target.value)}><option value="">Any</option>{years.map((y) => <option key={y}>{y}</option>)}</select>
+            <select className="input" value={year} onChange={(e) => setYear(e.target.value)}><option value="">Any</option>{years.map((y) => <option key={y} value={y}>{y.startsWith('sqp') ? `Sample paper ${y.slice(3).replace('_', '-')}` : y}</option>)}</select>
           </div>
         </div>
         <Chips options={typeOpts} value={types} onChange={setTypes} multi />
@@ -104,7 +106,7 @@ export function Bank() {
                   <td className="small ink2">{x.chapterId ? chapterById.get(x.chapterId)?.title : '—'}</td>
                   <td className="small nowrap">{TYPE_LABEL[x.type] ?? x.type}</td>
                   <td className="n">{x.marks}</td>
-                  <td className="n">{x.source.year}</td>
+                  <td className="n">{x.source.kind === 'sqp' ? `SQP ${x.source.session}` : x.source.year}</td>
                 </tr>
               ))}
             </tbody>
@@ -113,7 +115,7 @@ export function Bank() {
         </div>
       )}
 
-      <Sheet open={!!q} onClose={() => setOpen(null)} title={q ? `${subjectById.get(q.subjectId)?.name} · ${q.source.year} · Q${q.source.number}` : ''}>
+      <Sheet open={!!q} onClose={() => setOpen(null)} title={q ? `${subjectById.get(q.subjectId)?.name} · ${sourceLabel(q)} · Q${q.source.number}` : ''}>
         {q && <QuestionCard q={q} showSolution />}
       </Sheet>
     </div>

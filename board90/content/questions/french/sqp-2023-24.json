@@ -1,0 +1,651 @@
+{
+ "subjectId": "french",
+ "year": 2024,
+ "title": "CBSE Sample Paper 2023-24 (official answers)",
+ "statedQuestionCount": 7,
+ "statedMaxMarks": 80,
+ "kind": "sqp",
+ "session": "2023-24",
+ "officialScheme": "MS_sample_2023_24.pdf",
+ "questions": [
+  {
+   "id": "french-sqp2023_24-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "L’histoire des logos de la SNCF et l’installation des Parisiens en province",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 1,
+    "section": "Section A (Compréhension)"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "1. Lisez le texte, regardez l’image et ensuite répondez aux questions suivantes :\n\nL’histoire des logos de SNCF\n\nLa SNCF fait parfois des miracles : avec le TGV, elle a mis Paris à la campagne. Il faut cinquante minutes pour traverser Paris en métro : c’est huit minutes de plus pour aller à Chartres en train. Avec la multiplication des lignes de TGV, Paris n’a jamais été aussi proche des villes qui bordent l’Île de France. Le Mans, Tours, Rouen, Orléans, Chartres ou Amiens ne sont plus qu’à une heure de la capitale. Du coup, les provinciaux sont de plus en plus nombreux à venir travailler chaque jour à Paris.\n\nAvantage décisif : L’espace. Un grand deux-pièces à Paris coûte aussi cher qu’un appartement de 100 mètres carrés en plein centre de Rouen ou de Tours. Le rêve de nombreux Parisiens - la maison avec jardin - devient une réalité. Beaucoup de Parisiens sont séduits par l’idée d’aller s’installer dans les villes situées au-delà de la grande banlieue, déjà trop urbanisée. Pollution, prix du loyer, circulation, automobile, et sentiment d’insécurité, c’est pour cela que certains Parisiens s’installent à 100, 150 et même 200 kilomètres. L’atmosphère des petites villes est chaleureuse, comme à Rouen et à Tours.\n\n1.a. Répondez aux questions suivantes : (2 au choix)\n(i) Selon le texte, combien de minutes faut-il pour aller de Paris à Chartres en train ?\n(ii) Selon l’image, en quelle année a-t-on créé le premier logo de l’entreprise ?\n(iii) Énumérez deux raisons pour lesquelles certains Parisiens s’installent à 100, 150 et même 200 kilomètres de Paris.\n\n1.b. Écrivez vrai ou faux :\n(i) Selon le texte, Paris a été mis à la campagne grâce au TGV.\n(ii) Les gens qui habitent dans les villes situées au-delà de la grande banlieue ne viennent pas à Paris pour travailler grâce à la multiplication des lignes de TGV.\n(iii) Les gens qui habitent dans les petites villes comme Rouen et Tours sont chaleureux.\n(iv) La banlieue de Paris est déjà trop urbanisée.\n(v) Beaucoup de Français rêvent d’avoir une maison sans jardin.\n(vi) Les Parisiens ne pensent pas à s’installer dans les villes situées au-delà de la grande banlieue.\n\n1.c. Trouvez dans le texte : (3 au choix)\n(i) Une conjonction - ________\n(ii) Un adjectif - ________\n(iii) La forme nominale de « polluer » - ________\n(iv) Le contraire de « loin » - ________\n(v) Le synonyme de « affectueuse » - ________",
+   "options": null,
+   "correctOption": null,
+   "figure": "Image intitulée « L’histoire des logos de SNCF » montrant l’évolution du logo de la SNCF en six étapes datées 1939, 1947, 1967, 1986, 1992 et 2005 ; quatre logos sont présentés en haut et deux en bas.",
+   "modelAnswer": "1.a\n(i) Il faut **cinquante-huit minutes** pour aller de Paris à Chartres en train.\n(ii) Le premier logo de l’entreprise a été créé en **1939**.\n(iii) Deux raisons possibles : **moins de pollution** et **un meilleur prix du loyer**. On peut aussi citer la circulation, l’automobile, le sentiment d’insécurité, ou encore le rêve d’une maison avec jardin.\n\n1.b\n(i) **Vrai** — « avec le TGV, elle a mis Paris à la campagne ».\n(ii) **Faux** — le texte dit que « les provinciaux sont de plus en plus nombreux à venir travailler chaque jour à Paris ».\n(iii) **Vrai** — « L’atmosphère des petites villes est chaleureuse ».\n(iv) **Vrai** — « déjà trop urbanisée ».\n(v) **Faux** — le texte parle d’une maison avec jardin.\n(vi) **Faux** — « Beaucoup de Parisiens sont séduits par l’idée d’aller s’installer... ».\n\n1.c\n(i) Une conjonction : **ou / comme / et**.\n(ii) Un adjectif : **nombreux** (on peut aussi citer **proches, cher, grand, petites, chaleureuse, trop, urbanisée**).\n(iii) La forme nominale de « polluer » : **pollution**.\n(iv) Le contraire de « loin » : **proche**.\n(v) Le synonyme de « affectueuse » : **chaleureuse**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "1.a : Deux réponses correctes parmi les trois questions, 2 marks chacune.",
+      "marks": 4
+     },
+     {
+      "text": "1.b : Vrai/Faux corrects pour les six propositions.",
+      "marks": 3
+     },
+     {
+      "text": "1.c : Trois mots/expressions correctement relevés dans le texte.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre 58 minutes avec 50 minutes.",
+    "Dire « faux » pour les affirmations vraies où le texte cite exactement la phrase.",
+    "Chercher des réponses hors du texte au lieu de relever les mots demandés."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2023_24-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Rédiger une lettre informelle de 80 mots : livre lu / projets après le bac / système politique en France",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 2,
+    "section": "Section B (Expression écrite)"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "2. Écrivez UNE lettre de 80 mots :\n\na. Écrivez à votre ami(e) qui habite en Suisse pour décrire le dernier livre que vous avez lu.\nOU\nb. Écrivez à votre ami(e) français(e) et expliquez-lui ce que vous ferez après le bac. Partagez vos projets d’avenir.\nOU\nc. Écrivez à votre correspondant(e) marocain(e) pour lui expliquer le système politique en France.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Paris, le 12 mars 2026\n\nChère Sophie,\n\nJ’espère que tu vas bien. Je viens de lire *Le Petit Prince*, un livre magnifique d’Antoine de Saint-Exupéry. L’histoire raconte les rencontres d’un petit prince qui voyage de planète en planète. Ce livre m’a beaucoup plu parce qu’il est simple, poétique et profond à la fois. J’ai aimé les thèmes de l’amitié, de la responsabilité et de l’enfance. Les illustrations sont jolies et le style est facile à comprendre. Je te conseille vivement de le lire.\n\nÉcris-moi bientôt pour me dire quel livre tu aimes le plus.\n\nAmitiés,\nRohan\n\n**Idées pour les autres sujets**\n- **b.** Après le bac, je ferai des études supérieures, je choisirai une filière qui me plaît et je préparerai mon avenir professionnel.\n- **b.** Je voudrais peut-être devenir médecin, ingénieur, professeur ou travailler dans le tourisme.\n- **c.** La France est une république démocratique. Le Président est le chef de l’État et il travaille avec le Premier ministre et le Parlement.\n- **c.** Le peuple élit ses représentants et les décisions importantes sont prises par des institutions de la République.\n\n**Mots utiles** : j’espère que, j’ai beaucoup aimé, je te conseille, l’histoire raconte, à mon avis, écris-moi vite.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le lieu, la date ou la formule finale.",
+    "Répondre à plusieurs sujets au lieu d’en choisir un seul.",
+    "Faire trop d’erreurs de temps ou d’accords dans la lettre."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2023_24-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message d’invitation, texte à compléter ou dialogue réordonné",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 3,
+    "section": "Section B (Expression écrite)"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "3. Faites DEUX des questions suivantes :\n\na. Nathalie veut inviter son amie Sandrine pour son anniversaire. Rédigez un message d’invitation à Sandrine de la part de Nathalie.\nOU\nb. Complétez le texte en choisissant parmi les mots donnés ci-dessous et récrivez :\n[trouvais / inoubliables / mais / partais / rêvons / nouvelle / jour / billets]\nHabituellement, je _______ en vacances dans des pays étrangers. Les voyages forment et informent la jeunesse. À chaque retour de vacances, je cherchais une _______ destination loin de mon pays, _______ cette année, je suis resté en Inde car je n’avais pas assez d’argent. Nous sommes allés au sud de l’Inde et nous avons vécu des moments _______ pendant notre séjour à Bengaluru. Nous _____ d’y retourner un jour.\nOU\nc. Mettez le dialogue en bon ordre et récrivez :\nAlex : Une table pour trois personnes, s’il vous plaît.\nAlex : Oui. Pour moi, une assiette de charcuterie pour commencer, puis, comme plat principal, les spaghettis à la bolognaise.\nLe serveur : Bonjour Monsieur, Madame.\nLe serveur : Et pour vous ?\nLe serveur : Voilà monsieur. Voilà la carte. ... Vous êtes prêts à commander ?\nSandrine : Nous voudrions un expresso et une crème, merci.\nAlex : Un coca et une eau minérale gazeuse.\nSandrine : Pour commencer, moi, je prendrai la tarte aux oignons et ensuite la côtelette.\nLe serveur : Et comme boissons, qu’est-ce que vous désirez ?\nLe serveur : Très bien. ... Vous voulez du café après ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "3.a Message d’invitation\n\n```text\nDate : 12 mars 2026\nHeure : 17 h\nDestinataire : Sandrine\n\nChère Sandrine,\n\nJe t’invite à mon anniversaire le samedi 20 mars à 17 heures chez moi. Nous ferons un petit goûter avec un gâteau, de la musique et quelques jeux. J’espère que tu viendras. Si tu ne peux pas venir, ce n’est pas grave, mais préviens-moi vite.\n\nNathalie\n```\n\n3.b Texte complété\n\nHabituellement, je **partais** en vacances dans des pays étrangers. Les voyages forment et informent la jeunesse. À chaque retour de vacances, je cherchais une **nouvelle** destination loin de mon pays, **mais** cette année, je suis resté en Inde car je n’avais pas assez d’argent. Nous sommes allés au sud de l’Inde et nous avons vécu des moments **inoubliables** pendant notre séjour à Bengaluru. Nous **rêvons** d’y retourner un jour.\n\n3.c Dialogue réordonné\n\nLe serveur : Bonjour Monsieur, Madame.\n\nAlex : Une table pour trois personnes, s’il vous plaît.\n\nLe serveur : Voilà monsieur. Voilà la carte. ... Vous êtes prêts à commander ?\n\nAlex : Oui. Pour moi, une assiette de charcuterie pour commencer, puis, comme plat principal, les spaghettis à la bolognaise.\n\nLe serveur : Et pour vous ?\n\nSandrine : Pour commencer, moi, je prendrai la tarte aux oignons et ensuite la côtelette.\n\nLe serveur : Et comme boissons, qu’est-ce que vous désirez ?\n\nAlex : Un coca et une eau minérale gazeuse.\n\nLe serveur : Très bien. ... Vous voulez du café après ?\n\nSandrine : Nous voudrions un expresso et une crème, merci.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Une première composition courte correctement rédigée parmi les options proposées.",
+      "marks": 5
+     },
+     {
+      "text": "Une deuxième composition courte correctement rédigée parmi les options proposées.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le format du message ou mélanger les répliques du dialogue.",
+    "Ne pas utiliser les mots donnés dans le texte à compléter.",
+    "Mettre les phrases dans un ordre illogique."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2023_24-q4a",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes entre parenthèses",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 4,
+    "section": "Section C (Grammaire)",
+    "part": "A"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "**(A)** 4. a. Conjuguez les verbes entre parenthèses : (5 au choix)\n(i) Quand Rahul est arrivé chez lui, ses parents __________ (déjà rentrer) du bureau.\n(ii) « ________ (s’amuser) bien le jour de votre anniversaire », dit le professeur à l’étudiant.\n(iii) Après ________ (préparer) un gâteau, je l’ai donné à mon client.\n(iv) Demain, quand elle ______ (acheter) tout ce dont elle a besoin, elle peindra la maison.\n(v) Si tu venais chez moi, je ________ (être) contente.\n(vi) Vous _______ (se présenter) au directeur dans quelques minutes.\n(vii) Quand nous sommes arrivés chez notre ami, il _______ (lire) un roman.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Quand Rahul est arrivé chez lui, ses parents **étaient déjà rentrés** du bureau. [plus-que-parfait]\n\n(ii) « **Amusez-vous** bien le jour de votre anniversaire », dit le professeur à l’étudiant. [impératif]\n\n(iii) Après **avoir préparé** un gâteau, je l’ai donné à mon client. [infinitif passé après après]\n\n(iv) Demain, quand elle **aura acheté** tout ce dont elle a besoin, elle peindra la maison. [future antérieur après quand]\n\n(v) Si tu venais chez moi, je **serais** contente. [si + imparfait → conditionnel]\n\n(vi) Vous **allez vous présenter** au directeur dans quelques minutes. [futur proche]\n\n(vii) Quand nous sommes arrivés chez notre ami, il **lisait** un roman. [action en cours dans le passé]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "One verb form correctly conjugated according to the tense/mood required.",
+      "marks": 1
+     },
+     {
+      "text": "One verb form correctly conjugated according to the tense/mood required.",
+      "marks": 1
+     },
+     {
+      "text": "One verb form correctly conjugated according to the tense/mood required.",
+      "marks": 1
+     },
+     {
+      "text": "One verb form correctly conjugated according to the tense/mood required.",
+      "marks": 1
+     },
+     {
+      "text": "One verb form correctly conjugated according to the tense/mood required.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple au lieu du futur antérieur après quand / lorsque.",
+    "Oublier l’accord du participe passé avec être ou avec un COD placé avant.",
+    "Confondre les pronoms relatifs et les pronoms personnels, surtout y / en / qui / que."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2023_24-q4b",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Mettez les phrases au style direct ou indirect, selon le cas",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 4,
+    "section": "Section C (Grammaire)",
+    "part": "B"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "**(B)** 4.b. Mettez les phrases au style direct ou indirect, selon le cas : (5 au choix)\n(i) Paul me demande ce que je vais manger pour le déjeuner.\n(ii) Elle me dit : « Je ne veux pas y aller sans toi. »\n(iii) Paul me demande si je lui donne son roman.\n(iv) Il demande aux touristes : « Où êtes-vous restés en Belgique ? »\n(v) Pauline nous dit qu’elle viendrait nous voir demain.\n(vi) Le prof dit : « Rashi, donne-moi ton cahier de français ! »\n(vii) Je lui dis de venir me chercher à la gare.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Paul me demande : « Qu’est-ce que tu vas manger pour le déjeuner ? » [discours direct]\n\n(ii) Elle me dit qu’elle ne veut pas y aller sans moi. [changement de pronoms]\n\n(iii) Paul me demande : « Me donnes-tu mon roman ? » [discours direct]\n\n(iv) Il demande aux touristes où ils sont restés en Belgique. [question indirecte]\n\n(v) Pauline nous dit : « Je viendrais vous voir demain. » [discours direct selon le barème]\n\n(vi) Le prof dit à Rashi de lui donner son cahier de français. [impératif → style indirect]\n\n(vii) Je lui dis : « Viens me chercher à la gare ! » [style indirect → direct]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "One transformation to direct or indirect speech correctly done.",
+      "marks": 1
+     },
+     {
+      "text": "One transformation to direct or indirect speech correctly done.",
+      "marks": 1
+     },
+     {
+      "text": "One transformation to direct or indirect speech correctly done.",
+      "marks": 1
+     },
+     {
+      "text": "One transformation to direct or indirect speech correctly done.",
+      "marks": 1
+     },
+     {
+      "text": "One transformation to direct or indirect speech correctly done.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple au lieu du futur antérieur après quand / lorsque.",
+    "Oublier l’accord du participe passé avec être ou avec un COD placé avant.",
+    "Confondre les pronoms relatifs et les pronoms personnels, surtout y / en / qui / que."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2023_24-q4c",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 4,
+    "section": "Section C (Grammaire)",
+    "part": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "**(C)** 4.c. Trouvez la question :\n(i) La mère de Pauline a téléphoné au directeur.\n(ii) Le sac est en cuir.\n(iii) M. Vincent a acheté une voiture blanche.\n(iv) J’y vais en avion.\n(v) Rachel en achète beaucoup car ces colliers sont jolis.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Qui a téléphoné au directeur ? [question sur le sujet]\n\n(ii) En quoi est le sac ? [question sur la matière]\n\n(iii) Que M. Vincent a-t-il acheté ? / Qu’est-ce que M. Vincent a acheté ? [question sur l’objet]\n\n(iv) Comment vas-tu au Japon ? / Comment allez-vous au Japon ? [question sur le moyen de transport]\n\n(v) Pourquoi Rachel achète-t-elle beaucoup de colliers ? [question sur la raison]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Question correctly formed from sentence (i).",
+      "marks": 1
+     },
+     {
+      "text": "Question correctly formed from sentence (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Question correctly formed from sentence (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Question correctly formed from sentence (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Question correctly formed from sentence (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple au lieu du futur antérieur après quand / lorsque.",
+    "Oublier l’accord du participe passé avec être ou avec un COD placé avant.",
+    "Confondre les pronoms relatifs et les pronoms personnels, surtout y / en / qui / que."
+   ],
+   "alternative": {
+    "stem": "OU\nRépondez aux questions suivantes au négatif :\n(i) Est-ce qu’elle a acheté des fruits et des légumes ?\n(ii) Y a-t-il beaucoup de personnes au concert ?\n(iii) Vois-tu quelque chose de bizarre dans la salle ?\n(iv) Jeanne, a-t-elle déjà sorti son premier roman ?\n(v) Ont-ils élu quelqu’un comme président de l’entreprise ?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Non, elle n’a acheté ni fruits ni légumes. [négation avec ni... ni]\n\n(ii) Non, il n’y a personne au concert. [négation avec personne]\n\n(iii) Non, je ne vois rien de bizarre dans la salle. [négation avec rien]\n\n(iv) Non, elle n’a pas encore sorti son premier roman. [négation avec encore]\n\n(v) Non, ils n’ont élu personne comme président de l’entreprise. [négation avec personne]",
+    "markingPoints": [
+     {
+      "text": "Negative answer correctly formed for sentence (i).",
+      "marks": 1
+     },
+     {
+      "text": "Negative answer correctly formed for sentence (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Negative answer correctly formed for sentence (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Negative answer correctly formed for sentence (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Negative answer correctly formed for sentence (v).",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2023_24-q4d",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Remplissez les blancs par les adjectifs ou les pronoms possessifs",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 4,
+    "section": "Section C (Grammaire)",
+    "part": "D"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "**(D)** 4.d. Remplissez les blancs par les adjectifs ou les pronoms possessifs : (5)\n(i) Je ne trouve pas ______ carnet. Puis-je me servir _______ s’il te plaît ?\n(ii) J’ai trouvé deux dossiers. C’est ______ dossier. Quelqu’un a perdu _______ ?\n(iii) Paul dit, « C’est ______ équipe favorite, laquelle est ________ ? »\n(iv) Vous avez déjà complété _______ devoirs. Je n’ai pas encore fait _______.\n(v) Samuel va envoyer les cartes à ______ cousines. Et eux, les enverront-ils _______ ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Je ne trouve pas **mon** carnet. Puis-je me servir **du tien** s’il te plaît ? [adjectif + pronom possessif]\n\n(ii) J’ai trouvé deux dossiers. C’est **mon** dossier. Quelqu’un a perdu **le sien** ? [pronoms possessifs]\n\n(iii) Paul dit : « C’est **mon** équipe favorite, laquelle est **la tienne** ? » [adjectif + pronom possessif]\n\n(iv) Vous avez déjà complété **vos** devoirs. Je n’ai pas encore fait **le mien**. [accord possessif]\n\n(v) Samuel va envoyer les cartes à **ses** cousines. Et eux, les enverront-ils **aux leurs** ? [pronoms possessifs]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Possessive correctly filled in sentence (i).",
+      "marks": 1
+     },
+     {
+      "text": "Possessive correctly filled in sentence (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Possessive correctly filled in sentence (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Possessive correctly filled in sentence (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Possessive correctly filled in sentence (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple au lieu du futur antérieur après quand / lorsque.",
+    "Oublier l’accord du participe passé avec être ou avec un COD placé avant.",
+    "Confondre les pronoms relatifs et les pronoms personnels, surtout y / en / qui / que."
+   ],
+   "alternative": {
+    "stem": "OU\nComplétez avec les adjectifs ou les pronoms démonstratifs :\n(i) Est-ce que ____ sandwichs-ci sont plus frais que _______ ?\n(ii) Voilà deux boums, je vais à _______ et tu dois aller à ______.\n(iii) N’achète pas ______. Achète ______.\n(iv) Tous les gens t’attendent, ______ qui sont français et ______ qui sont belges.\n(v) Je n’achète pas ______ roman. J’aimerais bien acheter ______ ?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Est-ce que **ces** sandwichs-ci sont plus frais que **ceux-là** ? [adjectif démonstratif + pronom démonstratif]\n\n(ii) Voilà deux boums, je vais à **celle-ci** et tu dois aller à **celle-là**. [pronoms démonstratifs]\n\n(iii) N’achète pas **ceci**. Achète **cela**. [pronoms démonstratifs]\n\n(iv) Tous les gens t’attendent, **ceux** qui sont français et **ceux** qui sont belges. [pronoms démonstratifs]\n\n(v) Je n’achète pas **ce** roman. J’aimerais bien acheter **celui-là**. [adjectif + pronom démonstratif]",
+    "markingPoints": [
+     {
+      "text": "Demonstrative correctly filled in sentence (i).",
+      "marks": 1
+     },
+     {
+      "text": "Demonstrative correctly filled in sentence (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Demonstrative correctly filled in sentence (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Demonstrative correctly filled in sentence (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Demonstrative correctly filled in sentence (v).",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2023_24-q4e",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Reliez les phrases avec les pronoms relatifs simples ou composés",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 4,
+    "section": "Section C (Grammaire)",
+    "part": "E"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "**(E)** 4.e. Reliez les phrases avec les pronoms relatifs simples ou composés : (5)\n(i) Marianne a une robe bleue. Je l’aime beaucoup.\n(ii) La table est cassée. Il a placé son portable sur la table.\n(iii) Pauline a finalement acheté le livre. Elle en avait besoin.\n(iv) Voilà les sacs. Ils ont mis toutes leurs affaires dans ces sacs.\n(v) Je suis allé à Paris. J’y ai vu plusieurs monuments historiques.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Marianne a une robe bleue **que** j’aime beaucoup. [COD relatif]\n\n(ii) La table **sur laquelle** il a placé son portable est cassée. [pronom relatif composé]\n\n(iii) Pauline a finalement acheté le livre **dont** elle avait besoin. [de + nom]\n\n(iv) Voilà les sacs **dans lesquels** ils ont mis toutes leurs affaires. [pronom relatif composé]\n\n(v) Je suis allé à Paris **où** j’ai vu plusieurs monuments historiques. [lieu]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Relative pronoun correctly used in sentence (i).",
+      "marks": 1
+     },
+     {
+      "text": "Relative pronoun correctly used in sentence (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Relative pronoun correctly used in sentence (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Relative pronoun correctly used in sentence (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Relative pronoun correctly used in sentence (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple au lieu du futur antérieur après quand / lorsque.",
+    "Oublier l’accord du participe passé avec être ou avec un COD placé avant.",
+    "Confondre les pronoms relatifs et les pronoms personnels, surtout y / en / qui / que."
+   ],
+   "alternative": {
+    "stem": "OU\nRemplacez les noms soulignés par les pronoms personnels, y, en, etc. :\n(i) Vous allez souvent au concert avec vos amis.\n(ii) Mes parents ont donné les cadeaux aux voisins.\n(iii) Maxime vient de rentrer du Portugal.\n(iv) Ce sont mes étudiants qui ont fait ce projet.\n(v) Elle a mis deux kilos de bananes sur la table.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Vous **y** allez souvent avec **eux**. [y + eux]\n\n(ii) Mes parents **les leur** ont donnés. [double pronom]\n\n(iii) Maxime vient **d’en** rentrer. [en = de + lieu]\n\n(iv) Ce sont **eux** qui **l’**ont fait. [pronoms]\n\n(v) Elle **en** a mis deux kilos sur la table. [en = quantité]",
+    "markingPoints": [
+     {
+      "text": "Personal pronoun correctly used in sentence (i).",
+      "marks": 1
+     },
+     {
+      "text": "Personal pronoun correctly used in sentence (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Personal pronoun correctly used in sentence (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Personal pronoun correctly used in sentence (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Personal pronoun correctly used in sentence (v).",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2023_24-q4f",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Mettez au subjonctif",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 4,
+    "section": "Section C (Grammaire)",
+    "part": "F"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "**(F)** 4.f. Mettez au subjonctif : (5 au choix)\n(i) Le médecin regrette que tu _______ (ne pas prendre) régulièrement tes médicaments.\n(ii) Le professeur est strict avec nous pour que nous ________. (réussir)\n(iii) Notre professeur exige que nous _________ (faire) ce projet.\n(iv) Ma mère veut que je ________ (mettre) mes affaires proprement dans ma chambre.\n(v) Il faut que vous _______ (aller) quand le professeur vous le demande.\n(vi) Je souhaite que tu ________ (venir) chez moi.\n(vii) Bien que vous _______ (savoir) des verbes, il faut bien épeler les mots.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Le médecin regrette que tu **ne prennes pas** régulièrement tes médicaments. [subjonctif après regretter que]\n\n(ii) Le professeur est strict avec nous pour que nous **réussissions**. [subjonctif après pour que]\n\n(iii) Notre professeur exige que nous **fassions** ce projet. [subjonctif après exiger que]\n\n(iv) Ma mère veut que je **mette** mes affaires proprement dans ma chambre. [subjonctif après vouloir que]\n\n(v) Il faut que vous **alliez** quand le professeur vous le demande. [subjonctif après il faut que]\n\n(vi) Je souhaite que tu **viennes** chez moi. [subjonctif après souhaiter que]\n\n(vii) Bien que vous **sachiez** des verbes, il faut bien épeler les mots. [subjonctif après bien que]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "One subjonctif form correctly conjugated according to the required trigger.",
+      "marks": 1
+     },
+     {
+      "text": "One subjonctif form correctly conjugated according to the required trigger.",
+      "marks": 1
+     },
+     {
+      "text": "One subjonctif form correctly conjugated according to the required trigger.",
+      "marks": 1
+     },
+     {
+      "text": "One subjonctif form correctly conjugated according to the required trigger.",
+      "marks": 1
+     },
+     {
+      "text": "One subjonctif form correctly conjugated according to the required trigger.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple au lieu du futur antérieur après quand / lorsque.",
+    "Oublier l’accord du participe passé avec être ou avec un COD placé avant.",
+    "Confondre les pronoms relatifs et les pronoms personnels, surtout y / en / qui / que."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2023_24-q5",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Culture générale : matières, journal, bibliothèque, loisirs, santé et palais de l’Élysée",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 5,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "5. Répondez aux questions : (5 au choix) (20 à 30 mots)\n(i) Quelles matières étudies-tu ?\n(ii) Quelles sont les différentes rubriques d’un journal ?\n(iii) Que peut-on faire à la bibliothèque ?\n(iv) Nommez un journal français et une chaîne de radio en France.\n(v) Quels sont vos loisirs préférés ? [Deux loisirs au minimum]\n(vi) Qu’est-ce qu’il faut faire pour rester en pleine forme ? [Donnez au moins deux conseils]\n(vii) Qu’est-ce que c’est « Le palais de l’Elysée » ? Où se trouve-t-il ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "i. J’étudie les langues, la géographie, la chimie, l’histoire et la biologie. (L.2)\n\nii. Les rubriques d’un journal sont l’éditorial, le fait divers, la culture, le sport et la météo. (L.5)\n\niii. On peut emprunter des livres à la bibliothèque, mais aussi lire, faire des recherches et travailler sur place. (L.4)\n\niv. Le Monde est un journal français et RFI est une chaîne de radio en France. (L.5)\n\nv. Mes loisirs préférés sont lire des bandes dessinées et jouer au badminton. J’aime aussi écouter de la musique pendant mon temps libre. (L.6)\n\nvi. Pour rester en pleine forme, il faut manger équilibré, boire assez d’eau et faire des exercices. Il faut éviter le fast-food et la vie sédentaire. (L.7)\n\nvii. Le palais de l’Élysée est la résidence officielle du Président de la République française. Il se trouve au cœur de Paris, près des Champs-Élysées. (L.10)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Répondre correctement à cinq questions au choix, 2 marks chacune.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mélanger les rubriques du journal avec des loisirs ou des lieux.",
+    "Répondre hors du thème demandé ou avec des phrases trop courtes.",
+    "Oublier de donner au moins deux exemples quand la question le demande."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2023_24-q6",
+   "subjectId": "french",
+   "chapterId": "fr-l4",
+   "inSyllabus": true,
+   "topic": "Compléter le texte avec le vocabulaire donné",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 6,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "6. Complétez à l’aide des mots donnés ci-dessous : (5 au choix) (5)\n[insomnie / revue / célèbre / Louvre / écrivain / robinet / bandes dessinées]\n(i) Céline Dion est une chanteuse _________ .\n(ii) On peut trouver des ______, des films et des jeux vidéo à la bibliothèque.\n(iii) Antoine de Saint Exupéry est un _______ français.\n(iv) « Le Français dans le Monde » est une ______ française.\n(v) Le _______ reste le musée le plus visité du monde.\n(vi) Je ne peux pas dormir car j’ai une _______ .\n(vii) On doit fermer le _______ quand on n’en a pas besoin.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "i. Céline Dion est une chanteuse **célèbre**.\n\nii. On peut trouver des **bandes dessinées**, des films et des jeux vidéo à la bibliothèque.\n\niii. Antoine de Saint Exupéry est un **écrivain** français.\n\niv. « Le Français dans le Monde » est une **revue** française.\n\nv. Le **Louvre** reste le musée le plus visité du monde.\n\nvi. Je ne peux pas dormir car j’ai une **insomnie**.\n\nvii. On doit fermer le **robinet** quand on n’en a pas besoin.\n\nMots non utilisés : trouvais, jour, billets.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Compléter correctement cinq mots parmi les sept proposés.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir un mot qui n’appartient pas à la banque de mots.",
+    "Oublier les accents ou l’accord du mot choisi.",
+    "Confondre revue, écrivain et bandes dessinées."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2023_24-q7",
+   "subjectId": "french",
+   "chapterId": "fr-l3",
+   "inSyllabus": true,
+   "topic": "Associez les éléments et vrai ou faux",
+   "source": {
+    "kind": "sqp",
+    "session": "2023-24",
+    "number": 7,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "7. a Faites correspondre les éléments de la colonne A avec ceux de la colonne B : (5)\nColonne A\n(i) S’inscrire au pole-emploi.fr\n(ii) L’enfant\n(iii) Le brevet\n(iv) Passer\n(v) Le travail\nColonne B\nécole maternelle\nune nuit blanche\nscolaire\ntrouver un boulot\naprès le collège\n\nOU\n\nb Écrivez vrai ou faux :\n(i) « Zapper », c’est quand on passe d’une chaîne à l’autre.\n(ii) Après le bac, on s’inscrit à l’université.\n(iii) On peut acheter des livres à la bibliothèque.\n(iv) On est au chômage si l’on n’a pas de boulot.\n(v) Pour conserver l’eau, il faut arroser les plantes le soir.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "7.a Correspondances\n(i) S’inscrire au pole-emploi.fr → **trouver un boulot**.\n(ii) L’enfant → **école maternelle**.\n(iii) Le brevet → **après le collège**.\n(iv) Passer → **une nuit blanche**.\n(v) Le travail → **scolaire**.\n\nOU\n\n7.b Vrai ou faux\n(i) **Vrai**\n(ii) **Vrai**\n(iii) **Faux**\n(iv) **Vrai**\n(v) **Vrai**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Traiter correctement l’une des deux options proposées (association ou vrai/faux).",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Inverser les correspondances de la colonne A et de la colonne B.",
+    "Répondre vrai ou faux sans se souvenir du sens exact des expressions.",
+    "Confondre bibliothèque et librairie."
+   ],
+   "alternative": null
+  }
+ ]
+}

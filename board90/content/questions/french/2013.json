@@ -1,0 +1,1005 @@
+{
+ "subjectId": "french",
+ "year": 2013,
+ "title": "CBSE French Board Paper 2013 (Summative Assessment-II)",
+ "questions": [
+  {
+   "id": "french-2013-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Le Troisième Âge",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 1,
+    "section": "Section A (Compréhension)"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Le Troisième Âge\n\nLes retraités sont relativement favorisés : à une époque où les revenus des personnes actives ont baissé de 0,5 % en cinq ans, les revenus des retraités ont progressé d’environ 2,5 %. Cette relative tranquillité économique, en période de chômage, a contribué à modifier les habitudes de vie du troisième âge.\n\nLa représentation des personnes âgées s’est aussi modifiée. Fini la grand-mère qui tricote à côté de la cheminée et le grand-père qui raconte des histoires à ses petits enfants. Aujourd’hui, les personnes de plus de soixante ans sont actives, en bonne santé. Elles voyagent et elles font du sport.\n\nLes raisons de ce changement ? Retenons ici : l’amélioration des conditions de vie (plus de pouvoir d’achat, plus de confort dans les maisons), la prévention des maladies et les progrès de la médecine, garantis par un système d’assistance sociale efficace. Cela a conduit à un allongement de la durée de vie qui est en moyenne, pour les femmes, de 85 ans et, pour les hommes, de presque 80 ans.\n\n1.1 Choisissez la bonne réponse :\n(a) Qu’est-ce qui a contribué à modifier les habitudes de vie du troisième âge ?\n(i) la relative tranquillité économique.\n(ii) les retraités font du sport.\n(iii) la période de chômage.\n\n(b) Aujourd’hui, que font ceux qui ont plus de soixante ans ?\n(i) ils tricotent.\n(ii) ils font du sport.\n(iii) ils racontent des histoires.\n\n(c) Pourquoi ceux de plus de soixante ans voyagent-ils ?\n(i) car ils sont avec les petits enfants.\n(ii) car ils ont plus de confort dans les maisons.\n(iii) car ils sont en bonne santé.\n\n(d) Qu’est-ce qui a contribué à un allongement de la durée de vie ?\n(i) pouvoir d’achat.\n(ii) progrès de la médecine.\n(iii) progrès des revenus.\n\n1.2 Dites VRAI ou FAUX :\n(a) En cinq ans les revenus des retraités ont baissé de 2,5 %.\n(b) Autrefois la grand-mère tricotait à côté de la cheminée.\n(c) Autrefois le grand-père racontait les histoires.\n(d) La durée de vie est plus pour les femmes que les hommes.\n\n1.3 Cherchez dans le texte :\n(a) Le contraire de « passive ».\n(b) La forme nominale de « représenter ».\n(c) Un verbe pronominal. Donnez l’infinitif du verbe.\n(d) Un mot pour celui qui n’a pas de travail.\n\n1.4 Donnez :\n(a) Le contraire de « baissé ».\n(b) La forme verbale de « la vie ».\n(c) La forme verbale de « allongement ».\n(d) La forme nominale de « finir ».\n\n1.5 Complétez avec les mots du texte :\n(a) Je vais ______ (contribuer, modifier, tricoter) une nouvelle écharpe pour maman.\n(b) Mon ami me ______ (raconte, favorise, représente) une histoire drôle.\n(c) La ______ (amélioration, durée, vie) de la pièce est 3 heures ! On dit qu’elle est magnifique !\n(d) Mme Lambert s’est réveillée à 5h du matin comme d’______ (habitude, assistance, allongement).",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1.1\n(a) **(i) la relative tranquillité économique**.\n(b) **(ii) ils font du sport**.\n(c) **(iii) car ils sont en bonne santé**.\n(d) **(ii) progrès de la médecine**.\n\n1.2\n(a) **Faux** — « les revenus des retraités ont progressé d’environ 2,5 % ».\n(b) **Vrai** — « la grand-mère qui tricote à côté de la cheminée ».\n(c) **Vrai** — « le grand-père qui raconte des histoires ».\n(d) **Vrai** — « pour les femmes, de 85 ans et, pour les hommes, de presque 80 ans ».\n\n1.3\n(a) Le contraire de « passive » : **actives**.\n(b) La forme nominale de « représenter » : **représentation**.\n(c) Un verbe pronominal : **se modifier**.\n(d) Un mot pour celui qui n’a pas de travail : **chômeur**.\n\n1.4\n(a) Le contraire de « baissé » : **progressé**.\n(b) La forme verbale de « la vie » : **vivre**.\n(c) La forme verbale de « allongement » : **allonger**.\n(d) La forme nominale de « finir » : **la fin**.\n\n1.5\n(a) Je vais **tricoter** une nouvelle écharpe pour maman.\n(b) Mon ami me **raconte** une histoire drôle.\n(c) La **durée** de la pièce est 3 heures ! On dit qu’elle est magnifique !\n(d) Mme Lambert s’est réveillée à 5h du matin comme d’**habitude**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "1.1(a) la relative tranquillité économique (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1(b) ils font du sport (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1(c) car ils sont en bonne santé (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1(d) progrès de la médecine (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2(a) Faux : les revenus des retraités ont progressé de 2,5 % (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2(b) Vrai : la grand-mère qui tricote à côté de la cheminée (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2(c) Vrai : le grand-père qui raconte des histoires (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2(d) Vrai : pour les femmes, 85 ans, pour les hommes, presque 80 ans (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(a) actives (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(b) représentation (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(c) se modifier (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(d) chômeur (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(a) progressé (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(b) vivre (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(c) allonger (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(d) la fin (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.5(a) tricoter (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.5(b) raconte (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.5(c) durée (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "1.5(d) habitude (0,5)",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « passive » avec « passif » au lieu d’écrire « actives ».",
+    "Oublier que les revenus des retraités ont augmenté, pas baissé.",
+    "Donner « modifier » au lieu de l’infinitif pronominal « se modifier »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre à vos parents depuis Paris ou à vos cousins à propos d’un film",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 2,
+    "section": "Section B (Expression Écrite)"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une lettre d’environ 80 mots :\n(a) Vous êtes chez votre oncle à Paris pendant vos vacances d’été. Vous écrivez à vos parents en leur donnant des nouvelles et en disant ce que vous y faites.\nOU\n(b) À vos cousins / cousines décrivant un film que vous avez vu récemment.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Paris, le 12 mars 2026\n\nChers parents,\n\nJe passe de très bonnes vacances chez mon oncle à Paris. La ville est magnifique et il fait beau. Tous les matins, nous visitons des musées et nous nous promenons près de la Seine. Hier, nous avons vu la tour Eiffel illuminée et j’ai pris beaucoup de photos. Le soir, nous dînons dans un petit café typiquement parisien. Je vais très bien et je m’amuse beaucoup.\n\nJ’espère que tout va bien à la maison. Écrivez-moi vite.\n\nAmitiés,\nVotre fils",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction (2)",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature (2)",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : toutes les consignes du sujet traitées (4)",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence (2)",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, la salutation ou la formule finale.",
+    "Écrire une lettre trop formelle au lieu d’un style familier.",
+    "Ne pas traiter tous les points demandés."
+   ],
+   "alternative": {
+    "stem": "À vos cousins / cousines décrivant un film que vous avez vu récemment.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "New Delhi, le 12 mars 2026\n\nChers cousins,\n\nJ’ai vu hier un film très intéressant au cinéma. C’était un film d’aventure qui racontait l’histoire d’un jeune garçon courageux. Les acteurs étaient excellents et les décors magnifiques. J’ai beaucoup aimé la musique et les scènes d’action. La fin était surprenante et touchante. Ce film m’a vraiment plu, car il était amusant et plein d’émotion.\n\nJe vous le conseille vivement. Quand vous viendrez chez moi, nous pourrons le revoir ensemble.\n\nAmitiés,\nRohan",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction (2)",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature (2)",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : toutes les consignes du sujet traitées (4)",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence (2)",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2013-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Dialogue à remettre en ordre : achat de journaux",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 3,
+    "section": "Section B (Expression Écrite)"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Rétablissez en ordre le dialogue :\nDidier : Je veux un quotidien comme « L’Humanité ». Avez-vous aussi des journaux du soir ?\nLe marchand : 25 € monsieur !\nDidier : Bonjour ! Un journal s’il vous plaît.\nLe marchand : Merci ! Au revoir monsieur !\nDidier : Non, « Le Monde ». Je veux aussi un hebdomadaire comme « France-Dimanche ».\nLe marchand : Bonjour ! Quel journal monsieur ?\nDidier : Merci ! Je prends les trois. Combien est-ce ?\nLe marchand : Bien sûr monsieur ! Lequel voulez-vous ? « France-Soir » ?\nDidier : Voilà l’argent !\nLe marchand : Voilà monsieur !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. Didier : Bonjour ! Un journal s’il vous plaît.\n2. Le marchand : Bonjour ! Quel journal monsieur ?\n3. Didier : Je veux un quotidien comme « L’Humanité ». Avez-vous aussi des journaux du soir ?\n4. Le marchand : Bien sûr monsieur ! Lequel voulez-vous ? « France-Soir » ?\n5. Didier : Non, « Le Monde ». Je veux aussi un hebdomadaire comme « France-Dimanche ».\n6. Didier : Merci ! Je prends les trois. Combien est-ce ?\n7. Le marchand : 25 € monsieur !\n8. Didier : Voilà l’argent !\n9. Le marchand : Voilà monsieur !\n10. Le marchand : Merci ! Au revoir monsieur !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "« Bonjour ! Un journal s’il vous plaît. » au bon endroit (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "« Bonjour ! Quel journal monsieur ? » au bon endroit (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Demande du quotidien et des journaux du soir (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Proposition du marchand : « France-Soir » (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Choix : « Le Monde » et « France-Dimanche » (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "« Merci ! Je prends les trois. Combien est-ce ? » (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "« 25 € monsieur ! » (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "« Voilà l’argent ! » (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "« Voilà monsieur ! » (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "« Merci ! Au revoir monsieur ! » (0,5)",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre le prix avant la demande ou oublier les formules de politesse.",
+    "Intervertir les répliques du marchand et de Didier.",
+    "Oublier les guillemets et les majuscules des titres de journaux."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q4",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message aux grands-parents ou recette du plat favori",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 4,
+    "section": "Section B (Expression Écrite)"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "(a) Vous êtes allé chez vos grands-parents pour leur donner des fruits que votre mère a envoyés mais ils ne sont pas là. Laissez-leur un message d’environ 30 mots.\nOU\n(b) Donnez la recette de votre plat favori. (environ 30 mots)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Message\n\nDate : 12 mars 2026\nHeure : 17 h 30\nÀ : Grand-mère et Grand-père\n\nJe suis venu vous apporter les fruits envoyés par maman, mais vous n’étiez pas là. Je les ai laissés sur la table de la cuisine. Je repasserai demain.\n\nSignature : Votre petit-fils",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : date, heure, destinataire, encadré (2)",
+      "marks": 2
+     },
+     {
+      "text": "Contenu : fruits apportés mais grands-parents absents (1)",
+      "marks": 1
+     },
+     {
+      "text": "Contenu : précision du lieu où les fruits sont laissés (1)",
+      "marks": 1
+     },
+     {
+      "text": "Grammaire et longueur convenables (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’heure, le destinataire ou la signature.",
+    "Écrire une lettre au lieu d’un message court.",
+    "Ne pas préciser que les grands-parents étaient absents."
+   ],
+   "alternative": {
+    "stem": "Donnez la recette de votre plat favori. (environ 30 mots)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Mon plat favori est le riz aux légumes. Je fais cuire le riz, puis j’ajoute des légumes, du sel et du poivre. Enfin, je mélange bien et je sers chaud.",
+    "markingPoints": [
+     {
+      "text": "Nom du plat et idée générale (1)",
+      "marks": 1
+     },
+     {
+      "text": "Ingrédients principaux (1)",
+      "marks": 1
+     },
+     {
+      "text": "Étapes de préparation dans l’ordre (1)",
+      "marks": 1
+     },
+     {
+      "text": "Langue simple et correcte (1)",
+      "marks": 1
+     },
+     {
+      "text": "Présentation claire et cohérente (1)",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2013-q5",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Complétez un texte à l’aide des mots donnés",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 5,
+    "section": "Section B (Expression Écrite)"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Complétez le texte en utilisant les mots donnés : (aperçu, monde, ballon, vagues, enfin, nager, château, toute, plage, bord)\n\nL’année dernière, Diva et sa famille sont allées en vacances au ______ de la mer. Il faisait très beau et ils s’y sont bien amusés. Ils ont admiré la mer bleue et les grandes ______. Chaque matin tout le monde allait à la ______.\nIls nageaient dans la mer et jouaient au ______ sur le sable chaud. Un matin, lorsque Diva était en train de faire un ______ de sable, elle a entendu quelqu’un criant, « Au secours ! Au secours ! » À ce moment-là, Diva a ______ un garçonnet dans la mer. Il était très loin et il ne savait pas ______ ! Diva a couru vers le garçonnet à ______ vitesse. Elle a plongé dans l’eau et a nagé vers lui. ______ elle l’a sauvé ! Tout le ______ était très heureux. Quelle chance !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "L’année dernière, Diva et sa famille sont allées en vacances au **bord** de la mer. Il faisait très beau et ils s’y sont bien amusés. Ils ont admiré la mer bleue et les grandes **vagues**. Chaque matin tout le monde allait à la **plage**.\n\nIls nageaient dans la mer et jouaient au **ballon** sur le sable chaud. Un matin, lorsque Diva était en train de faire un **château** de sable, elle a entendu quelqu’un criant, « Au secours ! Au secours ! » À ce moment-là, Diva a **aperçu** un garçonnet dans la mer. Il était très loin et il ne savait pas **nager** ! Diva a couru vers le garçonnet à **toute** vitesse. Elle a plongé dans l’eau et a nagé vers lui. **Enfin** elle l’a sauvé ! Tout le **monde** était très heureux. Quelle chance !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "bord (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "vagues (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "plage (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "ballon (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "château (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "aperçu (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "nager (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "toute (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Enfin (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "monde (0,5)",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « bord » et « plage ».",
+    "Oublier l’accent de « aperçu ».",
+    "Écrire « nager » au lieu de « nager » dans l’infinitif après « ne savait pas »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q6",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "L’article partitif",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 6,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Complétez avec l’article partitif (de, du, de la, de l’, des) :\n(a) Avez-vous mangé ______ fruits et ______ glace ? Moi, je ne mange que ______ gâteau au chocolat.\n(b) Au déjeuner nous prenons beaucoup ______ salade, ______ viande et ______ fromage.\n(c) Je ne bois pas ______ bière, je bois ______ eau. Maman boit ______ jus d’orange.\n(d) Au restaurant, Papa prend ______ soupe à l’oignon.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) Avez-vous mangé **des** fruits et **de la** glace ? Moi, je ne mange que **du** gâteau au chocolat. [partitive articles]\n\nb) Au déjeuner nous prenons beaucoup **de** salade, **de** viande et **de** fromage. [beaucoup de + article partitif]\n\nc) Je ne bois pas **de** bière, je bois **de l’**eau. Maman boit **du** jus d’orange. [negative form / de l’ / du]\n\nd) Au restaurant, Papa prend **de la** soupe à l’oignon. [partitive feminine singular]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "des (fruits) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "de la (glace) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "du (gâteau) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "de (salade) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "de (viande) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "de (fromage) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "de (bière) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "de l’ (eau) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "du (jus d’orange) (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "de la (soupe à l’oignon) (0,5)",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre « des » après beaucoup au lieu de « de ».",
+    "Oublier que la négation transforme le partitif en « de » ou « de l’ ».",
+    "Écrire « du eau » au lieu de « de l’eau »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Les pronoms relatifs simples : qui, que, dont, où",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 7,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Reliez les phrases avec les pronoms relatifs (qui, que, dont, où) :\n(a) Je mange les tartes. Sophie les a préparées.\n(b) Regardez ce bel homme. Il vous attend.\n(c) Prends mon livre. Je ne m’en sers plus.\n(d) Voici le beau village. Ganesh y est né.\n(e) As-tu écouté cette chanson ? Elle est ennuyeuse.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) Je mange les tartes **que** Sophie a préparées. [« que » remplace le COD]\n\nb) Regardez ce bel homme **qui** vous attend. [« qui » remplace le sujet]\n\nc) Prends mon livre **dont** je ne me sers plus. [« dont » remplace « de + nom »]\n\nd) Voici le beau village **où** Ganesh est né. [« où » indique le lieu]\n\ne) As-tu écouté cette chanson **qui** est ennuyeuse ? [« qui » remplace le sujet]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "que (0,5)",
+      "marks": 1
+     },
+     {
+      "text": "qui (0,5)",
+      "marks": 1
+     },
+     {
+      "text": "dont (0,5)",
+      "marks": 1
+     },
+     {
+      "text": "où (0,5)",
+      "marks": 1
+     },
+     {
+      "text": "qui (0,5)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer « que » à la place de « qui » quand le pronom est sujet.",
+    "Oublier l’accord du participe passé avec « que ». ",
+    "Confondre « dont » et « où »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 8,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Formez les questions pour les réponses suivantes :\n(a) La poste se trouve au coin de cette rue.\n(b) Oui, j’apprends les verbes.\n(c) Ils partiront dans deux heures.\n(d) Il va chez le médecin car il se sent malade.\n(e) Si, mes voisins sont sympas.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) **Où** se trouve la poste ? [question de lieu]\n\nb) **Apprends-tu** les verbes ? [question fermée au présent]\n\nc) **Quand** partiront-ils ? [question sur le temps]\n\nd) **Pourquoi** va-t-il chez le médecin ? [question sur la cause]\n\ne) **Tes voisins ne sont-ils pas sympas ?** [réponse « si » à une question négative]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Où se trouve la poste ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "Apprends-tu les verbes ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "Quand partiront-ils ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "Pourquoi va-t-il chez le médecin ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "Tes voisins ne sont-ils pas sympas ? (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Former une question sans inversion ou sans « est-ce que ».",
+    "Oublier que la réponse « si » correspond à une question négative.",
+    "Employer « qui » au lieu de « pourquoi » pour la cause."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-pronoms",
+   "inSyllabus": true,
+   "topic": "Les pronoms personnels",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 9,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Remplacez les noms par les pronoms personnels (je, y, en, le, les, lui, leur, ils, nous, vous, elles, moi, eux) :\n(a) Les élèves ont donné leurs cahiers au professeur.\n(b) Nous irons au concert avec nos chers cousins.\n(c) Nargis et Ameena mangent les tartes.\n(d) As-tu mis les cassettes sur la table ?\n(e) Je prends beaucoup de salade.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) **Ils les lui ont donnés.** [subject + COD + COI; accord du participe passé]\n\nb) **Nous y irons avec eux.** [« y » remplace le lieu et « eux » remplace les cousins]\n\nc) **Elles les mangent.** [« elles » pour le sujet féminin pluriel et « les » pour le COD]\n\nd) **Les y as-tu mises ?** [« les » = les cassettes, « y » = sur la table; accord du participe passé]\n\ne) **J’en prends beaucoup.** [« en » remplace la quantité de salade]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Ils les lui ont donnés. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Nous y irons avec eux. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Elles les mangent. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Les y as-tu mises ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "J’en prends beaucoup. (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre les pronoms dans le mauvais ordre.",
+    "Oublier l’accord du participe passé avec le COD placé avant le verbe.",
+    "Confondre « y » et « en »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Les temps des verbes",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 10,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Complétez en mettant les verbes aux temps convenables :\n(a) Si elle m’avait téléphoné, je la ______ (rencontrerai, rencontrerait, aurais rencontrée).\n(b) Je souhaite que Luna ______ (n’est pas, ne soit pas, ne sera pas) si méchante.\n(c) Quand Pooja était jeune, elle ______ (voyageait, voyagait, a voyagé) beaucoup.\n(d) L’année dernière ils ______ (ont parti, sont partis, partiront) pour Mexique.\n(e) ______ (commencez, commencions, commençons) notre travail !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) Si elle m’avait téléphoné, je **l’aurais rencontrée**. [plus-que-parfait dans la subordonnée → conditionnel passé; accord avec le COD]\n\nb) Je souhaite que Luna **ne soit pas** si méchante. [« je souhaite que » + subjonctif]\n\nc) Quand Pooja était jeune, elle **voyageait** beaucoup. [imparfait]\n\nd) L’année dernière ils **sont partis** pour le Mexique. [verbe partir avec être]\n\ne) **Commençons** notre travail ! [impératif à la 1re personne du pluriel]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "aurais rencontrée (1)",
+      "marks": 1
+     },
+     {
+      "text": "ne soit pas (1)",
+      "marks": 1
+     },
+     {
+      "text": "voyageait (1)",
+      "marks": 1
+     },
+     {
+      "text": "sont partis (1)",
+      "marks": 1
+     },
+     {
+      "text": "Commençons (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur après « si » + plus-que-parfait.",
+    "Oublier le subjonctif après « je souhaite que ».",
+    "Mettre « ont parti » au lieu de « sont partis »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q11",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Corrigez les fautes",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 11,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Corrigez les fautes :\nMarie et Alex invitent ses amis chez elle voir une film qui se passe à la télé. Ils est contents. Quel bonne journée ils passeront !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Marie et Alex invitent **leurs** amis chez **eux** **pour voir** **un** film qui **passe** à la télé. Ils **sont** contents. **Quelle** bonne journée ils passeront ! [accords, pronom sujet, infinitif, article, adjectif, verbe]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "leurs amis (1)",
+      "marks": 1
+     },
+     {
+      "text": "chez eux (1)",
+      "marks": 1
+     },
+     {
+      "text": "pour voir / un film (1)",
+      "marks": 1
+     },
+     {
+      "text": "ils sont contents (1)",
+      "marks": 1
+     },
+     {
+      "text": "Quelle bonne journée (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Conserver « ses amis » au lieu de « leurs amis ».",
+    "Écrire « une film » ou « Ils est ».",
+    "Oublier l’accord de « quelle » avec « journée »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q12",
+   "subjectId": "french",
+   "chapterId": "fr-g-negation",
+   "inSyllabus": true,
+   "topic": "La négation",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 12,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Changez ces phrases à la forme négative :\n(a) Il y a des crayons de couleur dans la boîte.\n(b) J’invite Chang et Padma pour la soirée.\n(c) Chantale est une fille souriante.\n(d) Je vois quelqu’un dans le jardin.\n(e) Vas-y !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) Il n’y a pas de crayons de couleur dans la boîte.\n\nb) Je n’invite pas Chang et Padma pour la soirée.\n\nc) Chantale n’est pas une fille souriante.\n\nd) Je ne vois personne dans le jardin.\n\ne) N’y va pas !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Il n’y a pas de crayons de couleur dans la boîte. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Je n’invite pas Chang et Padma pour la soirée. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Chantale n’est pas une fille souriante. (1)",
+      "marks": 1
+     },
+     {
+      "text": "Je ne vois personne dans le jardin. (1)",
+      "marks": 1
+     },
+     {
+      "text": "N’y va pas ! (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le « ne ... pas » autour du verbe.",
+    "Conserver « des » au lieu de « de » après la négation.",
+    "Écrire « Ne vas-y pas » au lieu de « N’y va pas ! »"
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q13",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "ANPE, Eurostar, journaux, répondeur, Carte Orange, TIC",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 13,
+    "section": "Section D (Culture Et Civilisation)"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Répondez à cinq des questions suivantes :\n(a) Que comprenez-vous par « ANPE » ?\n(b) Qu’est-ce que c’est « Eurostar » ?\n(c) Nommez deux rubriques des journaux français.\n(d) Que fait-on si on tombe sur un répondeur ?\n(e) À quoi sert la Carte Orange ?\n(f) Qu’est-ce que c’est « TIC » ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) L’ANPE est l’**Agence nationale pour l’emploi**.\n\nb) L’Eurostar est un **train à grande vitesse** qui relie Paris à Londres.\n\nc) Deux rubriques des journaux français : **les sports** et **les faits divers**.\n\nd) Si on tombe sur un répondeur, **on laisse un message après le bip**.\n\ne) La Carte Orange sert à **voyager en métro, en bus et en RER à Paris**.\n\nf) TIC signifie **Technologies de l’information et de la communication**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "ANPE = Agence nationale pour l’emploi (2)",
+      "marks": 2
+     },
+     {
+      "text": "Eurostar = train à grande vitesse reliant Paris et Londres (2)",
+      "marks": 2
+     },
+     {
+      "text": "Deux rubriques de journaux français (2)",
+      "marks": 2
+     },
+     {
+      "text": "Répondeur : laisser un message après le bip (2)",
+      "marks": 2
+     },
+     {
+      "text": "Carte Orange : titre / carte de transport à Paris (2)",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre ANPE avec une chaîne de télévision ou un journal.",
+    "Oublier que la Carte Orange concerne les transports parisiens.",
+    "Répondre par une définition trop vague de TIC."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q14",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Correspondances de culture générale",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 14,
+    "section": "Section D (Culture Et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Reliez les colonnes et récrivez :\n\nColonne A\n(a) Canal+\n(b) Antoine de St. Exupéry\n(c) L’Assemblée Nationale\n(d) Une agrafeuse\n(e) Bateaux-Mouches\n(f) Imagine « R »\n\nColonne B\n(1) Les Députés\n(2) Une chaîne\n(3) Seine\n(4) Le Petit Prince\n(5) Titre de transport\n(6) Un bureau",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) Canal+ — **Une chaîne**\n\nb) Antoine de St. Exupéry — **Le Petit Prince**\n\nc) L’Assemblée Nationale — **Les Députés**\n\nd) Une agrafeuse — **Un bureau**\n\ne) Bateaux-Mouches — **Seine**\n\nf) Imagine « R » — **Titre de transport**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Canal+ — Une chaîne (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Antoine de St. Exupéry — Le Petit Prince (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "L’Assemblée Nationale — Les Députés (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Une agrafeuse — Un bureau (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Bateaux-Mouches — Seine (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Imagine « R » — Titre de transport (0,5)",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre Bateaux-Mouches avec un autre moyen de transport.",
+    "Associer Antoine de St. Exupéry à une personne au lieu de son œuvre.",
+    "Oublier que l’Assemblée Nationale correspond aux députés."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q15",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Complétez : informatique, presse, fables, télévision, vitesse",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 15,
+    "section": "Section D (Culture Et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complétez :\n(a) Un système informatique comprend : ______ et ______. (une imprimante, un clavier, un CD Rom, une disquette, un modem, un écran)\n(b) ______ est un journal quotidien de France. (Le Figaro, Le Sport, Bonjour)\n(c) ______ est une collection de fables indiennes. (les Fables de la Fontaine, Lagaan, Le Panchatantra)\n(d) ______ est une chaîne de télévision française. (JDE, ARTE, PDG)\n(e) ______ est la limitation de vitesse sur les routes. (90 km/h, 95 km/h, 85 km/h)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) Un système informatique comprend : **un clavier** et **un écran**.\n\nb) **Le Figaro** est un journal quotidien de France.\n\nc) **Le Panchatantra** est une collection de fables indiennes.\n\nd) **ARTE** est une chaîne de télévision française.\n\ne) **90 km/h** est la limitation de vitesse sur les routes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "un clavier (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "un écran (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Le Figaro (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Le Panchatantra (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "ARTE (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "90 km/h (0,5)",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir « Le Sport » au lieu de « Le Figaro ».",
+    "Prendre « JDE » ou « PDG » pour une chaîne de télévision.",
+    "Oublier que la limitation de vitesse proposée est 90 km/h."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2013-q16",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Respect et responsabilités à l’école",
+   "source": {
+    "kind": "pyq",
+    "year": 2013,
+    "number": 16,
+    "section": "Section D (Culture Et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Choisissez la bonne réponse :\n(a) À l’école, les jeunes ne doivent pas parler ______ (poliment, impoliment, rapidement) avec ceux qui sont plus petits.\n(b) On doit faire son ______ (mal, jeu, mieux) dans tous les rôles que l’on joue dans la vie.\n(c) Pour la réussite d’un travail en équipe, il faut qu’on ______ (apprécie, rejette, n’entende pas) le point de vue des autres.\n(d) On doit savoir toutes les ______ (libertés, amitiés, responsabilités) comme étudiant dans son école.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a) À l’école, les jeunes ne doivent pas parler **impoliment** avec ceux qui sont plus petits. [adverbe]\n\nb) On doit faire son **mieux** dans tous les rôles que l’on joue dans la vie. [expression fixe]\n\nc) Pour la réussite d’un travail en équipe, il faut qu’on **apprécie** le point de vue des autres. [subjonctif après « il faut que »]\n\nd) On doit savoir toutes les **responsabilités** comme étudiant dans son école. [vocabulaire des devoirs]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "impoliment (1)",
+      "marks": 1
+     },
+     {
+      "text": "mieux (1)",
+      "marks": 1
+     },
+     {
+      "text": "apprécie (1)",
+      "marks": 1
+     },
+     {
+      "text": "responsabilités (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir « poliment » au lieu de « impoliment ».",
+    "Écrire « jeu » au lieu de « mieux ».",
+    "Confondre « libertés » et « responsabilités »."
+   ],
+   "alternative": null
+  }
+ ]
+}

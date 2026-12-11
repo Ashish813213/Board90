@@ -3,6 +3,7 @@ import { examConfig, subjects } from '../data/content';
 import { resetAll } from '../data/db';
 import { generatePlan, saveSettings } from '../data/actions';
 import { useApp } from '../app/store';
+import type { Settings } from '../data/types';
 import { PageHeader, SectionHead, Seg } from '../components/ui';
 import { ai, hasBuiltInKey, isNative, platformName, setDeviceKey } from '../lib/platform';
 
@@ -40,12 +41,17 @@ export function SettingsPage() {
               <Seg options={[{ id: 'standard', label: 'Standard (041)' }, { id: 'basic', label: 'Basic (241)' }]} value={settings.mathsLevel} onChange={(v) => saveSettings({ mathsLevel: v })} />
             </div>
             <div className="c-6 field"><span className="label">Second language</span>
-              <select className="input" value={settings.secondLanguage} onChange={(e) => saveSettings({ secondLanguage: e.target.value as 'hindi' })}>
-                <option value="hindi">Hindi (A or B), 3 Mar 2027</option><option value="sanskrit">Sanskrit, 1 Mar 2027</option><option value="none">Other / none</option>
+              <select className="input" value={settings.secondLanguage} onChange={(e) => {
+                const lang = e.target.value as Settings['secondLanguage'];
+                // French has full content (papers, notes, tests), so choosing it adds it to the plan.
+                const subs = lang === 'french' ? [...new Set([...settings.subjects, 'french'])] : settings.subjects.filter((x) => x !== 'french');
+                saveSettings({ secondLanguage: lang, subjects: subs });
+              }}>
+                <option value="hindi">Hindi (A or B), 3 Mar 2027</option><option value="sanskrit">Sanskrit, 1 Mar 2027</option><option value="french">French (018), 6 Mar 2027</option><option value="none">Other / none</option>
               </select>
             </div>
           </div>
-          <p className="xs muted">Maths Basic uses the same chapters and blueprint as Standard in this version, with easier question selection to follow. Second-language content isn't loaded yet; its exam date is kept for planning.</p>
+          <p className="xs muted">Maths Basic uses the same chapters and blueprint as Standard in this version, with easier question selection to follow. French has full content. Hindi and Sanskrit content isn't loaded yet; their exam dates are kept for planning.</p>
         </div>
         <div className="c-6 stack">
           <SectionHead index="B" title="Exam dates" right={<button className="btn link xs" onClick={() => setDates(examConfig.examDates)}>Reset to date sheet</button>} />

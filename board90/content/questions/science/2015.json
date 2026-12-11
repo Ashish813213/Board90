@@ -171,16 +171,28 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "This question is out of syllabus.",
+   "modelAnswer": "**Two main causes of pollution of the Ganga are:**\n1. Discharge of **untreated sewage** from towns and cities into the river.\n2. Release of **industrial effluents** / chemical wastes from factories into the river.\n\n**Harm to the people of neighbouring areas:**\nPolluted river water contains **disease-causing microorganisms** and **toxic substances**, so it spreads **water-borne diseases** like **cholera, typhoid, dysentery** and **hepatitis** among the nearby population.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus.",
-      "marks": 2
+      "text": "States **untreated sewage** as one main cause of Ganga pollution.",
+      "marks": 0.5
+     },
+     {
+      "text": "States **industrial effluents/chemical wastes** as the second main cause.",
+      "marks": 0.5
+     },
+     {
+      "text": "Explains that polluted/contaminated water spreads **water-borne diseases** and harms health of nearby people.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing only one cause, or giving vague causes like 'garbage' without **sewage**/**industrial effluents**.",
+    "Mentioning diseases without linking them to **contaminated water** or nearby people.",
+    "Writing unrelated causes such as 'deforestation' or 'global warming'."
+   ],
    "alternative": null
   },
   {

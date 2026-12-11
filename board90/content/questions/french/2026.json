@@ -1,0 +1,715 @@
+{
+ "subjectId": "french",
+ "year": 2026,
+ "title": "CBSE Classe 10 Français – Set 4 (Q.P. Code 20)",
+ "questions": [
+  {
+   "id": "french-2026-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Les Français et les JO à Paris en 2024",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 1,
+    "section": "Section A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "1. Lisez le texte et répondez aux questions suivantes :\n\nLes Français et les JO à Paris en 2024\n\nVous personnellement, êtes-vous favorable à ce que les Jeux Olympiques de 2024 aient lieu à Paris ?\n\nLes Jeux Olympiques de Paris 2024 ont été le plus grand événement jamais organisé en France. Ils se sont tenus du 26 juillet au 11 août 2024. Pendant ces 16 jours, Paris 2024 a été le cœur du monde. Les Jeux, c’est du sport, mais tellement plus encore... une combinaison de rendez-vous culturels, de programmations artistiques, et de performances variées, créant une expérience unique en son genre. Les Jeux, c’est un festival populaire et multiculturel qui s’adresse au monde entier. C’est une aventure qui a embarqué la France entière pour une expérience inédite.\n\nLa France a participé aux Jeux Olympiques de 2024 à Paris en tant que nation organisatrice. Il s’agissait de sa 30e participation aux Jeux Olympiques d’été. C’est à Marseille que la flamme olympique est arrivée en France le 8 mai 2024. Marseille est également la ville hôte des Jeux de Paris 2024 pour la compétition de voile dans sa marina, ainsi que plusieurs matchs de football dans son mythique stade Vélodrome.\n\nLes trois valeurs de l’Olympisme – l’excellence, le respect et l’amitié – constituent la base sur laquelle le Mouvement olympique fonde ses activités de promotion du sport, de la culture et de l’éducation, dans l’objectif de construire un monde meilleur.\n\n(a) Répondez aux questions suivantes : (2 au choix)\n(i) Selon l’image, quel pourcentage de Français ne voulaient pas que les Jeux Olympiques se déroulent à Paris ?\nOU\n[Pour les candidats malvoyants seulement]\nOù ont eu lieu les Jeux Olympiques de 2024 et combien de jours ont-ils duré ?\n(ii) Est-ce que les Jeux Olympiques sont seulement liés au sport ? Justifiez votre réponse.\n(iii) Quelles sont les valeurs de l’Olympisme ?\n\n(b) Dites Vrai ou Faux :\n(i) La flamme olympique est arrivée le 26 juillet.\n(ii) Seulement les Français ont participé aux Jeux Olympiques.\n(iii) Marseille n’a joué aucun rôle dans les Jeux Olympiques de Paris 2024.\n(iv) Le Mouvement olympique vise à construire un monde meilleur.\n(v) Les Jeux Olympiques ont été un festival multiculturel.\n(vi) Lyon a accueilli des compétitions de voile.\n\n(c) Trouvez dans le texte : (3 au choix)\n(i) Une préposition —\n(ii) Un adjectif —\n(iii) La forme nominale de « jouer » —\n(iv) Le contraire de « pire » —\n(v) Le synonyme de « pays » —",
+   "options": null,
+   "correctOption": null,
+   "figure": "Infographie avec trois cercles olympiques stylisés : à gauche « OUI 73 % », à droite « NON 22 % », en bas à gauche « NE SE PRONONCENT PAS 5 % », avec la silhouette de Paris et la tour Eiffel en arrière-plan.",
+   "modelAnswer": "(a)\n(i) 22 %.\nOU, pour les candidats malvoyants : Les Jeux Olympiques de 2024 ont eu lieu à Paris et ils ont duré 16 jours, du 26 juillet au 11 août 2024.\n(ii) Non, les Jeux Olympiques ne sont pas seulement liés au sport. Le texte dit qu’ils sont aussi « une combinaison de rendez-vous culturels, de programmations artistiques et de performances variées ».\n(iii) Les valeurs de l’Olympisme sont l’excellence, le respect et l’amitié.\n\n(b)\n(i) Faux : la flamme olympique est arrivée en France le 8 mai 2024.\n(ii) Faux : les Jeux s’adressaient « au monde entier » et étaient « un festival populaire et multiculturel ».\n(iii) Faux : Marseille a accueilli la compétition de voile et plusieurs matchs de football.\n(iv) Vrai : le texte précise que le Mouvement olympique agit « dans l’objectif de construire un monde meilleur ».\n(v) Vrai : les Jeux ont été « un festival populaire et multiculturel ».\n(vi) Faux : c’est Marseille, et non Lyon, qui a accueilli les compétitions de voile.\n\n(c)\n(i) Une préposition : pendant.\n(ii) Un adjectif : unique.\n(iii) La forme nominale de « jouer » : jeu.\n(iv) Le contraire de « pire » : meilleur.\n(v) Le synonyme de « pays » : nation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Deux réponses correctes parmi les trois questions proposées, 2 points chacune.",
+      "marks": 4
+     },
+     {
+      "text": "(b) Six affirmations Vrai/Faux correctement justifiées, 0,5 point chacune.",
+      "marks": 3
+     },
+     {
+      "text": "(c) Trois mots ou expressions exacts relevés dans le texte.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre 22 % avec 5 % « ne se prononcent pas ».",
+    "Répondre seulement « sport » à la question sur les Jeux alors que le texte parle aussi de culture et d’arts.",
+    "Écrire « Lyon » au lieu de « Marseille » pour la voile."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2026-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : parler des loisirs de vos amis français",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 2,
+    "section": "Section B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "2. Écrivez une lettre de 80 mots :\n(a) Vous êtes en France. Écrivez une lettre à vos parents pour leur parler des loisirs de vos amis français.\n(b) Vous écrivez une lettre à votre ami(e) qui est au chômage. Vous l’encouragez et vous lui donnez des conseils.\n(c) Vous écrivez une lettre à votre ami(e) en Inde pour lui décrire ce que vous avez appris sur le système politique en France.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Paris, le 12 juin 2026\n\nChers Papa et Maman,\n\nJe vais bien et j’espère que vous allez bien. La vie ici est très intéressante. Je veux vous parler des loisirs de mes amis français.\n\nLe week-end, ils jouent au football, font du vélo et vont au cinéma. Beaucoup aiment aussi lire des bandes dessinées, écouter de la musique et se promener au parc. Ils sont très actifs et aiment sortir ensemble après l’école. Ils organisent parfois des pique-niques le dimanche. J’ai déjà fait beaucoup d’amis et je m’amuse beaucoup ici.\n\nJe suis heureux de vivre cette expérience. Comment vont mes études ? Écrivez-moi vite.\n\nAmitiés,\nRahul\n\nIdées pour les autres sujets :\n- (b) Encouragez votre ami(e) à garder confiance, à chercher un nouvel emploi et à préparer un bon CV.\n- (b) Conseillez-lui de suivre une formation, de lire les annonces et de rester optimiste.\n- (c) La France est une république démocratique avec un président et un Parlement.\n- (c) On vote pour élire les représentants du peuple, et il y a deux chambres : l’Assemblée nationale et le Sénat.\n\nMots utiles : loisirs, se promener, lire des bandes dessinées, faire du vélo, sortir ensemble, pique-nique.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, la salutation ou la formule finale.",
+    "Ne parler que d’un seul loisir au lieu de plusieurs activités.",
+    "Dépasser largement 80 mots ou écrire un texte trop court."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2026-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message, dialogue et texte à compléter (deux au choix)",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 3,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "3. Parmi les questions suivantes (3a/3b/3c), abordez DEUX au choix :\n\n(a) Votre père vous écrit un message pour vous dire d’aller à la boulangerie et d’acheter des gâteaux et des croissants pour des invités qui viendront le soir. Il vous demande aussi de ranger la maison, car il sera en retard. Rédigez un message de la part de votre père. (30–35 mots)\n\n(b) Mettez le dialogue en bon ordre en remplissant les blancs par les phrases données dans la boîte ci-dessous :\nManuel : __________\nNaomi : Trop large, je crois. Prends une taille plus petite.\nManuel : __________\nNaomi : __________\nManuel : Hmm ! Mais la couleur ne me plaît pas trop !\nNaomi : Alors, regardons d’autres chemises !\nManuel : __________\nNaomi : Choisis vite ! Je dois rentrer chez moi.\nManuel : __________\nNaomi : Enfin ! Allons à la caisse maintenant !\n\nMais, elle me va bien, et en plus elle est très confortable !\nDésolée ! Ça y est ! Je l’ai choisie !\nNon, je crois je vais chercher une bonne veste.\nEst-ce que tu crois que cette chemise me va bien ?\nComme tu veux, c’est toi qui vas la porter.\n\n(c) Complétez le texte à l’aide des mots donnés :\n(manque / s’adressent / passé / envie / professionnelle / informations / renseignements)\nAujourd’hui, la publicité apporte des __________ plus objectives et plus précises que dans le __________. Les publicités d’aujourd’hui ne parlent pas seulement du produit, elles __________ aux émotions aussi. Les hommes et les femmes de nos jours ont __________ de surmonter les différences entre l’homme et la femme. Ils veulent réussir leur vie __________ comme leur vie privée. La publicité nous projette cette réalité.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Message\n\nSamedi, 18 h 00\n\nÀ : Toi\n\nPapa\n\nVa à la boulangerie et achète des gâteaux et des croissants pour les invités de ce soir. Range aussi la maison, car je serai en retard.\n\nPapa\n\n(b) Dialogue reconstitué\n\nManuel : Est-ce que tu crois que cette chemise me va bien ?\nNaomi : Trop large, je crois. Prends une taille plus petite.\nManuel : Mais, elle me va bien, et en plus elle est très confortable !\nNaomi : Comme tu veux, c’est toi qui vas la porter.\nManuel : Hmm ! Mais la couleur ne me plaît pas trop !\nNaomi : Alors, regardons d’autres chemises !\nManuel : Non, je crois je vais chercher une bonne veste.\nNaomi : Choisis vite ! Je dois rentrer chez moi.\nManuel : Désolée ! Ça y est ! Je l’ai choisie !\nNaomi : Enfin ! Allons à la caisse maintenant !\n\n(c) Texte complété\n\nAujourd’hui, la publicité apporte des **informations** plus objectives et plus précises que dans le **passé**. Les publicités d’aujourd’hui ne parlent pas seulement du produit, elles **s’adressent** aux émotions aussi. Les hommes et les femmes de nos jours ont **envie** de surmonter les différences entre l’homme et la femme. Ils veulent réussir leur vie **professionnelle** comme leur vie privée. La publicité nous projette cette réalité.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Message correctement rédigé avec le bon format et les consignes du père traitées.",
+      "marks": 5
+     },
+     {
+      "text": "Le dialogue est remis en ordre ou le texte est complété correctement, selon le second choix.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, le destinataire ou la signature dans le message.",
+    "Ne pas remettre le dialogue dans le bon ordre.",
+    "Choisir un mot du banc de mots qui ne convient pas à la phrase ou oublier les accords."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2026-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjugaison des verbes aux temps demandés",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 4,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "4. Conjuguez les verbes au temps qui convient : (5 au choix)\n(i) Si tu avais plus de temps, tu ______ (compléter) ce roman.\n(ii) Quand il est arrivé, nous ______ (déjà finir) notre exposé.\n(iii) Hier, je ______ (se promener) dans le parc quand j’ai rencontré un vieux copain.\n(iv) L’année prochaine, nous ______ (vouloir) faire un voyage à l’étranger.\n(v) ______ (boire) de l’eau ! Il faut être hydraté, Jean !\n(vi) Lorsqu’elles étaient petites, d’habitude, elles ______ (partager) tout avec leurs camarades.\n(vii) Dès que Marie ______ (descendre) du train, le guide l’accueillera.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Si tu avais plus de temps, tu **compléterais** ce roman. [conditional after si + imperfect]\n\n(ii) Quand il est arrivé, nous **avions déjà fini** notre exposé. [action completed before another past action]\n\n(iii) Hier, je **me promenais** dans le parc quand j’ai rencontré un vieux copain. [ongoing past action]\n\n(iv) L’année prochaine, nous **voudrons** faire un voyage à l’étranger. [future after a time marker in the future]\n\n(v) **Bois** de l’eau ! Il faut être hydraté, Jean ! [imperative]\n\n(vi) Lorsqu’elles étaient petites, d’habitude, elles **partageaient** tout avec leurs camarades. [habitual action in the past]\n\n(vii) Dès que Marie **sera descendue** du train, le guide l’accueillera. [future anterior after dès que]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) compléterais (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) avions déjà fini (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) me promenais (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) voudrons (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) Bois (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur après si + imparfait au lieu du conditionnel.",
+    "Oublier l’auxiliaire avoir au plus-que-parfait ou mal accorder le participe passé.",
+    "Mettre un infinitif au lieu de l’impératif dans « Bois de l’eau ! »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2026-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question / La négation",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 5,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "5. (a) Trouvez la question : (5 x 1 = 5)\n(i) Nous allons sortir avec nos grands-parents.\n(ii) Les cerisiers fleurissent en mars.\n(iii) Les filles achètent des vêtements.\n(iv) Mathilde et sa sœur iront à Toulouse.\n(v) On prend du fromage après le repas.\n\nOU (OR)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Avec qui allons-nous sortir ? [question about companions]\n(ii) Quand les cerisiers fleurissent-ils ? [question about time]\n(iii) Qui achètent des vêtements ? [subject question]\n(iv) Où iront Mathilde et sa sœur ? [question about place]\n(v) Qu’est-ce qu’on prend après le repas ? [question about object]\n\n(b) Mettez les phrases suivantes au négatif :\n(i) Il ne pleut plus dans la ville. [encore → plus]\n(ii) Les employés ne prennent pas de boîtes ni de sacs de la salle. [negative with pas de]\n(iii) Elle n’a rien mis dans l’armoire. [tout → rien]\n(iv) Mes parents n’ont pas encore goûté ce plat. [déjà → pas encore]\n(v) Personne ne viendra pour réparer la voiture. [quelqu’un → personne]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a)(i) Avec qui allons-nous sortir ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(ii) Quand les cerisiers fleurissent-ils ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(iii) Qui achètent des vêtements ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(iv) Où iront Mathilde et sa sœur ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(v) Qu’est-ce qu’on prend après le repas ? (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’inversion dans la question ou utiliser le mauvais pronom interrogatif.",
+    "Mettre « qu’est-ce que » au lieu de « qui » pour le sujet de la phrase.",
+    "Oublier « plus » avec encore ou « rien » avec tout."
+   ],
+   "alternative": {
+    "stem": "5. (b) Mettez les phrases suivantes au négatif : (5 x 1 = 5)\n(i) Il pleut encore dans la ville.\n(ii) Les employés prennent des boîtes et des sacs de la salle.\n(iii) Elle a tout mis dans l’armoire.\n(iv) Mes parents ont déjà goûté ce plat.\n(v) Quelqu’un viendra pour réparer la voiture.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Il ne pleut plus dans la ville. [encore → plus]\n\n(ii) Les employés ne prennent pas de boîtes ni de sacs de la salle. [negative with pas de]\n\n(iii) Elle n’a rien mis dans l’armoire. [tout → rien]\n\n(iv) Mes parents n’ont pas encore goûté ce plat. [déjà → pas encore]\n\n(v) Personne ne viendra pour réparer la voiture. [quelqu’un → personne]",
+    "markingPoints": [
+     {
+      "text": "(i) Il ne pleut plus dans la ville. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Les employés ne prennent pas de boîtes ni de sacs de la salle. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Elle n’a rien mis dans l’armoire. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Mes parents n’ont pas encore goûté ce plat. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) Personne ne viendra pour réparer la voiture. (1)",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2026-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Style direct et indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 6,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "6. Mettez les phrases au style direct ou indirect selon le cas : (5 au choix)\n(i) Je demande à mon ami : « Neige-t-il au Chili en ce moment ? »\n(ii) L’employeur me demande si je suis née en France.\n(iii) Mes parents me demandent de leur téléphoner régulièrement.\n(iv) Pierre me demande : « Comment as-tu obtenu cette bourse ? »\n(v) Le candidat dit aux journalistes qu’il faut poser des questions pertinentes.\n(vi) Ses amis lui demandent : « Qu’est-ce que tu veux comme cadeau ? »\n(vii) Marie dit à ses cousines : « N’oubliez pas les chocolats ! »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Je demande à mon ami s’il neige au Chili en ce moment. [yes/no question → indirect with si]\n\n(ii) L’employeur me demande : « Es-tu née en France ? » [indirect → direct question]\n\n(iii) Mes parents me demandent : « Téléphone-nous régulièrement. » [imperative in direct speech]\n\n(iv) Pierre me demande comment j’ai obtenu cette bourse. [direct question → indirect question]\n\n(v) Le candidat dit aux journalistes : « Il faut poser des questions pertinentes. » [indirect statement → direct]\n\n(vi) Ses amis lui demandent ce qu’il veut comme cadeau. [question word changes in indirect speech]\n\n(vii) Marie dit à ses cousines de ne pas oublier les chocolats. [negative imperative → de ne pas + infinitive]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) s’il neige au Chili en ce moment (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) « Es-tu née en France ? » (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) « Téléphone-nous régulièrement. » (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) comment j’ai obtenu cette bourse (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) « Il faut poser des questions pertinentes. » (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer « si » au lieu de « s’il » dans la question indirecte.",
+    "Oublier le changement des pronoms et des temps en passant du direct à l’indirect.",
+    "Conserver l’ordre direct des mots dans la phrase indirecte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2026-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-demonstratifs",
+   "inSyllabus": true,
+   "topic": "Adjectifs et pronoms démonstratifs / possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 7,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "7. (a) Remplissez les blancs avec un adjectif ou pronom démonstratif : (5 x 1 = 5)\n(i) ______ aliments sont moins bons que ______.\n(ii) Ne choisis pas ______ dessin, ______ de cet artiste est meilleur.\n(iii) Pouvez-vous me donner ______ dossier et ______ agrafeuse.\n(iv) Cherchez une autre voiture, ______ est aussi petite que ______.\n(v) Nous avons aidé ______ messieurs. Tu n’as pas eu besoin d’aider ______ qui étaient avec toi ?\n\nOU (OR)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) **Ces** aliments sont moins bons que **ceux-là**. [plural demonstrative adjective + pronoun]\n\n(ii) Ne choisis pas **ce** dessin, **celui** de cet artiste est meilleur. [masculine singular adjective + pronoun]\n\n(iii) Pouvez-vous me donner **ce** dossier et **cette** agrafeuse. [masculine/feminine singular]\n\n(iv) Cherchez une autre voiture, **celle-ci** est aussi petite que **celle-là**. [near/far demonstratives]\n\n(v) Nous avons aidé **ces** messieurs. Tu n’as pas eu besoin d’aider **ceux** qui étaient avec toi ? [plural adjective + pronoun]\n\n(b) Remplissez les blancs avec un adjectif ou pronom possessif :\n(i) Amélie adore ______ chaussures, mais ______ sont plus confortables.\n(ii) Je voudrais emprunter ______ journal. J’ai perdu ______.\n(iii) Elle va à l’université avec ______ camarades. Ils vont avec ______.\n(iv) Nous nous souvenons de ______ belle enfance, souviens-tu de ______ ?\n(v) On pense à ______ avenir, il faut que vous pensiez ______.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a)(i) Ces ... ceux-là (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(ii) ce ... celui (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(iii) ce ... cette (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(iv) celle-ci ... celle-là (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(v) ces ... ceux (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre l’adjectif démonstratif (ce/cette/ces) avec le pronom démonstratif (celui/celle/ceux/celles).",
+    "Oublier d’accorder le démonstratif avec le genre et le nombre du nom.",
+    "Utiliser « ce » à la place de « celui » quand le mot remplace un nom déjà mentionné."
+   ],
+   "alternative": {
+    "stem": "7. (b) Remplissez les blancs avec un adjectif ou pronom possessif : (5 x 1 = 5)\n(i) Amélie adore ______ chaussures, mais ______ sont plus confortables.\n(ii) Je voudrais emprunter ______ journal. J’ai perdu ______.\n(iii) Elle va à l’université avec ______ camarades. Ils vont avec ______.\n(iv) Nous nous souvenons de ______ belle enfance, souviens-tu de ______ ?\n(v) On pense à ______ avenir, il faut que vous pensiez ______.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Amélie adore **ses** chaussures, mais **les miennes** sont plus confortables. [possessive adjective + pronoun]\n\n(ii) Je voudrais emprunter **ton** journal. J’ai perdu **le mien**. [possessive adjective + pronoun]\n\n(iii) Elle va à l’université avec **ses** camarades. Ils vont avec **les leurs**. [plural possessive forms]\n\n(iv) Nous nous souvenons de **notre** belle enfance, souviens-tu de **la tienne** ? [first person possessive + feminine pronoun]\n\n(v) On pense à **votre** avenir, il faut que vous pensiez **au vôtre**. [possessive adjective + pronoun after à]",
+    "markingPoints": [
+     {
+      "text": "(i) ses ... les miennes (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) ton ... le mien (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) ses ... les leurs (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) notre ... la tienne (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) votre ... au vôtre (1)",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2026-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Pronoms relatifs simples et composés / pronoms personnels, y et en",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 8,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "8. (a) Reliez les phrases avec un pronom relatif simple ou composé : (5 x 1 = 5)\n(i) Je visite souvent ce beau lac. Il y a des bancs au bord de ce lac.\n(ii) Mon père a beaucoup apprécié ces belles peintures. Mon frère les a achetées.\n(iii) Nous venons de rencontrer ton ami. Tu nous as parlé de cet ami hier soir.\n(iv) Regarde cette colline. On trouve un vieux château en haut de cette colline.\n(v) Les Italiens sont déjà à l’hôtel. Nous avons un match contre les Italiens ce soir.\n\nOU (OR)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Je visite souvent ce beau lac au bord duquel il y a des bancs. [composed relative after de]\n\n(ii) Mon père a beaucoup apprécié ces belles peintures que mon frère a achetées. [COD relative + agreement of the past participle]\n\n(iii) Nous venons de rencontrer ton ami dont tu nous as parlé hier soir. [relative pronoun with de]\n\n(iv) Regarde cette colline sur laquelle on trouve un vieux château. [composed relative after sur]\n\n(v) Les Italiens contre lesquels nous avons un match ce soir sont déjà à l’hôtel. [composed relative after contre]\n\n(b) Remplacez les noms soulignés par les pronoms personnels, y et en :\n(i) Mathieu va arriver bientôt à l’aéroport.\n(ii) Nous pouvons écrire des articles pour M. Dubois.\n(iii) As-tu vu la vidéo ?\n(iv) Nathalie offre sa voiture à Paul.\n(v) C’est Caroline qui a pris mon cahier.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a)(i) au bord duquel (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(ii) que mon frère a achetées (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(iii) dont tu nous as parlé (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(iv) sur laquelle (1)",
+      "marks": 1
+     },
+     {
+      "text": "(a)(v) contre lesquels (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Utiliser « qui » ou « que » au lieu d’un pronom composé après une préposition.",
+    "Oublier l’accord du participe passé avec le COD placé avant le verbe.",
+    "Remplacer mal les pronoms y et en dans la partie (b)."
+   ],
+   "alternative": {
+    "stem": "8. (b) Remplacez les noms soulignés par les pronoms personnels, y et en : (5 x 1 = 5)\n(i) Mathieu va arriver bientôt à l’aéroport.\n(ii) Nous pouvons écrire des articles pour M. Dubois.\n(iii) As-tu vu la vidéo ?\n(iv) Nathalie offre sa voiture à Paul.\n(v) C’est Caroline qui a pris mon cahier.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) **Il va y arriver bientôt.** [subject pronoun + y in near future]\n\n(ii) **Nous pouvons lui en écrire.** [lui + en]\n\n(iii) **L’as-tu vue ?** [COD pronoun with agreement]\n\n(iv) **Nathalie la lui offre.** [COD before COI]\n\n(v) **C’est Caroline qui l’a pris.** [COD pronoun before auxiliary]",
+    "markingPoints": [
+     {
+      "text": "(i) Il va y arriver bientôt. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Nous pouvons lui en écrire. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) L’as-tu vue ? (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Nathalie la lui offre. (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) C’est Caroline qui l’a pris. (1)",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2026-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Le subjonctif",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 9,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "9. Conjuguez les verbes au subjonctif (5 au choix)\n(i) Fiona ne pense pas que nous ______ (pouvoir) atteindre ce niveau.\n(ii) Nous voulons que vous ______ (prendre) en compte les remarques reçues.\n(iii) Samantha veut qu’ils ______ (aller) au carnaval ensemble.\n(iv) J’ai peur qu’elle ______ (ne pas vouloir) partager ses résultats.\n(v) Il est nécessaire qu’ils ______ (savoir) où les ados sortent.\n(vi) Elle est contente que tu ______ (choisir) la robe pour elle.\n(vii) J’aimerais bien que tout le monde ______ (travailler) ensemble.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Fiona ne pense pas que nous **puissions** atteindre ce niveau. [subjunctive after negative opinion]\n\n(ii) Nous voulons que vous **preniez** en compte les remarques reçues. [subjunctive after vouloir que]\n\n(iii) Samantha veut qu’ils **aillent** au carnaval ensemble. [subjunctive after vouloir que]\n\n(iv) J’ai peur qu’elle **ne veuille pas** partager ses résultats. [subjunctive after fear]\n\n(v) Il est nécessaire qu’ils **sachent** où les ados sortent. [subjunctive after impersonal necessity]\n\n(vi) Elle est contente que tu **choisisses** la robe pour elle. [subjunctive after emotion]\n\n(vii) J’aimerais bien que tout le monde **travaille** ensemble. [subjunctive after desire]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) puissions (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) preniez (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) aillent (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) ne veuille pas (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) sachent (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif après croire négatif, vouloir, peur, ou nécessité.",
+    "Oublier la forme correcte du verbe irrégulier « pouvoir » → puissions.",
+    "Omettre le « ne » dans « ne veuille pas »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2026-q10",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Culture et civilisation : études, bibliothèque et médias",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 10,
+    "section": "Section D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "10. Répondez aux questions (20 à 30 mots) : (5 au choix)\n(i) Quelles sont les possibilités d’études supérieures pour un jeune Français qui vient de passer son baccalauréat ?\n(ii) Décrivez en 2–3 phrases le système d’éducation en France ?\n(iii) Comment peut-on s’inscrire à la bibliothèque en France ?\n(iv) Qu’est-ce qu’un feuilleton ?\n(v) Quelles sont les différentes rubriques d’un journal ? Nommez-en deux.\n(vi) Que peut-on trouver dans une bibliothèque en France ? Nommez-en deux.\n(vii) Quelles sont les tâches ménagères ? Nommez-en deux.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Après le baccalauréat, un jeune Français peut entrer à l’université, faire un BTS, une classe préparatoire ou une école spécialisée. (L.2)\n\n(ii) En France, l’éducation est obligatoire de 6 à 16 ans. Elle comprend l’école maternelle, l’école primaire, le collège et le lycée. (L.2)\n\n(iii) Pour s’inscrire à la bibliothèque, on remplit un formulaire et on présente une pièce d’identité avec un justificatif de domicile. (L.4)\n\n(iv) Un feuilleton est une histoire publiée ou diffusée en épisodes réguliers. (L.5)\n\n(v) Deux rubriques d’un journal sont le sport et la politique. (L.5)\n\n(vi) Dans une bibliothèque, on peut trouver des livres et des journaux. (L.4)\n\n(vii) Les tâches ménagères sont les travaux de la maison, par exemple faire la vaisselle et balayer.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Possibilités après le bac : université, BTS, classe préparatoire ou école spécialisée. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Système d’éducation en France : obligatoire de 6 à 16 ans, maternelle, primaire, collège, lycée. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Inscription à la bibliothèque : formulaire + pièce d’identité + justificatif de domicile. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Définition du feuilleton : histoire diffusée en épisodes. (2)",
+      "marks": 2
+     },
+     {
+      "text": "Deux rubriques d’un journal : sport, politique, faits divers, culture, etc. (2)",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre en une seule phrase trop courte ou hors sujet.",
+    "Oublier d’indiquer deux exemples quand la question demande « Nommez-en deux ».",
+    "Confondre bibliothèque et librairie."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2026-q11",
+   "subjectId": "french",
+   "chapterId": "fr-l4",
+   "inSyllabus": true,
+   "topic": "Vocabulaire culturel : roman, bande dessinée, tableau, théâtre et médecine",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 11,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "11. Complétez à l’aide des mots donnés ci-dessous : (5 au choix)\n(bande dessinée / peintre / spectacle / ausculte / tableau / renommée / roman)\n(i) Malgudi Days est un ______ indien.\n(ii) Tintin est une ______.\n(iii) Tournesols est un ______.\n(iv) Le musée du Louvre est d’une ______ mondiale.\n(v) Renoir est un ______ français.\n(vi) Je vais au théâtre pour regarder un ______.\n(vii) J’ai un rhume, le médecin m’______.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Malgudi Days est un **roman** indien.\n(ii) Tintin est une **bande dessinée**.\n(iii) Tournesols est un **tableau**.\n(iv) Le musée du Louvre est d’une **renommée** mondiale.\n(v) Renoir est un **peintre** français.\n(vi) Je vais au théâtre pour regarder un **spectacle**.\n(vii) J’ai un rhume, le médecin m’**ausculte**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) roman (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) bande dessinée (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) tableau (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) renommée (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) peintre (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire « roman » pour Tintin au lieu de « bande dessinée ».",
+    "Oublier l’accent ou la forme correcte de « renommée ».",
+    "Confondre « spectacle » avec « pièce » ou « film »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2026-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l8",
+   "inSyllabus": true,
+   "topic": "Vocabulaire de l’environnement et culture générale",
+   "source": {
+    "kind": "pyq",
+    "year": 2026,
+    "number": 12,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "12. (a) Faites correspondre les éléments de la colonne A avec ceux de la colonne B : (5 x 1 = 5)\n\nCOLONNE A\nI. Sécurité sociale\nII. Pharmacie\nIII. Sauvons\nIV. Réduire\nV. Vivre\n\nCOLONNE B\ni. la planète\nii. la république\niii. les formulaires\niv. les médicaments\nv. le gaspillage\n\nOU (OR)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Correspondances :\nI — iii. les formulaires\nII — iv. les médicaments\nIII — i. la planète\nIV — v. le gaspillage\nV — ii. la république\n\n(b) Vrai ou Faux :\n(i) Vrai — « passer un coup de fil » veut dire « appeler quelqu’un ».\n(ii) Vrai — « Celui qui a de l’argent est riche sans le savoir » est un proverbe.\n(iii) Faux — on ne trouve pas des trombones dans la cuisine.\n(iv) Faux — « Histoires vécues » n’est pas un livre sur la forêt vierge.\n(v) Faux — « Le Petit Prince » est un conte / roman, pas un reportage.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I — iii. les formulaires (1)",
+      "marks": 1
+     },
+     {
+      "text": "II — iv. les médicaments (1)",
+      "marks": 1
+     },
+     {
+      "text": "III — i. la planète (1)",
+      "marks": 1
+     },
+     {
+      "text": "IV — v. le gaspillage (1)",
+      "marks": 1
+     },
+     {
+      "text": "V — ii. la république (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « la planète » et « la république » dans l’appariement.",
+    "Dire « Vrai » pour « Le Petit Prince est un reportage ».",
+    "Répondre sans respecter le vrai/faux demandé dans l’alternative."
+   ],
+   "alternative": {
+    "stem": "12. (b) Écrivez Vrai ou Faux : (5 x 1 = 5)\n(i) Passer un coup de fil veut dire « appeler quelqu’un ».\n(ii) Celui qui a de l’argent est riche sans le savoir est un proverbe.\n(iii) On peut trouver des trombones dans la cuisine.\n(iv) « Histoires vécues » est un livre sur la forêt vierge.\n(v) Le Petit Prince est un reportage.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) **Vrai** — « passer un coup de fil » veut dire « appeler quelqu’un ».\n(ii) **Vrai** — c’est un proverbe.\n(iii) **Faux** — on ne trouve pas des trombones dans la cuisine.\n(iv) **Faux** — « Histoires vécues » n’est pas un livre sur la forêt vierge.\n(v) **Faux** — « Le Petit Prince » est un conte / roman, pas un reportage.",
+    "markingPoints": [
+     {
+      "text": "(i) Vrai (1)",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Vrai (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Faux (1)",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Faux (1)",
+      "marks": 1
+     },
+     {
+      "text": "(v) Faux (1)",
+      "marks": 1
+     }
+    ]
+   }
+  }
+ ]
+}

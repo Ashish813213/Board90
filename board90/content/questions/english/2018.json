@@ -398,35 +398,47 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the Syllabus\n\nOR\n\nGautama Buddha taught Kisa Gotami a profound lesson on death and suffering. He asked her to bring a handful of mustard seeds from a house where no one had died. Through this task, she realised that such a house did not exist and that death is universal and inevitable.\n\nBuddha explained that life is fleeting, full of pain, and subject to death. He compared human life to an earthen vessel made by a potter, which must eventually break. He also said that ripe fruits are always in danger of falling, just as mortal beings are always exposed to death. No one, whether young or old, can escape it.\n\nThus, Buddha taught her to accept the truth of impermanence and to overcome grief by understanding that death is a natural part of existence.",
+   "modelAnswer": "Buddha taught Gotami that **death** is **inevitable** and **universal**; no family is spared by it. By asking her to fetch mustard seeds from a house untouched by death, he made her realize that **sorrow** is common to all and cannot be cured by clinging to the dead. He also showed that one should not **grieve** over what cannot be changed, but should understand the nature of life, which is **impermanent** and full of suffering. Thus, the wise accept death calmly and follow the **Noble Truth** that peace comes by ending desire and attachment and cultivating detachment and compassion for all living beings.",
    "markingScheme": {
     "points": [
      {
-      "text": "Main question: no answer provided in the source (out of syllabus).",
-      "marks": 0
+      "text": "Buddha teaches that **death** is **inevitable** for everyone.",
+      "marks": 1
      },
      {
-      "text": "Alternative: explains universality of death through the mustard seed episode.",
-      "marks": 2
+      "text": "No family or home is spared from **death** and **loss**.",
+      "marks": 1
      },
      {
-      "text": "Alternative: mentions Buddha’s comparisons of life with an earthen vessel and ripe fruit.",
-      "marks": 2
+      "text": "Through the mustard-seed task, Gotami realizes her grief is not unique.",
+      "marks": 1
      },
      {
-      "text": "Alternative: states the lesson of impermanence and acceptance of suffering.",
-      "marks": 2
+      "text": "She understands that **sorrow** and **suffering** are common to all humans.",
+      "marks": 1
      },
      {
-      "text": "Alternative: presents a coherent concluding understanding for Kisa Gotami.",
-      "marks": 2
+      "text": "Buddha shows that grief cannot bring back the dead or change reality.",
+      "marks": 1
+     },
+     {
+      "text": "Life is **impermanent**, so one should not cling to worldly attachments.",
+      "marks": 1
+     },
+     {
+      "text": "One should accept death calmly instead of being overcome by **grief**.",
+      "marks": 1
+     },
+     {
+      "text": "The lesson is to follow the **Noble Truth** and seek peace through detachment/ending desire.",
+      "marks": 1
      }
     ]
    },
    "commonMistakes": [
-    "Writing only the mustard-seed story without stating the lesson.",
-    "Forgetting Buddha’s comparisons and the idea of universality of death.",
-    "Using too few points for an 8-mark long answer."
+    "Saying Buddha promised to revive her son or end all suffering immediately.",
+    "Writing only the story of Kisa Gotami without stating the lesson/message.",
+    "Missing the ideas of **universality of death**, **impermanence**, and **detachment**."
    ],
    "alternative": {
     "stem": "What lesson on death and suffering did the Buddha teach Gotami in the chapter, ‘The Sermon at Benaras’?",
@@ -477,8 +489,24 @@
    "markingScheme": {
     "points": [
      {
-      "text": "No answer provided in the supplied solved paper text.",
-      "marks": 0
+      "text": "Her determination to study and compete with normal children shows that Helen Keller had an indomitable spirit and strong will power.",
+      "marks": 2
+     },
+     {
+      "text": "It shows that she was highly ambitious and did not allow her disability to stop her from achieving her goal in life.",
+      "marks": 2
+     },
+     {
+      "text": "She was courageous and brave enough to face all odds and prove herself equal to others.",
+      "marks": 2
+     },
+     {
+      "text": "She was persistent and hardworking; she kept trying again and again despite difficulties and obstacles.",
+      "marks": 2
+     },
+     {
+      "text": "She was self-confident and had complete faith in her abilities, which helped her enter Radcliffe College.",
+      "marks": 2
      }
     ]
    },

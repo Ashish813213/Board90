@@ -11,7 +11,26 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from ai_common import CONTENT, chat, syllabus  # noqa: E402
 
-SUBJECTS = ["maths", "science", "sst", "english"]
+SUBJECTS = ["maths", "science", "sst", "english", "french"]
+
+FRENCH = """
+FRENCH (CBSE 018, textbook Entre Jeunes X; the student is an Indian Class 10 learner):
+- Explain in simple English; every rule is followed by 2-3 short French examples with correct accents; key French terms in **bold**.
+- Grammar chapters: concept = the rule step by step (formation, endings, auxiliaries, agreement, word order, trigger words);
+  formula = conjugation tables / pronoun tables / transformation tables (markdown tables), including irregular verbs CBSE uses
+  (être, avoir, aller, faire, venir, pouvoir, vouloir, devoir, savoir, voir, prendre, mettre, boire, lire, écrire, finir, partir, recevoir);
+  diagram = "Answer frameworks": how CBSE sets the question (5 of 7 items, 1 mark each) and a 3-step method to solve each item.
+- Culture lessons (L.2 Après le bac, L.3 Chercher du travail, L.4 Le plaisir de lire, L.5 Les médias, L.6 Chacun ses goûts,
+  L.7 En pleine forme, L.8 L'environnement, L.10 Vive la République !): concept = the lesson's content and French culture/civilisation
+  facts examiners ask (institutions, names, dates, places, numbers, vocabulary of the theme); formula = "Key facts & vocabulary"
+  (French word - English meaning table); diagram = "Answer frameworks" for 2-mark short answers and for vrai/faux, associez, complétez.
+  Do not include texts marked "Pour aller plus loin" or "Je découvre".
+- Reading: strategies for picture/data texts, vrai/faux with justification, "trouvez dans le texte" (synonyms, opposites, word classes).
+- Writing: exact CBSE formats with a full model (informal letter ~80 words: lieu, date, salutation, 3 paragraphs, formule finale,
+  signature; message in a box; dialogue ordering; text completion) and the official mark split (letter: format 4, ideas 4,
+  content/accuracy 2; message: format 2, content 3).
+- Tables are welcome. No LaTeX needed.
+"""
 KINDS = ["concept", "formula", "diagram", "mistakes", "pyq_hotlist", "last_night"]
 
 SCHEMA = {"type": "object", "additionalProperties": False, "properties": {"sections": {"type": "array", "items": {
@@ -61,6 +80,8 @@ def gen(subject, ch, force):
     prompt = PROMPT.format(subject=syl["subject"]["name"], chapter=ch["title"], unit=ch["unit"], weight=ch["weightage"],
                            n=len(lines), years=", ".join(f"{y}: {m}m" for y, m in sorted(years.items(), reverse=True)) or "none found",
                            pyqs="\n".join(lines[:70]) or "(no past questions extracted)")
+    if subject == "french":
+        prompt += FRENCH
     res = chat([{"role": "user", "content": prompt}], schema=SCHEMA, max_tokens=30000, effort="medium")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"chapterId": ch["id"], "subjectId": subject, "sections": res["sections"],

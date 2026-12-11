@@ -1,0 +1,640 @@
+{
+ "subjectId": "french",
+ "year": 2025,
+ "title": "CBSE Sample Paper 2024-25 (official answers)",
+ "statedQuestionCount": 12,
+ "statedMaxMarks": 80,
+ "kind": "sqp",
+ "session": "2024-25",
+ "officialScheme": "MS_sample_2024_25.pdf",
+ "questions": [
+  {
+   "id": "french-sqp2024_25-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension sur le stress, l’hygiène de vie et les examens",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 1,
+    "section": "Section A (Compréhension)"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Regardez l’image et lisez le texte suivant :\n\nSource : https://aidersonenfant.com/dossier/anxiete/\n\nLes examens font souvent peur. Certains étudiants n’arrivent pas à dormir toute la nuit avant les épreuves. Mais, c’est une période très importante pour réussir à l’école. Bien sûr, il faut étudier, mais il est aussi crucial de mener une vie saine : faire de l’exercice, se détendre, bien dormir et manger équilibré. Il ne faut jamais oublier de prendre ses repas et de bien dormir pour pouvoir réviser.\nSi on ne mange pas assez, on se fatigue vite et on a du mal à se concentrer et à se souvenir des choses. Au petit-déjeuner, il est recommandé de boire quelque chose de chaud ou de froid pour se réhydrater, de manger du pain ou des céréales pour avoir de l’énergie, de prendre du lait ou du yaourt pour avoir du calcium et des protéines, et de manger un fruit frais ou boire du jus pour avoir des vitamines.\nIl est important de profiter du moment des repas pour se détendre, manger calmement et à des heures régulières. Faire du yoga aide à se relaxer et à régler le stress. Partager ses sentiments avec ses parents et ses amis, cela peut aider énormément à réduire le stress.\n\nRépondez aux questions suivantes : (2 au choix)\n(a) D’après l’image, nommez des soucis principaux de santé chez les jeunes.\nOU\n[Pour les élèves malvoyants uniquement]\nSelon le texte, comment se sentent les élèves qui ont peur des examens ?\n(b) Que faut-il faire pour mener une vie saine ?\n(c) Qu’est-ce qui va nous arriver si on ne mange pas assez ?\n\nDites vrai ou faux :\n(d) Selon l’image, 15 % des jeunes sont stressés car ils n’arrivent pas à dormir.\nOU\n[Pour les élèves malvoyants uniquement]\nD’après le texte, il est nécessaire qu’on prenne les repas régulièrement et dorme bien pour pouvoir réviser.\n(e) Certains élèves passent des nuits blanches parce qu’ils ont peur des professeurs.\n(f) On doit faire des exercices de grammaire pour régler le stress.\n(g) Il est important de manger des fruits pour avoir des vitamines.\n(h) Consommer du lait et du yaourt, cela nous donne du calcium et des céréales.\n(i) Il faut passer du temps avec sa famille et ses amis quand on se sent stressé.\n\nTrouvez dans le texte : (3 au choix)\n(j) Un adjectif :\n(k) Une conjonction :\n(l) Une expression qui veut dire « il est suggéré » :\n(m) Un autre verbe pour « se rappeler » :\n(n) La forme verbale de « réduction » :",
+   "options": null,
+   "correctOption": null,
+   "figure": "Infographie titrée « NORMAL, LE STRESS ? ». Elle montre 49 % des enfants seraient stressés. À gauche, sous « Principaux soucis de santé chez les enfants », on lit 12 % anxiété de performance, 15 % troubles d’insomnie et 19 % troubles anxieux. À droite, 31 % des enfants ont déjà consulté un professionnel de la santé pour des problèmes de stress. En bas, « Causes du stress » : héréditaires et environnementales.",
+   "modelAnswer": "a. D’après l’image, les principaux soucis de santé chez les jeunes sont l’anxiété de performance, les troubles d’insomnie et les troubles anxieux.\nOU\nPour les élèves malvoyants : Ils ont du mal à dormir la nuit avant les examens.\n\nb. Pour mener une vie saine, il faut faire de l’exercice, se détendre, bien dormir et manger équilibré.\n\nc. Si on ne mange pas assez, on se fatigue vite et on a du mal à se concentrer et à se souvenir des choses.\n\nd. Vrai : « 15 % des jeunes sont stressés car ils n’arrivent pas à dormir ».\nOU\nPour les élèves malvoyants : Vrai, car le texte dit qu’il faut prendre les repas régulièrement et bien dormir pour pouvoir réviser.\n\ne. Faux : le texte dit qu’ils n’arrivent pas à dormir toute la nuit avant les épreuves, et non qu’ils ont peur des professeurs.\n\nf. Faux : le texte conseille de faire du yoga et de se détendre, pas des exercices de grammaire.\n\ng. Vrai : « manger un fruit frais ou boire du jus pour avoir des vitamines ».\n\nh. Faux : le texte dit « prendre du lait ou du yaourt pour avoir du calcium et des protéines ».\n\ni. Vrai : « Partager ses sentiments avec ses parents et ses amis, cela peut aider énormément à réduire le stress ».\n\nj. importante\n\nk. mais\n\nl. il est recommandé\n\nm. se souvenir\n\nn. réduire",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Réponse correcte sur les soucis principaux de santé chez les jeunes (2)",
+      "marks": 2
+     },
+     {
+      "text": "(b) Réponse correcte sur les habitudes de vie saine (1)",
+      "marks": 1
+     },
+     {
+      "text": "(c) Conséquence correcte de la sous-alimentation (1)",
+      "marks": 1
+     },
+     {
+      "text": "(d) Vrai/Faux correctement indiqué et justifié (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) Vrai/Faux correctement indiqué et justifié (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) Vrai/Faux correctement indiqué et justifié (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "(g) Vrai/Faux correctement indiqué et justifié (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "(h) Vrai/Faux correctement indiqué et justifié (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "(i) Vrai/Faux correctement indiqué et justifié (0,5)",
+      "marks": 0.5
+     },
+     {
+      "text": "Trois mots ou expressions exacts relevés parmi (j) à (n) (3)",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre les troubles cités dans l’image avec d’autres problèmes de santé.",
+    "Répondre aux Vrai/Faux sans citer la phrase du texte comme justification.",
+    "Relever un mot hors du passage pour la partie « Trouvez dans le texte »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : protéger la planète et gestes personnels pour l’environnement",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 2,
+    "section": "Section B (Expression écrite)"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez UNE lettre de 80 mots :\n(a) à votre ami(e) pour lui expliquer comment on peut protéger la planète et ce que vous faites personnellement pour l’environnement.\nOU\n(b) à votre ami(e) en lui parlant de vos projets de vacances après les examens fin-termes.\nOU\n(c) à votre ami(e) à Marseille qui est devenu obèse. Donnez-lui des conseils pour perdre des kilos et rester en pleine forme.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 8 décembre 2026\n\nCher Rahul,\n\nJ’espère que tu vas bien. Je t’écris pour te parler de la protection de la planète. Nous devons réduire, réutiliser et recycler nos déchets. Il faut aussi économiser l’eau et l’électricité, et préférer le vélo ou les transports en commun.\n\nDe mon côté, j’utilise un sac en tissu, je ne jette pas les déchets par terre et je plante quelques arbres avec ma famille. J’essaie aussi de ne pas gaspiller l’eau à la maison.\n\nEt toi, que fais-tu pour aider l’environnement ? J’attends ta réponse avec impatience.\n\nAmitiés,\nAnita\n\nIdées pour les autres sujets :\n- Vacances après les examens : parler du repos, d’un voyage en famille, de lecture, de sport et de visites.\n- Vacances après les examens : évoquer un séjour chez les grands-parents, des sorties avec des amis ou un petit voyage.\n- Obésité et forme : conseiller une alimentation équilibrée, moins de fast-food, plus de marche et un sport régulier.\n- Obésité et forme : rappeler de boire de l’eau, de dormir suffisamment et d’éviter les boissons sucrées.\n\nMots utiles :\n- protéger l’environnement\n- recycler\n- économiser l’eau\n- déchets\n- transports en commun\n- vivre sainement",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction (2)",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature (2)",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités (4)",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence des idées (2)",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le lieu, la date ou la formule finale.",
+    "Ne traiter qu’une seule idée du sujet au lieu des deux.",
+    "Faire une lettre trop longue ou trop courte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message de refus / texte à compléter / dialogue réorganisé",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 3,
+    "section": "Section B (Expression écrite)"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Faites DEUX des questions suivantes : (2 × 5 points)\n(a) Votre ami(e) vous a invité à voir une comédie monologue. Vous ne pouvez pas l’accompagner. Laissez-lui un message de refus. (30-35 mots)\nOU\n(b) Complétez le texte en choisissant le mot convenable donné ci-dessous et réécrivez :\n[avoir, durent, intéressantes, inoubliables, comment, chez, avant]\nVoilà un article qui parle de jeunes qui partent en voyage après ______ fini l’école.\nIl explique ______ mettre tous ses vêtements dans un gros sac à dos. Ces voyages ______ longtemps, parfois plusieurs mois, car ils vont dans des pays très éloignés de ______ eux. Selon l’auteur de l’article, les jeunes y passent des moments ______ et apprennent beaucoup de choses. Évidemment c’est enrichissant pour les jeunes de vivre de vraies aventures !\nOU\n(c) Mettez le dialogue en bon ordre et réécrivez :\nSecrétaire : Je crois l’avoir vu sur votre bureau.\nDirecteur : Non, je viens de regarder sur le bureau.\nSecrétaire : Je l’ai appelé et j’ai laissé un message sur son répondeur. Vous voulez que je le rappelle ?\nDirecteur : Maryse, vous n’auriez pas vu mon portable ?\nSecrétaire : Il est peut-être sous un dossier…\nDirecteur : Oui, dites-lui que je serais un peu en retard.\nDirecteur : Ah oui, le voilà. Merci. Ah oui, j’oubliais. Vous n’avez pas oublié de téléphoner à Monsieur Dutemps pour confirmer notre rendez-vous ?\nSecrétaire : D’accord monsieur.\nDirecteur : Je sais, mais je dois passer au chantier pour vérifier deux ou trois choses.\nSecrétaire : Mais, le rendez-vous est à 17 heures.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Message de refus\n┌──────────────────────────────┐\nDate : Aujourd’hui\nHeure : 18 h\nÀ : Léa\nMessage : Merci pour ton invitation, mais je ne peux pas t’accompagner à la comédie monologue. J’ai un devoir à finir ce soir. Amuse-toi bien et raconte-moi tout après !\nSignature : Camille\n└──────────────────────────────┘\n\nb. Texte complété\nVoilà un article qui parle de jeunes qui partent en voyage après **avoir** fini l’école. Il explique **comment** mettre tous ses vêtements dans un gros sac à dos. Ces voyages **durent** longtemps, parfois plusieurs mois, car ils vont dans des pays très éloignés de **chez** eux. Selon l’auteur de l’article, les jeunes y passent des moments **inoubliables** et apprennent beaucoup de choses. Évidemment c’est enrichissant pour les jeunes de vivre de vraies aventures !\n\nc. Dialogue réorganisé\nDirecteur : Maryse, vous n’auriez pas vu mon portable ?\n\nSecrétaire : Je crois l’avoir vu sur votre bureau.\n\nDirecteur : Non, je viens de regarder sur le bureau.\n\nSecrétaire : Il est peut-être sous un dossier…\n\nDirecteur : Ah oui, le voilà. Merci. Ah oui, j’oubliais. Vous n’avez pas oublié de téléphoner à Monsieur Dutemps pour confirmer notre rendez-vous ?\n\nSecrétaire : Je l’ai appelé et j’ai laissé un message sur son répondeur. Vous voulez que je le rappelle ?\n\nDirecteur : Oui, dites-lui que je serais un peu en retard.\n\nSecrétaire : Mais, le rendez-vous est à 17 heures.\n\nDirecteur : Je sais, mais je dois passer au chantier pour vérifier deux ou trois choses.\n\nSecrétaire : D’accord monsieur.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Message de refus : format + contenu + grammaire (5)",
+      "marks": 5
+     },
+     {
+      "text": "Texte complété ou dialogue réorganisé : réponses exactes et ordre correct (5)",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier d’exprimer clairement le refus dans le message.",
+    "Insérer un mot qui ne figure pas dans la liste du texte à compléter.",
+    "Ne pas remettre le dialogue dans l’ordre logique des répliques."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes entre parenthèses",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 4,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Conjuguez les verbes entre parenthèses : (5 au choix)\n1. C’est un rendez-vous important, Monsieur, ______ en retard ! (ne pas être)\n2. La robe que Marie ______ hier, était déchirée. (porter)\n3. La semaine prochaine, nous ______ un paquet du Canada. (recevoir)\n4. Si nous allions au marché, nous ______ des provisions pour toute la semaine. (acheter)\n5. Elle ______ la valise et elle est descendue vite car elle était en retard. (sortir)\n6. Demain, aussitôt que Paul ______ le PDG, il entendra la bonne nouvelle. (rencontrer)\n7. J’ai rendu le livre que je ______ le mois dernier. (emprunter)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. C’est un rendez-vous important, Monsieur, **ne soyez pas** en retard ! [impératif négatif with « vous »]\n\n2. La robe que Marie **portait** hier était déchirée. [imparfait for a past description]\n\n3. La semaine prochaine, nous **recevrons** un paquet du Canada. [future simple]\n\n4. Si nous allions au marché, nous **achèterions** des provisions pour toute la semaine. [si + imparfait → conditionnel présent]\n\n5. Elle **a sorti** la valise et elle **est descendue** vite car elle était en retard. [« sortir » transitif → avoir; pronominal/intransitive motion → être]\n\n6. Demain, aussitôt que Paul **aura rencontré** le PDG, il entendra la bonne nouvelle. [action completed before a future action → futur antérieur]\n\n7. J’ai rendu le livre que j’**avais emprunté** le mois dernier. [action prior to a past action → plus-que-parfait]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "ne soyez pas (1)",
+      "marks": 1
+     },
+     {
+      "text": "portait (1)",
+      "marks": 1
+     },
+     {
+      "text": "recevrons (1)",
+      "marks": 1
+     },
+     {
+      "text": "achèterions (1)",
+      "marks": 1
+     },
+     {
+      "text": "a sorti / est descendue (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple après « si + imparfait » au lieu du conditionnel présent.",
+    "Confondre l’auxiliaire être et avoir pour les verbes composés.",
+    "Oublier l’accord du participe passé avec l’auxiliaire être."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Le discours direct et indirect",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 5,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les phrases au style direct ou indirect, selon le cas : (5 au choix)\n1. Ma tante me conseille : « Ne conduis pas trop vite quand il pleut ! »\n2. Il me dit : « Si tu as le temps, viens me voir. »\n3. « Que ferez-vous pour combattre la pollution ? » la directrice nous demande.\n4. Mes parents me conseillent d’être sage et d’avoir de la patience.\n5. Le garçon du restaurant nous demande ce que nous voulons boire.\n6. Mon amie me demande : « Pourquoi apportes-tu mon sac ? »\n7. Je leur dis que je les emmène au cinéma.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. Ma tante me conseille de ne pas conduire trop vite quand il pleut. [discours indirect]\n\n2. Il me dit de venir le voir si j’ai le temps. [discours indirect]\n\n3. La directrice nous demande ce que nous ferons pour combattre la pollution. [discours indirect]\n\n4. Mes parents me conseillent : « Sois sage et aie de la patience ! » [discours direct]\n\n5. Le garçon du restaurant nous demande : « Qu’est-ce que vous voulez boire ? » [discours direct]\n\n6. Mon amie me demande pourquoi j’apporte son sac. [discours indirect]\n\n7. Je leur dis : « Je vous emmène au cinéma. » [discours direct]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Transformer correctement une phrase au discours indirect (1)",
+      "marks": 1
+     },
+     {
+      "text": "Transformer correctement une phrase au discours indirect (1)",
+      "marks": 1
+     },
+     {
+      "text": "Transformer correctement une phrase au discours indirect (1)",
+      "marks": 1
+     },
+     {
+      "text": "Transformer correctement une phrase au discours direct (1)",
+      "marks": 1
+     },
+     {
+      "text": "Transformer correctement une phrase au discours direct (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le changement de personnes dans le passage du direct à l’indirect.",
+    "Garder les guillemets quand le style indirect est demandé.",
+    "Ne pas adapter les temps verbaux après un verbe introducteur au présent ou au passé."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question / La négation",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 6,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "6) a. Trouvez la question :\n1. Il faudra appeler tes parents.\n2. Non, personne ne connaît son numéro de téléphone.\n3. J’y vais à pied.\n4. Je dois écouter ces chansons.\n5. Nous allons parler de cette situation.\nOU\nb. Mettez les phrases suivantes au négatif :\n1. Donne-le lui !\n2. Votre fils est allé partout dans le quartier.\n3. Tu manges encore des bonbons.\n4. Vous avez déjà acheté votre nouvelle maison.\n5. Quelque chose te gêne.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Trouvez la question\n1. **Qui faudra-t-il appeler ?** [question word for the direct object]\n\n2. **Est-ce que quelqu’un connaît son numéro de téléphone ?** [yes/no question]\n\n3. **Comment vas-tu à l’école ?** [asking manner]\n\n4. **Que dois-tu écouter ?** [question word for the object]\n\n5. **De quoi allons-nous parler ?** [question with « de »]\n\nb. Mettez les phrases suivantes au négatif\n1. **Ne le lui donne pas !** [negative imperative]\n\n2. **Votre fils n’est allé nulle part dans le quartier.** [negative with « nulle part »]\n\n3. **Tu ne manges plus de bonbons.** [negative with « plus »]\n\n4. **Vous n’avez pas encore acheté votre nouvelle maison.** [negative with « pas encore »]\n\n5. **Rien ne te gêne.** [negative with « rien »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Une question correctement formée à partir d’une réponse donnée (1)",
+      "marks": 1
+     },
+     {
+      "text": "Une question correctement formée à partir d’une réponse donnée (1)",
+      "marks": 1
+     },
+     {
+      "text": "Une question correctement formée à partir d’une réponse donnée (1)",
+      "marks": 1
+     },
+     {
+      "text": "Une question correctement formée à partir d’une réponse donnée (1)",
+      "marks": 1
+     },
+     {
+      "text": "Une question correctement formée à partir d’une réponse donnée (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir le mauvais mot interrogatif (« qui », « que », « comment », « de quoi »).",
+    "Oublier l’inversion ou le « est-ce que » dans la question reformulée.",
+    "Mettre une négation incomplète ou mal placée."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Adjectifs et pronoms possessifs / adjectifs et pronoms démonstratifs",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 7,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "7) a. Remplissez les blancs par les adjectifs ou les pronoms possessifs :\n1. Ils prennent ______ parapluies et Bertrand prend ______.\n2. Puis-je emprunter ______ gomme ? J’ai perdu ______.\n3. Ce sont ______ disques. Où sont ______ ?\n4. Elle pense souvent à ______ amie, penses-tu à ______ ?\n5. Nous parlons de ______ professeurs et vous parlez ______.\nOU\nb. Complétez avec les adjectifs ou les pronoms démonstratifs :\n1. ______ robe ne me plaît pas, j’aime ______ de ma sœur.\n2. À ma place, quelle cravate mettrais-tu ? ______ ou ______ ?\n3. Je viens d’acheter ______ roman, mais je veux ______ qui est en français.\n4. Remplissez ______ fiche, pas ______.\n5. Qui a dit ______ ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Adjectifs et pronoms possessifs\n1. Ils prennent **leurs** parapluies et Bertrand prend **le sien**. [agreement of possessive forms]\n\n2. Puis-je emprunter **votre** gomme ? J’ai perdu **la mienne**. [singular possessive]\n\n3. Ce sont **mes** disques. Où sont **les tiens** ? [plural possessive pronoun]\n\n4. Elle pense souvent à **son** amie, penses-tu à **la tienne** ? [feminine possessive pronoun]\n\n5. Nous parlons de **nos** professeurs et vous parlez **des vôtres**. [possessive pronoun after « de »]\n\nb. Adjectifs et pronoms démonstratifs\n1. **Cette** robe ne me plaît pas, j’aime **celle** de ma sœur. [feminine demonstrative forms]\n\n2. À ma place, quelle cravate mettrais-tu ? **Celle-ci** ou **celle-là** ? [choice between the two]\n\n3. Je viens d’acheter **ce** roman, mais je veux **celui** qui est en français. [masculine demonstrative forms]\n\n4. Remplissez **cette** fiche, pas **celle-là**. [feminine demonstratives]\n\n5. Qui a dit **ça** ? [demonstrative pronoun]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Chaque blanc de la série possessive est correctement complété (1)",
+      "marks": 1
+     },
+     {
+      "text": "Chaque blanc de la série possessive est correctement complété (1)",
+      "marks": 1
+     },
+     {
+      "text": "Chaque blanc de la série possessive est correctement complété (1)",
+      "marks": 1
+     },
+     {
+      "text": "Chaque blanc de la série possessive est correctement complété (1)",
+      "marks": 1
+     },
+     {
+      "text": "Chaque blanc de la série possessive est correctement complété (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre l’adjectif possessif avec le pronom possessif.",
+    "Oublier l’accord en genre et en nombre : « le sien », « la tienne », « les vôtres ».",
+    "Employer « ce/cette/celui/celle » sans tenir compte du nom remplacé."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Pronoms relatifs simples et composés / pronoms personnels, y, en",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 8,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "8) a. Reliez les phrases avec les pronoms relatifs simples ou composés :\n1. C’est le professeur. Tu as acheté des fleurs pour ce professeur.\n2. Un désert est un endroit. Il y a très peu d’eau dans cet endroit.\n3. J’adore la fille. Tu parlais à cette fille hier, devant la poste.\n4. Montre-moi les livres de français. Tu m’en as beaucoup parlé.\n5. Voici la belle ville. Elle y est née.\nOU\nb. Remplacez les noms soulignés par les pronoms personnels, y, en, etc. :\n1. Hier soir, j’ai vu les fils de ma tante au marché.\n2. Il va raconter les histoires à ses parents.\n3. C’est mon amie qui a donné le portable comme cadeau à sa maman.\n4. Les femmes vont acheter beaucoup de robes au magasin pour leurs filles.\n5. Donnes-tu toujours de l’argent à ton père ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Pronoms relatifs\n1. C’est le professeur **pour lequel** tu as acheté des fleurs. [after « pour »]\n\n2. Un désert est un endroit **dans lequel** il y a très peu d’eau. [after « dans »]\n\n3. J’adore la fille **à laquelle** tu parlais hier, devant la poste. [after « à »]\n\n4. Montre-moi les livres de français **dont** tu m’as beaucoup parlé. [after « de »]\n\n5. Voici la belle ville **où** elle est née. [place]\n\nb. Pronoms personnels, y, en\n1. Hier soir, **je les ai vus** au marché. [COD replacement]\n\n2. Il va **les leur raconter**. [double pronoun order]\n\n3. C’est **elle** qui **l’a donné** comme cadeau à sa maman. [subject + COD]\n\n4. Les femmes vont **y en acheter** beaucoup pour leurs filles. [pronouns « y » + « en »]\n\n5. **Lui en** donnes-tu toujours ? [COI + « en »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Un relateur correctement choisi pour la première paire de phrases (1)",
+      "marks": 1
+     },
+     {
+      "text": "Un relateur correctement choisi pour la deuxième paire de phrases (1)",
+      "marks": 1
+     },
+     {
+      "text": "Un relateur correctement choisi pour la troisième paire de phrases (1)",
+      "marks": 1
+     },
+     {
+      "text": "Un relateur correctement choisi pour la quatrième paire de phrases (1)",
+      "marks": 1
+     },
+     {
+      "text": "Un relateur correctement choisi pour la cinquième paire de phrases (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir « que » au lieu de « dont », « où » ou « lequel ».",
+    "Oublier la contraction : « à laquelle », « pour lequel ».",
+    "Mettre les pronoms personnels dans le mauvais ordre."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Conjugaison du subjonctif",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 9,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "9) Conjuguez les verbes au subjonctif : (5 au choix)\n1. Je suis contente que tu ______ chez le médecin. (aller)\n2. Ali veut que nous ______ à l’heure au théâtre. (être)\n3. Bien que vous ______ les verbes, il faut épeler bien les mots. (connaître)\n4. Elle veut qu’il ______ ce cadeau. (recevoir)\n5. Il faut que je ______ le travail à l’heure. (finir)\n6. Il est bon que tu ______ du sport. (faire)\n7. Je voudrais qu’elles ______ bien cette leçon. (apprendre)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. Je suis contente que tu **ailles** chez le médecin. [subjonctif of aller]\n\n2. Ali veut que nous **soyons** à l’heure au théâtre. [subjonctif of être]\n\n3. Bien que vous **connaissiez** les verbes, il faut épeler bien les mots. [subjonctif after « bien que »]\n\n4. Elle veut qu’il **reçoive** ce cadeau. [subjonctif of recevoir]\n\n5. Il faut que je **finisse** le travail à l’heure. [subjonctif after « il faut que »]\n\n6. Il est bon que tu **fasses** du sport. [subjonctif of faire]\n\n7. Je voudrais qu’elles **apprennent** bien cette leçon. [subjonctif of apprendre]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "ailles (1)",
+      "marks": 1
+     },
+     {
+      "text": "soyons (1)",
+      "marks": 1
+     },
+     {
+      "text": "connaissiez (1)",
+      "marks": 1
+     },
+     {
+      "text": "reçoive (1)",
+      "marks": 1
+     },
+     {
+      "text": "finisse (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif après « il faut que », « bien que », « vouloir que ».",
+    "Confondre les radicaux irréguliers : aller, être, faire, recevoir.",
+    "Oublier les terminaisons du subjonctif pour les verbes du 1er et 2e groupe."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q10",
+   "subjectId": "french",
+   "chapterId": "fr-l3",
+   "inSyllabus": true,
+   "topic": "Responsabilités d’un secrétaire, médias, lecture, République, santé et éducation",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 10,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Répondez aux questions : (5 au choix) (20 à 30 mots)\n1. Quelles sont les responsabilités d’un secrétaire ?\n2. Qu’est-ce que c’est « Zapper » ?\n3. Quelles sont les différentes rubriques du journal ?\n4. Qu’est-ce qu’il nous faut pour obtenir une carte de lecture ?\n5. Listez quelques responsabilités du Président français.\n6. Que peut-on faire pour rester en pleine forme ?\n7. Comment est le système d’éducation en France ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. Une secrétaire doit prendre des notes, taper des documents, répondre au téléphone et les imprimer. Elle organise aussi le travail administratif et accueille les visiteurs. (L3)\n\n2. « Zapper », c’est passer d’une chaîne à l’autre à la télévision très rapidement. (L5)\n\n3. Les différentes rubriques du journal sont la politique intérieure et extérieure, l’éditorial, le fait divers, la culture, le sport et la météo. (L5)\n\n4. Pour obtenir une carte de lecture, il nous faut une carte d’identité, l’autorisation des parents et une quittance d’électricité. (L4)\n\n5. Le Président français représente tout le pays. Il nomme les hautes personnalités de l’État et il est le chef des armées. (L10)\n\n6. Pour rester en pleine forme, il faut éviter le fast-food, faire du yoga ou de la méditation, boire assez d’eau et manger équilibré. (L7)\n\n7. Le système d’éducation en France est public, gratuit et obligatoire jusqu’à 16 ans. Les élèves peuvent ensuite poursuivre leurs études au lycée. (L2)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Réponse complète à l’une des questions choisies sur le secrétaire (2)",
+      "marks": 2
+     },
+     {
+      "text": "Réponse complète à l’une des questions choisies sur les médias / rubriques / lecture (2)",
+      "marks": 2
+     },
+     {
+      "text": "Réponse complète à l’une des questions choisies sur le Président français (2)",
+      "marks": 2
+     },
+     {
+      "text": "Réponse complète à l’une des questions choisies sur la santé ou l’éducation (2)",
+      "marks": 2
+     },
+     {
+      "text": "Réponse complète à l’une des questions choisies sur la carte de lecture (2)",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre par des mots-clés au lieu d’une phrase complète.",
+    "Mélanger les rubriques du journal avec d’autres mots non attendus.",
+    "Oublier les détails précis demandés pour la carte de lecture ou le Président français."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q11",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Complétez avec le vocabulaire culturel donné",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 11,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complétez à l’aide des mots donnés ci-dessous : (5 au choix)\n[Robinet, romans, tailler, diplôme, citoyens, reportage, renommé]\n1. Le Louvre est un musée de ______ mondiale.\n2. On ferme le ______ quand on n’en a pas besoin pour conserver de l’eau.\n3. Mon père regarde un ______ culturel à la télé.\n4. Je dois ______ les rosiers dans mon jardin.\n5. Nathalie adore lire des ______ pendant son temps libre.\n6. Le Président français est élu par les ______ pour cinq ans.\n7. Le ______ qu’on obtient à la fin du lycée s’appelle le baccalauréat.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. Le Louvre est un musée de **renommée** mondiale. [forme attendue du mot « renommé »]\n\n2. On ferme le **robinet** quand on n’en a pas besoin pour conserver de l’eau. (L8)\n\n3. Mon père regarde un **reportage** culturel à la télé. (L5)\n\n4. Je dois **tailler** les rosiers dans mon jardin. (L8)\n\n5. Nathalie adore lire des **romans** pendant son temps libre. (L4)\n\n6. Le Président français est élu par les **citoyens** pour cinq ans. (L10)\n\n7. Le **diplôme** qu’on obtient à la fin du lycée s’appelle le baccalauréat. (L2)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "renommée / renommé (1)",
+      "marks": 1
+     },
+     {
+      "text": "robinet (1)",
+      "marks": 1
+     },
+     {
+      "text": "reportage (1)",
+      "marks": 1
+     },
+     {
+      "text": "tailler (1)",
+      "marks": 1
+     },
+     {
+      "text": "romans (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Utiliser le mot de la liste avec une mauvaise forme grammaticale.",
+    "Confondre « reportage » et « roman ».",
+    "Écrire « diplôme » ou « citoyens » dans un contexte inadapté au blanc."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2024_25-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l4",
+   "inSyllabus": true,
+   "topic": "Association de connaissances culturelles et vrai/faux",
+   "source": {
+    "kind": "sqp",
+    "session": "2024-25",
+    "number": 12,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "12) a. Faites correspondre les éléments de la colonne A avec ceux de la colonne B :\n\nCOLONNE A\n1. Céline Dion\n2. Tintin\n3. Le tour du monde en 80 jours\n4. La technologie\n5. Rester en bonne santé\n\nCOLONNE B\nA. IUT\nB. Boire assez d’eau\nC. Donne des concerts\nD. Une BD\nE. Jules Verne\n\nOU\nb. Écrivez vrai ou faux :\n1. Avec une carte lecteur, on peut emprunter des jeux vidéo.\n2. Le médecin donne des médicaments au malade.\n3. Il faut qu’on fasse des efforts pour décorer notre planète.\n4. Le Petit Prince a été écrit par Antoine de Saint-Exupéry.\n5. Canal+ est une chaîne télévisée en France.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Correspondances\n1. Céline Dion — **donne des concerts**\n2. Tintin — **une BD**\n3. Le tour du monde en 80 jours — **Jules Verne**\n4. La technologie — **IUT**\n5. Rester en bonne santé — **boire assez d’eau**\n\nb. Vrai / Faux\n1. **Faux** : avec une carte lecteur, on emprunte des livres, pas des jeux vidéo.\n2. **Vrai** : le médecin donne des médicaments au malade.\n3. **Faux** : il faut faire des efforts pour protéger notre planète.\n4. **Vrai** : Le Petit Prince a été écrit par Antoine de Saint-Exupéry.\n5. **Vrai** : Canal+ est une chaîne télévisée en France.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Céline Dion → donne des concerts (1)",
+      "marks": 1
+     },
+     {
+      "text": "Tintin → une BD (1)",
+      "marks": 1
+     },
+     {
+      "text": "Le tour du monde en 80 jours → Jules Verne (1)",
+      "marks": 1
+     },
+     {
+      "text": "La technologie → IUT (1)",
+      "marks": 1
+     },
+     {
+      "text": "Rester en bonne santé → boire assez d’eau (1)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Inverser les correspondances entre les colonnes.",
+    "Confondre une chaîne télévisée avec un livre ou un auteur.",
+    "Répondre vrai/faux sans corriger ou justifier lorsque c’est demandé."
+   ],
+   "alternative": null
+  }
+ ]
+}

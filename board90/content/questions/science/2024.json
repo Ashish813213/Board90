@@ -1597,11 +1597,19 @@
     "modelAnswer": "Using $P=VI$,\n$$I=\\frac{P}{V}=\\frac{1100}{220}=5\\,A$$\nSo the current is $5\\,A$.\nA fuse of rating $5\\,A$ will be just suitable for this circuit; it will not blow under normal conditions, but any current above $5\\,A$ will melt it.",
     "markingPoints": [
      {
-      "text": "Calculate current as $5\\,A$.",
+      "text": "Uses the relation $P=VI$ or $I=\\dfrac{P}{V}$.",
       "marks": 1
      },
      {
-      "text": "State that a $5\\,A$ fuse is just suitable and will blow only if current exceeds rating.",
+      "text": "Substitutes the values correctly: $I=\\dfrac{1100}{220}=5\\,A$.",
+      "marks": 1
+     },
+     {
+      "text": "States that the current flowing in the circuit is $5\\,A$.",
+      "marks": 1
+     },
+     {
+      "text": "States that a $5\\,A$ fuse will be just suitable for this circuit; it will not blow under normal conditions, but any current above $5\\,A$ will melt it.",
       "marks": 1
      }
     ]
@@ -1655,11 +1663,15 @@
     "modelAnswer": "pH scale is a scale used to measure the hydrogen ion concentration in a solution.\nThe salt obtained is potassium sulphate, $K_2SO_4$.\nSince it is formed from a strong acid and a strong base, its aqueous solution is neutral with pH $7$.",
     "markingPoints": [
      {
-      "text": "Define pH scale.",
+      "text": "pH scale is a scale used to measure the hydrogen ion concentration in a solution.",
+      "marks": 2
+     },
+     {
+      "text": "The salt obtained is potassium sulphate, $K_2SO_4$.",
       "marks": 1
      },
      {
-      "text": "Name potassium sulphate and state pH 7.",
+      "text": "Its aqueous solution is neutral with pH $7$.",
       "marks": 1
      }
     ]
@@ -1713,12 +1725,12 @@
     "modelAnswer": "Regeneration is the process in which a cut part of the body can develop into a complete organism. Fragmentation is a form of asexual reproduction where the parent body breaks into fragments and each fragment develops into a new individual.",
     "markingPoints": [
      {
-      "text": "Define regeneration.",
-      "marks": 1
+      "text": "Regeneration is the process in which a cut part of the body can develop into a complete organism.",
+      "marks": 2
      },
      {
-      "text": "Define fragmentation and contrast the two.",
-      "marks": 1
+      "text": "Fragmentation is a form of asexual reproduction where the parent body breaks into fragments and each fragment develops into a new individual.",
+      "marks": 2
      }
     ]
    }

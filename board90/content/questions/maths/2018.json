@@ -545,16 +545,28 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "modelAnswer": "### Option 1\nLet the side of the square be $a$.\n\nConstruct an **equilateral triangle** on one side of the square, so its side is $a$.\n\nArea of this triangle\n\\[\n= \\frac{\\sqrt{3}}{4}a^2\n\\]\n\nNow, the diagonal of the square is\n\\[\n\\sqrt{a^2+a^2}=a\\sqrt{2}\n\\]\n\nSo, the area of the **equilateral triangle** described on the diagonal is\n\\[\n= \\frac{\\sqrt{3}}{4}(a\\sqrt{2})^2\n= \\frac{\\sqrt{3}}{4}\\cdot 2a^2\n= \\frac{\\sqrt{3}}{2}a^2\n\\]\n\nTherefore,\n\\[\n\\text{Area of triangle on one side} = \\frac{1}{2}\\times \\text{Area of triangle on the diagonal}\n\\]\nHence proved.\n\n### Option 2\nLet $\\triangle ABC \\sim \\triangle PQR$ and suppose their areas are equal.\n\nFor **similar triangles**,\n\\[\n\\frac{\\text{ar}(\\triangle ABC)}{\\text{ar}(\\triangle PQR)}=\\left(\\frac{AB}{PQ}\\right)^2\n\\]\n\nGiven that the areas are equal,\n\\[\n\\frac{\\text{ar}(\\triangle ABC)}{\\text{ar}(\\triangle PQR)}=1\n\\]\n\nSo,\n\\[\n\\left(\\frac{AB}{PQ}\\right)^2=1 \\Rightarrow AB=PQ\n\\]\nSimilarly,\n\\[\nBC=QR \\quad \\text{and} \\quad CA=PR\n\\]\n\nThus, all corresponding sides of the two **similar triangles** are equal, so the triangles are **congruent**.\n\nHence proved.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus / not evaluated in the solution key.",
-      "marks": 3
+      "text": "Let the side of the square be $a$ and write the area of the **equilateral triangle** on the side as $\\frac{\\sqrt{3}}{4}a^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Find the diagonal of the square as $a\\sqrt{2}$ and write the area of the **equilateral triangle** on the diagonal as $\\frac{\\sqrt{3}}{4}(a\\sqrt{2})^2=\\frac{\\sqrt{3}}{2}a^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Compare the two areas and conclude that the first area is **half** the second area.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Taking the diagonal of the square as $2a$ instead of $a\\sqrt{2}$.",
+    "Using the wrong formula for the area of an equilateral triangle.",
+    "Forgetting to compare the two areas clearly in the final conclusion."
+   ],
    "alternative": null
   },
   {
@@ -916,16 +928,28 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "modelAnswer": "Let the two zeroes be $\\alpha = 2+\\sqrt{3}$ and $\\beta = 2-\\sqrt{3}$.\n\nThen, by the **relationship between zeroes and coefficients**, the quadratic factor is\n\n$$x^2-(\\alpha+\\beta)x+\\alpha\\beta$$\n\n$$=x^2-\\big((2+\\sqrt{3})+(2-\\sqrt{3})\\big)x+(2+\\sqrt{3})(2-\\sqrt{3})$$\n\n$$=x^2-4x+1$$\n\nNow, divide the polynomial by this factor:\n\n$$2x^4-9x^3+5x^2+3x-1=(x^2-4x+1)(2x^2-x-1)$$\n\nFurther,\n\n$$2x^2-x-1=(2x+1)(x-1)$$\n\nSo,\n\n$$2x^4-9x^3+5x^2+3x-1=(x^2-4x+1)(2x+1)(x-1)$$\n\nHence, all the zeroes are\n\n$$2+\\sqrt{3},\\; 2-\\sqrt{3},\\; 1,\\; -\\frac{1}{2}$$",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus / not evaluated in the solution key.",
-      "marks": 3
+      "text": "Form the quadratic factor from the given zeroes: $x^2-(2+\\sqrt3+2-\\sqrt3)x+(2+\\sqrt3)(2-\\sqrt3)=x^2-4x+1$.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain the correct factorization of the polynomial: $2x^4-9x^3+5x^2+3x-1=(x^2-4x+1)(2x^2-x-1)$.",
+      "marks": 1
+     },
+     {
+      "text": "Further factor $2x^2-x-1=(2x+1)(x-1)$ and write all zeroes correctly: $2+\\sqrt3,\\;2-\\sqrt3,\\;1,\\;-\\tfrac12$.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing the quadratic factor incorrectly, e.g. $x^2-4x-1$ instead of $x^2-4x+1$.",
+    "Missing one or more zeroes, or giving only the two zeroes mentioned in the question.",
+    "Incorrect factorization of the remaining quadratic, e.g. $2x^2-x-1$ being split wrongly."
+   ],
    "alternative": null
   },
   {
@@ -1027,16 +1051,32 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the syllabus in the provided solved paper.",
+   "modelAnswer": "**Given:** In equilateral $\\triangle ABC$, $\\dfrac{BD}{BC}=\\dfrac13$. \n\nLet $BC=3x$. Then, \n$$BD=x \\quad \\text{and} \\quad DC=2x.$$\n\nNow draw $AM \\perp BC$, where $M$ is the **midpoint** of $BC$.\n\nSince $\\triangle ABC$ is **equilateral**, \n$$AB=BC=CA=3x$$\nand\n$$BM=MC=\\frac{BC}{2}=\\frac{3x}{2}.$$\n\nAlso, in an equilateral triangle, the altitude is also the median, so\n$$AM=\\sqrt{AB^2-BM^2}$$\n$$=\\sqrt{(3x)^2-\\left(\\frac{3x}{2}\\right)^2}$$\n$$=\\sqrt{9x^2-\\frac{9x^2}{4}}=\\frac{3\\sqrt3\\,x}{2}.$$\n\nNow,\n$$DM=BM-BD=\\frac{3x}{2}-x=\\frac{x}{2}.$$\n\nIn right $\\triangle AMD$, by **Pythagoras theorem**,\n$$AD^2=AM^2+DM^2$$\n$$=\\left(\\frac{3\\sqrt3\\,x}{2}\\right)^2+\\left(\\frac{x}{2}\\right)^2$$\n$$=\\frac{27x^2}{4}+\\frac{x^2}{4}=\\frac{28x^2}{4}=7x^2.$$\n\nBut\n$$AB^2=(3x)^2=9x^2.$$\nHence,\n$$9(AD)^2=9\\cdot 7x^2=63x^2$$\nand\n$$7(AB)^2=7\\cdot 9x^2=63x^2.$$\nTherefore,\n$$\\boxed{9(AD)^2=7(AB)^2}.$$\n\nSo, proved.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus / not evaluated in the solution key.",
-      "marks": 4
+      "text": "Let $BC=3x$, so that $BD=x$ and $DC=2x$; draw $AM\\perp BC$ and take $M$ as the **midpoint** of $BC$.",
+      "marks": 1
+     },
+     {
+      "text": "Use **equilateral triangle** property: $AB=BC=CA=3x$ and $BM=MC=\\dfrac{3x}{2}$. Hence find $AM=\\dfrac{3\\sqrt3\\,x}{2}$.",
+      "marks": 1
+     },
+     {
+      "text": "Find $DM=BM-BD=\\dfrac{3x}{2}-x=\\dfrac{x}{2}$ and apply **Pythagoras theorem** in $\\triangle AMD$ to get $AD^2=7x^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Since $AB^2=9x^2$, conclude $9AD^2=63x^2$ and $7AB^2=63x^2$, therefore $9(AD)^2=7(AB)^2$.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Taking $BD=\\dfrac{2}{3}BC$ instead of $\\dfrac{1}{3}BC$.",
+    "Using $AD^2=AM^2-DM^2$ instead of the correct **Pythagoras theorem** relation $AD^2=AM^2+DM^2$.",
+    "Forgetting that in an equilateral triangle the altitude is also the median, so $M$ must be the midpoint of $BC$."
+   ],
    "alternative": null
   },
   {

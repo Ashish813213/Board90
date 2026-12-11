@@ -84,7 +84,7 @@ export function Predicted() {
                         if (!q) return null;
                         return (
                           <tr key={id}>
-                            <td style={{ width: '55%' }}><Markdown inline text={q.stem.split('\n')[0].slice(0, 160)} /><div className="xs muted">{chapterById.get(q.chapterId ?? '')?.title} · from {q.source.year}</div></td>
+                            <td style={{ width: '55%' }}><Markdown inline text={q.stem.split('\n')[0].slice(0, 160)} /><div className="xs muted">{chapterById.get(q.chapterId ?? '')?.title} · from {q.source.kind === 'sqp' ? `sample paper ${q.source.session}` : q.source.year}</div></td>
                             <td className="small ink2">{current.rationale?.[id]?.split(': ').slice(1).join(': ')}</td>
                             <td className="n">{q.marks}</td>
                           </tr>

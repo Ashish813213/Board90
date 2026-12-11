@@ -6,81 +6,43 @@
  "sections": [
   {
    "label": "A",
-   "title": "Multiple choice & Assertion-Reason",
-   "guideMin": 25,
+   "title": "Biology",
+   "guideMin": 65,
    "slots": [
-    {
-     "types": [
-      "mcq"
-     ],
-     "marks": 1,
-     "count": 16
-    },
-    {
-     "types": [
-      "assertion_reason"
-     ],
-     "marks": 1,
-     "count": 4
-    }
+    { "types": ["mcq"], "marks": 1, "count": 7, "chapters": ["s-life", "s-control", "s-repro", "s-hered", "s-env"] },
+    { "types": ["assertion_reason"], "marks": 1, "count": 2, "chapters": ["s-life", "s-control", "s-repro", "s-hered", "s-env"] },
+    { "types": ["vsa", "sa"], "marks": 2, "count": 3, "chapters": ["s-life", "s-control", "s-repro", "s-hered", "s-env"] },
+    { "types": ["sa"], "marks": 3, "count": 2, "chapters": ["s-life", "s-control", "s-repro", "s-hered", "s-env"] },
+    { "types": ["case", "la"], "marks": 4, "count": 1, "chapters": ["s-life", "s-control", "s-repro", "s-hered", "s-env"], "note": "Case / source based" },
+    { "types": ["la"], "marks": 5, "count": 1, "chapters": ["s-life", "s-control", "s-repro", "s-hered", "s-env"] }
    ]
   },
   {
    "label": "B",
-   "title": "Very short answer",
-   "guideMin": 20,
+   "title": "Chemistry",
+   "guideMin": 55,
    "slots": [
-    {
-     "types": [
-      "vsa"
-     ],
-     "marks": 2,
-     "count": 6
-    }
+    { "types": ["mcq"], "marks": 1, "count": 7, "chapters": ["s-chem", "s-acid", "s-metal", "s-carbon"] },
+    { "types": ["assertion_reason"], "marks": 1, "count": 1, "chapters": ["s-chem", "s-acid", "s-metal", "s-carbon"] },
+    { "types": ["vsa", "sa"], "marks": 2, "count": 1, "chapters": ["s-chem", "s-acid", "s-metal", "s-carbon"] },
+    { "types": ["sa"], "marks": 3, "count": 2, "chapters": ["s-chem", "s-acid", "s-metal", "s-carbon"] },
+    { "types": ["case", "la"], "marks": 4, "count": 1, "chapters": ["s-chem", "s-acid", "s-metal", "s-carbon"], "note": "Case / source based" },
+    { "types": ["la"], "marks": 5, "count": 1, "chapters": ["s-chem", "s-acid", "s-metal", "s-carbon"] }
    ]
   },
   {
    "label": "C",
-   "title": "Short answer",
-   "guideMin": 40,
+   "title": "Physics",
+   "guideMin": 55,
    "slots": [
-    {
-     "types": [
-      "sa"
-     ],
-     "marks": 3,
-     "count": 7
-    }
-   ]
-  },
-  {
-   "label": "D",
-   "title": "Long answer",
-   "guideMin": 35,
-   "slots": [
-    {
-     "types": [
-      "la"
-     ],
-     "marks": 5,
-     "count": 3
-    }
-   ]
-  },
-  {
-   "label": "E",
-   "title": "Case / source based",
-   "guideMin": 30,
-   "slots": [
-    {
-     "types": [
-      "case"
-     ],
-     "marks": 4,
-     "count": 3
-    }
+    { "types": ["mcq"], "marks": 1, "count": 2, "chapters": ["s-light", "s-eye", "s-elec", "s-magnet"] },
+    { "types": ["assertion_reason"], "marks": 1, "count": 1, "chapters": ["s-light", "s-eye", "s-elec", "s-magnet"] },
+    { "types": ["vsa", "sa"], "marks": 2, "count": 2, "chapters": ["s-light", "s-eye", "s-elec", "s-magnet"] },
+    { "types": ["sa"], "marks": 3, "count": 3, "chapters": ["s-light", "s-eye", "s-elec", "s-magnet"] },
+    { "types": ["case", "la"], "marks": 4, "count": 1, "chapters": ["s-light", "s-eye", "s-elec", "s-magnet"], "note": "Case / source based" },
+    { "types": ["la"], "marks": 5, "count": 1, "chapters": ["s-light", "s-eye", "s-elec", "s-magnet"] }
    ]
   }
  ],
- "verifiedFrom": "CBSE 2024 board paper general instructions; re-check against the 2026-27 Sample Question Paper"
+ "verifiedFrom": "CBSE Science (086) Sample Question Paper 2026-27 and its marking scheme (39 questions in 3 sections: A Biology 30, B Chemistry 25, C Physics 25). CBSE: no change in design for 2026-27."
 }

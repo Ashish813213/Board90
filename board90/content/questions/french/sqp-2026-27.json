@@ -1,0 +1,746 @@
+{
+ "subjectId": "french",
+ "year": 2027,
+ "title": "CBSE Sample Paper 2026-27 (official answers)",
+ "kind": "sqp",
+ "session": "2026-27",
+ "officialScheme": "MS_sample_2026_27.pdf",
+ "questions": [
+  {
+   "id": "french-sqp2026_27-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "La cyberviolence chez les jeunes",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 1,
+    "section": "SECTION A (Compréhension)"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez le texte et répondez aux questions suivantes.\n\nLa cyberviolence chez les jeunes : un problème qui augmente\n\nRépartition des collèges et des lycées en fonction du nombre d’incidents graves en 2018-2019.\n\nFigure : histogramme en pourcentage avec deux séries, « Aucun incident » (barres bleues) et « 10 ou plus » (barres roses), pour quatre catégories : Collèges, LEGT, Lycées professionnels et Ensemble. Valeurs approximatives : Collèges 30 % / 20 %, LEGT 39 % / 14 %, Lycées professionnels 28 % / 28 %, Ensemble 32 % / 19 %.\n\nSource d’image : MENJS-DEPP, Enquête Sivis 2018-2019.\n\nLes violences en ligne augmentent, surtout chez les jeunes. Une nouvelle étude de l’Institut national de la statistique (Insee) montre que beaucoup d’élèves sont touchés par la cyberviolence. Pendant l’année scolaire 2022-2023, 23 % des lycéens ont été victimes au moins une fois. L’année précédente, en 2021-2022, ce chiffre était encore plus élevé : 28 %.\n\nLa cyberviolence arrive souvent sur les réseaux sociaux. Elle peut prendre plusieurs formes : insultes, moqueries, surnoms méchants, ou humiliations publiques. Selon l’étude, cela touche 21 % des collégiens et 15 % des lycéens.\n\nLes filles sont plus touchées que les garçons. L’Insee explique que 31 % des collégiennes et 25 % des lycéennes ont déjà vécu une forme de cyberviolence. Chez les garçons, les chiffres sont un peu plus bas : 26 % des collégiens et 20 % des lycéens. Les filles sont plus souvent victimes de rumeurs, de commentaires blessants, ou de photos et vidéos humiliantes diffusées sur Internet.\n\nL’étude rappelle aussi que la cyberviolence fait partie d’un climat général de violence, à l’école comme en ligne. Au total, 66 % des collégiens et 51 % des lycéens disent avoir déjà subi des atteintes verbales : insultes, surnoms désagréables, moqueries ou humiliations, que ce soit sur Internet ou dans la vie réelle.\n\nCes résultats montrent que la violence en ligne est un problème important qui touche de nombreux jeunes et qu’il est nécessaire d’en parler pour mieux les protéger.\n\nSource : Le Parisien\n\n(i) Répondez aux questions : (DEUX au choix)\n(a) Selon l’image, quel institut a le pourcentage le plus élevé d’élèves ayant fait face à un incident de cyberviolence ?\nOU\nFor Visually Impaired ONLY\nSelon le texte, combien de lycéens ont été victimes en 2021-2022 ?\n(b) Où la cyberviolence apparaît-elle le plus souvent ?\n(c) Pourquoi est-il nécessaire de parler de la violence en ligne ?\n\n(ii) Dites vrai ou faux :\n(a) En 2022-2023, 23 % des lycéens ont été victimes de cyberviolence.\n(b) La cyberviolence se limite aux insultes.\n(c) Les violences verbales n’existent qu’en ligne.\n(d) La violence en ligne n’est pas un problème pour les écoles.\n(e) La cyberviolence arrive souvent sur les réseaux sociaux.\n(f) Les collégiens sont plus touchés que les lycéens.\n\n(iii) Trouvez dans le texte (3 au choix)\n(a) Une conjonction\n(b) Un adjectif\n(c) Contraire de « diminuent »\n(d) La science qui collecte, organise et analyse des données\n(e) Un autre mot pour référer à « ceux qui souffrent »\n(f) Une préposition",
+   "options": null,
+   "correctOption": null,
+   "figure": "Histogramme à deux séries, « Aucun incident » et « 10 ou plus », pour Collèges, LEGT, Lycées professionnels et Ensemble, en pourcentage. Les valeurs visibles sont environ : Collèges 30/20, LEGT 39/14, Lycées professionnels 28/28, Ensemble 32/19.",
+   "modelAnswer": "(i)\n(a) Selon l’image, les lycées professionnels ont le pourcentage le plus élevé d’élèves ayant fait face à un incident de cyberviolence.\nOU, pour les élèves malvoyants : Selon le texte, 28 % des lycéens ont été victimes.\n\n(b) La cyberviolence apparaît le plus souvent sur les réseaux sociaux.\n\n(c) Il est nécessaire d’en parler pour mieux les protéger.\n\n(ii)\n(a) Vrai.\n(b) Faux.\n(c) Faux.\n(d) Faux.\n(e) Vrai.\n(f) Vrai.\n\n(iii)\n(a) et\n(b) nouvelle / publiques\n(c) augmentent\n(d) la statistique\n(e) victimes\n(f) par",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i)(a) Selon l’image : les lycées professionnels ont le pourcentage le plus élevé / selon le texte : 28 % des lycéens ont été victimes.",
+      "marks": 2
+     },
+     {
+      "text": "(i)(b) La cyberviolence arrive souvent sur les réseaux sociaux.",
+      "marks": 1
+     },
+     {
+      "text": "(i)(c) Il est nécessaire d’en parler pour mieux les protéger.",
+      "marks": 1
+     },
+     {
+      "text": "(ii)(a) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(b) Faux.",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(c) Faux.",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(d) Faux.",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(e) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(f) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "(iii)(a) et ; (iii)(b) nouvelle / publiques ; (iii)(c) augmentent ; (iii)(d) la statistique ; (iii)(e) victimes ; (iii)(f) par.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « lycées professionnels » et « LEGT » sur le graphique.",
+    "Écrire « diminue » au lieu de « augmentent » pour le contraire de « diminuent ».",
+    "Oublier de reprendre le mot exact du texte pour « victimes » et « par »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2026_27-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : système politique français",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 2,
+    "section": "SECTION B (Expression écrite)"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une lettre de 80 mots :\n(i) Vous écrivez à votre amie suisse en lui décrivant le système politique français.\nOU\n(ii) Votre cousin(e) tombe malade très souvent. Écrivez-lui en décrivant ce qu’il faut faire pour rester en bonne forme.\nOU\n(iii) Rédigez une lettre à votre frère cadet et lui expliquer comment on peut protéger l’environnement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Paris, le 12 mars 2026\n\nChère Sofia,\n\nJ’espère que tu vas bien. Merci pour ta lettre. Tu m’as demandé de t’expliquer le système politique français. La France est une république démocratique. Le Président est le chef de l’État et il est élu par les citoyens pour cinq ans. Le Parlement se compose de deux chambres : l’Assemblée nationale et le Sénat. Les députés votent les lois et le gouvernement dirige le pays avec le Premier ministre. J’aime ce système parce qu’il donne la parole au peuple.\n\nÉcris-moi vite.\n\nAmitiés,\nCamille\n\nIdées pour les autres sujets :\n- Cousin(e) souvent malade : bien dormir, manger équilibré, boire beaucoup d’eau, faire du sport et consulter un médecin.\n- Protéger l’environnement : trier les déchets, économiser l’eau et l’électricité, utiliser les transports publics.\n- Protéger l’environnement : planter des arbres et éviter le gaspillage.\n\nMots utiles : république, chef de l’État, Parlement, députés, citoyens, lois.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, le lieu ou la salutation.",
+    "Ne pas expliquer clairement le système politique français.",
+    "Utiliser un ton trop formel ou oublier la formule finale."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2026_27-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message de refus / dialogue en ordre / texte à compléter",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 3,
+    "section": "SECTION B (Expression écrite)"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Faites DEUX des questions suivantes :\n(i) Votre ami vous a invité au club samedi soir mais vous ne pouvez pas y aller. Rédigez un message de refus.\nOU\n(ii) Mettez le dialogue en ordre en remplissant les blancs par les phrases données dans la boîte ci-dessous :\nAlex : Salut Paul! Comment vas-tu aujourd’hui?\nPaul : Très bien, merci beaucoup! Et toi, est-ce que tout va bien Alex?\nAlex : _____________________________________________________________\nPaul : Oui, je pense que je vais aller passer quelques jours en Italie. J’adore la cuisine italienne.\nAlex : _____________________________________________________________\nPaul : Je veux rester environ dix jours, pour visiter Rome et Florence. Et quels sont tes projets?\nAlex : ____________________________________________________________\nPaul : _____________________________________________________________\nAlex : Oui, bien sûr! Il y a un très grand lac près de la maison. C’est parfait pour la natation tous les matins.\nPaul : _____________________________________________________________\n\n____ : C’est super. J'espère que tu vas bien t’amuser pendant tes vacances.\n____ : Ah ! C’est vraiment une bonne idée! Tu vas y rester pendant combien de temps exactement?\n____ : Ah, la campagne, c’est toujours très calme! Dis-moi, est-ce que tu peux nager là-bas?\n____ : Oui, ça va. Est-ce que tu as déjà organisé quelque chose pour les vacances d'été ?\n____ : Moi, je n’ai rien décidé encore. Peut-être que je vais simplement aller rendre visite à ma famille à la campagne comme l'année dernière.\nOU\n(iii) Complétez le texte à l’aide des mots donnés : (courage, ensemble, histoire, sorcier, méchant)\nHarry Potter est une ________ très célèbre qui vient d'Angleterre. Elle raconte la vie d'un jeune garçon qui découvre qu'il est un ________. À l'âge de onze ans, Harry va à l'école de sorcellerie à Hogwarts. C'est une école de magie où il apprend à faire des sorts et à voler sur un balai. À Hogwarts, Harry et ses amis : Ron et Hermione vivent de grandes aventures _________. Ils doivent se battre contre le _________ sorcier Lord Voldemort. Les livres et les films sont très aimés car le monde de la magie est fascinant. Il y a des créatures fantastiques, des potions magiques et des mystères à résoudre. Harry Potter nous montre l'importance de l'amitié et du ________ face au danger. C'est une histoire parfaite pour rêver un peu !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Message de refus\n\nDate : samedi 12 juin 2026\nHeure : 18 h\nÀ : Paul\nDe : Alex\nObjet : Refus d’invitation\n\nCher Paul,\n\nMerci beaucoup pour ton invitation au club samedi soir. Je suis vraiment désolé, mais je ne pourrai pas venir, car j’ai déjà un engagement en famille. J’espère que tu comprendras. Amuse-toi bien et on se verra bientôt.\n\nAmitiés,\nAlex\n\n(ii) Dialogue en ordre\n\nAlex : Salut Paul! Comment vas-tu aujourd’hui?\nPaul : Très bien, merci beaucoup! Et toi, est-ce que tout va bien Alex?\nAlex : Oui, ça va. Est-ce que tu as déjà organisé quelque chose pour les vacances d'été ?\nPaul : Oui, je pense que je vais aller passer quelques jours en Italie. J’adore la cuisine italienne.\nAlex : Ah ! C’est vraiment une bonne idée! Tu vas y rester pendant combien de temps exactement?\nPaul : Je veux rester environ dix jours, pour visiter Rome et Florence. Et quels sont tes projets?\nAlex : Moi, je n’ai rien décidé encore. Peut-être que je vais simplement aller rendre visite à ma famille à la campagne comme l'année dernière.\nPaul : Ah, la campagne, c’est toujours très calme! Dis-moi, est-ce que tu peux nager là-bas?\nAlex : Oui, bien sûr! Il y a un très grand lac près de la maison. C’est parfait pour la natation tous les matins.\nPaul : C’est super. J'espère que tu vas bien t’amuser pendant tes vacances.\n\n(iii) Texte complété\n\nHarry Potter est une **histoire** très célèbre qui vient d'Angleterre. Elle raconte la vie d'un jeune garçon qui découvre qu'il est un **sorcier**. À l'âge de onze ans, Harry va à l'école de sorcellerie à Hogwarts. C'est une école de magie où il apprend à faire des sorts et à voler sur un balai. À Hogwarts, Harry et ses amis : Ron et Hermione vivent de grandes aventures **ensemble**. Ils doivent se battre contre le **méchant** sorcier Lord Voldemort. Les livres et les films sont très aimés car le monde de la magie est fascinant. Il y a des créatures fantastiques, des potions magiques et des mystères à résoudre. Harry Potter nous montre l'importance de l'amitié et du **courage** face au danger. C'est une histoire parfaite pour rêver un peu !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Message de refus : format (date, heure, destinataire, signature, encadré) et contenu adaptés.",
+      "marks": 5
+     },
+     {
+      "text": "Dialogue en ordre ou texte complété : 1 mark par blanc / réplique correcte, total 5.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier d’exprimer clairement le refus dans le message.",
+    "Remettre les répliques dans le mauvais ordre dans le dialogue.",
+    "Ne pas compléter tous les blancs avec les mots donnés."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2026_27-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes au temps qui convient",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 4,
+    "section": "SECTION C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Conjuguez les verbes au temps qui convient : (5 au choix)\n(i) Demain, je (rendre) visite à mon ami qui est à l’hôpital.\n(ii) Aussitôt que le ministre (finir) le discours, il y aura un défilé dans la rue.\n(iii) Quand sa sœur était née, il (avoir) cinq ans.\n(iv) « (Travailler) dure aujourd’hui pour un plus bel avenir ! », le père conseille son fils.\n(v) Hier, vous (rencontrer) un de vos amis de l’école dans le métro.\n(vi) Lily choisira une robe après (voir) plusieurs vêtements.\n(vii) Si on voyageait par avion on (ne pas pouvoir) apporter plus de 15 kilos de bagage.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Demain, je **rendrai** visite à mon ami qui est à l’hôpital. [futur simple]\n\n(ii) Aussitôt que le ministre **aura fini** le discours, il y aura un défilé dans la rue. [futur antérieur après « aussitôt que »]\n\n(iii) Quand sa sœur était née, il **avait** cinq ans. [passé / forme attendue par le sujet]\n\n(iv) « **Travaille** dure aujourd’hui pour un plus bel avenir ! », le père conseille son fils. [impératif]\n\n(v) Hier, vous **avez rencontré** un de vos amis de l’école dans le métro. [passé composé]\n\n(vi) Lily choisira une robe après **avoir vu** plusieurs vêtements. [infinitif passé après « après »]\n\n(vii) Si on voyageait par avion, on **ne pourrait pas** apporter plus de 15 kilos de bagage. [conditionnel présent après « si + imparfait »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) rendrai",
+      "marks": 1
+     },
+     {
+      "text": "(ii) aura fini",
+      "marks": 1
+     },
+     {
+      "text": "(iii) avait",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Travaille",
+      "marks": 1
+     },
+     {
+      "text": "(v) avez rencontré",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur après « si » au lieu du conditionnel.",
+    "Oublier le futur antérieur après « aussitôt que ».",
+    "Confondre l’infinitif passé et le passé composé après « après »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2026_27-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question / Mettez les phrases suivantes au négatif",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 5,
+    "section": "SECTION C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A. Trouvez la question : (5X1=5)\n(i) Ils vont s’épouser au mois d’Octobre.\n(ii) M. Jacob voyage en avion.\n(iii) Si, je désire pique-niquer avec mes amis.\n(iv) On peut observer de petits objets du passé dans un musée.\n(v) La petite Avril restera chez ses grands-parents pendant deux semaines de vacances.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Quand vont-ils s’épouser ?** / **En quel mois vont-ils s’épouser ?**\n(ii) **Comment M. Jacob voyage-t-il ?**\n(iii) **Est-ce que tu ne désires pas pique-niquer avec tes amis ?**\n(iv) **Où peut-on observer de petits objets du passé ?**\n(v) **Chez qui la petite Avril restera-t-elle pendant deux semaines de vacances ?**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Quand vont-ils s’épouser ? / En quel mois vont-ils s’épouser ?",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Comment M. Jacob voyage-t-il ?",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Est-ce que tu ne désires pas pique-niquer avec tes amis ?",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Où peut-on observer de petits objets du passé ?",
+      "marks": 1
+     },
+     {
+      "text": "(v) Chez qui la petite Avril restera-t-elle pendant deux semaines de vacances ?",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Formuler la question sans inversion ou sans « est-ce que ».",
+    "Oublier l’adverbe interrogatif correct : quand, comment, où, chez qui.",
+    "Confondre l’ordre des mots dans l’inversion avec le sujet nominal."
+   ],
+   "alternative": {
+    "stem": "B. Mettez les phrases suivantes au négatif : (5X1=5)\n(i) Nous allons souvent au restaurant pour dîner.\n(ii) Vous pouvez avoir du gâteau ou des bonbons.\n(iii) Le Président a parlé à tout le monde.\n(iv) Il y a quelque chose d’intéressant dans le sac du magicien.\n(v) Il pleut encore dans la ville de Cherrapunji.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Nous n’allons jamais au restaurant pour dîner.\n(ii) Vous ne pouvez avoir ni gâteau ni bonbons.\n(iii) Le Président n’a parlé à personne.\n(iv) Il n’y a rien d’intéressant dans le sac du magicien.\n(v) Il ne pleut plus dans la ville de Cherrapunji.",
+    "markingPoints": [
+     {
+      "text": "(i) Nous n’allons jamais au restaurant pour dîner.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Vous ne pouvez avoir ni gâteau ni bonbons.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Le Président n’a parlé à personne.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Il n’y a rien d’intéressant dans le sac du magicien.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Il ne pleut plus dans la ville de Cherrapunji.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2026_27-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Le discours direct et indirect",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 6,
+    "section": "SECTION C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les phrases au style direct ou indirect selon le cas : (5 au choix)\n(i) Mme Jade demande à sa famille : « Voudriez-vous manger des crêpes au petit-déjeuner ? »\n(ii) L’officier demande à l’homme : « Depuis quand êtes-vous à Lyon ? »\n(iii) Le voleur ordonne au vieil homme de lui donner tout son argent.\n(iv) Le garçonnet crie à sa grand-mère qu’il désire écouter une histoire sur les animaux.\n(v) Le serveur demande à la femme : « Que voudriez-vous comme boisson ? »\n(vi) L’instituteur demande à l’élève pourquoi il est arrivé en retard.\n(vii) Le directeur ordonne au chauffeur : « Ne conduis pas vite dans la rue glissante ! »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Mme Jade demande à sa famille si elle voudrait manger des crêpes au petit-déjeuner.\n\n(ii) L’officier demande à l’homme depuis quand il est à Lyon.\n\n(iii) Le voleur ordonne au vieil homme : « Donne-moi tout ton argent ! »\n\n(iv) Le garçonnet crie à sa grand-mère : « Je désire écouter une histoire sur les animaux. »\n\n(v) Le serveur demande à la femme ce qu’elle voudrait comme boisson.\n\n(vi) L’instituteur demande à l’élève pourquoi il est arrivé en retard.\n\n(vii) Le directeur ordonne au chauffeur de ne pas conduire vite dans la rue glissante.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Mme Jade demande à sa famille si elle voudrait manger des crêpes au petit-déjeuner.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) L’officier demande à l’homme depuis quand il est à Lyon.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Le voleur ordonne au vieil homme : « Donne-moi tout ton argent ! »",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Le garçonnet crie à sa grand-mère : « Je désire écouter une histoire sur les animaux. »",
+      "marks": 1
+     },
+     {
+      "text": "(v) Le serveur demande à la femme ce qu’elle voudrait comme boisson.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Conserver le discours direct sans changer les pronoms ou le temps.",
+    "Oublier de changer « voudriez-vous » en discours indirect.",
+    "Employer « que » au lieu de « si / pourquoi / depuis quand »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2026_27-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-demonstratifs",
+   "inSyllabus": true,
+   "topic": "Les adjectifs et pronoms démonstratifs / les adjectifs et pronoms possessifs",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 7,
+    "section": "SECTION C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A. Remplissez les blancs avec les adjectifs démonstratifs ou pronoms démonstratifs : (5X1=5)\n(i) ____ bijoux-ci sont en argent et ______ que tu vois dans la vitrine sont en or.\n(ii) Voulez-vous voir _____ film de Leonardo ou _____ d’Arnold.\n(iii) ____ montre Suisse est plus chère que ______.\n(iv) _____ est beaucoup plus complexe que _____.\n(v) Entre ces deux baguettes, laquelle est la plus fraîche ? ____ ou _____.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Ces** bijoux-ci sont en argent et **ceux** que tu vois dans la vitrine sont en or.\n\n(ii) Voulez-vous voir **ce** film de Leonardo ou **celui** d’Arnold ?\n\n(iii) **Cette** montre suisse est plus chère que **celle-là**.\n\n(iv) **Ceci** est beaucoup plus complexe que **cela**.\n\n(v) Entre ces deux baguettes, laquelle est la plus fraîche ? **Celle-ci** ou **celle-là**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Ces / ceux",
+      "marks": 1
+     },
+     {
+      "text": "(ii) ce / celui",
+      "marks": 1
+     },
+     {
+      "text": "(iii) cette / celle-là",
+      "marks": 1
+     },
+     {
+      "text": "(iv) ceci / cela",
+      "marks": 1
+     },
+     {
+      "text": "(v) celle-ci / celle-là",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre adjectif démonstratif et pronom démonstratif.",
+    "Oublier l’accord avec le nom : ce / cette / ces.",
+    "Employer « celui » au lieu de « celle » ou inversement."
+   ],
+   "alternative": {
+    "stem": "B. Complétez avec un adjectif possessif ou pronom possessif (5X1=5)\n(i) Nous aimons _____ vie. Aimez-vous _______ ?\n(ii) Elle s’occupe toujours de _____ travail et je m’occupe _______.\n(iii) Je préfère ____ viande bien cuite. Et toi, comment préfères-tu ______ ?\n(iv) Ils vont parler à _____ parents. Et elles vont parler ______.\n(v) La famille McCoy part dans _____ voiture et nous partons dans ______.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Nous aimons **notre** vie. Aimez-vous **la vôtre** ?\n\n(ii) Elle s’occupe toujours de **son** travail et je m’occupe **du mien**.\n\n(iii) Je préfère **ma** viande bien cuite. Et toi, comment préfères-tu **la tienne** ?\n\n(iv) Ils vont parler à **leurs** parents. Et elles vont parler **aux leurs**.\n\n(v) La famille McCoy part dans **sa** voiture et nous partons dans **la nôtre**.",
+    "markingPoints": [
+     {
+      "text": "(i) notre / la vôtre",
+      "marks": 1
+     },
+     {
+      "text": "(ii) son / du mien",
+      "marks": 1
+     },
+     {
+      "text": "(iii) ma / la tienne",
+      "marks": 1
+     },
+     {
+      "text": "(iv) leurs / aux leurs",
+      "marks": 1
+     },
+     {
+      "text": "(v) sa / la nôtre",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2026_27-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Les pronoms relatifs simples et composés / les pronoms personnels",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 8,
+    "section": "SECTION C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A. Reliez les phrases avec un pronom relatif simple ou composé (5X1=5)\n(i) Elle mange souvent un gâteau. Le gâteau vient de la boulangerie « Wrangler ».\n(ii) J’ai mis mes documents dans une chemise du bureau. Tu me l’as donnée.\n(iii) Ce garçon est leur cousin. Ils ont acheté un bon cadeau pour lui.\n(iv) Il y a un grand cinéma dans la ville. On trouve la bibliothèque derrière ce cinéma.\n(v) Voilà nos passeports. Nous avons besoin de nos passeports pour aller aux pays étrangers.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Elle mange souvent un gâteau **qui** vient de la boulangerie « Wrangler ».\n\n(ii) J’ai mis mes documents dans une chemise du bureau **que** tu m’as donnée.\n\n(iii) Le garçon **pour lequel** ils ont acheté un bon cadeau est leur cousin.\n\n(iv) Il y a un grand cinéma dans la ville **derrière lequel** on trouve la bibliothèque.\n\n(v) Voilà nos passeports **dont** nous avons besoin pour aller aux pays étrangers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) qui",
+      "marks": 1
+     },
+     {
+      "text": "(ii) que",
+      "marks": 1
+     },
+     {
+      "text": "(iii) pour lequel",
+      "marks": 1
+     },
+     {
+      "text": "(iv) derrière lequel",
+      "marks": 1
+     },
+     {
+      "text": "(v) dont",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le mauvais pronom relatif : qui, que, dont, où.",
+    "Oublier l’accord du participe passé avec avoir quand le COD est placé avant.",
+    "Confondre « y », « en », « lui », « leur », « le », « la », « les »."
+   ],
+   "alternative": {
+    "stem": "B. Remplacez les noms soulignés par les pronoms personnels (5X1=5)\n(i) Ce garçon, il a deux chiens noirs.\n(ii) J’ai déjà vu ces vieux films.\n(iii) Les touristes arrivent à l’église pour voir la mosaïque.\n(iv) Ils écrivent des lettres à leurs parents.\n(v) Il parlera au directeur pour son amie.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) **Lui**, il en a deux.\n\n(ii) Je **les** ai déjà vus.\n\n(iii) Les touristes **y** arrivent pour la voir.\n\n(iv) Ils **leur** en écrivent.\n\n(v) Il **lui** parlera pour elle.",
+    "markingPoints": [
+     {
+      "text": "(i) Lui, il en a deux.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Je les ai déjà vus.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Les touristes y arrivent pour la voir.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Ils leur en écrivent.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Il lui parlera pour elle.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2026_27-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Le subjonctif",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 9,
+    "section": "SECTION C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Conjuguez les verbes au subjonctif : (5 au choix)\n(i) Il faut que tu (dormir) pendant sept heures pour être en forme.\n(ii) Je veux que vous m’(ecouter).\n(iii) Il est important que les étudiants (comprendre) les leçons.\n(iv) Il est nécessaire que vous (savoir) la vérité.\n(v) Nous sommes contents que notre cousin (aller) à l'université.\n(vi) Elle désire que sa mère (faire) un gâteau au chocolat.\n(vii) Ils veulent que tu (obéir) à tes parents.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Il faut que tu **dormes** pendant sept heures pour être en forme.\n\n(ii) Je veux que vous m’**écoutiez**.\n\n(iii) Il est important que les étudiants **comprennent** les leçons.\n\n(iv) Il est nécessaire que vous **sachiez** la vérité.\n\n(v) Nous sommes contents que notre cousin **aille** à l'université.\n\n(vi) Elle désire que sa mère **fasse** un gâteau au chocolat.\n\n(vii) Ils veulent que tu **obéisses** à tes parents.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) dormes",
+      "marks": 1
+     },
+     {
+      "text": "(ii) écoutiez",
+      "marks": 1
+     },
+     {
+      "text": "(iii) comprennent",
+      "marks": 1
+     },
+     {
+      "text": "(iv) sachiez",
+      "marks": 1
+     },
+     {
+      "text": "(v) aille",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’infinitif au lieu du subjonctif.",
+    "Oublier les formes irrégulières : aille, fasse, sache.",
+    "Confondre les terminaisons du subjonctif au pluriel."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2026_27-q10",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Institutions françaises, vie quotidienne et culture générale",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 10,
+    "section": "SECTION D (Culture et Civilisation)"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Répondez aux questions (20 à 30 mots) : (5 au choix)\n(i) De quoi compose le parlement français ?\n(ii) À quels problèmes peut-on faire face quand on téléphone à quelqu’un ?\n(iii) Qu’est-ce qu’il faut faire pour s’inscrire à une bibliothèque ?\n(iv) Que savez-vous du Louvre ?\n(v) Nommez deux responsabilités d’une secrétaire.\n(vi) Comment peut-on conserver l’eau ?\n(vii) Nommez deux responsabilités du Président français.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Le parlement français se compose de deux chambres : le Sénat et l’Assemblée nationale. (L10)\n\n(ii) Au téléphone, on peut tomber sur un répondeur, sur une ligne occupée ou faire un faux numéro. (L5)\n\n(iii) Pour s’inscrire à une bibliothèque, il faut une quittance d’électricité ou de loyer, une carte d’identité et une autorisation des parents. (L4)\n\n(iv) Le Louvre est un célèbre musée de Paris ; autrefois, c’était un palais royal. Il conserve des œuvres très connues, dont la Joconde. (L4)\n\n(v) Une secrétaire tape des lettres et range les dossiers. Elle répond aussi au téléphone et organise le bureau. (L3)\n\n(vi) On peut conserver l’eau en fermant le robinet, en réparant les fuites et en évitant le gaspillage. (L8)\n\n(vii) Le Président français est le chef de l’État. Il nomme le Premier ministre et certaines hautes personnalités. (L10)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Réponse correcte et complète à une question choisie.",
+      "marks": 2
+     },
+     {
+      "text": "Réponse correcte et complète à une question choisie.",
+      "marks": 2
+     },
+     {
+      "text": "Réponse correcte et complète à une question choisie.",
+      "marks": 2
+     },
+     {
+      "text": "Réponse correcte et complète à une question choisie.",
+      "marks": 2
+     },
+     {
+      "text": "Réponse correcte et complète à une question choisie.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Réponse trop courte ou sans phrase complète.",
+    "Confondre le Sénat et l’Assemblée nationale.",
+    "Donner des informations hors sujet ou inexactes sur le Louvre ou le Président."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2026_27-q11",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Vocabulaire de la culture et de la vie quotidienne",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 11,
+    "section": "SECTION D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Complétez à l’aide des mots donnés ci-dessous : (5 au choix)\n[ attraper, citoyens, bande dessinée, protéger, favori, suivre, installé ]\n(i) C’est important de ________ des loisirs.\n(ii) Regarder la télé, c’est mon passe-temps ________.\n(iii) Astérix est un __________ français.\n(iv) Le Louvre est _______ en plein cœur de Paris.\n(v) Les enfants vont __________ un rhume facilement en hiver.\n(vi) Il faut faire quelque chose pour ________ notre planète.\n(vii) Le Président français est élu par les ________.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) C’est important de **suivre** des loisirs.\n\n(ii) Regarder la télé, c’est mon passe-temps **favori**.\n\n(iii) Astérix est une **bande dessinée** française.\n\n(iv) Le Louvre est **installé** en plein cœur de Paris.\n\n(v) Les enfants vont **attraper** un rhume facilement en hiver.\n\n(vi) Il faut faire quelque chose pour **protéger** notre planète.\n\n(vii) Le Président français est élu par les **citoyens**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Un mot correctement complété dans la phrase.",
+      "marks": 1
+     },
+     {
+      "text": "Un mot correctement complété dans la phrase.",
+      "marks": 1
+     },
+     {
+      "text": "Un mot correctement complété dans la phrase.",
+      "marks": 1
+     },
+     {
+      "text": "Un mot correctement complété dans la phrase.",
+      "marks": 1
+     },
+     {
+      "text": "Un mot correctement complété dans la phrase.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir le bon mot mais avec un accord incorrect.",
+    "Écrire « bande dessinée français » au lieu de « française ».",
+    "Oublier qu’il suffit d’en compléter seulement cinq."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2026_27-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Correspondances et vrai ou faux sur la vie quotidienne",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 12,
+    "section": "SECTION D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "A. Faites correspondre les éléments de la colonne A avec ceux de la colonne B : (5x1=5)\n\nA\t\t\t\t\t\t\tB\n(i) Le site du pôle-emploi\t\t\t(a) D’une chaîne à l’autre\n(ii) Emprunter des romans\t\t\t(b) Faire de la méditation\n(iii) Zapper\t\t\t\t\t\t(c) Les plantes\n(iv) Régler le stress\t\t\t\t(d) Un chômeur\n(v) Arroser\t\t\t\t\t\t(e) Une carte lecteur",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Le site du pôle-emploi — **Un chômeur**.\n(ii) Emprunter des romans — **Une carte lecteur**.\n(iii) Zapper — **D’une chaîne à l’autre**.\n(iv) Régler le stress — **Faire de la méditation**.\n(v) Arroser — **Les plantes**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Le site du pôle-emploi — Un chômeur.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Emprunter des romans — Une carte lecteur.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Zapper — D’une chaîne à l’autre.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Régler le stress — Faire de la méditation.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Arroser — Les plantes.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mélanger les correspondances entre lecture, télévision et environnement.",
+    "Associer au hasard sans lien de sens.",
+    "Oublier le lien direct entre « zapper » et « d’une chaîne à l’autre »."
+   ],
+   "alternative": {
+    "stem": "B. Écrivez vrai ou faux : (5x1=5)\n(i) TV5 est un journal français.\n(ii) Le Président français est élu pour 3 ans.\n(iii) Après le lycée on peut s'inscrire à l'université.\n(iv) Il est nécessaire de manger des légumes verts.\n(v) Il faut réduire le gaspillage des ressources.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) **Faux** — TV5 est une chaîne de télévision française.\n(ii) **Faux** — Le Président français est élu pour cinq ans.\n(iii) **Vrai**.\n(iv) **Vrai**.\n(v) **Vrai**.",
+    "markingPoints": [
+     {
+      "text": "(i) Faux.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Faux.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Vrai.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Vrai.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Vrai.",
+      "marks": 1
+     }
+    ]
+   }
+  }
+ ]
+}

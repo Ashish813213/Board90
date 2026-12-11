@@ -1,0 +1,790 @@
+{
+ "subjectId": "french",
+ "year": 2012,
+ "title": "SUMMATIVE ASSESSMENT – II, FRENCH (Code No. 20)",
+ "questions": [
+  {
+   "id": "french-2012-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : interview sur les vacances",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 1,
+    "section": "SECTION A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez le texte et répondez aux questions suivantes :\n\nOù est-ce que les Français aiment passer leurs vacances ?\n\nUne interview\n\nJournaliste de Loisirs Plus : Où est-ce que vous aimez partir en vacances ?\nLili : Moi, je vais sur l'île de Berder. C'est une très petite île qui se trouve en Bretagne. Elle est magnifique et j'adore y aller.\nChristian : Ma femme est Croate, alors chaque été on va en Croatie. Sa mère est à Zagreb. Elle a un frère qui habite à 20 kilomètres de Dubrovnik. On visite le pays !\nLuc : Moi, je suis un fou de montagne, j'y vais dès que je peux. Mes vacances, c'est les Alpes ou les Pyrénées, ça dépend. Cet été, je vais faire une randonnée en Suisse. L'année dernière, j'ai fait le tour du Mont-Blanc. J'ai besoin des sommets et de la nature.\nJournaliste : Dans quel autre pays vous aimeriez passer vos vacances ?\nLili : Moi, j'aimerais bien aller aux États-Unis un jour. Je n'y suis jamais allée.\nChristian : Peut-être en Espagne ou au Portugal.\nLuc : Au Népal pour découvrir l'Himalaya !\n\n(a) Dites vrai ou faux :\n(i) Lili va en vacances en France.\n(ii) Elle ne veut jamais visiter les États-Unis.\n(iii) Luc va souvent dans les montagnes.\n(iv) La femme de Christian n'est pas Française.\n\n(b) Trouvez le contraire dans le texte :\n(i) rester (passer/aller/faire)\n(ii) sage (fou/petite/magnifique)\n(iii) nuit (nature/année/jour)\n(iv) déteste (fait/visite/adore)\n\n(c) Trouvez un autre mot pour :\n(i) Un espace ou terrain entouré de la mer (montagne/île/pays)\n(ii) Poser des questions à une personne (interview/randonnée/loisirs)\n(iii) Le nom de deux montagnes connues dans le monde : Zagreb/Dubrovnik/Pyrénées/Himalaya/Berder\n(iv) Deux pays qui ne sont pas en Europe : La Croatie/L'Himalaya/Le Népal/Les États-Unis/Le Portugal",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Vrai : « Moi, je vais sur l'île de Berder. »\n(ii) Faux : « Moi, j'aimerais bien aller aux États-Unis un jour. »\n(iii) Vrai : « j'y vais dès que je peux. »\n(iv) Vrai : « Ma femme est Croate. »\n\n(b)\n(i) aller\n(ii) fou\n(iii) jour\n(iv) adore\n\n(c)\n(i) île\n(ii) interview\n(iii) les Pyrénées et l'Himalaya\n(iv) le Népal et les États-Unis",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a)(i) Vrai avec la justification « C'est une très petite île qui se trouve en Bretagne. »",
+      "marks": 0.5
+     },
+     {
+      "text": "(a)(ii) Faux avec la justification « j'aimerais bien aller aux États-Unis un jour. »",
+      "marks": 0.5
+     },
+     {
+      "text": "(a)(iii) Vrai avec la justification « j'y vais dès que je peux. »",
+      "marks": 0.5
+     },
+     {
+      "text": "(a)(iv) Vrai avec la justification « Ma femme est Croate. »",
+      "marks": 0.5
+     },
+     {
+      "text": "(b)(i) aller",
+      "marks": 0.5
+     },
+     {
+      "text": "(b)(ii) fou",
+      "marks": 0.5
+     },
+     {
+      "text": "(b)(iii) jour",
+      "marks": 0.5
+     },
+     {
+      "text": "(b)(iv) adore",
+      "marks": 0.5
+     },
+     {
+      "text": "(c)(i) île",
+      "marks": 1
+     },
+     {
+      "text": "(c)(ii) interview",
+      "marks": 1
+     },
+     {
+      "text": "(c)(iii) les Pyrénées et l'Himalaya",
+      "marks": 2
+     },
+     {
+      "text": "(c)(iv) le Népal et les États-Unis",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas justifier Vrai/Faux avec une phrase du texte.",
+    "Confondre Croate avec Française.",
+    "Choisir « passer » au lieu de « aller » dans le contraire."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : raconter une visite dans une bibliothèque en France",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 2,
+    "section": "SECTION B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Rédigez une lettre d’environ 80 mots sur un des sujets donnés :\n\na) à un/une ami(e) racontant votre visite dans une bibliothèque en France.\n\nOU\n\nb) à vos parents pour leur décrire une nouvelle ville que vous venez de découvrir.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 mars 2026\n\nCher Paul,\n\nComment vas-tu ? La semaine dernière, j’ai visité une bibliothèque à Paris avec mon cousin. Elle était très grande et très calme. Il y avait beaucoup de livres français, de journaux et de magazines. Le bibliothécaire était très gentil et m’a expliqué comment s’inscrire et emprunter des livres. J’ai aussi lu un roman de Jules Verne. J’ai adoré cette visite, car j’aime beaucoup lire. J’espère y retourner bientôt.\n\nRéponds-moi vite.\n\nAmitiés,\nAman\n\nIdées pour les autres sujets :\n- Décrire les rues, les monuments et les transports de la nouvelle ville.\n- Parler de la nourriture locale et des habitants.\n- Dire ce qui vous a surpris.\n- Expliquer pourquoi vous voulez y retourner.\n\nMots utiles : la bibliothèque, emprunter, s’inscrire, calme, intéressant, un roman.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire une lettre formelle au lieu d'une lettre amicale.",
+    "Oublier la date, la salutation ou la formule finale.",
+    "Ne pas traiter tous les points demandés."
+   ],
+   "alternative": {
+    "stem": "à vos parents pour leur décrire une nouvelle ville que vous venez de découvrir.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "New Delhi, le 12 mars 2026\n\nChère Maman,\n\nJ'espère que tu vas bien. Je viens de découvrir Jaipur et j'aime beaucoup cette ville. Les rues sont propres, les monuments sont magnifiques et l'ambiance est très agréable. J'ai visité le fort d'Amber et le City Palace. Les habitants sont accueillants et la nourriture est délicieuse. J'aimerais revenir ici un jour pour revoir les marchés colorés et les beaux bâtiments.\n\nJe t'embrasse,\nAnita",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2012-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Refus d’une invitation",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 3,
+    "section": "SECTION B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Votre ami(e) vous invite pour une fête mais vous ne pouvez pas y assister. Écrivez un refus. (30 mots)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Bonjour mon ami(e),\n\nMerci beaucoup pour ton invitation à la fête. Je suis désolé(e), mais je ne peux pas y assister parce que j’ai un examen demain. J’espère te voir très bientôt.\n\nAmitiés,\nRina",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Salutation et mention de l'invitation",
+      "marks": 1
+     },
+     {
+      "text": "Refus clair",
+      "marks": 1
+     },
+     {
+      "text": "Raison de l'absence",
+      "marks": 1
+     },
+     {
+      "text": "Formule polie / espoir de se voir plus tard",
+      "marks": 1
+     },
+     {
+      "text": "Langue correcte et ton amical",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas dire clairement qu'on ne peut pas venir.",
+    "Oublier la raison du refus.",
+    "Employer un ton trop sec ou impoli."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q4",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message à la mère",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 4,
+    "section": "SECTION B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Vous allez inviter des amis pour le dîner chez vous. Laissez un message pour votre mère qui n’est pas à la maison. (30-35 mots)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Date : 12 mars 2026\nHeure : 18 h 30\nDestinataire : Maman\n\nMessage : J'invite deux amis à dîner ce soir à la maison. Peux-tu préparer la table, des légumes, du riz et des boissons, s'il te plaît ? Je rentrerai à 19 heures.\n\nSignature : Ravi",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : date/heure, destinataire, signature, encadré",
+      "marks": 2
+     },
+     {
+      "text": "Contenu : invitation, lieu, détails + grammaire",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, l'heure ou la signature.",
+    "Écrire une lettre au lieu d'un message.",
+    "Ne pas préciser le dîner et les détails demandés."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q5",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Remettre un dialogue en ordre",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 5,
+    "section": "SECTION B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Remettez le dialogue en ordre :\n\nDans un magasin de vêtements\n\nVendeur : Pour vous ?\nCliente : Oui, mais je préfère un bleu.\nVendeur : Bonjour Madame. Je peux vous aider ?\nCliente : Monte Carlo ou Cantabil.\nVendeur : Quelle marque ?\nCliente : Bonjour. Je cherche un pull.\nVendeur : Vous aimez celui-là ?\nCliente : Oui, pour moi.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Dans un magasin de vêtements\n\nVendeur : Bonjour Madame. Je peux vous aider ?\nCliente : Bonjour. Je cherche un pull.\nVendeur : Pour vous ?\nCliente : Oui, pour moi.\nVendeur : Quelle marque ?\nCliente : Monte Carlo ou Cantabil.\nVendeur : Vous aimez celui-là ?\nCliente : Oui, mais je préfère un bleu.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Le vendeur salue et offre son aide.",
+      "marks": 1
+     },
+     {
+      "text": "La cliente dit qu'elle cherche un pull.",
+      "marks": 1
+     },
+     {
+      "text": "Le vendeur demande « Pour vous ? » et la cliente répond.",
+      "marks": 1
+     },
+     {
+      "text": "Le vendeur demande la marque et la cliente la donne.",
+      "marks": 1
+     },
+     {
+      "text": "Le vendeur montre le pull et la cliente précise sa préférence.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas respecter l'ordre logique des répliques.",
+    "Oublier la réponse « Oui, pour moi. ».",
+    "Confondre « Pour vous ? » et « Quelle marque ? »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q6",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Les articles",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 6,
+    "section": "SECTION C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Remplissez avec un article convenable :\n(un, à la, un, du, l', du, aux, le, des, les)\n\n(i) Connaissez-vous ______ océan ? Oui, ______ océan Atlantique.\n(ii) Vous avez ______ cours de français tous ______ jours ?\n(iii) Il va acheter ______ billets ______ gare.\n(iv) Victor revient ______ Japon pour aller ______ États-Unis.\n(v) Jean prend ______ café mais de temps en temps il préfère ______ thé.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Connaissez-vous **un** océan ? Oui, **l'**océan Atlantique. [indefinite article / elision]\n\n(ii) Vous avez **des** cours de français tous **les** jours ? [plural article / fixed expression]\n\n(iii) Il va acheter **des** billets **à la** gare. [plural article + preposition]\n\n(iv) Victor revient **du** Japon pour aller **aux** États-Unis. [country article + plural country]\n\n(v) Jean prend **du** café mais de temps en temps il préfère **le** thé. [partitive article / general article]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) un",
+      "marks": 0.5
+     },
+     {
+      "text": "(i) l'",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii) des",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii) les",
+      "marks": 0.5
+     },
+     {
+      "text": "(iii) des",
+      "marks": 0.5
+     },
+     {
+      "text": "(iii) à la",
+      "marks": 0.5
+     },
+     {
+      "text": "(iv) du",
+      "marks": 0.5
+     },
+     {
+      "text": "(iv) aux",
+      "marks": 0.5
+     },
+     {
+      "text": "(v) du",
+      "marks": 0.5
+     },
+     {
+      "text": "(v) le",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l'élision devant « océan ».",
+    "Confondre « du », « de la », « des » et « aux ».",
+    "Écrire « au Japon » au lieu de « du Japon »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-pronoms",
+   "inSyllabus": true,
+   "topic": "Les pronoms personnels (COD et accord du participe passé)",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 7,
+    "section": "SECTION C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Remplacez avec un pronom personnel convenable :\n(i) Ne mangez pas ce champignon ! (ne le mangez pas / ne mangez-le pas / ne pas le manger)\n(ii) Elle a lu mon article avec plaisir. (Elle m’a lu / Elle l’a lu / Elle l’a lue)\n(iii) Viens-tu de voir ce film avec tes amis ? (Le viens-tu... / Viens-tu de le voir / Viens-tu de voir)\n(iv) Mireille n’est jamais allée chez ses cousins en Italie. (chez eux / chez elles / chez leurs)\n(v) Elles n’ont jamais écouté cette chanson. (ne l’ont jamais écouté / elles n’ont jamais écoutée / elles ne l’ont jamais écoutée)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Ne **le** mangez pas ! [pronoun before negative imperative]\n\n(ii) Elle **l'**a lu avec plaisir. [COD replaces mon article]\n\n(iii) Viens-tu de **le** voir avec tes amis ? [pronoun before infinitive]\n\n(iv) Mireille n’est jamais allée chez **eux** en Italie. [pronoun after chez]\n\n(v) Elles ne **l'**ont jamais écoutée. [agreement of past participle with preceding COD]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) le",
+      "marks": 1
+     },
+     {
+      "text": "(ii) l'",
+      "marks": 1
+     },
+     {
+      "text": "(iii) le",
+      "marks": 1
+     },
+     {
+      "text": "(iv) eux",
+      "marks": 1
+     },
+     {
+      "text": "(v) l' ... écoutée",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre le pronom après le verbe à l'impératif négatif.",
+    "Oublier l'accord de « écoutée » avec le COD placé avant.",
+    "Choisir « chez leurs » au lieu de « chez eux »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Les temps : présent, plus-que-parfait, conditionnel et impératif",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 8,
+    "section": "SECTION C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez le verbe au temps convenable :\n(i) Ils (veulent / ont voulu / voulaient) sortir maintenant.\n(ii) Lorsque vous (aviez acheté / aurez acheté / auriez acheté) des cerises, votre mère a préparé des tartes.\n(iii) (Pouvez / Pourrez / Pourriez)-vous m'aider Monsieur La Roche ?\n(iv) (Vous asseyez / Asseyez-vous / Assieds-toi), s'il vous plaît !\n(v) Si les filles avaient pris le métro, elles n'(auront pas / auraient pas / ont pas) raté le début du film.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Ils **veulent** sortir maintenant. [present tense]\n\n(ii) Lorsque vous **aviez acheté** des cerises, votre mère a préparé des tartes. [completed action before a past action]\n\n(iii) **Pourriez**-vous m'aider, Monsieur La Roche ? [polite request]\n\n(iv) **Asseyez-vous**, s'il vous plaît ! [imperative for vous]\n\n(v) Si les filles avaient pris le métro, elles n'**auraient pas** raté le début du film. [conditional past after si + plus-que-parfait]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) veulent",
+      "marks": 1
+     },
+     {
+      "text": "(ii) aviez acheté",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Pourriez",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Asseyez-vous",
+      "marks": 1
+     },
+     {
+      "text": "(v) auraient pas",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur au lieu du plus-que-parfait après « lorsque ».",
+    "Utiliser « pouvez » au lieu de la forme polie « pourriez ».",
+    "Écrire « si les filles avaient pris... elles n'auront pas » au lieu du conditionnel."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q9",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Corriger les erreurs d'accord et de construction",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 9,
+    "section": "SECTION C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Corrigez les erreurs dans chaque phrase :\n(i) Le ciel êtes tout bleue.\n(ii) J'ai achetée une jolie table rond.\n(iii) Il est sorti la voiture de la garage.\n(iv) Je vois les bels oiseaux sur ce arbre.\n(v) Regarde le vieux acteur sympathique !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Le ciel **est** tout **bleu**. [agreement of subject and adjective]\n\n(ii) J'ai **acheté** une jolie table **ronde**. [past participle and adjective agreement]\n\n(iii) Il **a sorti** la voiture **du** garage. [transitive verb + contraction]\n\n(iv) Je vois les **beaux** oiseaux sur **cet** arbre. [adjective agreement / cet before vowel]\n\n(v) Regarde le **vieil** acteur sympathique ! [vieil before vowel]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) est / bleu",
+      "marks": 1
+     },
+     {
+      "text": "(ii) acheté / ronde",
+      "marks": 1
+     },
+     {
+      "text": "(iii) a sorti / du",
+      "marks": 1
+     },
+     {
+      "text": "(iv) beaux / cet",
+      "marks": 1
+     },
+     {
+      "text": "(v) vieil",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l'accord des adjectifs avec le nom.",
+    "Garder « est sorti » au lieu de « a sorti » avec un COD.",
+    "Ne pas utiliser « cet » devant un mot commençant par une voyelle."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Le discours direct et indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 10,
+    "section": "SECTION C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Transposer les phrases en style direct ou indirect :\n(i) Je lui dis de venir me chercher à la gare.\n(ii) « Que fais-tu ? » demande ma mère.\n(iii) Céline a dit qu’elle viendrait nous voir demain.\n(iv) Louis me demande pourquoi je nage.\n(v) « Levez-vous ! » nous dit le professeur.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Je lui dis : « Viens me chercher à la gare. » [imperative after « dire de »]\n\n(ii) Ma mère demande **ce que** je fais. [indirect question]\n\n(iii) Céline a dit : « Je viendrai vous voir demain. » [direct speech]\n\n(iv) Louis me demande : « Pourquoi nages-tu ? » [direct question]\n\n(v) Le professeur nous dit **de nous lever**. [imperative into indirect speech]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Viens me chercher à la gare",
+      "marks": 1
+     },
+     {
+      "text": "(ii) ce que je fais",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Je viendrai vous voir demain",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Pourquoi nages-tu ?",
+      "marks": 1
+     },
+     {
+      "text": "(v) de nous lever",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer le temps des verbes dans le discours indirect.",
+    "Oublier le passage de « que » à « ce que » dans la question indirecte.",
+    "Ne pas transformer l'impératif en « de + infinitif »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q11",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Les pronoms relatifs simples",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 11,
+    "section": "SECTION C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Remplissez avec un pronom relatif convenable :\n(qui / que / dont / où / qui)\n\n(i) J'ai visité la ville ______ tu as trouvé ton ami japonais.\n(ii) Tu peux prendre ce CD ______ je n'ai plus besoin.\n(iii) Achète les romans ______ te plaisent.\n(iv) Le pays ______ j'adore est le mien !\n(v) Viens voir cet oiseau ______ est si beau.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) J'ai visité la ville **où** tu as trouvé ton ami japonais. [place]\n\n(ii) Tu peux prendre ce CD **dont** je n'ai plus besoin. [de + noun]\n\n(iii) Achète les romans **qui** te plaisent. [subject]\n\n(iv) Le pays **que** j'adore est le mien ! [direct object]\n\n(v) Viens voir cet oiseau **qui** est si beau. [subject]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) où",
+      "marks": 1
+     },
+     {
+      "text": "(ii) dont",
+      "marks": 1
+     },
+     {
+      "text": "(iii) qui",
+      "marks": 1
+     },
+     {
+      "text": "(iv) que",
+      "marks": 1
+     },
+     {
+      "text": "(v) qui",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre qui et que.",
+    "Employer où au lieu de dont après « de ».",
+    "Oublier que « qui » remplace le sujet."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Civilisation française : institutions, médias et vie quotidienne",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 12,
+    "section": "SECTION D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Répondez à cinq des questions suivantes :\n(i) Quelles sont les unités de périphérique d’un ordinateur ?\n(ii) En France, quand vous allez chez le médecin, que fait-il ?\n(iii) Quelles sont les deux assemblées du parlement français ?\n(iv) Que comprenez-vous par « l’Eurostar » ?\n(v) Pourquoi va-t-on à l’ANPE en France ?\n(vi) Comment s’inscrit-on dans une bibliothèque en France ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Réponses possibles (il fallait en choisir cinq) :\n\n(i) Les unités périphériques d’un ordinateur sont le clavier, la souris, l’écran et l’imprimante.\n\n(ii) Quand on va chez le médecin en France, il nous examine et nous donne une ordonnance. (L.7)\n\n(iii) Les deux assemblées du parlement français sont l’Assemblée nationale et le Sénat. (L.10)\n\n(iv) L’Eurostar est un train rapide qui relie Paris à Londres sous la Manche.\n\n(v) On va à l’ANPE pour chercher du travail ou pour s’inscrire comme demandeur d’emploi. (L.3)\n\n(vi) On s’inscrit dans une bibliothèque en remplissant une fiche et en montrant une pièce d’identité. (L.4)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Les périphériques : clavier, souris, écran, imprimante",
+      "marks": 2
+     },
+     {
+      "text": "(ii) Il examine et donne une ordonnance",
+      "marks": 2
+     },
+     {
+      "text": "(iii) L’Assemblée nationale et le Sénat",
+      "marks": 2
+     },
+     {
+      "text": "(iv) Eurostar : train rapide Paris-Londres",
+      "marks": 2
+     },
+     {
+      "text": "(v) ANPE : chercher du travail / s’inscrire comme demandeur d’emploi",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre l’Assemblée nationale et le Sénat.",
+    "Dire que l’Eurostar est un avion ou une voiture.",
+    "Oublier que l’ANPE sert à chercher du travail."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q13",
+   "subjectId": "french",
+   "chapterId": "fr-l7",
+   "inSyllabus": true,
+   "topic": "Culture générale : auteurs et soins",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 13,
+    "section": "SECTION D"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Remplissez avec les mots convenables :\n(i) C’est ______ (Molière / Perrault / La Fontaine) qui a écrit le Petit Chaperon Rouge et Saint Exupéry a écrit ______ (Le Petit Prince / Le Malade Imaginaire / Paroles).\n(ii) Je vais chez le ______ si j’ai mal aux dents. (cardiologue / infirmier / dentiste)\n(iii) Je fais un ______ si je me blesse. (pommade / pansement / entorse)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) C’est **Perrault** qui a écrit le Petit Chaperon Rouge et Saint Exupéry a écrit **Le Petit Prince**.\n(ii) Je vais chez le **dentiste** si j’ai mal aux dents.\n(iii) Je fais un **pansement** si je me blesse.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Perrault",
+      "marks": 0.5
+     },
+     {
+      "text": "Le Petit Prince",
+      "marks": 0.5
+     },
+     {
+      "text": "dentiste",
+      "marks": 0.5
+     },
+     {
+      "text": "pansement",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir Molière ou La Fontaine au lieu de Perrault.",
+    "Confondre dentiste et cardiologue.",
+    "Écrire entorse au lieu de pansement."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2012-q14",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Associer des sigles et des mots français",
+   "source": {
+    "kind": "pyq",
+    "year": 2012,
+    "number": 14,
+    "section": "SECTION D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Reliez la colonne A avec la colonne B :\n\nA\n(i) Bateau-Mouche\n(ii) Carte Orange\n(iii) ARTE\n(iv) JDE\n(v) ANPE\n(vi) Renault\n\nB\n(a) Agence Nationale Pour Emploi\n(b) Magazine pour les jeunes\n(c) Randonnée sur la Seine\n(d) Voiture française\n(e) Titre de transport\n(f) Chaîne à la télévision",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Bateau-Mouche → **(c)** Randonnée sur la Seine\n(ii) Carte Orange → **(e)** Titre de transport\n(iii) ARTE → **(f)** Chaîne à la télévision\n(iv) JDE → **(b)** Magazine pour les jeunes\n(v) ANPE → **(a)** Agence nationale pour l'emploi\n(vi) Renault → **(d)** Voiture française",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Bateau-Mouche → Randonnée sur la Seine",
+      "marks": 0.5
+     },
+     {
+      "text": "Carte Orange → Titre de transport",
+      "marks": 0.5
+     },
+     {
+      "text": "ARTE → Chaîne à la télévision",
+      "marks": 0.5
+     },
+     {
+      "text": "JDE → Magazine pour les jeunes",
+      "marks": 0.5
+     },
+     {
+      "text": "ANPE → Agence nationale pour l'emploi",
+      "marks": 0.5
+     },
+     {
+      "text": "Renault → Voiture française",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre JDE et ARTE.",
+    "Oublier que Renault est une voiture française.",
+    "Relier ANPE à un autre service que l'emploi."
+   ],
+   "alternative": null
+  }
+ ]
+}

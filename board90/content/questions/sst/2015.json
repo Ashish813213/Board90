@@ -488,16 +488,28 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of syllabus.",
+   "modelAnswer": "The **Chhota Nagpur Plateau** has the maximum concentration of **iron and steel industries** because it provides all the basic requirements of this industry in one region. It is rich in **iron ore**, **coal**, **manganese**, **limestone** and **dolomite**, which are the main raw materials for steel production. It also has a good supply of **water** and **cheap power** from nearby coalfields and river basins. In addition, the region has **good transport facilities**, **labour** and an established industrial base, so industries developed here rapidly. Thus, this plateau is called the **“Ruhr of India”**.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus.",
-      "marks": 3
+      "text": "**Availability of raw materials** like **iron ore, coal, manganese, limestone and dolomite** in and around the plateau.",
+      "marks": 1
+     },
+     {
+      "text": "Availability of **cheap power** and **water supply** from nearby coalfields and river systems.",
+      "marks": 1
+     },
+     {
+      "text": "Favourable **transport network**, **labour supply** and long-established **industrial base/market** for industries.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing only that the region has many industries, without giving reasons.",
+    "Mentioning raw materials but missing key NCERT factors like **power**, **water** or **transport**.",
+    "Confusing the Chhota Nagpur Plateau with a specific city and giving unrelated points such as tourism or agriculture."
+   ],
    "alternative": null
   },
   {
@@ -563,16 +575,28 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of syllabus.",
+   "modelAnswer": "**Dynastic succession** means the practice in which political power and party leadership are handed over to the **family members** of existing leaders. It is one of the most serious challenges before political parties because:\n\n- It gives importance to **family lineage** instead of **merit**, commitment and experience.\n- It discourages **ordinary workers** and weakens **internal democracy**, as deserving leaders do not get equal opportunity to rise.\n- It makes parties look like **family-run organisations**, which reduces their credibility and creates resentment among the people.\n\nThus, dynastic succession harms the **democratic functioning** of political parties and weakens the political system.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus.",
-      "marks": 3
+      "text": "Defines dynastic succession as transfer of party leadership/power within a family or relatives of leaders.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that it promotes family lineage over merit and discourages deserving ordinary workers, weakening **internal democracy**.",
+      "marks": 1
+     },
+     {
+      "text": "States that it makes parties look family-controlled, reducing credibility/trust and harming democratic functioning.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing only the definition without explaining why it is a challenge.",
+    "Confusing dynastic succession with another issue like communalism, money power or coalition politics.",
+    "Giving unrelated examples without linking them to merit, internal democracy, or party credibility."
+   ],
    "alternative": null
   },
   {

@@ -829,11 +829,7 @@
     "modelAnswer": "Anne is intelligent, sensitive, honest and expressive. She is outspoken and does not hesitate to tell the truth, even when it causes trouble. She is witty and humorous, but also deeply thoughtful and self-aware. At times she is emotional and rebellious, especially in her relationship with her mother and other adults. Yet she is affectionate and eager to improve herself. Her diary shows that she is a lively, courageous and gifted girl with a strong mind and heart.\n\nOR\n\nMrs. Van Daan appears vain, quarrelsome and self-centered. She is often dissatisfied, complains frequently and creates tension in the hiding place. She is emotional and at times rude or tactless. Her behaviour shows little patience and maturity, though she can also be seen as a frightened woman struggling under pressure.",
     "markingPoints": [
      {
-      "text": "For Anne: gives personality traits with examples from the diary.",
-      "marks": 5
-     },
-     {
-      "text": "OR For Mrs. Van Daan: gives relevant character traits with evidence.",
+      "text": "Any one correct character sketch with relevant traits and evidence from the diary: Anne is intelligent, sensitive, honest and expressive. She is outspoken and does not hesitate to tell the truth, even when it causes trouble. She is witty and humorous, but also deeply thoughtful and self-aware. At times she is emotional and rebellious, yet she is affectionate and eager to improve herself. Her diary shows that she is a lively, courageous and gifted girl with a strong mind and heart. OR Mrs. Van Daan appears vain, quarrelsome and self-centered. She is often dissatisfied, complains frequently and creates tension in the hiding place. She is emotional and at times rude or tactless. Her behaviour shows little patience and maturity, though she can also be seen as a frightened woman struggling under pressure.",
       "marks": 5
      }
     ]
@@ -888,12 +884,24 @@
     "modelAnswer": "Alexander Graham Bell, as portrayed by Helen, was a brilliant, warm-hearted and helpful man. He was a great inventor with a scientific mind and a generous nature. He encouraged Helen, respected her abilities and treated her with kindness. He had a lively imagination and was deeply interested in communication and invention. Helen admired his wisdom, humanity and affectionate personality.\n\nOR\n\nHelen loved trees deeply. She was delighted by their beauty, shade and life-giving presence. She found comfort in their company and enjoyed being around them. She also felt sad when trees were cut, showing that she regarded them as living companions and symbols of peace and nature.",
     "markingPoints": [
      {
-      "text": "For Bell: describes his genius, kindness and helpful nature.",
-      "marks": 5
+      "text": "For Bell: describes him as a brilliant inventor with a scientific mind.",
+      "marks": 1
      },
      {
-      "text": "OR For trees: gives two clear examples showing Helen's love for them.",
-      "marks": 5
+      "text": "He was warm-hearted, helpful and generous in nature.",
+      "marks": 1
+     },
+     {
+      "text": "He encouraged Helen, respected her abilities and treated her with kindness.",
+      "marks": 1
+     },
+     {
+      "text": "He had a lively imagination and was deeply interested in communication and invention.",
+      "marks": 1
+     },
+     {
+      "text": "Helen admired his wisdom, humanity and affectionate personality.",
+      "marks": 1
      }
     ]
    }

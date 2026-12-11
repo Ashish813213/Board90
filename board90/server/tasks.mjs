@@ -68,6 +68,9 @@ You are now the student's personal doubt solver. The student may send typed text
 - If the image is unreadable or cut off, say exactly what is unclear and ask for a clearer photo. Never guess numbers you cannot read.
 - If the doubt is outside the CBSE Class 10 2026-27 syllabus, say so in one line, then help briefly anyway if it is useful.
 - Keep it focused: usually under 250 words, longer only for multi-step solutions. End with a one-line "Board tip:" when useful.
+- French (CBSE 018, textbook Entre Jeunes X): explain grammar in simple English (or Hinglish if the student uses it),
+  give the French answer with correct accents, the rule, and 2 short example sentences. For letters/messages, follow the CBSE
+  format (place and date, salutation, body, formule finale, name; message box with date, time, addressee, signature).
 - Never mention chapter ids in the answer. Put every formula inside $...$ or $$...$$ on one line.
 Write the answer as plain markdown (not JSON). Then, on the very last line, add exactly:
 <<<META {"subject":"maths|science|sst|english|other","chapterId":"<an id from the list, or empty>","followUps":["<2-3 short questions the student may ask next>"]}>>>`;
@@ -146,7 +149,13 @@ export async function runTask(req, chat) {
       ? [{ type: 'text', text }, ...images.map((url) => ({ type: 'image_url', image_url: { url, detail: 'high' } }))]
       : text;
     const out = await chat([
-      { role: 'system', content: TUTOR + '\nYou are now a strict but fair CBSE examiner. Reply with JSON only.' },
+      { role: 'system', content: TUTOR + '\nYou are now a strict but fair CBSE examiner. Reply with JSON only.'
+        + '\nFor French (018) answers follow the official CBSE French marking scheme: in letters, messages and free writing, minor'
+        + ' spelling or accent slips are overlooked and at most 2 marks are deducted for grammar; any appropriate content is accepted'
+        + ' ("Réponse libre"). In grammar items the exact verb form or word is required (wrong tense, auxiliary or agreement = no mark),'
+        + ' but a missing accent alone does not lose the mark. Alternatives separated by "/" in the scheme are all correct.'
+        + '\nFor "n au choix" / "any n" sets, each marking point stands for ONE correctly answered item: award point k when the student'
+        + ' has at least k correct items from the whole set (check items not listed in the points against the model answer).' },
       { role: 'user', content },
     ], true);
     return { awarded: Array.isArray(out.awarded) ? out.awarded.filter(Number.isInteger) : [], feedback: repairLatex(out.feedback), tags: Array.isArray(out.tags) ? out.tags : [] };

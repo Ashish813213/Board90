@@ -19,7 +19,7 @@ export function PrintPaper() {
   if (!paper && paperId.startsWith('pyq-')) {
     const [, sid, year] = paperId.split('-');
     const s = subjectById.get(sid);
-    if (s) paper = pyqPaper(s, Number(year), questions);
+    if (s) paper = pyqPaper(s, year, questions);
   }
   if (!paper) return <div className="page"><Empty>Paper not found.</Empty></div>;
   const subj = subjectById.get(paper.subjectId);

@@ -21,7 +21,7 @@ export interface MarkPoint { text: string; marks: number }
 export interface Alternative { stem: string; options: string[]; correctOption: number | null; modelAnswer: string; markingPoints: MarkPoint[] }
 export interface Question {
   id: string; subjectId: SubjectId; chapterId: string | null; inSyllabus: boolean; topic: string;
-  source: { kind: 'pyq' | 'sqp' | 'predicted' | 'custom'; year?: number; number?: number; section?: string };
+  source: { kind: 'pyq' | 'sqp' | 'predicted' | 'custom'; year?: number; session?: string; number?: number; part?: string; section?: string };
   type: QType; marks: number; difficulty: 1 | 2 | 3; competency: boolean;
   stem: string; options: string[] | null; correctOption: number | null; figure: string | null;
   modelAnswer: string; markingScheme: { points: MarkPoint[] }; commonMistakes: string[];
@@ -32,7 +32,7 @@ export interface Question {
 export type NoteKind = 'concept' | 'formula' | 'diagram' | 'mistakes' | 'pyq_hotlist' | 'last_night';
 export interface Note { chapterId: string; subjectId: SubjectId; sections: { kind: NoteKind; title: string; body: string }[] }
 
-export interface BlueprintSlot { types: QType[]; marks: number; count: number; note?: string }
+export interface BlueprintSlot { types: QType[]; marks: number; count: number; note?: string; chapters?: string[]; distinct?: boolean }
 export interface Blueprint {
   id: string; title: string; durationMin: number; totalMarks: number;
   sections: { label: string; title: string; guideMin: number; slots: BlueprintSlot[] }[];
@@ -87,7 +87,7 @@ export interface Settings {
   subjects: SubjectId[];
   dailyMinutes: { weekday: number; weekend: number };
   mathsLevel: 'standard' | 'basic';
-  secondLanguage: 'hindi' | 'sanskrit' | 'none';
+  secondLanguage: 'hindi' | 'sanskrit' | 'french' | 'none';
   parentPin: string | null;
   theme: 'system' | 'light' | 'dark';
   internalMarks: number;

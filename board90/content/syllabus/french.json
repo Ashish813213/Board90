@@ -1,0 +1,41 @@
+{
+ "subject": {
+  "id": "french",
+  "name": "French",
+  "code": "018",
+  "blueprintId": "french",
+  "internal": 20,
+  "units": [
+   { "name": "Compréhension (Reading)", "marks": 10 },
+   { "name": "Expression écrite (Writing)", "marks": 20 },
+   { "name": "Grammaire (Grammar)", "marks": 30 },
+   { "name": "Culture et civilisation (Entre Jeunes X)", "marks": 20 }
+  ],
+  "source": "CBSE French (018) Class X syllabus 2025-26 (cbseacademic.nic.in); the 2026-27 Sample Question Paper states the 2025-26 assessment scheme continues in 2026-27. Textbook: Entre Jeunes, Class X, lessons 2-8 and 10 (not 'Pour aller plus loin' / 'Je découvre')."
+ },
+ "chapters": [
+  { "id": "fr-reading", "subjectId": "french", "unit": "Compréhension (Reading)", "number": 1, "title": "Compréhension écrite (unseen passage with picture/data)", "weightage": 10.0, "inSyllabus": true },
+
+  { "id": "fr-letter", "subjectId": "french", "unit": "Expression écrite (Writing)", "number": 2, "title": "Lettre informelle (80 mots)", "weightage": 10.0, "inSyllabus": true },
+  { "id": "fr-short-writing", "subjectId": "french", "unit": "Expression écrite (Writing)", "number": 3, "title": "Compositions courtes: message, dialogue, texte à compléter", "weightage": 10.0, "inSyllabus": true },
+
+  { "id": "fr-g-verbes", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 4, "title": "Les verbes et les temps (compulsory)", "weightage": 5.0, "inSyllabus": true },
+  { "id": "fr-g-discours", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 5, "title": "Le discours direct et indirect", "weightage": 3.125, "inSyllabus": true },
+  { "id": "fr-g-question", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 6, "title": "Trouvez la question", "weightage": 3.125, "inSyllabus": true },
+  { "id": "fr-g-pronoms", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 7, "title": "Les pronoms personnels (COD, COI, toniques, y, en)", "weightage": 3.125, "inSyllabus": true },
+  { "id": "fr-g-negation", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 8, "title": "La négation", "weightage": 3.125, "inSyllabus": true },
+  { "id": "fr-g-relatifs", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 9, "title": "Les pronoms relatifs simples et composés", "weightage": 3.125, "inSyllabus": true },
+  { "id": "fr-g-possessifs", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 10, "title": "Les adjectifs et pronoms possessifs", "weightage": 3.125, "inSyllabus": true },
+  { "id": "fr-g-demonstratifs", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 11, "title": "Les adjectifs et pronoms démonstratifs", "weightage": 3.125, "inSyllabus": true },
+  { "id": "fr-g-subjonctif", "subjectId": "french", "unit": "Grammaire (Grammar)", "number": 12, "title": "Le subjonctif", "weightage": 3.125, "inSyllabus": true },
+
+  { "id": "fr-l2", "subjectId": "french", "unit": "Culture et civilisation (Entre Jeunes X)", "number": 13, "title": "L.2 Après le bac", "weightage": 2.5, "inSyllabus": true },
+  { "id": "fr-l3", "subjectId": "french", "unit": "Culture et civilisation (Entre Jeunes X)", "number": 14, "title": "L.3 Chercher du travail", "weightage": 2.5, "inSyllabus": true },
+  { "id": "fr-l4", "subjectId": "french", "unit": "Culture et civilisation (Entre Jeunes X)", "number": 15, "title": "L.4 Le plaisir de lire", "weightage": 2.5, "inSyllabus": true },
+  { "id": "fr-l5", "subjectId": "french", "unit": "Culture et civilisation (Entre Jeunes X)", "number": 16, "title": "L.5 Les médias", "weightage": 2.5, "inSyllabus": true },
+  { "id": "fr-l6", "subjectId": "french", "unit": "Culture et civilisation (Entre Jeunes X)", "number": 17, "title": "L.6 Chacun ses goûts", "weightage": 2.5, "inSyllabus": true },
+  { "id": "fr-l7", "subjectId": "french", "unit": "Culture et civilisation (Entre Jeunes X)", "number": 18, "title": "L.7 En pleine forme", "weightage": 2.5, "inSyllabus": true },
+  { "id": "fr-l8", "subjectId": "french", "unit": "Culture et civilisation (Entre Jeunes X)", "number": 19, "title": "L.8 L'environnement", "weightage": 2.5, "inSyllabus": true },
+  { "id": "fr-l10", "subjectId": "french", "unit": "Culture et civilisation (Entre Jeunes X)", "number": 20, "title": "L.10 Vive la République !", "weightage": 2.5, "inSyllabus": true }
+ ]
+}

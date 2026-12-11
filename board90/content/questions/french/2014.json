@@ -1,0 +1,897 @@
+{
+ "subjectId": "french",
+ "year": 2014,
+ "title": "CBSE Class 10 French (018) — Summative Assessment II (2014)",
+ "questions": [
+  {
+   "id": "french-2014-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite sur le Salon des Grands et l’acceptation de la taille",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 1,
+    "section": "Section A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez bien le texte et répondez aux questions qui suivent :\n\nDans la vie, vaut-il mieux être grand ou petit ?\n\nLe 5e « Salon des Grands » s’est déroulé le 1er et le 2 octobre 2013 à Paris. Quand on est grand, la vie est souvent plus compliquée ... À l’école aussi, la grande taille n’est pas toujours bien vécue. Dur d’être le plus grand de sa classe ! Une femme est grande à partir de 1,80 m ; un homme à partir de 1,90 m. Ils ont du mal à s’habiller, à se chausser, à s’asseoir au cinéma ou dans un avion ... Un salon leur est consacré pendant les deux jours à Paris, pour leur donner des infos pour vivre mieux avec leur grande taille. Un docteur nous donne des conseils.\n\nLe docteur Antoine Pelissolo, psychiatre dans un hôpital parisien, aide les jeunes à mieux accepter leur taille : Il faut se tourner vers les autres, sans se cacher, en faisant du sport par exemple. Au basket, la grande taille est un atout (« atout » : asset). Il faut aussi travailler sur la confiance en soi. Remplacez les pensées négatives par des pensées positives. Ce n’est pas le physique, c’est la personnalité, les qualités humaines. La taille, ce n’est pas un handicap !\n\n1.1 Choisissez la bonne réponse :\n(a) Une femme est grande à partir de __________.\n(i) 1,67 m\n(ii) 1,80 m\n(iii) 1,90 m\n(iv) 1,70 m\n\n(b) Les grands ont du mal à __________.\n(i) se tourner\n(ii) se coucher\n(iii) se chausser\n(iv) se brosser\n\n(c) Le docteur Antoine Pelissolo donne des __________ aux grands.\n(i) cadeaux\n(ii) infos\n(iii) exemples\n(iv) conseils\n\n(d) Il dit que ce n’est pas le physique, c’est __________ qui est important.\n(i) la personnalité\n(ii) le handicap\n(iii) la taille\n(iv) le basket\n\n1.2 Complétez les phrases avec les mots du texte :\n(a) Je cherche une chemise rose, mais je ne trouve pas la vraie __________.\n(handicap, taille, classe, dos)\n\n(b) Notre professeur a beaucoup de __________ en nous. Il est sûr que nous ferons très bien pendant les examens.\n(exemple, info, confiance, pensée)\n\n(c) Rumpa travaille très __________ du matin au soir pour gagner de l’argent. Elle est gentille.\n(dur, positive, taille, mal)\n\n(d) Le petit est très intelligent ! Il répond facilement aux questions bien __________.\n(grandes, négatives, positives, compliquées)\n\n1.3 Cherchez les contraires :\n(a) rarement : (grand ; mieux ; souvent)\n(b) simple : (compliquée, consacré, conseil)\n(c) jamais : (consacré, toujours, pensée)\n(d) s’habiller : (se tourner, se chausser, se déshabiller)\n\n1.4 Cherchez dans le texte la forme verbale de ces mots :\n(a) habit\n(b) chaussures\n(c) départ\n(d) travail",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "### 1.1\n(a) **1,80 m**\n\n(b) **se chausser**\n\n(c) **conseils**\n\n(d) **la personnalité**\n\n### 1.2\n(a) **taille**\n\n(b) **confiance**\n\n(c) **dur**\n\n(d) **compliquées**\n\n### 1.3\n(a) **souvent**\n\n(b) **compliquée**\n\n(c) **toujours**\n\n(d) **se déshabiller**\n\n### 1.4\n(a) **s’habiller**\n\n(b) **se chausser**\n\n(c) **s’est déroulé**\n\n(d) **travailler**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "1.1(a) Une femme est grande à partir de 1,80 m.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1(b) Les grands ont du mal à se chausser.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1(c) Le docteur Antoine Pelissolo donne des conseils aux grands.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.1(d) Ce n’est pas le physique, c’est la personnalité qui est importante.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.2(a) taille",
+      "marks": 1
+     },
+     {
+      "text": "1.2(b) confiance",
+      "marks": 1
+     },
+     {
+      "text": "1.2(c) dur",
+      "marks": 1
+     },
+     {
+      "text": "1.2(d) compliquées",
+      "marks": 1
+     },
+     {
+      "text": "1.3(a) souvent",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(b) compliquée",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(c) toujours",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(d) se déshabiller",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(a) s’habiller",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(b) se chausser",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(c) s’est déroulé / se dérouler",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(d) travailler",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre 1,80 m avec 1,90 m dans la question 1.1(a).",
+    "Écrire se tourner ou se coucher au lieu de se chausser.",
+    "Oublier que la forme attendue à 1.4(c) vient du verbe se dérouler."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : système politique indien / conseils de conduite",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 2,
+    "section": "Section B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une lettre d’environ 80 mots :\n(a) à votre correspondant français décrivant le système politique indien.\nOU\n(b) pour conseiller votre ami/amie qui vient de recevoir son permis de conduire.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 décembre 2026\n\nCher Pierre,\n\nJe t’écris pour te parler du système politique indien. L’Inde est une république démocratique et fédérale. Le président est le chef de l’État et le Premier ministre dirige le gouvernement. Notre Parlement a deux chambres : le Lok Sabha et le Rajya Sabha. Les citoyens élisent leurs représentants au suffrage universel. La Constitution protège nos droits fondamentaux et nos libertés.\n\nJ’espère que ces informations te donneront une bonne idée de mon pays. Écris-moi bientôt pour me parler de la politique en France.\n\nAmitiés,\nRahul\n\n**Idées pour l’autre sujet :**\n- Féliciter l’ami(e) pour le permis de conduire.\n- Conseiller de respecter le code de la route et de conduire prudemment.\n- Parler de la ceinture de sécurité, des papiers et de l’attention au volant.\n- Mentionner qu’il faut éviter le téléphone et la vitesse.\n\n**Mots utiles** : république, Parlement, Premier ministre, Constitution, suffrage universel, droits fondamentaux.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature",
+      "marks": 2
+     },
+     {
+      "text": "Idées : système politique indien correctement expliqué avec président, Premier ministre, Parlement et élections",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le format de la lettre : lieu, date, salutation et signature.",
+    "Parler seulement du président sans mentionner le Premier ministre et le Parlement.",
+    "Faire une lettre trop courte ou hors sujet."
+   ],
+   "alternative": {
+    "stem": "pour conseiller votre ami/amie qui vient de recevoir son permis de conduire.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "New Delhi, le 12 décembre 2026\n\nCher Amit,\n\nFélicitations pour ton permis de conduire ! Conduis prudemment et respecte toujours le code de la route. Attache ta ceinture, garde tes papiers avec toi et ne téléphone pas au volant. Commence par des routes calmes pour gagner de l’assurance. Sois patient, attentif et prudent.\n\nJe suis sûr que tu deviendras un très bon conducteur.\n\nAmitiés,\nRahul",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature",
+      "marks": 2
+     },
+     {
+      "text": "Conseils de conduite pertinents et bien développés",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2014-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Dialogue à rétablir : demande de visa",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 3,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Rétablissez en ordre le dialogue suivant :\n\nLaurent : D’accord. Et puis je dois aller au Consulat avec mes papiers ?\nLe responsable : Bonjour ! D’abord, vous devez remplir un formulaire.\nLaurent : Très bien ! Je vous remercie !\nLaurent : Bonjour monsieur ! Je voudrais avoir un visa pour aller en France.\nLe responsable : Oui. Vous devez déposer votre dossier au responsable de la section. Ce dossier doit être complet.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. Laurent : Bonjour monsieur ! Je voudrais avoir un visa pour aller en France.\n\n2. Le responsable : Bonjour ! D’abord, vous devez remplir un formulaire.\n\n3. Laurent : D’accord. Et puis je dois aller au Consulat avec mes papiers ?\n\n4. Le responsable : Oui. Vous devez déposer votre dossier au responsable de la section. Ce dossier doit être complet.\n\n5. Laurent : Très bien ! Je vous remercie !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Première réplique de Laurent correctement placée",
+      "marks": 1
+     },
+     {
+      "text": "Réponse du responsable sur le formulaire correctement placée",
+      "marks": 1
+     },
+     {
+      "text": "Question de Laurent sur le Consulat correctement placée",
+      "marks": 1
+     },
+     {
+      "text": "Réponse du responsable sur le dossier complet correctement placée",
+      "marks": 1
+     },
+     {
+      "text": "Dernière réplique de Laurent correctement placée",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Commencer par la réponse du responsable au lieu du salut de Laurent.",
+    "Oublier la phrase sur le formulaire ou sur le dossier complet.",
+    "Ne pas garder le ton poli du dialogue."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q4",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message d’excuse / recette d’un dessert",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 4,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Votre ami/amie vous a invité pour son anniversaire. Vous ne pouvez pas y aller. Laissez-lui un message d’environ 30 mots en vous excusant.\nOU\n(b) Donnez la recette de votre dessert favori. (d’environ 30 mots)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\nDate : 12 décembre 2026\nHeure : 18 h 30\nÀ : Mon ami(e)\n\nMessage :\nJe suis désolé de ne pas pouvoir venir à ton anniversaire. J’ai un devoir urgent et mes parents m’attendent. Passe une très belle fête !\n\nSignature : Anil\n\n(b)\nPour mon dessert favori, je prépare une salade de fruits. Je coupe des pommes, des bananes et des oranges, j’ajoute du yaourt et un peu de miel, puis je sers bien frais.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format du message : date, heure, destinataire, encadré et signature",
+      "marks": 2
+     },
+     {
+      "text": "Contenu du message : excuse claire, raison et souhaits pour l’anniversaire",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, l’heure, le destinataire ou la signature dans le message.",
+    "Ne pas s’excuser clairement de son absence.",
+    "Pour la recette, écrire seulement la liste des ingrédients sans les étapes."
+   ],
+   "alternative": {
+    "stem": "Donnez la recette de votre dessert favori. (d’environ 30 mots)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Pour mon dessert favori, je prends des fruits frais, du yaourt, du sucre et un peu de crème. Je coupe les fruits, je les mélange, puis je sers le tout bien frais.",
+    "markingPoints": [
+     {
+      "text": "Ingrédients clairement donnés",
+      "marks": 2
+     },
+     {
+      "text": "Étapes de préparation claires et logiques",
+      "marks": 2
+     },
+     {
+      "text": "Langue correcte et présentation soignée",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2014-q5",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Le 14 juillet et la Révolution française",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 5,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Complétez le texte à l’aide des mots/expressions donnés ci-dessous :\n(prison, prise, naissance, nationale, Révolution)\n\nLe Quatorze Juillet, la fête ______ française, commémore la prise de la Bastille, qui a eu lieu le 14 juillet 1789 et a marqué le début de la ______ Française. La Bastille était une ______ et un symbole du pouvoir absolu de l’Ancien Régime de Louis XVI. Sa ______ par le peuple a montré que le pouvoir du roi n’était plus absolu. Elle a marqué la fin de la monarchie et la ______ de la Nation souveraine et, finalement, de celle de la Première République, en 1792.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Le Quatorze Juillet, la fête **nationale** française, commémore la prise de la Bastille, qui a eu lieu le 14 juillet 1789 et a marqué le début de la **Révolution** Française. La Bastille était une **prison** et un symbole du pouvoir absolu de l’Ancien Régime de Louis XVI. Sa **prise** par le peuple a montré que le pouvoir du roi n’était plus absolu. Elle a marqué la fin de la monarchie et la **naissance** de la Nation souveraine et, finalement, de celle de la Première République, en 1792.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "fête nationale",
+      "marks": 1
+     },
+     {
+      "text": "Révolution",
+      "marks": 1
+     },
+     {
+      "text": "prison",
+      "marks": 1
+     },
+     {
+      "text": "prise",
+      "marks": 1
+     },
+     {
+      "text": "naissance",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire national au lieu de nationale.",
+    "Confondre prise et prison.",
+    "Oublier la majuscule de Révolution dans la tournure donnée."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Les pronoms relatifs simples et composés",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 6,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Reliez les phrases en utilisant les pronoms relatifs : (que, laquelle, auquel, duquel, dont)\n(a) Je vous présente Marianne. Nous irons en Allemagne avec elle.\n(b) Regardez ce joli jardin. Il y a de beaux palmiers autour du jardin.\n(c) Rohini va au concert avec son amie. Le père de son amie est musicien.\n(d) L’employé est malade. M. Dubois vient de lui donner le dossier.\n(e) Les photos sont jolies. Je les montrerai demain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Je vous présente Marianne, **avec laquelle** nous irons en Allemagne.\n\n(b) Regardez ce joli jardin, autour **duquel** il y a de beaux palmiers.\n\n(c) Rohini va au concert avec son amie, **dont** le père est musicien.\n\n(d) L’employé **auquel** M. Dubois vient de donner le dossier est malade.\n\n(e) Les photos **que** je montrerai demain sont jolies.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) avec laquelle",
+      "marks": 1
+     },
+     {
+      "text": "(b) duquel",
+      "marks": 1
+     },
+     {
+      "text": "(c) dont",
+      "marks": 1
+     },
+     {
+      "text": "(d) auquel",
+      "marks": 1
+     },
+     {
+      "text": "(e) que",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer que après une préposition au lieu de avec laquelle, duquel ou auquel.",
+    "Oublier l’accord avec laquelle pour Marianne.",
+    "Confondre dont avec lequel."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-pronoms",
+   "inSyllabus": true,
+   "topic": "Correction de texte : verbes, pronoms et accords",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 7,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Corrigez les fautes et récrivez :\n\nRewathi va fété son anniversaire la semaine prochaine. Elle a déjà envoyé les cartes d’invitation à leurs amis. Elle a écrit une bonne lettre à ses grands-parents pour leur inviter. Maintenant il y a beaucoup des choses à organiser : le menu, la décoration, la musique ....... Quel joie !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Rewathi va **fêter** son anniversaire la semaine prochaine. Elle a déjà envoyé les cartes d’invitation à **ses** amis. Elle a écrit une bonne lettre à ses grands-parents pour **les** inviter. Maintenant, il y a beaucoup **de** choses à organiser : le menu, la décoration, la musique... **Quelle** joie !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "fêter",
+      "marks": 1
+     },
+     {
+      "text": "ses",
+      "marks": 1
+     },
+     {
+      "text": "les",
+      "marks": 1
+     },
+     {
+      "text": "de",
+      "marks": 1
+     },
+     {
+      "text": "Quelle",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Laisser leurs amis au lieu de ses amis.",
+    "Écrire leur inviter au lieu de les inviter.",
+    "Oublier Quelle joie ! avec l’accord féminin."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Former des questions",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 8,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Formez les questions pour les réponses suivantes :\n(a) Je me coucherai jusqu’à midi.\n(b) Si, Jeanne est toujours en retard.\n(c) Il y a plus de 500 livres dans la bibliothèque.\n(d) La peinture est magnifique !\n(e) Ce joli tableau est en tissu.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Jusqu’à quelle heure** te coucheras-tu ?\n\n(b) Jeanne n’est-elle pas toujours en retard ?\n\n(c) **Combien de livres** y a-t-il dans la bibliothèque ?\n\n(d) **Comment** est la peinture ?\n\n(e) **De quoi** est fait ce joli tableau ?",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Jusqu’à quelle heure te coucheras-tu ?",
+      "marks": 1
+     },
+     {
+      "text": "(b) Jeanne n’est-elle pas toujours en retard ?",
+      "marks": 1
+     },
+     {
+      "text": "(c) Combien de livres y a-t-il dans la bibliothèque ?",
+      "marks": 1
+     },
+     {
+      "text": "(d) Comment est la peinture ?",
+      "marks": 1
+     },
+     {
+      "text": "(e) De quoi est fait ce joli tableau ?",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer une question trop vague au lieu d’un mot interrogatif précis.",
+    "Oublier l’inversion ou le tiret dans la question.",
+    "Utiliser y a-t-il mal placé ou oublier le pronom y."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Discours direct et indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 9,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez au discours direct ou indirect selon le cas :\n(a) Maman nous conseille de ne pas sortir de la maison car il pleut.\n(b) Je demande à Alex s’il a bien préparé pour les examens d’aujourd’hui.\n(c) « Que ferez-vous pour combattre la pollution ? » La directrice nous demande.\n(d) Les parents de Stéphane la conseillent, « Sois sage et occupe-toi de ta sœur ! »\n(e) Gérard demande à ses amis, « Allons-nous au cinéma ce soir ? »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Maman nous conseille : **« Ne sortez pas de la maison car il pleut. »**\n\n(b) Je demande à Alex : **« As-tu bien préparé pour les examens d’aujourd’hui ? »**\n\n(c) La directrice nous demande **ce que nous ferons pour combattre la pollution**.\n\n(d) Les parents de Stéphane lui conseillent **d’être sage et de s’occuper de sa sœur**.\n\n(e) Gérard demande à ses amis **s’ils vont au cinéma ce soir**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Conversion correcte en discours direct",
+      "marks": 1
+     },
+     {
+      "text": "(b) Conversion correcte en discours direct",
+      "marks": 1
+     },
+     {
+      "text": "(c) ce que nous ferons pour combattre la pollution",
+      "marks": 1
+     },
+     {
+      "text": "(d) d’être sage et de s’occuper de sa sœur",
+      "marks": 1
+     },
+     {
+      "text": "(e) s’ils vont au cinéma ce soir",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer le temps verbal quand le verbe introducteur est au présent.",
+    "Oublier la transformation des pronoms dans le discours indirect.",
+    "Confondre une question directe avec une proposition indirecte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjugaison : participes, conditionnel et futur antérieur",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 10,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Complétez en mettant les verbes aux temps convenables :\n(a) Loulou a eu des larmes aux yeux ______ (en recevant, recevant, reçoivent, reçoit) la bonne nouvelle.\n(b) Il ______ (ferait, faisait, aura fait, aurait fait) un tour du monde s’il avait été riche.\n(c) Demain dès que leur mère ______ (était sortie, sortira, serait sortie, sera sortie), elles ______ (se mettront, se sont mises, se mettraient, se sont mis) à téléphoner aux amis.\n(d) La directrice a aperçu les élèves ______ (dansaient, en dansant, dansant, dansent) dans la classe.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Loulou a eu des larmes aux yeux **en recevant** la bonne nouvelle.\n\n(b) Il **aurait fait** un tour du monde s’il avait été riche.\n\n(c) Demain dès que leur mère **sera sortie**, elles **se mettront** à téléphoner aux amis.\n\n(d) La directrice a aperçu les élèves **dansant** dans la classe.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) en recevant",
+      "marks": 1
+     },
+     {
+      "text": "(b) aurait fait",
+      "marks": 1
+     },
+     {
+      "text": "(c) sera sortie",
+      "marks": 1
+     },
+     {
+      "text": "(c) se mettront",
+      "marks": 1
+     },
+     {
+      "text": "(d) dansant",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer recevoir ou recevant sans en.",
+    "Choisir faisait au lieu de aurait fait dans la phrase conditionnelle.",
+    "Oublier le futur antérieur après dès que."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q11",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Le subjonctif",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 11,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Remplissez les tirets avec les bonnes réponses :\n(a) Il faut que tu ______ (ailles, aille, vas, iras) à l’école et ______ (fais, feras, fasses, fasse) bien tes études.\n(b) Je voudrais que vous ______ (prendrez, preniez, prenez, prenez) vos repas lentement.\n(c) C’est nécessaire que je ______ (finisse, finis, finirai, finisses) mon travail tout de suite.\n(d) Il est important que tout le monde ______ (soient, est, seront, soit) attentif pendant le discours.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Il faut que tu **ailles** à l’école et **fasses** bien tes études.\n\n(b) Je voudrais que vous **preniez** vos repas lentement.\n\n(c) C’est nécessaire que je **finisse** mon travail tout de suite.\n\n(d) Il est important que tout le monde **soit** attentif pendant le discours.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) ailles",
+      "marks": 1
+     },
+     {
+      "text": "(a) fasses",
+      "marks": 1
+     },
+     {
+      "text": "(b) preniez",
+      "marks": 1
+     },
+     {
+      "text": "(c) finisse",
+      "marks": 1
+     },
+     {
+      "text": "(d) soit",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre l’indicatif après il faut que ou je voudrais que.",
+    "Choisir prenez au lieu de preniez.",
+    "Oublier que tout le monde prend le singulier ici."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q12",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Retrouver les phrases",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 12,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Retrouvez les phrases :\n(a) ce / découvrir / nous / dois / pays / visiter / tu / pour.\n(b) me / me / je / suis / en / blessée / promenant.\n(c) avant / te / le / manger / ne / de / couche / dîner / pas.\n(d) les / pendant / il / soyez / que / calmes / faut / examens / vous.\n(e) de / dictionnaire / puis / votre / -je / servir / me ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Pour découvrir ce pays, tu dois nous visiter.**\n\n(b) **Je me suis blessée en me promenant.**\n\n(c) **Ne te couche pas avant de manger le dîner.**\n\n(d) **Il faut que vous soyez calmes pendant les examens.**\n\n(e) **Puis-je me servir de votre dictionnaire ?**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Pour découvrir ce pays, tu dois nous visiter.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Je me suis blessée en me promenant.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Ne te couche pas avant de manger le dîner.",
+      "marks": 1
+     },
+     {
+      "text": "(d) Il faut que vous soyez calmes pendant les examens.",
+      "marks": 1
+     },
+     {
+      "text": "(e) Puis-je me servir de votre dictionnaire ?",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la place du pronom réfléchi dans la phrase.",
+    "Mal placer la négation ne...pas.",
+    "Ne pas utiliser le subjonctif dans il faut que vous soyez."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q13",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Culture et civilisation : bibliothèque, médias, sigles et patrimoine français",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 13,
+    "section": "Section D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Répondez à cinq des questions suivantes :\n(a) De quoi a-t-on besoin pour s’inscrire à la bibliothèque ?\n(b) Qu’est-ce que c’est « zapper » ? Nommez deux chaînes françaises.\n(c) Qu’est-ce que c’est le « Panchatantra » ?\n(d) À quoi sert le Minitel ?\n(e) Que comprenez-vous par « ANPE » et « TGV » ?\n(f) Que connaissez-vous des Bateaux-Mouches ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Pour s’inscrire à la bibliothèque, il faut remplir une fiche d’inscription et présenter une carte d’identité avec une photo.\n\n(b) Zapper, c’est changer rapidement de chaîne à la télévision. Deux chaînes françaises sont TF1 et France 2.\n\n(c) Le Panchatantra est un recueil de fables indiennes, souvent morales et instructives.\n\n(d) Le Minitel sert à consulter des informations, à communiquer et à faire des réservations à distance.\n\n(e) ANPE signifie Agence nationale pour l’emploi et TGV signifie Train à grande vitesse.\n\n(f) Les Bateaux-Mouches sont des bateaux touristiques qui font des promenades sur la Seine à Paris.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Réponses correctes et formulées pour cinq questions parmi les six.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre ANPE et TGV ou donner une expansion incomplète.",
+    "Dire que zapper signifie regarder la télévision sans changer de chaîne.",
+    "Oublier que les Bateaux-Mouches sont des bateaux touristiques sur la Seine."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q14",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Associations de vocabulaire culturel",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 14,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Reliez les colonnes A et B et réécrivez :\n\nColonne A\n(a) La télécarte\n(b) Bic\n(c) L’Assemblée Nationale\n(d) Secrétaire\n(e) Formation\n(f) Le Monde\n\nColonne B\n(1) Les Députés\n(2) sert à téléphoner\n(3) Curriculum Vitae\n(4) bureau\n(5) journal\n(6) ranger les dossiers",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) La télécarte — **sert à téléphoner**\n\n(b) Bic — **bureau**\n\n(c) L’Assemblée Nationale — **Les Députés**\n\n(d) Secrétaire — **ranger les dossiers**\n\n(e) Formation — **Curriculum Vitae**\n\n(f) Le Monde — **journal**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) La télécarte — sert à téléphoner",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) Bic — bureau",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) L’Assemblée Nationale — Les Députés",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) Secrétaire — ranger les dossiers",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) Formation — Curriculum Vitae",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) Le Monde — journal",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre Formation avec bureau au lieu de Curriculum Vitae.",
+    "Oublier que La télécarte sert à téléphoner.",
+    "Associer Le Monde à un autre mot que journal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q15",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Compléter des faits de culture générale",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 15,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complétez :\n(a) Il y a des ______ à Ajantha. (caves, grottes, stations, montagnes)\n(b) Un ______ paraît tous les jours. (hebdomadaire, mensuel, quotidien, rubrique)\n(c) ______ est un moyen de paiement. (Carte Orange, Carte Visa, Carte Rouge, Carte Coupe-file)\n(d) Alexandre Dumas est l’auteur de « ______ ». (Les Trois Mousquetaires, Le Renard et Les Raisins, Le Petit Prince, Le Malade Imaginaire)\n(e) ______ est une petite voiture française. (Renault Megane Coupe, Ambassador, Skoda, Concorde)\n(f) Dans une petite annonce, « J.F. » veut dire ________. (jeune femme, jolie fille, jolie femme, joyeuse fête)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **grottes**\n\n(b) **quotidien**\n\n(c) **Carte Visa**\n\n(d) **Les Trois Mousquetaires**\n\n(e) **Renault Mégane Coupé**\n\n(f) **jeune femme**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) grottes",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) quotidien",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) Carte Visa",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) Les Trois Mousquetaires",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) Renault Mégane Coupé",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) jeune femme",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir hebdomadaire au lieu de quotidien.",
+    "Prendre Carte Orange au lieu de Carte Visa.",
+    "Écrire Le Petit Prince au lieu de Les Trois Mousquetaires."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2014-q16",
+   "subjectId": "french",
+   "chapterId": "fr-l7",
+   "inSyllabus": true,
+   "topic": "Vrai/Faux : règles de vie, santé et sécurité",
+   "source": {
+    "kind": "pyq",
+    "year": 2014,
+    "number": 16,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Dites Vrai ou Faux :\n(a) Il ne faut pas gaspiller le gaz.\n(b) « Fumer », c’est très bon pour la santé.\n(c) On doit être gentil avec les camarades de classe.\n(d) Il est interdit de klaxonner devant un hôpital.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Vrai**\n\n(b) **Faux**\n\n(c) **Vrai**\n\n(d) **Vrai**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Vrai",
+      "marks": 1
+     },
+     {
+      "text": "(b) Faux",
+      "marks": 1
+     },
+     {
+      "text": "(c) Vrai",
+      "marks": 1
+     },
+     {
+      "text": "(d) Vrai",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Penser que fumer est bon pour la santé.",
+    "Oublier que klaxonner devant un hôpital est interdit.",
+    "Confondre une règle de courtoisie avec une affirmation fausse."
+   ],
+   "alternative": null
+  }
+ ]
+}

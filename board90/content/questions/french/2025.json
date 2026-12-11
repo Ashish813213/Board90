@@ -1,0 +1,722 @@
+{
+ "subjectId": "french",
+ "year": 2025,
+ "title": "CBSE French (018) — Set 4 — Q.P. Code 20 — Secondary School Examination 2025",
+ "statedQuestionCount": 12,
+ "statedMaxMarks": 80,
+ "officialScheme": "MS_board_2025.pdf",
+ "questions": [
+  {
+   "id": "french-2025-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : infographie et texte sur la génération Z et les jeux vidéo",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 1,
+    "section": "Section A — Compréhension"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Regardez l’image, et lisez le texte suivant :\n\n- (a) Répondez aux questions suivantes (2 au choix) :\n  - (i) Selon l’image, quel pourcentage des joueurs jouent régulièrement aux jeux vidéo ?\n  - (ii) Quelles sont les raisons pour la popularité des jeux vidéo ?\n  - (iii) Comment savez-vous que le nombre de maisons utilisant des équipements techniques a augmenté depuis les cinq dernières années ?\n- (b) Dites vrai ou faux :\n  - (iv) Selon l’image, 29% de jeunes jouent rarement aux jeux vidéo.\n  - (v) Les jeux vidéo sont devenus populaires pendant quelques ans.\n  - (vi) Les jeux gratuits avec des achats réduisent la popularité des jeux vidéo.\n  - (vii) Selon une étude en 2021, les équipements ont doublé dans les ménages français.\n  - (viii) Les gens en retraite s’amusent en jouant aux jeux vidéo.\n  - (ix) D’après l’enquête Pratique, beaucoup plus de Français ont joué aux jeux vidéo en 2020 qu’en 1997.\n- (c) Trouvez dans le texte (3 au choix) :\n  - (x) Le contraire de « moins ».\n  - (xi) La forme nominale de « Progresser ».\n  - (xii) Le synonyme de « par exemple ».\n  - (xiii) Un mot pour parler de quelque chose qui se fait chaque jour.\n  - (xiv) Un pronom relatif.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Infographie verticale intitulée « La génération Z (15-24 ans) et le jeu vidéo ». En haut : 7,1 millions de joueurs. À gauche : 93 % des 15-24 ans jouent aux jeux vidéo. Au centre : âge moyen 21 ans. À droite : 19 % des joueurs de jeux vidéo ont 15-24 ans. En bas, cercle « Fréquence de la pratique du jeu vidéo » avec 29 % jouent plusieurs fois par jour, 27 % jouent tous les jours ou presque, 25 % jouent régulièrement (1 ou 2 fois par semaine), 10 % jouent moins souvent, 9 % jouent de temps en temps (1 à 3 fois par mois).",
+   "modelAnswer": "(a)\n\n(i) Selon l’image, **25 %** des joueurs jouent régulièrement aux jeux vidéo.\n\nPour les candidats malvoyants : **Pac-Man** et **Space Invaders**.\n\n(ii) Les jeux vidéo sont populaires grâce à la notoriété de titres célèbres entrés dans la culture populaire et à la démocratisation de certains équipements comme les téléphones portables et les ordinateurs. Les jeux gratuits avec des achats dans le jeu contribuent aussi au développement de la pratique.\n\n(iii) On le sait parce que, selon une étude de l’Insee de février 2021, le taux d’équipement des ménages français en ordinateurs a doublé en 15 ans. En 2019, 96 % des ménages possédaient un téléphone portable et 83 % un ordinateur.\n\n(b)\n\n(iv) **Faux** — l’image indique 29 % qui jouent plusieurs fois par jour, pas rarement.\n\n(v) **Vrai** — le texte montre une diffusion en quelques décennies et une progression continue.\n\n(vi) **Faux** — au contraire, les jeux gratuits avec achats contribuent au développement de la pratique.\n\n(vii) **Vrai** — le texte dit que le taux d’équipement des ménages français en ordinateurs a doublé en 15 ans.\n\n(viii) **Vrai** — le texte dit qu’on compte 19 % de retraités parmi les joueurs français.\n\n(ix) **Vrai** — le texte précise 53 % en 2020 contre 19 % en 1997.\n\n(c)\n\n(x) **plus**\n\n(xi) **une progression**\n\n(xii) **comme**\n\n(xiii) **quotidiennement** / **tous les jours**\n\n(xiv) **qui**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Répondre correctement à deux sous-questions en s’appuyant sur l’image et le texte.",
+      "marks": 4
+     },
+     {
+      "text": "(b) Donner les six réponses vrai/faux exactes.",
+      "marks": 3
+     },
+     {
+      "text": "(c) Trouver correctement trois mots ou expressions du texte.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre 25 % avec 29 % dans l’infographie.",
+    "Répondre à partir du texte alors que la question demande l’image, ou inversement.",
+    "Oublier d’écrire Vrai/Faux de façon nette ou donner un mot qui n’est pas exactement dans le texte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2025-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : ami malade / loisirs préférés / système politique français",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 2,
+    "section": "Section B — Expression écrite"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez UNE lettre de 80 mots :\n- (a) à votre ami(e) qui est tombé(e) malade. Dites-lui ce qu’il/elle doit faire pour se rétablir.\n- OU (b) à votre correspondant(e) français(e) décrivant vos loisirs préférés.\n- OU (c) Décrivez le système politique français à votre cousin(e) indien(ne) à Puducherry.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Pondichéry, le 12 décembre 2026\n\nCher ami,\n\nJ’ai appris que tu es malade et je suis vraiment désolé(e). Repose-toi bien et reste au lit quelques jours. Bois beaucoup d’eau, prends les médicaments prescrits par le médecin et mange léger. Évite les sorties, le téléphone et l’ordinateur afin de récupérer vite. Si la fièvre continue, demande à tes parents de t’emmener chez le docteur.\n\nJe te souhaite un prompt rétablissement. Écris-moi dès que tu te sentiras mieux.\n\nAmitiés,\nAnanya\n\nIdées pour les autres sujets :\n- Loisirs préférés : le sport, la lecture, la musique, la cuisine.\n- Système politique français : le président, le Premier ministre, le Parlement, les élections.\n- Comparer ses loisirs avec ceux de son correspondant.\n- Expliquer le rôle de la République en France.\n\nMots utiles : se reposer, récupérer, prendre des médicaments, boire beaucoup d’eau, manger léger, prompt rétablissement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le lieu, la date ou la formule finale.",
+    "Écrire une lettre trop formelle ou ne pas répondre au sujet choisi.",
+    "Ne pas traiter tous les points demandés ou dépasser largement sans cohérence."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2025-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Message, texte à compléter et dialogue remis en ordre",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 3,
+    "section": "Section B — Expression écrite"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Faites DEUX des questions suivantes :\n- (a) Écrivez un message : Vous voulez inviter vos amis à une soirée pour fêter la victoire de l’équipe indienne dans la Coupe du Monde de T20. Rédigez le message à vos amis. (35–40 mots)\n- (b) Complétez le texte en choisissant le mot convenable donné ci-dessous et récrivez : (professionnelle / passées / longtemps / plaisir / construire / continuation / endroit)\n- (c) Mettez le dialogue en bon ordre et récrivez.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Message\n\n```text\nDate : 29 juin 2025\nHeure : 18 h\nÀ : Mes amis\n\nChers amis,\nVenez chez moi samedi à 19 h pour fêter la victoire de l’équipe indienne dans la Coupe du Monde de T20. Nous regarderons le match, écouterons de la musique et partagerons un gâteau.\nAmitiés,\nRohan\n```\n\n(b) Texte complété\n\nBonjour à toutes et à tous.\nC’est mon dernier jour parmi vous après 8 belles années **passées** dans notre entreprise.\nJe voulais tout simplement vous dire que c’était un très grand **plaisir** de travailler avec vous.\nC’était une expérience très riche que je garderai **longtemps** en mémoire.\nUne page se tourne mais cette étape de ma vie **professionnelle** restera toujours comme une très belle période de ma vie.\nUn grand merci à vous !\nBonne **continuation** à tous et meilleurs vœux de bonheur à chacun !\n\n(c) Dialogue remis en ordre\n\nGreg : Alors voici ta nouvelle chambre !\nNao : Qu’elle est grande !\nGreg : Oui, mais le lit est petit. Je suis désolé.\nNao : Ne t’inquiète pas ! Il y a un bureau qui me plaît.\nGreg : Oui, un bureau avec des tiroirs pour tes cahiers.\nNao : Il y a aussi une armoire où je peux mettre mes vêtements.\nGreg : Et un fauteuil pour les loisirs. Tu pourras lire autant que tu veux.\nNao : La table est trop basse. Tu ne penses pas ?\nGreg : Si ! Tu as raison. Il y a un réveil sur la table de chevet. Et il y a aussi des étagères à côté de la fenêtre.\nNao : En bref, c’est fantastique ! Merci beaucoup !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Message : format (date, heure, destinataire, encadré, signature).",
+      "marks": 2
+     },
+     {
+      "text": "Message : contenu pertinent avec lieu, détails et grammaire correcte.",
+      "marks": 3
+     },
+     {
+      "text": "Texte à compléter / dialogue remis en ordre : cinq éléments corrects.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’encadré ou la signature dans le message.",
+    "Ne pas utiliser les mots donnés dans le texte à compléter.",
+    "Remettre le dialogue dans un ordre illogique ou omettre une réplique."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2025-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes entre parenthèses",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 4,
+    "section": "Section C — Grammaire"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Conjuguez les verbes entre parenthèses : (5 au choix)\n\n(i) Ma petite, ___________ heureuse car nous partons en vacances dans un mois ! (être)\n(ii) Hier, les jeunes de mon bâtiment __________ quand leurs parents les ont appelés. (déjà nager)\n(iii) Mes parents __________ une nouvelle voiture le mois prochain. (acheter)\n(iv) Les élèves achèteront les nouveaux romans aussitôt qu’ils __________ leurs examens. (finir)\n(v) Nous __________ (se rencontrer) au club la semaine dernière.\n(vi) Il ___________ (falloir) suivre les consignes données.\n(vii) Les jeunes ___________ (ne pas connaître) les mauvais effets de moins dormir.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Ma petite, **sois** heureuse car nous partons en vacances dans un mois ! [imperative after direct address]\n\n(ii) Hier, les jeunes de mon bâtiment **avaient déjà nagé** quand leurs parents les ont appelés. [action completed before another past action]\n\n(iii) Mes parents **achèteront** une nouvelle voiture le mois prochain. [future action]\n\n(iv) Les élèves achèteront les nouveaux romans aussitôt qu’ils **auront fini** leurs examens. [future anterior after a future-time conjunction]\n\n(v) Nous **nous sommes rencontré(e)s** au club la semaine dernière. [pronominal verb with être]\n\n(vi) Il **faut** suivre les consignes données. [impersonal verb in present]\n\n(vii) Les jeunes **ne connaissent pas** les mauvais effets de moins dormir. [simple present negative]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) **sois** / **soyez**.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) **avaient déjà nagé** / **nageaient déjà**.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) **achèteront** / **vont acheter**.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) **auront fini**.",
+      "marks": 1
+     },
+     {
+      "text": "(v) **nous nous sommes rencontré(e)s**.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le présent ou le futur simple au lieu du futur antérieur après « aussitôt que ».",
+    "Oublier l’auxiliaire être avec les verbes pronominaux.",
+    "Confondre le passé composé et le plus-que-parfait dans la phrase de la veille."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2025-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Mettre les phrases au style direct ou indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 5,
+    "section": "Section C — Grammaire"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les phrases au style direct ou indirect, selon le cas : (5 au choix)\n\n(i) Paul dit à ses amis « Venez à l’heure pour le match de basket ! »\n(ii) Le professeur demande à ses élèves « Avez-vous parlé du voyage à Paris ? »\n(iii) Le présentateur déclare que le nouveau Président va former le gouvernement bientôt.\n(iv) Ma mère me demande qui j’ai rencontré au centre commercial.\n(v) Mon frère me dit « Ne donne pas ces biscuits à notre chien ! »\n(vi) Mes parents nous disent « Vous pourrez aller à la campagne ce week-end. »\n(vii) Daniel demande à ses amis s’ils souhaitent venir chez lui pour passer une bonne soirée.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Paul dit à ses amis **de venir à l’heure pour le match de basket**. [imperative -> infinitive]\n\n(ii) Le professeur demande à ses élèves **s’ils ont parlé du voyage à Paris**. [direct yes/no question -> indirect question]\n\n(iii) Le présentateur déclare : « **Le nouveau Président va former le gouvernement bientôt.** » [indirect -> direct speech]\n\n(iv) Ma mère me demande : « **Qui as-tu rencontré au centre commercial ?** » [indirect -> direct question]\n\n(v) Mon frère me dit **de ne pas donner ces biscuits à notre chien**. [negative command -> infinitive]\n\n(vi) Mes parents nous disent **que nous pourrons aller à la campagne ce week-end**. [reported statement]\n\n(vii) Daniel demande à ses amis : « **Souhaitez-vous venir chez moi pour passer une bonne soirée ?** » [indirect question -> direct speech]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Transformation correcte de l’impératif en infinitif.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Transformation correcte de la question directe en question indirecte.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Transformation correcte du style indirect au style direct.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Transformation correcte de la question indirecte en question directe.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Transformation correcte de l’ordre négatif en « de ne pas + infinitif ».",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer les pronoms ou les temps verbaux dans le passage du direct à l’indirect.",
+    "Oublier « de » après un impératif au style indirect.",
+    "Conserver les guillemets ou la ponctuation du style direct dans une phrase indirecte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2025-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question / Mettez les phrases au négatif",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 6,
+    "section": "Section C — Grammaire"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "6. (a) Trouvez la question :\n\n(i) Non, je ne veux pas.\n(ii) Cette robe est en coton.\n(iii) Nous allons inviter nos amis chez nous.\n(iv) Mes amis adorent aller à la plage.\n(v) Il fait beau temps.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Est-ce que tu veux ?** / **Veux-tu ?** / **Tu veux ?**\n\n(ii) **En quoi est cette robe ?** / **Comment est la robe ?**\n\n(iii) **Qui allons-nous inviter chez nous ?**\n\n(iv) **Où tes amis adorent-ils aller ?**\n\n(v) **Quel temps fait-il ?**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Question correcte à partir de « Non, je ne veux pas. »",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Question correcte à partir de « Cette robe est en coton. »",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Question correcte à partir de « Nous allons inviter nos amis chez nous. »",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Question correcte à partir de « Mes amis adorent aller à la plage. »",
+      "marks": 1
+     },
+     {
+      "text": "(v) Question correcte à partir de « Il fait beau temps. »",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer un mot interrogatif inadéquat ou oublier l’inversion.",
+    "Garder l’énoncé affirmatif sans le transformer en question.",
+    "Confondre « en quoi » avec « de quoi » ou « comment »."
+   ],
+   "alternative": {
+    "stem": "6. (b) Mettez les phrases suivantes au négatif :\n\n(i) Marie va toujours au même restaurant.\n(ii) Quelque chose est tombé sur tes valises.\n(iii) Nous avons rencontré quelqu’un dans votre maison.\n(iv) Les enfants font encore la même faute.\n(v) Vous avez acheté des fruits et des légumes.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Marie ne va **jamais** / **plus** au même restaurant.\n\n(ii) **Rien** n’est tombé sur tes valises.\n\n(iii) Nous n’avons rencontré **personne** dans votre maison.\n\n(iv) Les enfants ne font **plus** la même faute.\n\n(v) Vous n’avez acheté **ni fruits ni légumes**.",
+    "markingPoints": [
+     {
+      "text": "(i) Négation correcte de « toujours ».",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Négation correcte de « quelque chose ».",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Négation correcte de « quelqu’un ».",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Négation correcte de « encore ».",
+      "marks": 1
+     },
+     {
+      "text": "(v) Négation correcte de « des fruits et des légumes ».",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2025-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Adjectifs et pronoms possessifs / démonstratifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 7,
+    "section": "Section C — Grammaire"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "7. (a) Complétez les blancs avec les adjectifs ou pronoms possessifs :\n\n(i) Donnez-moi ________ dossiers. Je vous donne ________ !\n(ii) ________ camarades sont occupés et ________ sont déjà partis.\n(iii) Tu penses à ________ enfance. Nous pensons à ________.\n(iv) Nous avons regardé ________ photos. Avez-vous regardé ________ ?\n(v) Monsieur, j’ai rempli ________ formulaire. Mes copains ont-ils rempli ________ ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Donnez-moi **vos** dossiers. Je vous donne **les miens** !\n\n(ii) **Mes** camarades sont occupés et **les leurs** sont déjà partis.\n\n(iii) Tu penses à **ton** enfance. Nous pensons à **la nôtre**.\n\n(iv) Nous avons regardé **nos** photos. Avez-vous regardé **les vôtres** ?\n\n(v) Monsieur, j’ai rempli **mon** formulaire. Mes copains ont-ils rempli **le leur** ?",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Adjectif et pronom possessifs corrects.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Adjectif et pronom possessifs corrects.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Adjectif et pronom possessifs corrects.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Adjectif et pronom possessifs corrects.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Adjectif et pronom possessifs corrects.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre l’adjectif possessif et le pronom possessif.",
+    "Utiliser le même possessif pour deux personnes différentes dans la même phrase.",
+    "Oublier l’accord en nombre du pronom possessif."
+   ],
+   "alternative": {
+    "stem": "7. (b) Complétez les blancs avec les adjectifs ou pronoms démonstratifs :\n\n(i) Nous achetons ________ fleurs-ci ! Ne prenez pas ________ !\n(ii) Comment trouvez-vous ________ article ? ________ de Pierre est plus informatif.\n(iii) Nous n’allons pas à ________ magasin. Nous préférons ________ qui est au coin de la rue.\n(iv) « Donne-moi ________ ! Je ne désire pas ________ !\n(v) ________ fruits-ci sont trop mûrs ! ________ sont frais.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Nous achetons **ces** fleurs-ci ! Ne prenez pas **celles-là** !\n\n(ii) Comment trouvez-vous **cet** article ? **Celui** de Pierre est plus informatif.\n\n(iii) Nous n’allons pas à **ce** magasin. Nous préférons **celui** qui est au coin de la rue.\n\n(iv) « Donne-moi **ceci** ! Je ne désire pas **cela** ! »\n\n(v) **Ces** fruits-ci sont trop mûrs ! **Ceux-là** sont frais.",
+    "markingPoints": [
+     {
+      "text": "(i) Démonstratifs corrects.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Démonstratifs corrects.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Démonstratifs corrects.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Démonstratifs corrects.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Démonstratifs corrects.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2025-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Pronoms relatifs simples et composés / pronoms personnels, y, en",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 8,
+    "section": "Section C — Grammaire"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "8. (a) Reliez les phrases avec les pronoms relatifs simples ou composés :\n\n(i) C’est une belle ville. Mes parents habitent dans cette ville.\n(ii) Nous voulons acheter cet appartement. Il y a de grandes chambres dans cet appartement.\n(iii) Il faut lire ces poèmes. Les auteurs de ces poèmes sont bien connus.\n(iv) C’est ma nouvelle voiture. Je l’ai achetée la semaine dernière.\n(v) Mes étudiants sont très calmes. J’explique ce concept difficile à ces enfants.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) C’est une belle ville **où** habitent mes parents. / C’est une belle ville **dans laquelle** habitent mes parents.\n\n(ii) Nous voulons acheter cet appartement **où** il y a de grandes chambres. / Nous voulons acheter cet appartement **dans lequel** il y a de grandes chambres.\n\n(iii) Il faut lire ces poèmes **dont** les auteurs sont bien connus.\n\n(iv) C’est ma nouvelle voiture **que** j’ai achetée la semaine dernière.\n\n(v) Mes étudiants sont très calmes. J’explique ce concept difficile à ces enfants **à qui** j’explique ce concept difficile.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Pronom relatif correct.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Pronom relatif correct.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Pronom relatif correct.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Pronom relatif correct.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Pronom relatif correct.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Utiliser « qui » après une préposition au lieu de « à qui / auquel ». ",
+    "Oublier l’accord du participe passé avec le COD placé avant « que ».",
+    "Confondre « où », « dont » et « lequel »."
+   ],
+   "alternative": {
+    "stem": "8. (b) Remplacez les mots soulignés avec les pronoms personnels, y, en, etc. :\n\n(i) Viens-tu d’envoyer ces paquets à tes parents ?\n(ii) Nous avons lu tous les contes de fée.\n(iii) Elle adore faire le jardinage. Elle va arroser les plantes.\n(iv) L’équipe, elle joué très bien le football.\n(v) Les touristes ont acheté des chocolats dans la chocolaterie.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Viens-tu de **les leur** envoyer ?\n\n(ii) Nous **les** avons lus tous. / Nous **en** avons lu tous.\n\n(iii) Elle adore **le** faire. Elle va **les** arroser.\n\n(iv) **Elle**, elle a très bien joué au football.\n\n(v) Les touristes **y en** ont acheté.",
+    "markingPoints": [
+     {
+      "text": "(i) Deux pronoms personnels correctement placés.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Pronom(s) correct(s) pour remplacer l’objet direct / partitif.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Remplacement correct par les pronoms.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Tentative correcte avec pronom personnel.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Pronoms y et en correctement identifiés.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2025-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes au subjonctif",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 9,
+    "section": "Section C — Grammaire"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Conjuguez les verbes au subjonctif : (5 au choix)\n\n(i) Il faut que nous ________ (oublier) les mauvaises expériences.\n(ii) Maman veut que nous ________ (faire) bien notre devoir.\n(iii) Ma mère est fâchée que j’________ (aller) voir mes amis très tard.\n(iv) Les professeurs exigent que nous ________ (être) tranquilles pendant l’examen.\n(v) Il est nécessaire que nous ________ (accomplir) cette tâche.\n(vi) Nous sommes heureux que vous ________ (avoir) de bonnes notes.\n(vii) Notre directeur souhaite que la secrétaire ________ (écrire) toutes les lettres avant son départ.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Il faut que nous **oubliions** les mauvaises expériences. [subjunctive after « il faut que »]\n\n(ii) Maman veut que nous **fassions** bien notre devoir. [subjunctive after « vouloir que »]\n\n(iii) Ma mère est fâchée que j’**aille** voir mes amis très tard. [emotion + que]\n\n(iv) Les professeurs exigent que nous **soyons** tranquilles pendant l’examen. [subjunctive after « exiger que »]\n\n(v) Il est nécessaire que nous **accomplissions** cette tâche. [necessity after « il est nécessaire que »]\n\n(vi) Nous sommes heureux que vous **ayez** de bonnes notes. [emotion + que]\n\n(vii) Notre directeur souhaite que la secrétaire **écrive** toutes les lettres avant son départ. [subjunctive after « souhaiter que »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) **oubliions**.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) **fassions**.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) **aille**.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) **soyons**.",
+      "marks": 1
+     },
+     {
+      "text": "(v) **accomplissions**.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif après « il faut que », « vouloir que » ou « être heureux que ».",
+    "Oublier les formes irrégulières comme « aille », « soyons », « ayez », « écrive ».",
+    "Confondre le radical du présent et celui du subjonctif."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2025-q10",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Culture générale : après le baccalauréat, journaux, médias, eau, tâches ménagères, sécurité sociale, Président français",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 10,
+    "section": "Section D — Culture et civilisation"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Répondez aux questions : (5 au choix) (20 à 30 mots)\n\n(i) Que peut-on faire après le baccalauréat en France ?\n(ii) Quelles sont les rubriques d’un journal ? Nommez-en deux.\n(iii) Quel est le rôle des médias ?\n(iv) Qu’est-ce que nous pouvons faire pour éviter le gaspillage de l’eau ?\n(v) Quelles sont les tâches ménagères ? Nommez-en deux.\n(vi) Qu’est-ce que c’est la sécurité sociale ?\n(vii) Nommez deux responsabilités du Président français.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) (L.2) Après le baccalauréat, on peut entrer dans un IUT, aller à l’université, faire des études supérieures ou chercher un emploi.\n\n(ii) (L.5) Les rubriques d’un journal sont l’éditorial, la politique intérieure, la politique étrangère, le sport, la culture, la météo ou le courrier des lecteurs. On peut en nommer deux, par exemple le sport et la météo.\n\n(iii) (L.5) Les médias nous donnent des nouvelles et influencent l’opinion publique.\n\n(iv) (L.8) Pour éviter le gaspillage de l’eau, on peut fermer le robinet quand on n’en a pas besoin et arroser les plantes le soir.\n\n(v) (L.7) Les tâches ménagères sont faire la cuisine, faire le ménage, faire la lessive, faire la vaisselle ou faire les courses. Deux exemples : faire la cuisine et faire la vaisselle.\n\n(vi) (L.7) La sécurité sociale est une organisation officielle qui protège les travailleurs et leur famille en cas de maladie, d’accident de travail, de maternité, etc., et qui leur garantit une retraite.\n\n(vii) (L.10) Deux responsabilités du Président français sont de représenter le pays à l’étranger et de nommer le Premier ministre et les hauts responsables de l’État. Il est aussi le chef des armées.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Réponse correcte sur les études ou le travail après le baccalauréat.",
+      "marks": 2
+     },
+     {
+      "text": "(ii) Deux rubriques correctes d’un journal.",
+      "marks": 2
+     },
+     {
+      "text": "(iii) Rôle correct des médias.",
+      "marks": 2
+     },
+     {
+      "text": "(iv) Deux actions correctes pour économiser l’eau.",
+      "marks": 2
+     },
+     {
+      "text": "(v) Deux tâches ménagères correctes.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Nommer une seule rubrique ou une seule tâche alors que deux sont demandées.",
+    "Confondre le rôle des médias avec celui du gouvernement ou de l’école.",
+    "Dire que la sécurité sociale est seulement une assurance médicale et oublier la retraite ou la maternité."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2025-q11",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Vocabulaire de culture et civilisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 11,
+    "section": "Section D — Culture et civilisation"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complétez à l’aide des mots donnés ci-dessous : (5 au choix)\n\n(pharmacie / bourses / ruban adhésive / zapper / feuilleton / Tour du Monde en 80 jours / gaspillage)\n\n(i) Les jeunes peuvent recevoir des ________ pour leurs études supérieures.\n(ii) Une ________ sert à coller.\n(iii) Le ________ est écrit par Jules Verne.\n(iv) ________ veut dire passer d’une chaîne à l’autre.\n(v) Un ________ est une émission dramatique divisée en épisodes.\n(vi) On peut acheter des médicaments à la ________.\n(vii) Pour protéger notre planète, il faut réduire le ________.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Les jeunes peuvent recevoir des **bourses** pour leurs études supérieures.\n\n(ii) Un **ruban adhésif** sert à coller.\n\n(iii) Le **Tour du Monde en 80 jours** est écrit par Jules Verne.\n\n(iv) **Zapper** veut dire passer d’une chaîne à l’autre.\n\n(v) Un **feuilleton** est une émission dramatique divisée en épisodes.\n\n(vi) On peut acheter des médicaments à la **pharmacie**.\n\n(vii) Pour protéger notre planète, il faut réduire le **gaspillage**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) bourses.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) ruban adhésif.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Tour du Monde en 80 jours.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) zapper.",
+      "marks": 1
+     },
+     {
+      "text": "(v) feuilleton.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire « ruban adhésive » sans corriger le mot au masculin « adhésif ».",
+    "Confondre « feuilleton » avec « film » ou « série ».",
+    "Oublier le sens exact de « zapper » ou écrire un mot qui n’est pas dans la liste."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2025-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Association / vrai ou faux sur la culture générale",
+   "source": {
+    "kind": "pyq",
+    "year": 2025,
+    "number": 12,
+    "section": "Section D — Culture et civilisation"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "12. (a) Faites correspondre les éléments de la Colonne A avec ceux de la Colonne B :\n\nColonne A\n(i) Le brevet\n(ii) agrafeuse\n(iii) VO\n(iv) Crudités\n(v) L’Assemblée Nationale\n\nColonne B\n- Bureau\n- fruits et légumes\n- Députés\n- le collège\n- version originale",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Le brevet — le collège**\n\n(ii) **agrafeuse — Bureau**\n\n(iii) **VO — version originale**\n\n(iv) **Crudités — fruits et légumes**\n\n(v) **L’Assemblée Nationale — Députés**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Correspondance correcte.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Correspondance correcte.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Correspondance correcte.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Correspondance correcte.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Correspondance correcte.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « VO » avec un autre sigle ou avec « version originale » mal écrite.",
+    "Associer « crudités » à un autre aliment que « fruits et légumes ».",
+    "Oublier que l’Assemblée Nationale est liée aux députés."
+   ],
+   "alternative": {
+    "stem": "12. (b) Écrivez vrai ou faux :\n\n(i) Le fast-food est bon pour la santé.\n(ii) Il faut conserver de l’électricité.\n(iii) L’autorisation des parents n’est pas obligatoire pour la carte de lecteur.\n(iv) Avant le Louvre était un palais des rois.\n(v) Le français dans le monde est un hebdomadaire.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) **Faux**\n\n(ii) **Vrai**\n\n(iii) **Faux**\n\n(iv) **Vrai**\n\n(v) **Faux**",
+    "markingPoints": [
+     {
+      "text": "(i) Faux.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Vrai.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Faux.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Vrai.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Faux.",
+      "marks": 1
+     }
+    ]
+   }
+  }
+ ]
+}

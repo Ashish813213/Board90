@@ -117,7 +117,7 @@ describe('paper generator', () => {
 });
 
 describe('planner', () => {
-  const examDates = { maths: '2027-02-17', science: '2027-02-22', english: '2027-02-26', sst: '2027-03-08' };
+  const examDates = { maths: '2027-02-17', science: '2027-02-22', english: '2027-02-26', french: '2027-03-06', sst: '2027-03-08' };
   const inp = { start: '2026-11-21', examDates, subjects, chapters, mastery: new Map<string, number>(), dailyMinutes: { weekday: 180, weekend: 300 } };
   const plan = buildPlan(inp);
   it('covers every day until the last exam', () => {

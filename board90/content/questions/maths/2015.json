@@ -339,16 +339,24 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "This question is marked out of syllabus in the provided paper explanation.",
+   "modelAnswer": "Since the points $A(x,y)$, $B(-5,7)$ and $C(-4,5)$ are **collinear**, their slopes are equal.\n\n\\[\n\\text{Slope of }BC=\\frac{5-7}{-4-(-5)}=\\frac{-2}{1}=-2\n\\]\n\nSo, for point $A(x,y)$ on the same line,\n\n\\[\n\\frac{y-7}{x-(-5)}=-2\n\\]\n\n\\[\ny-7=-2(x+5)\n\\]\n\n\\[\ny-7=-2x-10\n\\]\n\n\\[\ny=-2x-3\n\\]\n\nHence, the required relation between $x$ and $y$ is\n\n\\[\n\\boxed{2x+y+3=0}\n\\]\n\n(or equivalently, $\\boxed{y=-2x-3}$).",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus as per the provided source.",
-      "marks": 2
+      "text": "Using the **collinearity** condition, slope of $BC$ is found correctly: $\\frac{5-7}{-4-(-5)}=-2$.",
+      "marks": 1
+     },
+     {
+      "text": "Writing the equation of the line through $B(-5,7)$ and substituting $A(x,y)$ to get the relation $y=-2x-3$ or $2x+y+3=0$.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Finding the slope as $\\frac{5-7}{-4+5}=2$ and getting the wrong relation.",
+    "Using $x-5$ instead of $x+5$ while writing the equation through $B(-5,7)$.",
+    "Stopping after finding the slope and not writing the final relation between $x$ and $y$."
+   ],
    "alternative": null
   },
   {
@@ -1237,16 +1245,32 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "This question is marked out of syllabus in the provided source.",
+   "modelAnswer": "### Solution\n\nGiven points are $A(k+1,2k)$, $B(3k,2k+3)$ and $C(5k-1,5k)$.\n\nFor three points to be **collinear**, their slopes must be equal.\n\n\na) Slope of $AB$:\n\\[\nm_{AB}=\\frac{(2k+3)-2k}{3k-(k+1)}=\\frac{3}{2k-1}\n\\]\n\nb) Slope of $BC$:\n\\[\nm_{BC}=\\frac{5k-(2k+3)}{(5k-1)-3k}=\\frac{3k-3}{2k-1}=\\frac{3(k-1)}{2k-1}\n\\]\n\nSince the points are collinear,\n\\[\nm_{AB}=m_{BC}\n\\]\n\nSo,\n\\[\n\\frac{3}{2k-1}=\\frac{3(k-1)}{2k-1}\n\\]\n\nFor $2k-1\\neq 0$,\n\\[\n1=k-1\n\\]\n\\[\nk=2\n\\]\n\nNow check the special case $2k-1=0$:\n\\[\n2k-1=0 \\Rightarrow k=\\frac12\n\\]\n\nThen,\n\\[\nx_A=k+1=\\frac12+1=\\frac32,\n\\quad x_B=3k=\\frac32,\n\\quad x_C=5k-1=\\frac52-1=\\frac32\n\\]\n\nAll three points have the same $x$-coordinate, so they lie on the same **vertical line**. Hence they are collinear.\n\n### Therefore, the values of $k$ are:\n\\[\n\\boxed{k=2 \\text{ or } k=\\frac12}\n\\]",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus as per the provided source.",
-      "marks": 4
+      "text": "Uses the correct **condition for collinearity**: slopes of $AB$ and $BC$ are equal (or equivalent method).",
+      "marks": 1
+     },
+     {
+      "text": "Correctly finds $m_{AB}=\\frac{3}{2k-1}$ and $m_{BC}=\\frac{3(k-1)}{2k-1}$.",
+      "marks": 1
+     },
+     {
+      "text": "Equates the slopes and obtains $k=2$.",
+      "marks": 1
+     },
+     {
+      "text": "Checks the **special case** $2k-1=0$ and gets $k=\\frac12$, noting that all three $x$-coordinates are equal, so the points are collinear.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Finding only $k=2$ and missing the special case $k=\\frac12$.",
+    "Making an algebraic error while calculating slope, especially in the denominator $3k-(k+1)=2k-1$.",
+    "Not checking the case when the denominator becomes zero, which is necessary here."
+   ],
    "alternative": null
   }
  ]

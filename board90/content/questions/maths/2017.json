@@ -455,16 +455,28 @@
    "options": null,
    "correctOption": null,
    "figure": "Two concentric circles with centre $O$, radii $21\\,\\text{cm}$ and $42\\,\\text{cm}$, and a $60^\\circ$ annular sector shown as shaded.",
-   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "modelAnswer": "Let the shaded region be the **annular sector** between the two concentric circles.\n\nGiven:\n- Outer radius, $R=42\\text{ cm}$\n- Inner radius, $r=21\\text{ cm}$\n- Central angle, $\\angle AOB=60^\\circ$\n- $\\pi=\\dfrac{22}{7}$\n\nArea of shaded region\n\n$=\\dfrac{60}{360}\\,\\pi\\,(R^2-r^2)$\n\n$=\\dfrac{1}{6}\\times \\dfrac{22}{7}\\times (42^2-21^2)$\n\n$=\\dfrac{1}{6}\\times \\dfrac{22}{7}\\times (1764-441)$\n\n$=\\dfrac{1}{6}\\times \\dfrac{22}{7}\\times 1323$\n\n$=693\\text{ cm}^2$\n\n**Hence, the area of the shaded region is $693\\text{ cm}^2$.**",
    "markingScheme": {
     "points": [
      {
-      "text": "No current-syllabus solution required.",
-      "marks": 3
+      "text": "Uses the **area of sector** formula: $\\dfrac{\\theta}{360^\\circ}\\,\\pi r^2$ for both circles, with $\\theta=60^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Finds the **outer sector area** correctly: $\\dfrac{60}{360}\\times \\dfrac{22}{7}\\times 42^2=924\\text{ cm}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Finds the **inner sector area** and subtracts: $\\dfrac{60}{360}\\times \\dfrac{22}{7}\\times 21^2=231\\text{ cm}^2$; shaded area $=924-231=693\\text{ cm}^2$.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Using the area of a full ring, $\\pi(R^2-r^2)$, instead of the **sector** area for $60^\\circ$.",
+    "Taking the difference of radii first, i.e. using $(42-21)^2$, which is incorrect.",
+    "Forgetting to apply the angle fraction $\\dfrac{60}{360}$ or using the wrong value of $\\pi$."
+   ],
    "alternative": null
   },
   {
@@ -827,16 +839,32 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "modelAnswer": "Since $A$, $B$ and $C$ are **collinear**, the area of the triangle formed by them is $0$.\n\nUsing the **area formula**:\n\n$$\n\\begin{vmatrix}\nk+1 & 2k & 1 \\\\\n3k & 2k+3 & 1 \\\\\n5k-1 & 5k & 1\n\\end{vmatrix}=0\n$$\n\nExpanding the determinant,\n\n$$\n(k+1)\\big((2k+3)-5k\\big)-2k\\big(3k-(5k-1)\\big)+1\\big(3k\\cdot 5k-(2k+3)(5k-1)\\big)=0\n$$\n\nAlternatively, using the simplified area condition:\n\n$$\n(k+1)(2k+3-5k)+3k(5k-2k)+(5k-1)(2k-(2k+3))=0\n$$\n\n$$\n(k+1)(-3k+3)+3k(3k)+(5k-1)(-3)=0\n$$\n\n$$\n3(1-k^2)+9k^2-15k+3=0\n$$\n\n$$\n6k^2-15k+6=0\n$$\n\n$$\n2k^2-5k+2=0\n$$\n\n$$\n2k^2-4k-k+2=0\n$$\n\n$$\n2k(k-2)-1(k-2)=0\n$$\n\n$$\n(2k-1)(k-2)=0\n$$\n\nSo,\n\n$$\n2k-1=0 \\Rightarrow k=\\frac12\n$$\n\nor\n\n$$\nk-2=0 \\Rightarrow k=2\n$$\n\n**Hence, $k=\\frac12$ or $k=2$.**",
    "markingScheme": {
     "points": [
      {
-      "text": "No current-syllabus solution required.",
-      "marks": 4
+      "text": "Uses the **condition for collinearity**: area of triangle $ABC=0$ or equivalent determinant/slope method.",
+      "marks": 1
+     },
+     {
+      "text": "Substitutes the given coordinates of $A(k+1,2k)$, $B(3k,2k+3)$ and $C(5k-1,5k)$ correctly into the collinearity condition.",
+      "marks": 1
+     },
+     {
+      "text": "Obtains the correct quadratic equation $2k^2-5k+2=0$.",
+      "marks": 1
+     },
+     {
+      "text": "Solves correctly and writes the final answer $k=\\frac12$ or $k=2$.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Taking only one value of $k$ instead of both roots.",
+    "Making sign errors while expanding the determinant or simplifying the area expression.",
+    "Using slope formula incorrectly, especially interchanging coordinates or subtracting in the wrong order."
+   ],
    "alternative": null
   },
   {
@@ -935,16 +963,32 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of syllabus in the current syllabus.",
+   "modelAnswer": "**Given:**\n- Roof dimensions $= 22\\,\\text{m} \\times 20\\,\\text{m}$\n- Cylindrical tank: diameter $= 2\\,\\text{m}$, so radius $r = 1\\,\\text{m}$\n- Height of tank $h = 3.5\\,\\text{m}$\n\n**Step 1: Area of the roof**\n\\[\n\\text{Area of roof} = 22 \\times 20 = 440\\,\\text{m}^2\n\\]\n\n**Step 2: Volume of the cylindrical tank**\n\\[\nV = \\pi r^2 h = \\frac{22}{7} \\times 1^2 \\times 3.5 = 11\\,\\text{m}^3\n\\]\n\n**Step 3: Find the rainfall**\nLet the rainfall be $x$ m.\n\nSince the tank is full,\n\\[\n\\text{Volume of rainwater collected} = \\text{Area of roof} \\times \\text{rainfall}\n\\]\n\\[\n440x = 11\n\\]\n\\[\nx = \\frac{11}{440} = \\frac{1}{40}\\,\\text{m}\n\\]\n\\[\n\\frac{1}{40}\\,\\text{m} = 0.025\\,\\text{m} = 2.5\\,\\text{cm}\n\\]\n\n**Hence, the rainfall is $2.5\\,\\text{cm}$.**\n\n**Views on water conservation:**\nWater is a **precious natural resource** and should be used wisely. **Rainwater harvesting** helps in saving water, recharging groundwater, and reducing water scarcity. We should avoid wastage of water and adopt **conservation measures** in daily life.",
    "markingScheme": {
     "points": [
      {
-      "text": "No current-syllabus solution required.",
-      "marks": 4
+      "text": "Area of the roof correctly calculated as $22 \\times 20 = 440\\,\\text{m}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Radius of tank taken as $1\\,\\text{m}$ and volume of cylinder found correctly using **$\\pi r^2 h$**: $\\frac{22}{7} \\times 1^2 \\times 3.5 = 11\\,\\text{m}^3$.",
+      "marks": 1
+     },
+     {
+      "text": "Correct equation formed: **volume of rainwater = area of roof \\u00d7 rainfall**; rainfall obtained as $\\frac{11}{440} = \\frac{1}{40}\\,\\text{m}$.",
+      "marks": 1
+     },
+     {
+      "text": "Converted rainfall into **cm** and concluded $2.5\\,\\text{cm}$; gave a relevant, correct view on **water conservation / rainwater harvesting**.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Taking the **diameter** as the radius in the cylinder volume formula, which gives a wrong volume.",
+    "Stopping at $\\frac{1}{40}\\,\\text{m}$ and not converting the rainfall into **cm**.",
+    "Using incorrect units or formula, e.g. calculating rainfall from tank dimensions directly instead of using **roof area \\u00d7 rainfall = tank volume**."
+   ],
    "alternative": null
   },
   {

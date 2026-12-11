@@ -1,0 +1,1797 @@
+{
+ "subjectId": "sst",
+ "year": 2026,
+ "title": "CBSE Sample Paper 2025-26 (official answers)",
+ "statedQuestionCount": 38,
+ "statedMaxMarks": 80,
+ "kind": "sqp",
+ "session": "2025-26",
+ "officialScheme": "MS_sample_2025_26.pdf",
+ "questions": [
+  {
+   "id": "sst-sqp2025_26-q1",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Frederic Sorrieu, Statue of Liberty and the utopian vision",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Match the following and choose the correct option:\n\n| Column I | Column II |\n|---|---|\n| A. Frederic Sorrieu | 1. Torch of enlightenments |\n| B. Statue of Liberty | 2. Shattered remains of absolutist institutions |\n| C. Foreground in front of the Statue of Liberty | 3. Democratic and Social Republics |\n| D. Sorrieu’s utopian vision | 4. French Artist |",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-2, B-4, C-4, D-1",
+    "A-1, B-2, C-4, D-3",
+    "A-4, B-1, C-3, D-4"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The correct matching is:\n- A. Frederic Sorrieu → 4. French Artist\n- B. Statue of Liberty → 1. Torch of enlightenments\n- C. Foreground in front of the Statue of Liberty → 2. Shattered remains of absolutist institutions\n- D. Sorrieu’s utopian vision → 3. Democratic and Social Republics",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly matches all four items.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing the Statue of Liberty with the symbol of democracy instead of the torch.",
+    "Mixing up Sorrieu’s vision with the foreground objects in the image.",
+    "Choosing an option with repeated or mismatched pairs."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q2",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Identify the leader from the picture / Swaraj Party reason for visually impaired learners",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Identify and name the leader shown in the picture given below.",
+   "options": [
+    "Lala Lajpat Rai",
+    "Bal Gangadhar Tilak",
+    "Gopal Krishan Gokhale",
+    "Raja Rammohan Roy"
+   ],
+   "correctOption": 1,
+   "figure": "A portrait of an Indian nationalist leader standing in traditional dress with a turban/cap and white attire, shown in an ornate frame.",
+   "modelAnswer": "The leader shown in the picture is Bal Gangadhar Tilak.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies the leader as Bal Gangadhar Tilak.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing Lala Lajpat Rai because of the nationalist-era portrait style.",
+    "Confusing Tilak with Gokhale or Raja Rammohan Roy.",
+    "Ignoring the visual clue and guessing from the options."
+   ],
+   "alternative": {
+    "stem": "Which one option from the following is the appropriate reason for the formation of the Swaraj Party?",
+    "options": [
+     "To ask for Poorna Swaraj for Indians.",
+     "To return to Council Politics.",
+     "To ask Dominion State for India.",
+     "To oppose Simon Commission."
+    ],
+    "correctOption": 1,
+    "modelAnswer": "The Swaraj Party was formed to return to Council Politics and enter legislatures to oppose colonial policies from within.",
+    "markingPoints": [
+     {
+      "text": "States that the Swaraj Party was formed to return to Council Politics.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2025_26-q3",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Reasons for migration from Europe to America in the 19th century",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Thousands of people fled Europe for America in the 19th century due to -",
+   "options": [
+    "Widespread poverty and deadly diseases",
+    "Frequent famines and poor living conditions",
+    "Continuous wars and political instability",
+    "Harsh climate and repeated natural disasters"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Thousands of people fled Europe for America in the 19th century mainly because of widespread poverty and deadly diseases.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects widespread poverty and deadly diseases as the reason.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting famines as the only reason.",
+    "Confusing 19th-century migration with wartime refugee movement.",
+    "Thinking climate was the main push factor for Europe."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q4",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Tyrants in Mercier's quote",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Louise-Sebastien Mercier proclaimed, “Tremble, therefore, tyrants of the world! Tremble before the virtual writer!” Who are referred to as the tyrants in this context?",
+   "options": [
+    "Educated classes who wanted to change the society",
+    "Absolutist institutions like monarchy and church",
+    "Authors of the new books",
+    "Printing press"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Here, the tyrants refer to absolutist institutions such as the monarchy and the church, which feared the spread of ideas through print.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies absolutist institutions like monarchy and church.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming the quote refers to writers themselves.",
+    "Confusing the printing press with the tyrants.",
+    "Choosing educated reformers instead of oppressive institutions."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q5",
+   "subjectId": "sst",
+   "chapterId": "h-global",
+   "inSyllabus": true,
+   "topic": "Silk routes and pre-modern trade / new crops and survival",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 5,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "5A. “The Silk route was a good example of vibrant pre-modern trade and cultural links between distant parts of the world.” Explain the statement with any two examples.\n\nOR\n\n5B. ‘Sometimes the new crops could make the difference between life and death.’ Explain the statement with any two examples.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "5A. The Silk Routes connected distant regions through trade and cultural exchange. For example:\n1. Chinese pottery, textiles and spices from India and Southeast Asia travelled along these routes, while gold and silver flowed from Europe to Asia.\n2. Buddhism spread from India through several directions along the Silk Routes.\n\nOR\n\n5B. New crops changed food habits and saved lives. For example:\n1. The introduction of the potato helped Europe’s poor to eat better and live longer.\n2. In Ireland, dependence on potato became so high that when the crop failed in the 1840s, hundreds of thousands died of starvation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Any one relevant example of goods/cultural exchange on the Silk Route or new crops and survival.",
+      "marks": 1
+     },
+     {
+      "text": "Any second relevant example supporting the statement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only one example.",
+    "Mentioning trade without showing cultural links.",
+    "Giving vague statements without explaining the impact."
+   ],
+   "alternative": {
+    "stem": "‘Sometimes the new crops could make the difference between life and death.’ Explain the statement with any two examples.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The introduction of new crops such as potatoes and maize changed the diet of people in Europe. Potatoes became a staple food for the poor and helped them eat better and live longer. In Ireland, peasants became heavily dependent on potatoes; when the potato crop was destroyed by disease in the mid-1840s, it caused a terrible famine and hundreds of thousands died of starvation.",
+    "markingPoints": [
+     {
+      "text": "Explains how potatoes improved food security.",
+      "marks": 1
+     },
+     {
+      "text": "Gives the example of Ireland and the potato famine.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2025_26-q6",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Cultural processes in the growth of nationalism / Salt March as resistance",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 6,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "6A. ‘A variety of cultural processes played an important role in developing a sense of nationalism in India’. Support the statement with suitable examples.\n\nOR\n\n6B. Salt March became an effective tool of resistance against colonialism. Analyse the statement with suitable reasons.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "6A. Cultural processes helped build nationalism in India in many ways. The image of Bharat Mata gave a visual form to the nation. Bankim Chandra Chattopadhyay’s song ‘Vande Mataram’ became a hymn to the motherland and was widely sung during the Swadeshi movement. Nationalists also revived folklore, ballads, myths and legends to create pride in India’s past and to strengthen the feeling of a shared culture.\n\nOR\n\n6B. The Salt March became a powerful tool of resistance because salt was used by everyone, rich and poor, so it united people. Gandhiji’s demand to abolish the salt tax was simple but powerful. The march to Dandi inspired people across the country to break the salt law, manufacture salt and protest peacefully. It also encouraged boycotts, refusal to pay taxes and wider anti-colonial mobilisation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions Bharat Mata / Vande Mataram / folklore or similar cultural process.",
+      "marks": 1
+     },
+     {
+      "text": "Explains how cultural symbols created unity and pride.",
+      "marks": 1
+     },
+     {
+      "text": "Connects the examples to the growth of nationalism or resistance.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing examples without explaining their nationalist role.",
+    "Writing only one cultural process.",
+    "Confusing the Salt March with the Non-Cooperation Movement."
+   ],
+   "alternative": {
+    "stem": "Salt March became an effective tool of resistance against colonialism. Analyse the statement with suitable reasons.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Salt became a powerful symbol of resistance because it was consumed by all people, rich and poor alike. Gandhiji included the demand to abolish the salt tax in his eleven demands, but the government refused to negotiate. This led to the Salt March to Dandi, which inspired people all over India to break the salt law, make salt, and protest peacefully. It turned an everyday necessity into a nationwide symbol of defiance.",
+    "markingPoints": [
+     {
+      "text": "Salt united rich and poor as a common issue.",
+      "marks": 1
+     },
+     {
+      "text": "Salt tax became a key demand in Gandhiji’s letter.",
+      "marks": 1
+     },
+     {
+      "text": "Dandi March inspired mass civil disobedience and salt-law breaking.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2025_26-q7",
+   "subjectId": "sst",
+   "chapterId": "h-europe",
+   "inSyllabus": true,
+   "topic": "Formation of Britain as a nation-state / Treaty of Vienna 1815",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 7,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "7A. ‘In Britain the formation of the nation-state was not the result of a sudden upheaval or revolution but was the result of a long-drawn-out process.’ Analyse this statement with suitable reasons.\n\nOR\n\n7B. ‘The Treaty of Vienna was drawn up in 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars.’ Highlight the significant provisions of this treaty.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "7A. The making of Britain was a long process and not a sudden revolution. The primary identities of the people of the British Isles were ethnic identities such as English, Welsh, Scot and Irish. After the Act of Union in 1707, England dominated Scotland and suppressed Scottish culture and political institutions. The Scottish Highlands were subjected to severe control, including restrictions on Gaelic language and national dress. Ireland was forcibly incorporated into the United Kingdom in 1801, and Catholic revolts were suppressed. The British state promoted a common British identity through the flag, anthem and English language.\n\nOR\n\n7B. The Treaty of Vienna aimed to restore the old conservative order in Europe. The Bourbon dynasty was restored in France and territories annexed by Napoleon were taken away. States were created around France to contain future expansion: the kingdom of the Netherlands was set up in the north and Genoa was added to Piedmont in the south. Prussia received territories on its western frontiers and Austria gained control of northern Italy. Russia received part of Poland and Prussia got a portion of Saxony. The overall aim was to restore monarchies and maintain political stability.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains that British nation-building was gradual, not sudden.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions ethnic identities in the British Isles.",
+      "marks": 1
+     },
+     {
+      "text": "Explains Acts of Union / suppression of Scotland or Ireland.",
+      "marks": 1
+     },
+     {
+      "text": "Shows how symbols and institutions promoted British identity.",
+      "marks": 1
+     },
+     {
+      "text": "Concludes with the long-drawn-out nature of the process.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing general nationalism in Europe instead of Britain specifically.",
+    "Confusing the Act of Union with the Treaty of Vienna.",
+    "Not explaining the process in a stepwise manner."
+   ],
+   "alternative": {
+    "stem": "‘The Treaty of Vienna was drawn up in 1815 with the object of undoing most of the changes that had come about in Europe during the Napoleonic wars.’ Highlight the significant provisions of this treaty.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The Treaty of Vienna restored the Bourbon dynasty in France and removed the territories annexed by Napoleon. It created a series of states on France’s boundaries to prevent future French expansion. The kingdom of the Netherlands, including Belgium, was established in the north, and Genoa was added to Piedmont in the south. Prussia was given important western territories, Austria was given control of northern Italy, Russia got part of Poland, and Prussia received a portion of Saxony. The treaty aimed to restore monarchies and build a conservative order in Europe.",
+    "markingPoints": [
+     {
+      "text": "Restoration of Bourbon dynasty and reversal of Napoleonic changes.",
+      "marks": 1
+     },
+     {
+      "text": "Creation of buffer states around France.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions territorial adjustments to Prussia, Austria, Russia and/or Netherlands/Piedmont.",
+      "marks": 1
+     },
+     {
+      "text": "States the conservative objective of the treaty.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2025_26-q8",
+   "subjectId": "sst",
+   "chapterId": "h-print",
+   "inSyllabus": true,
+   "topic": "Newspapers and political associations in colonial India",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 8,
+    "section": "A"
+   },
+   "type": "passage",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given text and answer the following questions:\n\n**Why Newspapers?**\nKrishnaji Trimbuck Ranade inhabitant of Poona intends to publish a Newspaper in the Marathi Language with a view of affording useful information on every topic of local interest. It will be open for free discussion on subjects of general utility, scientific investigation and the speculations connected with the antiquities, statistics, curiosities, history and geography of the country and of the Deccan especially... the patronage and support of all interested in the diffusion of knowledge and Welfare of the People is earnestly solicited.\n\n*Bombay Telegraph and Courier, 6 January 1849*\n\n“The task of the native newspapers and political associations is identical to the role of the Opposition in the House of Commons in Parliament in England. That is to critically examine government policy to suggest improvements, by removing those parts that will not be to the benefit of the people, and also by ensuring speedy implementation. These associations ought to carefully study the particular issues, gather diverse relevant information on the nation as well as on what are the possible and desirable improvements, and this will surely earn it considerable influence”.\n\n*Source: Native Opinion, 3 April 1870*\n\n(i) Explain the main reason for publishing newspapers by Krishnaji.\n(ii) How was the task of native newspapers and political associations seen identical to the role of the opposition?\n(iii) Analyse the reasons for the popularity of newspapers during the 19th century.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Krishnaji wanted to publish the newspaper to provide useful information to the people on topics of local interest and public welfare, including science, history and geography.\n\n(ii) Native newspapers and political associations were seen as the opposition because they critically examined government policy, suggested improvements, and ensured that policies worked for the benefit of the people.\n\n(iii) Newspapers became popular in the 19th century because political developments interested a large section of society, and newspapers presented this information effectively. They also became a source of news on social, cultural and scientific developments, helping readers stay informed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that Krishnaji wanted to spread useful information and promote public welfare.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that newspapers and associations acted like an opposition by criticising government policy.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions political interest among people / useful presentation of news.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions social, cultural and scientific information as a reason for popularity.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Answering only from one paragraph of the passage.",
+    "Writing general facts about newspapers without linking to the source.",
+    "Missing the opposition role of newspapers and associations."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q9",
+   "subjectId": "sst",
+   "chapterId": "h-india",
+   "inSyllabus": true,
+   "topic": "Map of India: Civil Disobedience and INC session September 1920",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 9,
+    "section": "A"
+   },
+   "type": "map",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "On the given outline map of India, identify and mark:\n\n(i) The place where the Civil Disobedience Movement was launched.\n(ii) The city where the Indian National Congress session was held in September 1920.\n\nFor visually impaired candidates, name the two places only.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Outline map of India with two marked locations: A in Gujarat on the west coast and B in eastern India near the Ganga delta region.",
+   "modelAnswer": "(i) Dandi\n(ii) Kolkata (Calcutta)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Marks Dandi for the launch of the Civil Disobedience Movement.",
+      "marks": 1
+     },
+     {
+      "text": "Marks Kolkata/Calcutta for the INC session of September 1920.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing Sabarmati instead of Dandi.",
+    "Confusing September 1920 session with Nagpur 1920.",
+    "Placing the locations in the wrong region of India."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q10",
+   "subjectId": "sst",
+   "chapterId": "g-resources",
+   "inSyllabus": true,
+   "topic": "Resource development and overall development",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 10,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What is essential for resource development to contribute to overall development?",
+   "options": [
+    "The availability of resources alone is enough.",
+    "The presence of foreign invaders and their governance.",
+    "Technological development and institutional changes.",
+    "Only human resources can contribute to development."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Technological development and institutional changes are essential for resource development to contribute to overall development.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects technological development and institutional changes.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing availability of resources alone.",
+    "Ignoring the role of institutions and technology.",
+    "Confusing resources with development itself."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q11",
+   "subjectId": "sst",
+   "chapterId": "g-resources",
+   "inSyllabus": true,
+   "topic": "Classification of soils",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 11,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Identify the appropriate option to fill in the empty boxes:\n\nClassification of Soils\n\nAlluvial | ? | ?\n\nIdeal for the growth of sugarcane, paddy, wheat and other cereal and pulse crops.\nIdeal for growing cotton.\nsuitable for crops like cashew nut.",
+   "options": [
+    "Black soil, Red and Yellow soils",
+    "Laterite soil, Black soil",
+    "Red & Yellow soils & Black soil",
+    "Black soil & Laterite soil"
+   ],
+   "correctOption": 3,
+   "figure": "A table under the heading 'Classification of Soils' showing Alluvial soil, then two blank soil types. One blank corresponds to soil ideal for cotton; the other to soil suitable for crops like cashew nut.",
+   "modelAnswer": "The correct sequence is Black soil and Laterite soil.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies black soil for cotton and laterite soil for cashew nut crops.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Reversing black soil and laterite soil.",
+    "Choosing red and yellow soil for cotton.",
+    "Ignoring the crop clues given in the table."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q12",
+   "subjectId": "sst",
+   "chapterId": "g-forest",
+   "inSyllabus": true,
+   "topic": "Indirect consequences of poaching on tiger population",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 12,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A total of 628 tigers died in India during the past five years due to natural causes and other reasons, including poaching, according to government data. Meanwhile, 349 people were killed in tiger attacks during this period, with one state alone recording 200 deaths.\n\nWhich of the following is the most significant indirect consequence of poaching on the tiger population?",
+   "options": [
+    "Reduction in the prey species, dwindling tiger's food supply.",
+    "Increase in human-wildlife conflicts in protected areas",
+    "Rise in the tiger population.",
+    "Decrease in tourism revenue in national parks"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The most significant indirect consequence is the reduction in prey species, which leads to dwindling food supply for tigers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects reduction in prey species / dwindling food supply.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing tourism loss, which is an economic effect not the most direct ecological consequence.",
+    "Assuming poaching increases tiger population.",
+    "Confusing indirect ecological impact with human conflict alone."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q13",
+   "subjectId": "sst",
+   "chapterId": "g-forest",
+   "inSyllabus": true,
+   "topic": "Classification of forests in India",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 13,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Based on the classification of forests, which of the following statements would most likely apply to places like Jammu and Kashmir, Andhra Pradesh, and Kerala etc.?",
+   "options": [
+    "These places mostly have forests managed as reserved or protected forests for conservation.",
+    "They rely on unclassed forests and local community management for forest conservation.",
+    "They have forest resources and primarily focus on industrial development.",
+    "There are no classified forests and forest management is entirely left to private ownership."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "These places mostly have forests managed as reserved or protected forests for conservation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies reserved or protected forests as the applicable category.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing classified forests with unclassed forests.",
+    "Assuming private ownership is dominant.",
+    "Ignoring the state-specific forest management pattern."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q14",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "State with compulsory rooftop rainwater harvesting",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 14,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following states has made roof top water harvesting compulsory in India?",
+   "options": [
+    "Haryana",
+    "Punjab",
+    "Assam",
+    "Tamil Nadu"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Tamil Nadu has made rooftop water harvesting compulsory in India.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects Tamil Nadu.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing states known for irrigation instead of rainwater harvesting policy.",
+    "Mixing up rainwater harvesting with watershed development.",
+    "Guessing based on climate rather than policy."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q15",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Pradhan Mantri Krishi Sinchaee Yojana",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 15,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following statements best evaluates the overall goal of the Pradhan Mantri Krishi Sinchaee Yojana?",
+   "options": [
+    "Addressing the negative ecological effects of large dams by reducing water usage.",
+    "To provide better irrigation systems and sustainable water conservation practices for farmers.",
+    "Shifting farmers from traditional crops to more commercial, water-intensive crops.",
+    "Preserve the natural river flow and prevent the fragmentation of aquatic ecosystems."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The overall goal of the Pradhan Mantri Krishi Sinchaee Yojana is to provide better irrigation systems and sustainable water conservation practices for farmers.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects better irrigation and sustainable water conservation practices.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing options related to dams or river ecology.",
+    "Confusing the scheme with crop diversification policy.",
+    "Focusing only on water reduction instead of irrigation access."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q16",
+   "subjectId": "sst",
+   "chapterId": "g-agri",
+   "inSyllabus": true,
+   "topic": "Why rice is commercial in Punjab/Haryana but subsistence in Odisha",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 16,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Rice is grown as a commercial crop in Haryana and Punjab, but as a subsistence crop in Odisha. Using your understanding of geographical factors and economic practices, explain why rice cultivation differs in these regions.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Rice cultivation differs because Haryana and Punjab have well-developed irrigation systems, such as canal irrigation, and suitable conditions for high-yield commercial farming. They also have better market access, transport networks and government procurement, which encourage large-scale production. In Odisha, rice is mainly rainfed and grown for local consumption, with less irrigation and weaker market access, so it remains a subsistence crop.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions climate/irrigation difference between Punjab-Haryana and Odisha.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions economic/market factors and subsistence vs commercial farming.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only climate reasons and ignoring market factors.",
+    "Saying Odisha does not grow rice at all.",
+    "Confusing commercial farming with cash crops only."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q17",
+   "subjectId": "sst",
+   "chapterId": "g-minerals",
+   "inSyllabus": true,
+   "topic": "Bauxite industry in Odisha / role of coal in Indian economy",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 17,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "17A. Person P is willing to establish a mineral based industry. He has been advised to set up a bauxite industry in Odisha as a suitable way to make a profitable venture. Analyse the possible reasons behind the advice given to her.\n\nOR\n\n17B. ‘Coal is the most important and abundant fossil fuel in India.’ Justify the statement by evaluating the significant role it plays in the growth of the Indian economy in its different forms.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "17A. Odisha is a suitable place for a bauxite-based industry because it is the largest bauxite-producing state in India. The Panchpatmali deposits in Koraput district are the most important bauxite deposits in the state. Bauxite is valuable because aluminium has many useful properties: it is light, strong, a good conductor and highly malleable. This makes it useful for a profitable mineral-based industry.\n\nOR\n\n17B. Coal is the most important fossil fuel in India because it is widely used for power generation and is essential for industry and domestic needs. India depends heavily on coal for commercial energy requirements, especially in sectors like metallurgy. Coal occurs in different forms depending on burial and compression: peat, lignite, bituminous and anthracite. Lignite from Neyveli is used for electricity generation, while bituminous coal is the most widely used commercial coal and metallurgical coal is important for smelting iron in blast furnaces.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions Odisha as the largest bauxite-producing state / Panchpatmali deposits.",
+      "marks": 1
+     },
+     {
+      "text": "Explains aluminium's useful properties or resource advantage.",
+      "marks": 1
+     },
+     {
+      "text": "For coal: states its importance for power and industry.",
+      "marks": 1
+     },
+     {
+      "text": "For coal: mentions dependence on coal or commercial energy needs.",
+      "marks": 1
+     },
+     {
+      "text": "For coal: explains coal varieties and/or their uses.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing generic industry advantages without Odisha-specific data.",
+    "Confusing bauxite with iron ore or coal.",
+    "For coal, listing types without explaining their use in the economy."
+   ],
+   "alternative": {
+    "stem": "‘Coal is the most important and abundant fossil fuel in India.’ Justify the statement by evaluating the significant role it plays in the growth of the Indian economy in its different forms.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Coal is the most important fossil fuel in India because it is the main source of commercial energy. It is used for power generation and supplies energy to industries as well as domestic needs. India depends heavily on coal in sectors such as metallurgy. Coal occurs in different forms: peat, lignite, bituminous and anthracite. Lignite, found mainly in Neyveli, is used for electricity generation, while bituminous coal is the most widely used form in industry and metallurgical coal is valuable for smelting iron in blast furnaces.",
+    "markingPoints": [
+     {
+      "text": "States coal is a major source of commercial energy / power generation.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions industry, domestic use or metallurgy.",
+      "marks": 1
+     },
+     {
+      "text": "Explains at least two forms/types of coal and their uses.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2025_26-q18",
+   "subjectId": "sst",
+   "chapterId": "g-manuf",
+   "inSyllabus": true,
+   "topic": "Pollution caused by manufacturing industries",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 18,
+    "section": "B"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given text and answer the following questions:\n\nGlobal pollution is rising due to rapid economic growth, population increases, and insufficient environmental management. This poses serious health risks for people and ecosystems, particularly in low- and middle-income countries. Contributing to these challenges, the global economy relies on deeply intertwined supply chains, sustained by more than 100 billion tons of raw materials entering the system each year. Intensive material consumption depletes natural resources and causes negative environmental impacts at every stage of the product lifecycle. Global waste is expected to increase to 3.4 billion tons by 2050.\n\nPollution of all types hinders development outcomes. Exposure to air pollution, water pollution, and hazardous chemicals and wastes like mercury, lead and persistent organic pollutants (POPs) causes debilitating and fatal illnesses, creates harmful living conditions, and destroys ecosystems. Pollution undermines sustainable economic growth, exacerbates poverty and inequality in both urban and rural areas, and significantly contributes to climate change. Poor people, who cannot afford to protect themselves from the negative impacts of pollution, end up suffering the most. Pollution is the largest environmental cause of disease and premature death. It is estimated to be several times more deaths than from AIDS, tuberculosis, and malaria combined. Global health crises, such as the COVID-19 pandemic, are reminders of the strong linkages between environment and health and of the need to address such linkages systematically.\n\n(Source: World Bank)\n\n(i) Why do you think global waste is expected to increase by 2050?\n(ii) How do manufacturing industries cause pollution of different types? Explain with examples.\n(iii) Is it correct to consider pollution as a possible cause for worsening of the current global trends of poverty and inequality? Justify.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Global waste is expected to increase by 2050 because material production and consumption are rising rapidly with economic growth and population increase. More goods are produced, used and discarded, which increases waste.\n\n(ii) Manufacturing industries cause air pollution through smoke, toxic gases and fossil-fuel burning in factories such as chemical plants, paper mills and smelting units. They cause water pollution when industrial effluents, dyes, acids, salts and heavy metals are discharged into rivers. They can also cause thermal pollution when hot water is released into water bodies. Noise pollution and soil pollution are also caused by industrial machinery and waste dumping.\n\n(iii) Yes, pollution worsens poverty and inequality. Poor people cannot afford protection from polluted air, water and chemicals, so they suffer more illnesses and loss of productivity. Pollution increases medical costs, lowers quality of life and harms livelihoods, thereby deepening inequality and poverty.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that rising material production/consumption and waste generation are the reason for increased waste.",
+      "marks": 1
+     },
+     {
+      "text": "Explains at least two forms of pollution caused by manufacturing industries with examples.",
+      "marks": 2
+     },
+     {
+      "text": "Justifies how pollution worsens poverty and inequality by harming poor people most.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Copying the passage without answering the question.",
+    "Mentioning only air pollution and ignoring other types.",
+    "Writing that pollution affects everyone equally."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q19",
+   "subjectId": "sst",
+   "chapterId": "g-water",
+   "inSyllabus": true,
+   "topic": "Map of India: dams and transport locations",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 19,
+    "section": "B"
+   },
+   "type": "map",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "On the same outline map of India locate and label the following with suitable symbols:\n\nI. (p) The dam in the Sutlej-Beas river basin, which is being used both for hydel power production and irrigation.\nOR\n(q) The dam in the Mahanadi basin that integrates conservation of water with flood control.\n\nII. Any two of the following:\n(i) A major sea port in West Bengal\n(ii) An international airport in Tamil Nadu\n(iii) An international airport in Punjab\n\nFor visually impaired candidates, answer any three of the following:\n(i) Name the dam in the Mahanadi basin that integrates conservation of water with flood control.\n(ii) Specify the name of a major sea port in West Bengal.\n(iii) Name an international airport in Tamil Nadu.\n(iv) State the name of an international airport in Punjab.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Outline map of India with one dam location in the north-west/central-east and transport locations to be marked in West Bengal, Tamil Nadu and Punjab.",
+   "modelAnswer": "The correct labels are:\n- Sutlej-Beas dam: Bhakra Nangal Dam\nOR\n- Mahanadi basin dam: Hirakud Dam\n- Major sea port in West Bengal: Haldia Port or Kolkata Port\n- International airport in Tamil Nadu: Chennai International Airport\n- International airport in Punjab: Sri Guru Ram Dass Jee International Airport, Amritsar",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly identifies the dam in the Sutlej-Beas basin or the Mahanadi basin.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly identifies any one major sea port in West Bengal.",
+      "marks": 1
+     },
+     {
+      "text": "Correctly identifies any one international airport in Tamil Nadu or Punjab.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing Tehri instead of Bhakra Nangal or Hirakud.",
+    "Choosing a sea port from another state.",
+    "Giving domestic airports instead of international airports."
+   ],
+   "alternative": {
+    "stem": "(q) The dam in the Mahanadi basin that integrates conservation of water with flood control.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The dam is Hirakud Dam.",
+    "markingPoints": [
+     {
+      "text": "Identifies Hirakud Dam.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2025_26-q20",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Ethnic composition of Belgium",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 20,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following statement(s) are true with respect to the ethnic composition of Belgium?\n\nI. 59 percent of the total population of Belgium lives in the Wallonia region and speaks French.\nII. 40 percent live in the Flemish region and speak Dutch.\nIII. One percent of the Belgians speak German.\nIV. In the capital city Brussels, 80 percent people speak French while 20 per cent are Dutch speaking.\n\nChoose the correct option:",
+   "options": [
+    "I and II",
+    "III and IV",
+    "I, II and III",
+    "I and IV"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Statements III and IV are true.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Chooses statements III and IV.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Accepting incorrect population percentages in statements I and II.",
+    "Confusing Brussels language distribution.",
+    "Selecting statements I and II because they look plausible."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q21",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "German government after 2005 elections / coalition symbolism",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 21,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The cartoon below depicts Germany’s government that was formed after the 2005 elections. It included the two major parties of the country, namely the Christian Democratic Union and the Social Democratic Party. The two parties are historically competing with each other. Which of the following options best explains the cartoon?",
+   "options": [
+    "Coalition Government.",
+    "Two Party System.",
+    "Democratic government.",
+    "Bi-party system."
+   ],
+   "correctOption": 0,
+   "figure": "A cartoon of a vehicle labelled German government, indicating the two main parties working together after the 2005 election.",
+   "modelAnswer": "The cartoon represents a coalition government because two rival major parties formed the government together.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies coalition government.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling it a two-party system merely because two parties are involved.",
+    "Confusing coalition with bi-party system.",
+    "Ignoring that the parties are rivals but governing together."
+   ],
+   "alternative": {
+    "stem": "Consider the following statements on Power Sharing and choose the correct statement(s):\nI. Imposing the will of the majority community over others.\nII. It helps in reducing the possibility of conflict between the social groups.\nIII. Power Sharing is a good way to ensure the stability of political order.\nIV. It brings socio-political opposition among parties.\n\nChoose the correct option:",
+    "options": [
+     "I and II",
+     "I and III",
+     "II and IV",
+     "II and III"
+    ],
+    "correctOption": 3,
+    "modelAnswer": "Statements II and III are correct because power sharing reduces conflict and helps ensure political stability.",
+    "markingPoints": [
+     {
+      "text": "Selects statements II and III.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2025_26-q22",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Union List and currency",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 22,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": true,
+   "stem": "Consider the following case and choose the correct option:\n\nSuppose the Government of India plans to issue new currency notes of different denominations in order to curb the influence of black money. The Government of one state is opposed to this policy of the Central Government. Can the state government stop the union government from implementing this policy?",
+   "options": [
+    "Yes, because Currency is the subject of State List",
+    "No, because Currency is a subject of Union List",
+    "Yes, because the approval of both the governments is necessary to implement this change.",
+    "No, because any such change must be approved by the local government also."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "No, the state government cannot stop the Union government because currency is a subject of the Union List.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that currency is in the Union List and the state cannot stop the Union government.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking currency is a State List subject.",
+    "Assuming both governments must approve all currency changes.",
+    "Ignoring the constitutional division of powers."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q23",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Caste and democracy",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 23,
+    "section": "C"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Two statements are given as Assertion (A) and Reason (R). Study the statements carefully and identify the correct alternative:\n\nASSERTION (A): Exclusive attention to caste can produce negative results in democracy.\nREASON (R): It can divert attention from other important issues thus leading to tensions, conflicts and even violence.\n\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, but R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Both the assertion and reason are true, and the reason correctly explains why exclusive attention to caste can harm democracy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Marks both statements true and reason as the correct explanation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating caste as always harmful without nuance.",
+    "Saying the reason is unrelated to the assertion.",
+    "Confusing caste identity with casteism."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q24",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Features of federalism",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 24,
+    "section": "C"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Highlight any two key features of federalism.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Two key features of federalism are:\n1. There are two or more levels of government.\n2. Each level has its own jurisdiction in matters of legislation, taxation and administration, guaranteed by the constitution.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions two or more levels of government.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions separate jurisdiction or constitutional guarantee.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving examples of countries instead of features.",
+    "Mentioning only one level of government.",
+    "Forgetting that powers are constitutionally guaranteed."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q25",
+   "subjectId": "sst",
+   "chapterId": "p-gender",
+   "inSyllabus": true,
+   "topic": "Gender inequality in India",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 25,
+    "section": "C"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "‘Women in India face discrimination, disadvantages and oppression in many ways.’ Highlight any two aspects of life where you witness this inequality.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Women experience inequality in areas such as education and employment. For example, girls are often given less access to education, and women are paid less or occupy fewer highly paid jobs. They also face discrimination at home and workplace.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions education or access to schooling as one area of inequality.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions employment, wages, workplace, or domestic violence as another area.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Giving only one aspect.",
+    "Writing about generic equality without examples.",
+    "Mentioning political rights only, without showing actual discrimination."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q26",
+   "subjectId": "sst",
+   "chapterId": "p-outcomes",
+   "inSyllabus": true,
+   "topic": "Why democracy supports peaceful and harmonious life",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 26,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "‘Democracy leads to peaceful and harmonious life among citizens in every sphere.’ Support this statement with suitable arguments.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Democracy helps create peace because it accommodates social differences and allows conflicts to be resolved through dialogue and institutions rather than violence. It provides a system of elections and power sharing, which reduces the chance of tension turning explosive. Democratic governments also ensure that majority rule does not become oppressive and that minorities are respected. By protecting rights and allowing peaceful competition, democracy promotes harmony among citizens.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Democracy accommodates social divisions and differences.",
+      "marks": 1
+     },
+     {
+      "text": "Elections and power sharing reduce conflict and violence.",
+      "marks": 1
+     },
+     {
+      "text": "Democracy protects minorities and avoids majority oppression.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only that democracy is good without explanation.",
+    "Ignoring the role of conflict resolution.",
+    "Mixing this answer with features of federalism or political parties."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q27",
+   "subjectId": "sst",
+   "chapterId": "p-parties",
+   "inSyllabus": true,
+   "topic": "Role of political parties / challenge of leadership succession",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 27,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "27A. ‘Political parties play a significant role in the effective working of a democracy.’ Explain.\n\nOR\n\n27B. Analyse how the issue of leadership succession poses a challenge to political parties in India.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "27A. Political parties are essential to democracy because they contest elections and candidates are usually selected by party leadership. They provide different policies and programmes, giving voters real choices. Parties make laws in the legislature and the winning party forms the government. Those that lose elections act as the opposition and keep a check on the government. Parties also shape public opinion and help citizens access government welfare schemes and institutions.\n\nOR\n\n27B. Leadership succession is a challenge because many parties do not have open and transparent internal procedures. This makes it hard for ordinary workers to rise to leadership positions. Often, leaders favour family members or close associates, leading to dynastic succession. As a result, inexperienced people may get top positions, and personal loyalty becomes more important than party principles. This weakens internal democracy and harms the party as well as democracy.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains that parties contest elections and form governments.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions policy-making and legislation.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions opposition role and accountability.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions shaping public opinion / access to welfare schemes.",
+      "marks": 1
+     },
+     {
+      "text": "Any other valid function of political parties.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing functions without explaining them.",
+    "Ignoring the opposition role.",
+    "For leadership succession, focusing only on one party family."
+   ],
+   "alternative": {
+    "stem": "Analyse how the issue of leadership succession poses a challenge to political parties in India.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Leadership succession is a challenge because most parties do not have transparent internal procedures. Ordinary workers have very little chance to rise to the top. In many parties, top leadership is dominated by family members, which leads to dynastic succession. This means people without enough experience or support may gain power. Personal loyalty often becomes more important than party ideology or merit, weakening internal democracy and the overall health of the party system.",
+    "markingPoints": [
+     {
+      "text": "Lack of transparent internal procedures limits rise of ordinary workers.",
+      "marks": 1
+     },
+     {
+      "text": "Dynastic succession or family control is common.",
+      "marks": 1
+     },
+     {
+      "text": "Inexperienced leadership and weak internal democracy harm parties.",
+      "marks": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "sst-sqp2025_26-q28",
+   "subjectId": "sst",
+   "chapterId": "p-federal",
+   "inSyllabus": true,
+   "topic": "Sri Lanka and Belgium models of power sharing",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 28,
+    "section": "C"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Read the given text and answer the following questions:\n\nSri Lanka emerged as an independent country in 1948. The leaders of the Sinhala community sought to secure dominance over government by virtue of their majority. As a result, the democratically elected government adopted a series of majoritarian measures to establish Sinhala supremacy. Over the years, it created feelings of alienation among the Sri Lankan Tamils. They felt that none of the major political parties led by the Buddhist Sinhala leaders was sensitive to their language and culture. As a result, the relations between the Sinhala and Tamil communities strained over time. On the other hand, the Belgian leaders took a different path. They recognised the existence of regional differences and cultural diversities. Between 1970 and 1993, they amended their constitution four times to work out an arrangement that would enable everyone to live together within the same country.\n\nSource: Adapted from Power Sharing, NCERT\n\n(i) State any two demands of Tamils in Sri Lanka.\n(ii) State the results of the Majoritarian Government in Sri Lanka.\n(iii) Explain any two provisions of the Belgian model of power sharing.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) The Tamils demanded recognition of Tamil as an official language, regional autonomy, and equality of opportunities in education and jobs.\n\n(ii) Majoritarian policies created distrust between Tamils and Sinhala communities, leading to alienation, tension and eventually civil war. Thousands of people were killed and many families were forced to leave the country as refugees.\n\n(iii) Belgium adopted power-sharing provisions such as equal numbers of Dutch- and French-speaking ministers in the central government and special laws requiring support from each linguistic group. It also gave more powers to state governments and created a separate government for Brussels. In addition, a community government was set up for language-based cultural matters.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States any one or two Tamil demands.",
+      "marks": 1
+     },
+     {
+      "text": "States the result of majoritarian rule in Sri Lanka.",
+      "marks": 1
+     },
+     {
+      "text": "Explains any two Belgian provisions of power sharing.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing only 'language rights' without specifying demands.",
+    "Saying majoritarianism brought peace.",
+    "Confusing Belgian provisions with Sri Lankan issues."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q29",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Underemployment",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 29,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Underemployment is caused when -",
+   "options": [
+    "More workers are employed than actually required",
+    "Fewer workers are employed than actually required",
+    "Workers are paid more than their actual output",
+    "Jobs are given only to highly educated workers"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Underemployment is caused when more workers are employed than actually required.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects more workers are employed than actually required.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing underemployment with unemployment.",
+    "Thinking fewer workers means underemployment.",
+    "Mixing wage levels with employment status."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q30",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Per capita income and its limitations",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 30,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What can be inferred about the limitations of using per capita income (average income) to compare well-being across countries? Choose the correct option as the answer.",
+   "options": [
+    "It shows how equally or unequally income is distributed among the people in a country.",
+    "The only measure needed to understand a country’s development is Per capita income.",
+    "It gives a basic idea of economic well-being but hides the income inequality.",
+    "It only reflects the industrial growth of a country and does not consider other important factors."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Per capita income gives a basic idea of economic well-being, but it hides income inequality and other important factors.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects that it gives a basic idea but hides inequality.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking per capita income shows equality directly.",
+    "Choosing the option that says it is the only measure needed.",
+    "Confusing development with industrial growth alone."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q31",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Tertiary sector supports primary and secondary sectors",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 31,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following examples best demonstrates how the tertiary sector supports both the primary and secondary sectors?",
+   "options": [
+    "Farmers grow vegetables and sell them directly to consumers, with no transportation or storage involved.",
+    "A factory makes shoes and uses raw materials like leather to create the product, relying on transport and retail stores to distribute the shoes.",
+    "A bakery bakes bread and uses delivery services to send the bread to local shops for sale, without any direct involvement of raw materials.",
+    "A company produces furniture from wood, but does not require any transport or retail services to sell the product."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "A factory making shoes and using transport and retail stores shows how the tertiary sector supports both production and distribution.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects the example involving transport and retail services supporting manufacturing.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing direct selling by farmers, which does not show tertiary support clearly.",
+    "Ignoring the transport and retail function.",
+    "Confusing tertiary sector with manufacturing itself."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q32",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Issuer of currency notes in India",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 32,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which one of the following issues currency notes in India?",
+   "options": [
+    "Finance Ministry.",
+    "Reserve Bank of India.",
+    "State Bank of India.",
+    "Central Bank of India."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "The Reserve Bank of India issues currency notes in India.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects Reserve Bank of India.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing the Finance Ministry because it handles government finance.",
+    "Confusing RBI with commercial banks.",
+    "Thinking all banks can issue currency notes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q33",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Double coincidence of wants in barter system",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 33,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Person Z tries to explain how the requirement of a double coincidence of wants in a barter system limits trade and exchange. Which of the following justification do you think will be used by him/her?",
+   "options": [
+    "It makes trade more complicated, as each person must have what the other person wants, limiting the pool of potential trade partners.",
+    "The barter system allows trade to be conducted more efficiently since both parties already know what they need from the transaction.",
+    "It increases the number of exchanges because each person can trade for exactly what they want.",
+    "The system creates value for goods by ensuring that both parties have a direct need for each other’s goods."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "The correct justification is that barter makes trade complicated because each person must have what the other wants, limiting possible trade partners.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Selects the option explaining the double coincidence constraint and its limitation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking barter is efficient because both sides already agree.",
+    "Ignoring the need for matching wants.",
+    "Confusing double coincidence with simple exchange."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q34",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Effects and outcomes of globalisation",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 34,
+    "section": "D"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Recognize and choose the option that correctly matches the effects and consequent outcomes of globalization.\n\nColumn A (Effects of globalisation)\n1. Increased foreign investment\n2. Cultural exchange and awareness\n3. Technological exchange and awareness\n4. Growth of multinational corporations\n\nColumn B (Outcomes)\ni. Expansion of global markets and access to technology\nii. Loss of traditional jobs due to automation and cheaper labor elsewhere\niii. Spread of cultural practices, ideas, and values across borders\niv. Large companies becoming dominant players in global markets\n\nChoose the correct option:",
+   "options": [
+    "1-iii, 2-ii, 3-i, 4-iv",
+    "1-iv, 2-ii, 3-i, 4-iii",
+    "1-ii, 2-iv, 3-iii, 4-i",
+    "1-i, 2-iii, 3-ii, 4-iv"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The correct matching is 1-i, 2-iii, 3-ii, 4-iv.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correctly matches all four effects with their outcomes.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up technology with cultural exchange.",
+    "Treating foreign investment as the same as MNC growth.",
+    "Reading the table rows in the wrong order."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q35",
+   "subjectId": "sst",
+   "chapterId": "e-dev",
+   "inSyllabus": true,
+   "topic": "Utility of public services",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 35,
+    "section": "D"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Evaluate the utility of public services in contributing to the overall well-being of individuals and society.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Public services are essential for well-being. Public healthcare keeps people healthy, reduces disease and supports a productive workforce. Public education gives equal learning opportunities and helps reduce inequality. Sanitation, clean water, transport and electricity improve living conditions and make daily life easier. These services also support economic growth by improving productivity and social cohesion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains the role of public healthcare in well-being.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the role of public education or sanitation/clean water.",
+      "marks": 1
+     },
+     {
+      "text": "Connects public services with productivity, equality or overall development.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing services without explaining their use.",
+    "Mentioning only one service.",
+    "Forgetting the social and economic benefits together."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q36",
+   "subjectId": "sst",
+   "chapterId": "e-money",
+   "inSyllabus": true,
+   "topic": "Formal sector loans and national development",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 36,
+    "section": "D"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "‘Expanding access to loans in the formal sector is important, yet it is equally critical that these loans are accessible to all people for national development.’ Justify the statement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Formal sector loans must be accessible to all because cheap and fair credit helps people meet needs and invest in productive activities. If loans are expensive or limited, borrowers may fall into debt traps or avoid starting enterprises. When banks and cooperatives lend widely, farmers, small businesses and workers can borrow for crops, trade, small industries and other needs. This raises incomes and supports national development.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Explains that formal credit should be accessible and affordable.",
+      "marks": 1
+     },
+     {
+      "text": "Shows that fair credit helps productive activities and prevents debt trap.",
+      "marks": 1
+     },
+     {
+      "text": "Connects wider credit access with higher incomes and national development.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Only saying banks are important without explaining why.",
+    "Ignoring the issue of affordability and access.",
+    "Writing about informal credit instead of formal sector loans."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q37",
+   "subjectId": "sst",
+   "chapterId": "e-global",
+   "inSyllabus": true,
+   "topic": "Factors contributing to globalisation",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 37,
+    "section": "D"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Highlight the significant three factors that have contributed to the growth of globalisation.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Three major factors that contributed to globalisation are: the movement of goods and services across countries, the development of information and communication technology, and improvements in transport technology. Liberalisation of foreign trade and foreign investment also encouraged global integration.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Mentions movement of goods and services.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions ICT and/or transport technology.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions liberalisation of trade/investment or another valid factor.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Listing only one or two factors.",
+    "Writing the effects of globalisation instead of factors.",
+    "Ignoring technology and policy changes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "sst-sqp2025_26-q38",
+   "subjectId": "sst",
+   "chapterId": "e-sectors",
+   "inSyllabus": true,
+   "topic": "Organised and unorganised sector / privatisation",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 38,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "38A. A research student spoke with two people, M and N to learn about their work-related differences. On the basis of the interview conducted with both of them, the student concludes that while person M was working in an organized sector, person N was an employee of a workplace that was functioning in an unorganised way. Analyse the key differences between the two sectors that must have enabled the research student to come to this conclusion.\n\nOR\n\n38B. Privatisation can have both positive and negative effects on the economy. Support the statement with argument.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "38A. The organised sector has regular employment, fixed working hours and legal protection. Enterprises are registered and follow government rules such as minimum wages, overtime pay, paid leave, provident fund, gratuity and medical benefits. Workers also have job security and safer working conditions. In the unorganised sector, employment is irregular, low paid and insecure. Workers usually do not get benefits like paid leave, overtime, medical facilities or pension, and the workplace is often not strictly regulated.\n\nOR\n\n38B. Privatisation can have positive effects such as increased efficiency, better quality of services and reduced burden on the government. However, it can also have negative effects such as loss of employment security, exclusion of poor people because profit becomes the main motive, widening inequality and reduced public accountability. Therefore, privatisation has both benefits and drawbacks.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States that organised sector has regular, secure employment and legal protection.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions benefits such as overtime, leave, provident fund, gratuity or medical facilities.",
+      "marks": 1
+     },
+     {
+      "text": "States that unorganised sector has irregular, insecure and low-paid work.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions absence of legal protection/benefits in unorganised sector.",
+      "marks": 1
+     },
+     {
+      "text": "For the alternative, explains at least two positive and two negative effects of privatisation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing features of organised and unorganised sectors.",
+    "Writing only one side of the comparison.",
+    "For privatisation, giving opinions without concrete effects."
+   ],
+   "alternative": {
+    "stem": "Privatisation can have both positive and negative effects on the economy. Support the statement with argument.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Privatisation can improve efficiency, service quality and reduce the burden on the government. Private firms may bring better management and innovation. However, it can also have negative effects: profit may become the only motive, poor people may be excluded from basic services, employment security can decline and inequality may rise. Therefore, privatisation has both advantages and disadvantages for the economy.",
+    "markingPoints": [
+     {
+      "text": "States at least two positive effects of privatisation.",
+      "marks": 2
+     },
+     {
+      "text": "States at least two negative effects of privatisation.",
+      "marks": 2
+     },
+     {
+      "text": "Concludes that it has both positive and negative effects.",
+      "marks": 1
+     }
+    ]
+   }
+  }
+ ]
+}

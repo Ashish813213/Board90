@@ -1318,16 +1318,16 @@
    "markingScheme": {
     "points": [
      {
-      "text": "For (a), factorize numbers correctly.",
+      "text": "For (a), factorize numbers correctly: $26=2\\times 13$, $65=5\\times 13$, $117=9\\times 13$.",
       "marks": 1
      },
      {
-      "text": "For (a), find HCF and LCM correctly.",
-      "marks": 2
+      "text": "For (a), find the common factor with lowest power and hence, $\\text{HCF}=13$.",
+      "marks": 1
      },
      {
-      "text": "For (b), use contradiction and show both $a$ and $b$ are even.",
-      "marks": 3
+      "text": "For (a), find the LCM as the product of all prime factors with highest powers and hence, $\\text{LCM}=1170$.",
+      "marks": 1
      }
     ]
    },
@@ -1425,20 +1425,20 @@
    "markingScheme": {
     "points": [
      {
-      "text": "For (a), use equal tangents and tangent-radius perpendicularity.",
+      "text": "By equal tangents from an external point: \\(AQ=AR,\\ BQ=BP,\\ CR=CP\\).",
       "marks": 2
      },
      {
-      "text": "Derive $\\angle PTQ=2\\angle OPQ$.",
-      "marks": 3
+      "text": "Now, perimeter of \\(\\triangle ABC\\) is \\(AB+BC+CA\\).",
+      "marks": 1
      },
      {
-      "text": "For (b), use equal tangents from the same external point.",
-      "marks": 2
+      "text": "\\(AB=AQ-BQ,\\quad AC=AR-CR,\\quad BC=BP+PC\\). Using \\(BQ=BP\\) and \\(CR=CP\\) and \\(AQ=AR\\), \\(\\text{Perimeter}=AQ+AQ=2AQ\\).",
+      "marks": 1
      },
      {
-      "text": "Express perimeter as $2AQ$.",
-      "marks": 3
+      "text": "So, \\(AQ=\\frac12(\\text{Perimeter of }\\triangle ABC)\\).",
+      "marks": 1
      }
     ]
    },
@@ -1532,20 +1532,24 @@
    "markingScheme": {
     "points": [
      {
-      "text": "For (a), list terms divisible by 9 and use AP sum.",
-      "marks": 2
-     },
-     {
-      "text": "For (a), compute sum divisible by 9 as 1683.",
+      "text": "The series $-4,-1,2,5,\\dots$ is an A.P. with first term $a=-4$ and common difference $d=3$.",
       "marks": 1
      },
      {
-      "text": "For (a), subtract to get 13167.",
+      "text": "Let number of terms be $n$ and last term be $x$. Use $S_n=\\frac{n}{2}[2a+(n-1)d]$.",
       "marks": 1
      },
      {
-      "text": "For (b), use AP sum formula and obtain $x=50$.",
-      "marks": 5
+      "text": "Given $S_n=437$, so $437=\\frac{n}{2}[2(-4)+(n-1)3]$ and hence $874=n(3n-11)$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve $3n^2-11n-874=0$ to get $n=19$.",
+      "marks": 1
+     },
+     {
+      "text": "Then last term $x=a+(n-1)d=-4+18\\cdot 3=50$. Hence, $x=50$.",
+      "marks": 1
      }
     ]
    },
@@ -1628,11 +1632,19 @@
     "modelAnswer": "Multiples of 3 among 1 to 15 are $3,6,9,12,15$.\nFavourable outcomes $=5$.\nTotal outcomes $=15$.\nSo,\n$$P=\\frac{5}{15}=\\frac13$$",
     "markingPoints": [
      {
-      "text": "Identify favourable outcomes as 5.",
+      "text": "Multiples of 3 among 1 to 15 are $3,6,9,12,15$.",
       "marks": 1
      },
      {
-      "text": "Compute probability as $1/3$.",
+      "text": "Favourable outcomes $=5$.",
+      "marks": 1
+     },
+     {
+      "text": "Total outcomes $=15$.",
+      "marks": 1
+     },
+     {
+      "text": "So, $P=\\frac{5}{15}=\\frac13$.",
       "marks": 1
      }
     ]

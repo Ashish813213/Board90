@@ -1537,11 +1537,19 @@
     "modelAnswer": "Using the mirror formula with $u=v=-100$ cm, we get $\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}=-\\frac{1}{50}$, hence $f=-50$ cm. Magnification is $m=-\\frac{v}{u}=-1$.",
     "markingPoints": [
      {
-      "text": "Find focal length as $-50$ cm.",
+      "text": "Take object and image distances as $u=v=-100$ cm for the concave mirror.",
       "marks": 1
      },
      {
-      "text": "Find magnification as $-1$.",
+      "text": "Using the mirror formula, $\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}=-\\frac{1}{100}-\\frac{1}{100}=-\\frac{1}{50}$, hence $f=-50$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "Use magnification formula $m=-\\frac{v}{u}$.",
+      "marks": 1
+     },
+     {
+      "text": "Substituting $u=v=-100$ cm, $m=-\\frac{-100}{-100}=-1$.",
       "marks": 1
      }
     ]

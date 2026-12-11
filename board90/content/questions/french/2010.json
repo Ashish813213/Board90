@@ -1,0 +1,944 @@
+{
+ "subjectId": "french",
+ "year": 2010,
+ "title": "CBSE French (018) Class 10 Board Paper 2010 (Code 20/1)",
+ "questions": [
+  {
+   "id": "french-2010-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite sur l’interdiction de fumer en Grèce",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 1,
+    "section": "Section A"
+   },
+   "type": "passage",
+   "marks": 15,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez le texte et répondez aux questions qui suivent :\n\nLes Grecs Sans Tabac Au Bistrot\n\nAthènes : Plus gros fumeurs en Europe, les Hellènes devront dès le 1er juillet respecter l’interdiction de fumer dans les lieux publics.\n\nLes Grecs, plus gros fumeurs d’Europe, vont devoir à partir du 1er juillet éteindre leur cigarette dans les lieux publics, selon une nouvelle loi qui se veut « plus stricte » que les précédentes. Et à partir du 1er septembre la loi bannira, grande nouveauté, la publicité pour le tabac.\n\nDeuxième pays producteur de tabac d’Europe, la Grèce, avec 42 % de fumeurs, déplore 20 000 morts par an en raison du tabac, selon le ministre de la Santé, Dimitris Avramopoulos, qui souligne que les nouvelles mesures visent avant tout à protéger « la santé publique ». « L’heure de vérité est arrivée, cette interdiction se veut un changement qui va révolutionner les mentalités », dit-il à toute occasion pour préparer la mise en vigueur du nouveau cadre.\n\nLa loi prévoit une interdiction totale dans les hôpitaux, établissements scolaires, transports et dans tout espace public...\n\n(i) Répondez aux questions :\n(a) Les Grecs doivent respecter une nouvelle loi. Quelle est cette loi ?\n(b) Selon le ministre de la Santé, pourquoi cette loi est-elle nécessaire ?\n(c) Dans quels lieux les Grecs ne peuvent-ils pas fumer ?\n\n(ii) Cherchez dans le texte :\n(a) un autre mot pour « la défense ».\n(b) le contraire de « suivantes ».\n(c) le contraire de « privée ».\n(d) la forme nominale de « produire ».\n(e) la forme verbale de « la protection ».\n(f) le nom d’une ville.\n\n(iii) Donnez :\n(a) la forme nominale de « préparer ».\n(b) la forme verbale des mots « l’établissement », « l’interdiction ».\n(c) le contraire de « éteindre ».\n\n(iv) Mettez ces phrases au passé composé :\n(a) « Et à partir du 1er septembre la loi bannira, grande nouveauté, la publicité pour le tabac. »\n(b) « La loi prévoit une interdiction totale dans les hôpitaux.... »\n\n(v) Dites Vrai ou Faux :\n(a) Les Grecs sont les plus gros fumeurs d’Europe.\n(b) Selon la loi, les Grecs ne peuvent fumer que dans les hôpitaux.\n(c) La Grèce est le deuxième pays producteur de tabac d’Europe.\n(d) L’interdiction va améliorer la « santé publique ».",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i)\n(a) L’interdiction de fumer dans les lieux publics.\n(b) Parce qu’elle vise à protéger la santé publique.\n(c) Les Grecs ne peuvent pas fumer dans les hôpitaux, les établissements scolaires, les transports et dans tout espace public.\n\n(ii)\n(a) la protection\n(b) précédentes\n(c) publique\n(d) production\n(e) protéger\n(f) Athènes\n\n(iii)\n(a) préparation\n(b) établir ; interdire\n(c) allumer\n\n(iv)\n(a) Et à partir du 1er septembre la loi a banni, grande nouveauté, la publicité pour le tabac.\n(b) La loi a prévu une interdiction totale dans les hôpitaux...\n\n(v)\n(a) Vrai — « Les Grecs, plus gros fumeurs d’Europe... »\n(b) Faux — Le texte parle des hôpitaux, des établissements scolaires, des transports et de tout espace public.\n(c) Vrai — « Deuxième pays producteur de tabac d’Europe »\n(d) Vrai — « protéger la santé publique »",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i)(a) Identifie l’interdiction de fumer dans les lieux publics.",
+      "marks": 2
+     },
+     {
+      "text": "(i)(b) Donne la raison : protéger la santé publique.",
+      "marks": 2
+     },
+     {
+      "text": "(i)(c) Cite les lieux interdits : hôpitaux, établissements scolaires, transports, espaces publics.",
+      "marks": 2
+     },
+     {
+      "text": "(ii)(a) « la protection ».",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(b) « précédentes ».",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(c) « publique ».",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(d) « production ».",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(e) « protéger ».",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii)(f) « Athènes ».",
+      "marks": 0.5
+     },
+     {
+      "text": "(iii)(a) « préparation ».",
+      "marks": 0.5
+     },
+     {
+      "text": "(iii)(b) « établir » et « interdire ».",
+      "marks": 1
+     },
+     {
+      "text": "(iii)(c) « allumer ».",
+      "marks": 0.5
+     },
+     {
+      "text": "(iv)(a) Passe la phrase au passé composé correctement.",
+      "marks": 1
+     },
+     {
+      "text": "(iv)(b) Passe la phrase au passé composé correctement.",
+      "marks": 1
+     },
+     {
+      "text": "(v)(a) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "(v)(b) Faux.",
+      "marks": 0.5
+     },
+     {
+      "text": "(v)(c) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "(v)(d) Vrai.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « la défense » avec « la défense » au sens militaire au lieu de « la protection ».",
+    "Oublier les accents et l’accord dans « précédentes » et « publique ».",
+    "Mettre le présent au lieu du passé composé dans la partie (iv)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : conseiller sa sœur pour son jardin / décrire son nouveau boulot",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 2,
+    "section": "Section B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une lettre d’environ 80 mots :\n(i) À votre sœur lui conseillant comment s’occuper de son jardin.\nOU\n(ii) À vos grands-parents leur décrivant votre nouveau boulot.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 mars 2026\n\nMa chère sœur,\n\nJ’espère que tu vas bien. J’ai reçu ta lettre et je suis très heureux de t’aider pour ton jardin.\n\nArrose les plantes régulièrement, de préférence le matin. Enlève les mauvaises herbes et ajoute un peu d’engrais. Taille les branches sèches et garde la terre propre. Si tu fais cela chaque jour, ton jardin sera beau et sain.\n\nÉcris-moi vite et dis-moi si tes fleurs ont déjà poussé.\n\nJe t’embrasse,\nRita\n\n**Idées pour l’autre sujet**\n- Dire où tu travailles et depuis quand.\n- Décrire ton bureau, tes collègues et tes horaires.\n- Expliquer ce que tu fais chaque jour.\n- Dire que ce nouveau boulot te plaît.\n\n**Mots utiles**\n- arroser\n- désherber\n- l’engrais\n- tailler\n- propre\n- pousser",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : conseils clairs sur l’arrosage, le désherbage, l’engrais et l’entretien du jardin.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, la salutation ou la formule finale.",
+    "Ne traiter qu’un seul point du sujet.",
+    "Dépasser nettement la longueur demandée."
+   ],
+   "alternative": {
+    "stem": "À vos grands-parents leur décrivant votre nouveau boulot.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "New Delhi, le 12 mars 2026\n\nChers grands-parents,\n\nJ’espère que vous allez bien. Je suis très content de vous annoncer que j’ai trouvé un nouveau boulot.\n\nJe travaille dans une petite agence de voyages près de chez nous. Mes collègues sont très sympathiques et le travail est intéressant. Je dois accueillir les clients, ranger les dossiers et répondre au téléphone. Je commence à 9 heures et je finis à 5 heures. Ce nouveau boulot me plaît beaucoup et j’apprends chaque jour.\n\nJe vous embrasse,\nRita",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : présentation claire du nouveau travail, des horaires, des collègues et des tâches.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2010-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Dialogue d’environ 40 mots : chez le dentiste / conseils à un ami qui vient d’obtenir son permis",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 3,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Composez un dialogue d’environ 40 mots sur un des sujets :\n(i) Vous êtes allé chez le dentiste. Parlez avec lui.\nOU\n(ii) Votre ami/ amie vient de recevoir son permis de conduire. Donnez-lui des conseils.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "— Bonjour, docteur.\n— Bonjour. Qu’est-ce qui vous arrive ?\n— J’ai très mal à une dent et mes gencives saignent.\n— Ouvrez la bouche, s’il vous plaît. Il faut un nettoyage et éviter les sucreries.\n— Dois-je prendre des médicaments ?\n— Oui, et revenez la semaine prochaine.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Dialogue cohérent et respect du sujet.",
+      "marks": 2
+     },
+     {
+      "text": "Répliques naturelles et polies.",
+      "marks": 1
+     },
+     {
+      "text": "Informations pertinentes / conseils adaptés.",
+      "marks": 1
+     },
+     {
+      "text": "Langue et correction grammaticale.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Écrire un récit au lieu d’un dialogue.",
+    "Oublier les tirets et les répliques courtes.",
+    "Ne pas donner de conseils ou de réponses pertinentes."
+   ],
+   "alternative": {
+    "stem": "Votre ami/ amie vient de recevoir son permis de conduire. Donnez-lui des conseils.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "— Félicitations pour ton permis !\n— Merci ! Quels conseils me donnes-tu ?\n— Respecte le code de la route, porte toujours ta ceinture, ne téléphone pas au volant et ne roule pas trop vite.\n— Merci, je ferai très attention.",
+    "markingPoints": [
+     {
+      "text": "Dialogue cohérent et respect du sujet.",
+      "marks": 2
+     },
+     {
+      "text": "Répliques naturelles et polies.",
+      "marks": 1
+     },
+     {
+      "text": "Conseils pertinents sur la conduite prudente.",
+      "marks": 1
+     },
+     {
+      "text": "Langue et correction grammaticale.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2010-q4",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Recette d’un plat facile / invitation pour une fête de la musique",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 4,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Donnez la recette d’un plat qui est facile à préparer. (30 mots)\nOU\nIl y a une fête de la musique dans votre quartier. Rédigez une invitation pour votre cousin/cousine. (30 mots)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Recette simple : l’omelette au fromage\n\nBattez deux œufs dans un bol. Ajoutez un peu de sel, de poivre et du fromage râpé. Faites chauffer du beurre dans une poêle, versez le mélange et pliez l’omelette quand elle est dorée. Servez chaud.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Recette claire et adaptée au sujet.",
+      "marks": 2
+     },
+     {
+      "text": "Étapes logiques et précises.",
+      "marks": 1
+     },
+     {
+      "text": "Vocabulaire culinaire correct.",
+      "marks": 1
+     },
+     {
+      "text": "Langue et longueur convenables.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Omettre les ingrédients ou les étapes de préparation.",
+    "Écrire une recette trop longue pour 30 mots.",
+    "Oublier l’ordre logique des actions."
+   ],
+   "alternative": {
+    "stem": "Il y a une fête de la musique dans votre quartier. Rédigez une invitation pour votre cousin/cousine. (30 mots)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Mon cher cousin,\n\nIl y aura une fête de la musique dans notre quartier samedi à 18 heures, au parc central. Viens avec nous pour écouter de la musique, rencontrer des amis et passer une bonne soirée. Réponds vite !\n\nAmitiés,\nRita",
+    "markingPoints": [
+     {
+      "text": "Mention du lieu, de la date ou de l’heure.",
+      "marks": 2
+     },
+     {
+      "text": "Invitation claire et polie.",
+      "marks": 1
+     },
+     {
+      "text": "Informations sur la fête / activité musicale.",
+      "marks": 1
+     },
+     {
+      "text": "Langue et longueur convenables.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2010-q5",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Histoire d’environ 100 mots à partir des mots donnés sur M. Bean",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 5,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une histoire d’environ 100 mots en utilisant les mots donnés :\nM. Bean – rêveur – toujours en retard – pour aller au bureau – ne pas trouver ses affaires – dernier moment – chercher vêtements – quelques fois – oublier la route – un jour – en retard comme d’habitude – se dépêcher – arriver au bureau – tout le monde rire – pourquoi ? – M. Bean porter des chaussures – une brume – l’autre noire !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "M. Bean était un rêveur et il était toujours en retard pour aller au bureau. Le matin, il ne trouvait pas ses affaires et, au dernier moment, il cherchait ses vêtements partout. Quelques fois, il oubliait la route. Un jour, en retard comme d’habitude, il s’est dépêché de partir. Il a porté une chaussure brune et l’autre noire, puis une brume épaisse a envahi la rue. Il a pris l’autre route sans faire attention. Quand il est arrivé au bureau, tout le monde a ri. « Pourquoi ? » a-t-il demandé. Alors, ses collègues ont montré ses chaussures. M. Bean a souri et il a promis d’être plus attentif.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Utilisation de tous les mots donnés et respect du thème.",
+      "marks": 4
+     },
+     {
+      "text": "Enchaînement logique des événements.",
+      "marks": 2
+     },
+     {
+      "text": "Grammaire, accords et vocabulaire.",
+      "marks": 2
+     },
+     {
+      "text": "Présentation et longueur approximative.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas utiliser tous les mots donnés.",
+    "Oublier le ton humoristique de M. Bean.",
+    "Raconter l’histoire sans logique ou dans le mauvais temps verbal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q6",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Les articles définis, indéfinis, partitifs ou contractés",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 6,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complétez les tirets avec les articles définis, indéfinis, partitifs ou contractés :\n\n_____ enfants ont organisé _____ pique-nique avec leurs cousins. Ils sont allés dans _____ beau jardin près de _____ gare. Il y a _____ grands arbres autour _____ parc. Les enfants ont joué au ballon et puis ils se sont promenés. Ils ont mangé _____ sandwiches et _____ fruits. Ils n’ont pas bu _____ coca car ils préfèrent _____ thé glacé.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**Des** enfants ont organisé **un** pique-nique avec leurs cousins. Ils sont allés dans **un** beau jardin près de **la** gare. Il y a **de** grands arbres autour **du** parc. Les enfants ont joué au ballon et puis ils se sont promenés. Ils ont mangé **des** sandwiches et **des** fruits. Ils n’ont pas bu **de** coca car ils préfèrent **le** thé glacé.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Des enfants",
+      "marks": 0.5
+     },
+     {
+      "text": "un pique-nique",
+      "marks": 0.5
+     },
+     {
+      "text": "un beau jardin",
+      "marks": 0.5
+     },
+     {
+      "text": "la gare",
+      "marks": 0.5
+     },
+     {
+      "text": "de grands arbres",
+      "marks": 0.5
+     },
+     {
+      "text": "du parc",
+      "marks": 0.5
+     },
+     {
+      "text": "des sandwiches",
+      "marks": 0.5
+     },
+     {
+      "text": "des fruits",
+      "marks": 0.5
+     },
+     {
+      "text": "de coca",
+      "marks": 0.5
+     },
+     {
+      "text": "le thé glacé",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre un article défini après la négation au lieu de « de ».",
+    "Oublier la contraction « du ».",
+    "Confondre « un » et « des »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Les pronoms relatifs simples et composés",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 7,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Reliez les phrases avec les pronoms relatifs simples ou composés :\n(i) Voici la route pittoresque. Je passe par cette route chaque matin.\n(ii) Son amie vient de la Chine. Elle cherche un nouvel appartement.\n(iii) Tu peux te servir de cette imprimante. Je n’en ai plus besoin.\n(iv) Maman adore ce beau livre. Il y a beaucoup d’images dans ce livre.\n(v) Les français partiront demain. Je leur ai donné les cadeaux.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Voici la route pittoresque **par laquelle** je passe chaque matin. [relative pronoun after « par »]\n\n(ii) Son amie **qui** vient de la Chine cherche un nouvel appartement. [subject relative pronoun]\n\n(iii) Tu peux te servir de cette imprimante, **dont** je n’ai plus besoin. [« dont » after « de »]\n\n(iv) Maman adore ce beau livre **dans lequel** il y a beaucoup d’images. [place + « lequel »]\n\n(v) Les Français **à qui** j’ai donné les cadeaux partiront demain. [people after « à »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) « par laquelle ».",
+      "marks": 1
+     },
+     {
+      "text": "(ii) « qui ».",
+      "marks": 1
+     },
+     {
+      "text": "(iii) « dont ».",
+      "marks": 1
+     },
+     {
+      "text": "(iv) « dans lequel ».",
+      "marks": 1
+     },
+     {
+      "text": "(v) « à qui ».",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer « qui » partout au lieu de « dont », « par lequel » ou « dans lequel ».",
+    "Oublier l’accord avec « lequel ».",
+    "Garder deux phrases séparées sans liaison."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Corriger les fautes dans un petit texte",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 8,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Corrigez les fautes et soulignez les réponses :\nHarish est malade. Il souffre beaucoup. Il a attrapé froid. Il a une nez qui coule et il tousse tout la nuit. Il consulte le médecin. Le médecin lui ausculte et le prescrit une ordonnance. Harish suivre le traitement.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Harish est malade. Il souffre beaucoup. Il a attrapé froid. Il a **un** nez qui coule et il tousse **toute** la nuit. Il consulte le médecin. Le médecin **l’ausculte** et **lui** prescrit une ordonnance. Harish **suit** le traitement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "« un » devant nez.",
+      "marks": 1
+     },
+     {
+      "text": "« toute » la nuit.",
+      "marks": 1
+     },
+     {
+      "text": "« l’ausculte ».",
+      "marks": 1
+     },
+     {
+      "text": "« lui prescrit ».",
+      "marks": 1
+     },
+     {
+      "text": "« suit ».",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’article « un » devant « nez ».",
+    "Confondre « l’ » et « lui » avec « ausculter » et « prescrire ».",
+    "Laisser « suivre » à l’infinitif."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-pronoms",
+   "inSyllabus": true,
+   "topic": "Les pronoms personnels",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 9,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Remplacez les noms avec des pronoms personnels :\n(i) Avez-vous compris les règles du jeu ?\n(ii) Nous ne visiterons pas ton frère et toi ce soir.\n(iii) Montre ton cahier à ton professeur !\n(iv) Ce sont les garçons qui sont arrivés en retard.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Les** avez-vous **comprises** ? [COD plural before the verb]\n\n(ii) Nous ne **vous** visiterons pas ce soir. [direct object replaced by « vous »]\n\n(iii) Montre-**le-lui** ! [COD + COI]\n\n(iv) Ce sont **eux** qui sont arrivés en retard. [stressed pronoun after « c’est »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) « Les avez-vous comprises ? »",
+      "marks": 1
+     },
+     {
+      "text": "(ii) « vous ».",
+      "marks": 1
+     },
+     {
+      "text": "(iii) « le-lui ».",
+      "marks": 1
+     },
+     {
+      "text": "(iv) « eux ».",
+      "marks": 1
+     },
+     {
+      "text": "Accord correct du participe passé : « comprises ».",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir un pronom sujet au lieu d’un COD ou d’un COI.",
+    "Oublier l’accord de « comprises ».",
+    "Mettre « les » à la place de « vous » dans la deuxième phrase."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Les temps des verbes",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 10,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les verbes aux temps convenables :\n(i) Il faut que tu (mettre) ta calculatrice dans ton sac.\n(ii) Si nous (étudier) régulièrement nous n’aurions plus de problèmes de grammaire.\n(iii) J’ai regardé le petit (courir) vers sa maman et je (sourire).\n(iv) Lorsque Maggie (retenir) nos places au théâtre, elle m’a téléphoné.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **mettes** — Il faut que tu **mettes** ta calculatrice dans ton sac. [subjonctif after « il faut que »]\n\n(ii) **étudiions** — Si nous **étudiions** régulièrement, nous n’aurions plus de problèmes de grammaire. [si + imparfait → conditionnel]\n\n(iii) **courir** ; **ai souri** — J’ai regardé le petit **courir** vers sa maman et j’**ai souri**. [infinitive after « regarder »; past action]\n\n(iv) **avait retenu** — Lorsque Maggie **avait retenu** nos places au théâtre, elle m’a téléphoné. [earlier past action → plus-que-parfait]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) « mettes ».",
+      "marks": 1
+     },
+     {
+      "text": "(ii) « étudiions ».",
+      "marks": 1
+     },
+     {
+      "text": "(iii) « courir ».",
+      "marks": 1
+     },
+     {
+      "text": "(iii) « ai souri ».",
+      "marks": 1
+     },
+     {
+      "text": "(iv) « avait retenu ».",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le présent après « il faut que ».",
+    "Mettre le conditionnel au lieu de l’imparfait après « si ».",
+    "Oublier le plus-que-parfait pour l’action antérieure."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q11",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Le discours direct et indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 11,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Changez au discours directe ou indirecte selon le cas :\n(i) Ma grand-mère me conseille : « Réveille-toi tôt chaque matin et fais du yoga ! »\n(ii) La directrice déclare que l’école sera fermée pour une semaine à cause de la grippe.\n(iii) Carmen demande à son frère ce qu’il a fait pendant son séjour à Paris.\n(iv) Alex demande à la bibliothécaire : « Puis-je emprunter ce roman pour deux semaines ? »\n(v) Rohan demande à son cousin : « Où fêteras-tu ton anniversaire ? »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Ma grand-mère me conseille de me réveiller tôt chaque matin et de faire du yoga. [imperative → infinitive after a reporting verb]\n\n(ii) La directrice déclare : « L’école sera fermée pour une semaine à cause de la grippe. » [indirect → direct]\n\n(iii) Carmen demande à son frère : « Qu’as-tu fait pendant ton séjour à Paris ? » [indirect question → direct question]\n\n(iv) Alex demande à la bibliothécaire s’il peut emprunter ce roman pour deux semaines. [question with « si »]\n\n(v) Rohan demande à son cousin où il fêtera son anniversaire. [question word in indirect speech]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Transformation correcte en discours indirect.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Transformation correcte en discours direct.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Transformation correcte en discours direct.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Transformation correcte en discours indirect.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Transformation correcte en discours indirect.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer le type de phrase (déclarative / interrogative / impérative).",
+    "Oublier le passage de tu/vous à il/elle ou inversement.",
+    "Conserver le temps verbal sans l’adapter."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q12",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Reconstituer les phrases",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 12,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Retrouvez les phrases :\n(i) servons / des / de / VISA / nous / nous / choses / carte / acheter / pour.\n(ii) professeur / avez / votre / votre / si / veut / complété / savoir / vous / devoir.\n(iii) Il / tu / réponses / que / soigneusement / est / important / les / écrives.\n(iv) de / de / trop / évitez / à / conduire / pointe / l’ / vite / heure.\n(v) partis / les / en / chantant / dansant / enfants / sont / et / en.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Nous nous servons de la carte VISA pour acheter des choses. [word order and meaning]\n\n(ii) Si vous avez complété votre devoir, votre professeur veut le savoir. [conditional clause order]\n\n(iii) Il est important que tu écrives les réponses soigneusement. [subjonctif after « il est important que »]\n\n(iv) Évitez de conduire trop vite à l’heure de pointe. [correct order of adverb and prepositional phrase]\n\n(v) Les enfants sont partis en chantant et en dansant. [natural French sentence order]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Phrase reconstituée correctement.",
+      "marks": 1
+     },
+     {
+      "text": "(ii) Phrase reconstituée correctement.",
+      "marks": 1
+     },
+     {
+      "text": "(iii) Phrase reconstituée correctement.",
+      "marks": 1
+     },
+     {
+      "text": "(iv) Phrase reconstituée correctement.",
+      "marks": 1
+     },
+     {
+      "text": "(v) Phrase reconstituée correctement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas tenir compte des mots obligatoires.",
+    "Oublier les articles contractés et les prépositions.",
+    "Former une phrase sans sens clair."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q13",
+   "subjectId": "french",
+   "chapterId": "fr-l4",
+   "inSyllabus": true,
+   "topic": "Culture générale : bibliothèque, théâtre, Tour de France, gratin dauphinois, Paris, CROUS, quotidien",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 13,
+    "section": "Section D"
+   },
+   "type": "sa",
+   "marks": 12,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Répondez à six des questions suivantes :\n(i) Que peut-on emprunter d’une bibliothèque ? Nommez quatre choses.\n(ii) Qu’est-ce que c’est « le théâtre » ?\n(iii) Que savez-vous du « Tour de France » ?\n(iv) Qu’est-ce que c’est « le gratin dauphinois » ?\n(v) Quelle est l’origine de Paris ?\n(vi) Que savez-vous du CROUS ?\n(vii) Qu’est-ce que c’est un quotidien ? Nommez-en un.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) On peut emprunter des livres, des magazines, des journaux et des bandes dessinées.\n\n(ii) Le théâtre est un lieu où l’on joue des pièces de théâtre devant un public.\n\n(iii) Le Tour de France est une grande course cycliste annuelle. Les coureurs traversent la France pendant plusieurs étapes.\n\n(iv) Le gratin dauphinois est un plat de pommes de terre cuites au four avec de la crème.\n\n(v) Paris vient des Parisii, une tribu gauloise installée sur l’île de la Cité.\n\n(vi) Le CROUS s’occupe des bourses, des logements et des restaurants universitaires.\n\n(vii) Un quotidien est un journal qui paraît tous les jours. Par exemple : Le Monde.\n\nÀ l’examen, on choisit seulement six réponses ; la septième est donnée ici à titre indicatif.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Donne quatre choses qu’on peut emprunter à la bibliothèque.",
+      "marks": 2
+     },
+     {
+      "text": "(ii) Définit le théâtre.",
+      "marks": 2
+     },
+     {
+      "text": "(iii) Explique brièvement le Tour de France.",
+      "marks": 2
+     },
+     {
+      "text": "(iv) Définit le gratin dauphinois.",
+      "marks": 2
+     },
+     {
+      "text": "(v) Donne l’origine de Paris.",
+      "marks": 2
+     },
+     {
+      "text": "(vi) Explique le rôle du CROUS.",
+      "marks": 2
+     },
+     {
+      "text": "(vii) Réponse supplémentaire possible, non comptée car il faut en choisir six.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Donner des réponses trop vagues.",
+    "Confondre « quotidien » et « hebdomadaire ».",
+    "Oublier la précision historique ou culturelle demandée."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q14",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Association de colonnes : culture générale",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 14,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Reliez les colonnes A et B et écrivez :\n\nColonne A\n(i) Mont Blanc\n(ii) Plus on est de fous\n(iii) Les autoroutes\n(iv) Un pansement\n(v) Ieoh Ming Pei\n(vi) Grandes Lignes\n(vii) Cidre\n(viii) La Sorbonne\n\nColonne B\n(a) 130 km/h\n(b) gare SNCF\n(c) une montagne\n(d) université à Paris\n(e) boisson\n(f) la cour Napoléon\n(g) la pharmacie\n(h) plus on rit",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Mont Blanc — **une montagne**\n(ii) Plus on est de fous — **plus on rit**\n(iii) Les autoroutes — **130 km/h**\n(iv) Un pansement — **la pharmacie**\n(v) Ieoh Ming Pei — **la cour Napoléon**\n(vi) Grandes Lignes — **gare SNCF**\n(vii) Cidre — **boisson**\n(viii) La Sorbonne — **université à Paris**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Mont Blanc — une montagne.",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii) Plus on est de fous — plus on rit.",
+      "marks": 0.5
+     },
+     {
+      "text": "(iii) Les autoroutes — 130 km/h.",
+      "marks": 0.5
+     },
+     {
+      "text": "(iv) Un pansement — la pharmacie.",
+      "marks": 0.5
+     },
+     {
+      "text": "(v) Ieoh Ming Pei — la cour Napoléon.",
+      "marks": 0.5
+     },
+     {
+      "text": "(vi) Grandes Lignes — gare SNCF.",
+      "marks": 0.5
+     },
+     {
+      "text": "(vii) Cidre — boisson.",
+      "marks": 0.5
+     },
+     {
+      "text": "(viii) La Sorbonne — université à Paris.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Associer les noms au mauvais élément.",
+    "Confondre une ville, un plat et une boisson.",
+    "Ne pas reconnaître la formule « plus on est de fous, plus on rit »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2010-q15",
+   "subjectId": "french",
+   "chapterId": "fr-l4",
+   "inSyllabus": true,
+   "topic": "Vrai ou Faux : culture générale",
+   "source": {
+    "kind": "pyq",
+    "year": 2010,
+    "number": 15,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Dites Vrai ou Faux :\n(i) « Le Petit Prince » est une pièce de Molière.\n(ii) « Le Jura » est un fleuve français.\n(iii) Le « boeuf bourguignon » est un vin connu.\n(iv) « Le Panchatantra » est une collection de fables.\n(v) Alexandre Dumas est un sculpteur français.\n(vi) La Corse est une petite île.\n(vii) Van Gogh a fait une peinture de lui-même.\n(viii) Un système informatique comprend une disquette.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Faux** — « Le Petit Prince » est un roman de Saint-Exupéry.\n(ii) **Faux** — Le Jura est un massif montagneux.\n(iii) **Faux** — Le boeuf bourguignon est un plat, pas un vin.\n(iv) **Vrai** — Le Panchatantra est une collection de fables.\n(v) **Faux** — Alexandre Dumas est un écrivain.\n(vi) **Vrai** — La Corse est une petite île.\n(vii) **Vrai** — Van Gogh a fait un autoportrait.\n(viii) **Vrai** — Un système informatique comprend une disquette.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(i) Faux.",
+      "marks": 0.5
+     },
+     {
+      "text": "(ii) Faux.",
+      "marks": 0.5
+     },
+     {
+      "text": "(iii) Faux.",
+      "marks": 0.5
+     },
+     {
+      "text": "(iv) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "(v) Faux.",
+      "marks": 0.5
+     },
+     {
+      "text": "(vi) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "(vii) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "(viii) Vrai.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Prendre « Le Petit Prince » pour une pièce de théâtre.",
+    "Confondre le Jura avec un fleuve.",
+    "Oublier qu’Alexandre Dumas est un écrivain, pas un sculpteur."
+   ],
+   "alternative": null
+  }
+ ]
+}

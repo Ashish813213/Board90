@@ -639,17 +639,31 @@
    "options": null,
    "correctOption": null,
    "figure": "A coil AB connected to a galvanometer. A bar magnet with its north pole approaching end B of the coil is shown.",
-   "modelAnswer": "Out of syllabus.",
+   "modelAnswer": "### (a)\nA **galvanometer** is used to **detect the presence and direction of the induced current** in the circuit.\n\nWhen the **north pole** of the bar magnet is moved towards the coil, the **magnetic field linked with the coil changes**. Due to this **change in magnetic flux**, an **induced emf** and hence an **induced current** is produced in the coil. Therefore, the galvanometer needle shows a **momentary deflection** only while the magnet is in motion.\n\n### (b)\nIf the **coil and the bar magnet both move with the same speed in the same direction**, there will be **no relative motion** between them.\n\nSo, the **magnetic flux linked with the coil does not change**.\nHence, **no induced current** is produced and the galvanometer shows **no deflection**.\n\n### (c)\nThe conclusion drawn from this activity is that **a change in magnetic field (or magnetic flux) linked with a coil induces an electric current in it**. This phenomenon is called **electromagnetic induction**.\n\nYes, the **momentary deflection will increase** if:\n- the **number of turns** in the coil is increased, and\n- a **stronger magnet** is moved towards the coil.\n\nThis is because the **induced emf** becomes larger when the **rate of change of magnetic flux** is greater.\n\n---\n\n## OR\n\n**Electromagnetic induction** is the phenomenon of producing an **induced emf/current** in a coil due to a **change in magnetic flux** linked with it.\n\nIf a **strong bar magnet is held stationary** near one end of a coil of large number of turns, the galvanometer shows **no deflection**.\n\n**Justification:** Since the magnet is **not moving**, there is **no change in magnetic flux** through the coil. Therefore, **no induced current** is produced.\n\n### Diagram description\n- A **coil AB** connected to a **galvanometer G**.\n- A **bar magnet** with **N-pole** moving towards end **B** of the coil.\n- Labels: **coil AB**, **galvanometer G**, **N-pole**, **direction of motion towards B**.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus.",
-      "marks": 4
+      "text": "States that galvanometer is used to **detect induced current** / its direction.",
+      "marks": 1
+     },
+     {
+      "text": "Explains momentary deflection by **change in magnetic flux / magnetic field** causing **induced emf/current**.",
+      "marks": 1
+     },
+     {
+      "text": "States that if coil and magnet move with same speed in same direction, there is **no relative motion**, hence **no change in flux** and **no deflection**.",
+      "marks": 1
+     },
+     {
+      "text": "States conclusion of **electromagnetic induction** and/or says deflection increases with **more turns** and **stronger magnet** due to greater change in flux.",
+      "marks": 1
      }
     ]
    },
    "commonMistakes": [
-    "Attempting to answer instead of marking as out of syllabus."
+    "Saying the galvanometer deflects because the magnet is “near” the coil, without mentioning **change in magnetic flux** or motion.",
+    "Writing that the galvanometer shows deflection when the magnet is held **stationary** near the coil.",
+    "Confusing **electromagnetic induction** with **electromagnetism** or saying current is produced by the magnet itself rather than by a **change in magnetic field**."
    ],
    "alternative": {
     "stem": "What is electromagnetic induction? What is observed in the galvanometer when a strong bar magnet is held stationary near one end of a coil of large number of turns? Justify your answer.",

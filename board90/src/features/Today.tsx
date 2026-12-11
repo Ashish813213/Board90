@@ -52,6 +52,7 @@ function Dashboard() {
     <div className="page">
       <PageHeader index="01" title={settings.studentName ? `Good ${greeting()}, ${settings.studentName}.` : 'Today'} kicker="Today"
         meta={<>{fmtDate(today, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}<br />{day?.phase ?? 'No plan yet'}</>} />
+      <FrenchOffer />
 
       <div className="grid">
         <div className="c-5">
@@ -106,7 +107,7 @@ function Dashboard() {
                 return (
                   <li key={m.chapterId}>
                     <div className="row between"><Link to={`/notes/${c.subjectId}/${c.id}`}>{c.title}</Link><span className="num small accent">{pct(m.score)}</span></div>
-                    <div className="xs muted" style={{ margin: '4px 0 8px' }}>{subjectById.get(c.subjectId)?.name} · {c.weightage} marks</div>
+                    <div className="xs muted" style={{ margin: '4px 0 8px' }}>{subjectById.get(c.subjectId)?.name} · {+c.weightage.toFixed(1)} marks</div>
                     <MasteryBar score={m.score} />
                   </li>
                 );
@@ -192,7 +193,7 @@ function Onboarding() {
           <div>
             <button className="btn" disabled={busy || !subs.length} onClick={async () => {
               setBusy(true);
-              await saveSettings({ studentName: name.trim(), dailyMinutes: { weekday, weekend }, subjects: subs, onboarded: true });
+              await saveSettings({ studentName: name.trim(), dailyMinutes: { weekday, weekend }, subjects: subs, onboarded: true, ...(subs.includes('french') ? { secondLanguage: 'french' as const } : {}) });
               await generatePlan();
             }}>Build my plan</button>
           </div>
@@ -205,6 +206,23 @@ function Onboarding() {
           <p className="xs muted" style={{ marginTop: 12 }}>You can change dates and hours later in Settings.</p>
         </div>
       </div>
+    </div>
+  );
+}
+
+/** One-time prompt for existing users: French (018) content was added after they set up the app. */
+function FrenchOffer() {
+  const { settings, toast } = useApp();
+  const [hidden, setHidden] = useState(() => { try { return localStorage.getItem('board90.frenchOffer') === 'done'; } catch { return false; } });
+  if (hidden || settings.subjects.includes('french') || !subjectById.has('french')) return null;
+  const close = () => { try { localStorage.setItem('board90.frenchOffer', 'done'); } catch { /* storage blocked */ } setHidden(true); };
+  return (
+    <div className="callout row between no-print" style={{ marginBottom: 32 }}>
+      <span className="small"><strong>French (018) is now in Board90:</strong> 14 board papers (2010–2026) and 5 official sample papers with complete answers, notes for every lesson and grammar topic, tests and predicted papers. Exam: Sat 6 March 2027.</span>
+      <span className="row">
+        <button className="btn small" onClick={async () => { await saveSettings({ subjects: [...settings.subjects, 'french'], secondLanguage: 'french' }); await generatePlan(); toast('French added and plan rebuilt'); close(); }}>Add French</button>
+        <button className="btn link small" onClick={close}>Not my subject</button>
+      </span>
     </div>
   );
 }

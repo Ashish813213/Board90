@@ -99,12 +99,24 @@
    "markingScheme": {
     "points": [
      {
-      "text": "For option (i): content/format, expression and accuracy in a proper formal letter.",
-      "marks": 5
+      "text": "Proper formal letter format: sender’s address, date, receiver’s address, subject, salutation and closing.",
+      "marks": 1
      },
      {
-      "text": "For option (ii): clear analysis of the graph, correct comparison of generations and coherent paragraph structure.",
-      "marks": 5
+      "text": "States that Maharani Public School, Bangalore, plans to replace blackboards with smart boards.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions the order for fifteen smart boards and the required computer accessories.",
+      "marks": 1
+     },
+     {
+      "text": "Asks for the prices offered by the company and any discounts available.",
+      "marks": 1
+     },
+     {
+      "text": "Requests details regarding after-sales service and maintains a formal tone throughout.",
+      "marks": 1
      }
     ]
    },
@@ -270,19 +282,47 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "(i) Out of the syllabus.\n\n(ii) Valli is both sensitive and fearless. She plans her bus journey carefully, saves money, and quietly watches everything without seeking help from others. She is determined enough to resist temptations like buying things at the town. At the same time, her sensitive side is revealed when she sees the dead cow on her return journey and feels deeply upset. This contrast shows that she is mature for her age, brave enough to travel alone, and yet emotionally aware of the suffering around her. Thus, Valli is a bold, independent and sensitive child.\n\n(iii) In The Proposal, Russian society acts almost like a character because the play reflects the values and manners of the wealthy class. People are obsessed with property, money and social status, as seen in the quarrel over Oxen Meadows and the dogs. Marriage is treated as a business arrangement, not a matter of affection, and tempers rise quickly over trivial matters. These behaviours show a society that is proud, materialistic and argumentative. Chekhov uses such social habits to create humour while also criticising the shallow and aggressive nature of Russian upper-class life.",
+   "modelAnswer": "## Answer any two of the following (model response)\n\n### (i) Describe how Oliver Lutkins made a fool of the young lawyer. (*The Hack Driver*)\nOliver Lutkins made a complete **fool** of the young lawyer by pretending to be a friendly hack driver. He first met the lawyer at the station and claimed that he knew Lutkins well. Then, instead of helping him honestly, he took him all over New Mullion in his hack, saying that he was looking for Lutkins. He deliberately sent him to wrong places and involved other villagers in the trick. He kept the lawyer busy the whole day, making him search in vain at different spots. The young lawyer trusted him completely, not knowing that the very person helping him was actually Oliver Lutkins himself. In this way, Oliver enjoyed the whole prank and fooled the lawyer cleverly.\n\n### (ii) Valli was sensitive, but at the same time she was fearless and quite determined. Explain with reference to the text.\nValli was a highly **sensitive** child, but she was also **fearless** and **determined**. She loved the idea of travelling alone on the bus, which showed her strong desire for independence. To fulfil this wish, she saved every penny from her pocket money and resisted all temptations, proving her determination. During the journey, she sat confidently among strangers and did not feel scared at all. At the same time, her sensitive nature is seen when she notices the dead calf by the roadside and feels deeply moved. She also watches people carefully and understands the world around her. Thus, Valli is presented as a brave, observant and emotionally aware girl who acts on her own will.\n\n### (iii) Russian society emerges as an important character in the play, *The Proposal*. Support your answer.\nIn *The Proposal*, Russian society itself acts like an important **character** because the play exposes its habits, values and absurd behaviour. The society is shown as **status-conscious**, greedy and quarrelsome. Even a marriage proposal turns into a fight over land, dogs and family pride. Lomov, Natalya and Chubukov keep shouting, interrupting and insulting one another, which creates **comic chaos**. Their obsession with property, rank and material gain reflects the shallow nature of the society. The characters do not behave like mature individuals; instead, they represent the social system around them. Thus, Russian society is not just the background of the play, but a living force that shapes the action and reveals the play’s sharp **satire** on human greed and vanity.",
    "markingScheme": {
     "points": [
      {
-      "text": "For the attempted two answers: each answer should contain relevant textual reference, explanation and conclusion.",
-      "marks": 8
+      "text": "For any chosen answer: writes a direct, relevant opening that addresses the question clearly.",
+      "marks": 1
+     },
+     {
+      "text": "Uses accurate NCERT details, names, incidents or examples from the text.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the central idea/theme/inference in a clear, mature way.",
+      "marks": 1
+     },
+     {
+      "text": "Maintains coherence, paragraphing, and correct language expression.",
+      "marks": 1
+     },
+     {
+      "text": "For the second chosen answer: writes a direct, relevant opening that addresses the question clearly.",
+      "marks": 1
+     },
+     {
+      "text": "Uses accurate NCERT details, names, incidents or examples from the text.",
+      "marks": 1
+     },
+     {
+      "text": "Explains the central idea/theme/inference in a clear, mature way.",
+      "marks": 1
+     },
+     {
+      "text": "Maintains coherence, paragraphing, and correct language expression.",
+      "marks": 1
      }
     ]
    },
    "commonMistakes": [
-    "Using events from the chapter without explaining how they prove the trait asked.",
-    "For (ii), missing the contrast between sensitivity and fearlessness.",
-    "For (iii), focusing only on the proposal of marriage and ignoring social satire and property obsession."
+    "Retelling the plot without directly answering how the character/society is presented in the question.",
+    "Missing key textual evidence, such as Oliver's trick, Valli's saving and bus ride, or the social satire in *The Proposal*.",
+    "Writing vague general statements instead of using precise NCERT keywords like **fearless**, **determined**, **status-conscious**, or **satire**."
    ],
    "alternative": null
   }

@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '../data/db';
-import { blueprints, chapterById, chapters, chaptersOf, paperFiles, questions, subjectById, subjects } from '../data/content';
+import { blueprints, chapterById, chapters, chaptersOf, fileKey, paperFiles, questions, subjectById, subjects } from '../data/content';
 import { deleteAttempt, startAttempt } from '../data/actions';
 import { useApp } from '../app/store';
 import { useAttempts, useMastery } from '../app/hooks';
@@ -99,14 +99,18 @@ export function Tests() {
             {mode === 'pyq' ? (
               <ul className="list">
                 {paperFiles.filter((f) => f.subjectId === sid).map((f) => {
-                  const m = f.questions.reduce((a, q) => a + q.marks, 0);
-                  const took = attempts.filter((a) => a.paperId === `pyq-${sid}-${f.year}` && a.status === 'marked');
+                  const live = f.questions.filter((q) => q.inSyllabus);
+                  const off = f.questions.length - live.length;
+                  const m = live.reduce((a, q) => a + q.marks, 0);
+                  const key = fileKey(f);
+                  const took = attempts.filter((a) => a.paperId === `pyq-${sid}-${key}` && a.status === 'marked');
+                  const note = f.kind === 'sqp' ? ' · official CBSE answers' : f.officialScheme ? ' · official marking scheme' : f.year <= 2017 ? ' · old pattern' : f.year === 2022 ? ' · term paper' : '';
                   return (
-                    <li key={f.year} className="row between">
-                      <span><strong>{f.year}</strong> <span className="small muted">· {f.questions.length} questions · {m} marks{f.year <= 2017 ? ' · old pattern' : f.year === 2022 ? ' · term paper' : ''}</span>
+                    <li key={key} className="row between">
+                      <span><strong>{f.kind === 'sqp' ? `Sample paper ${f.session}` : f.year}</strong> <span className="small muted">· {live.length} questions · {m} marks{note}{off ? ` · ${off} off-syllabus skipped` : ''}</span>
                         {took.length > 0 && <span className="xs muted" style={{ display: 'block' }}>Best {pct(Math.max(...took.map((a) => (a.score ?? 0) / (a.maxScore || 1))))}</span>}</span>
-                      <span className="row"><Link className="btn small secondary" to={`/print/pyq-${sid}-${f.year}`}>Print</Link>
-                        <button className="btn small" disabled={busy} onClick={async () => { const p = pyqPaper(subj, f.year, questions, undefined, m >= 80 ? 180 : Math.round(m * 2.25)); await db.papers.put(p); go(p); }}>Attempt</button></span>
+                      <span className="row"><Link className="btn small secondary" to={`/print/pyq-${sid}-${key}`}>Print</Link>
+                        <button className="btn small" disabled={busy} onClick={async () => { const p = pyqPaper(subj, key, questions, undefined, m >= 80 ? 180 : Math.round(m * 2.25)); await db.papers.put(p); go(p); }}>Attempt</button></span>
                     </li>
                   );
                 })}

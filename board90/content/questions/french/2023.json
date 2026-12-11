@@ -1,0 +1,503 @@
+{
+ "subjectId": "french",
+ "year": 2023,
+ "title": "CBSE Class 10 French 2023 — Set-4, Series ωZWYX, Q.P. Code 20",
+ "questions": [
+  {
+   "id": "french-2023-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : « L’usage des médias sur les enfants et les adolescents » et infographie « Ados et réseaux sociaux, l’inséparable duo »",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 1,
+    "section": "Section A (Compréhension)"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez le texte, regardez l’image et répondez aux questions suivantes (5 au choix) :\n\n**Ados et réseaux sociaux, l’inséparable duo**\n\n**L’usage des médias sur les enfants et les adolescents**\n\nLes médias exercent une profonde influence sur le développement psychosocial des enfants. Ce texte vise à explorer les effets bénéfiques et négatifs des médias sur la santé mentale et physique des enfants. La télévision a le potentiel de produire des effets à la fois positifs et négatifs, et de nombreuses études portent sur les répercussions de la télévision sur la société, en particulier sur les enfants et les adolescents. Regarder trop la télévision limite souvent le temps que les enfants peuvent consacrer à des activités essentielles comme le jeu, la lecture, l’interaction avec les camarades et la famille, l’exercice physique régulier etc.\n\nLa télévision peut être un professeur d’une grande influence, améliorer les aptitudes de lecture et d’apprentissage de ses téléspectateurs. Certains jeux vidéo peuvent contribuer au développement de la motricité fine et de la coordination, mais bien des aspects relatifs aux effets négatifs de la télévision s’appliquent aussi à une trop grande exposition aux jeux vidéo.\n\nLes parents, souvent, ne peuvent pas correspondre aux capacités de leurs enfants à l’ordinateur ou dans Internet. Internet possède l’énorme potentiel de fournir aux enfants et aux adolescents l’accès à de l’information éducative, et il peut se comparer à une énorme bibliothèque à domicile.\n\n(i) Répondez aux questions suivantes (2 au choix) :\n(a) Quels sont les effets négatifs des médias sur des adolescents ?\n(b) Comment la télévision peut-elle avoir une bonne influence sur nous ?\n(c) Est-ce que Internet peut nous éduquer aussi ? Justifiez votre réponse.\n\n(ii) Écrivez vrai ou faux :\n(a) Selon l’infographie les adolescents sont très connectés sur les réseaux sociaux.\n(b) Les médias jouent un rôle important dans la vie des adolescents.\n(c) Les parents des adolescents sont souvent aussi habiles que leurs enfants, selon le texte.\n(d) Les adolescents sortent moins parce qu’ils sont devant l’écran.\n(e) Les jeux vidéo ont toujours de bons effets sur un adolescent.\n(f) Internet est un outil important pour avoir de l’information.\n\n(iii) Trouvez dans le texte :\n(a) Une préposition - ______\n(b) Un adjectif - ______\n(c) La forme nominale de « étudier » - ______\n(d) Le contraire de « détériorer » - ______\n(e) Un autre mot pour « très grand » - ______\n(f) La forme verbale de « production » - ______",
+   "options": null,
+   "correctOption": null,
+   "figure": "Infographie avec silhouettes d’adolescents, logos Snapchat (62 %), Facebook (53 %), Instagram (50 %) et Twitter (22 %) ; encadré central indiquant : « 92 % des 12-17 ans possèdent un smartphone. Et 78 % de ces derniers ont un compte sur les réseaux sociaux » ; source Statista France, enquête de septembre 2018 auprès de plus de 1 000 adolescents.",
+   "modelAnswer": "**(i)**\n\n(a) Les effets négatifs des médias sur les adolescents sont qu’ils réduisent le temps consacré aux activités essentielles et peuvent nuire à la santé mentale et physique.\n\n(b) La télévision peut avoir une bonne influence sur nous parce qu’elle peut améliorer les aptitudes de lecture et d’apprentissage.\n\n(c) Oui, Internet peut nous éduquer aussi, car il donne accès à de l’information éducative et se compare à une énorme bibliothèque à domicile.\n\n**(ii)**\n\n(a) **Vrai** : « 78 % de ces derniers ont un compte sur les réseaux sociaux. »\n\n(b) **Vrai** : « Les médias exercent une profonde influence sur le développement psychosocial des enfants. »\n\n(c) **Faux** : « Les parents, souvent, ne peuvent pas correspondre aux capacités de leurs enfants à l’ordinateur ou dans Internet. »\n\n(d) **Vrai** : « Regarder trop la télévision limite souvent le temps que les enfants peuvent consacrer à des activités essentielles... »\n\n(e) **Faux** : « certains jeux vidéo peuvent contribuer au développement... mais... bien des aspects relatifs aux effets négatifs... »\n\n(f) **Vrai** : « Internet possède l’énorme potentiel de fournir aux enfants et aux adolescents l’accès à de l’information éducative. »\n\n**(iii)**\n\n(a) **sur**\n\n(b) **négatifs**\n\n(c) **études**\n\n(d) **améliorer**\n\n(e) **énorme**\n\n(f) **produire**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Réponses correctes à deux sous-questions de la partie (i), avec idée exacte tirée du texte",
+      "marks": 4
+     },
+     {
+      "text": "Vrai/Faux exacts pour les six affirmations de la partie (ii), avec justification ou citation du texte",
+      "marks": 3
+     },
+     {
+      "text": "Mots ou expressions exacts relevés dans le texte pour la partie (iii)",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre avec des idées générales sans reprendre le sens du texte.",
+    "Confondre les effets positifs et négatifs des médias.",
+    "Écrire un mot qui n’apparaît pas dans le texte pour la partie (iii)."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2023-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle de 80 mots",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 2,
+    "section": "Section B (Expression écrite)"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez UNE lettre de 80 mots :\n\n(i) Écrivez à votre ami(e) lui décrivant vos loisirs préférés.\n\nOU\n\n(ii) Écrivez une lettre à votre frère pour lui dire ce qu’il doit faire pour trouver un emploi.\n\nOU\n\n(iii) Écrivez à votre cousin(e) pour lui décrire une journée dans la bibliothèque.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Delhi, le 12 mars 2026\n\nChère Meera,\n\nJ’espère que tu vas bien. Je t’écris pour te parler de mes loisirs préférés. J’adore lire des romans, écouter de la musique et faire du vélo. Le week-end, je joue aussi au badminton avec mes amis. Ces activités me détendent et me rendent heureux(se). Elles m’aident à rester en forme et à oublier le stress des études. Quand j’ai du temps libre, je préfère passer un moment en famille ou regarder un bon film. Et toi, quels sont tes loisirs préférés ?\n\nAmitiés,\nAsha\n\n**Idées pour les autres sujets**\n- Pour ton frère : préparer un bon CV, chercher des annonces, se présenter poliment, être ponctuel.\n- Pour ton frère : apprendre des compétences utiles et parler avec confiance lors des entretiens.\n- Pour la journée à la bibliothèque : entrer calmement, lire, emprunter des livres et respecter le silence.\n- Pour la journée à la bibliothèque : décrire les rayons, les revues et le plaisir de travailler au calme.\n\n**Mots utiles**\n- mes loisirs\n- me détendre\n- le week-end\n- rester en forme\n- du temps libre\n- un bon film",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, la salutation ou la formule finale.",
+    "Écrire une lettre trop formelle au lieu d’une lettre amicale.",
+    "Ne pas traiter tous les éléments du sujet."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2023-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Invitation, dialogue en ordre et texte à compléter",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 3,
+    "section": "Section B (Expression écrite)"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Faites DEUX des questions suivantes :\n\n(i) Vous voulez fêter le 25e anniversaire de votre frère/sœur. Rédigez une invitation de 30 à 40 mots à ses amis.\n\n(ii) Mettez le dialogue en ordre et récrivez :\nMme. Saby : Très bien ! Tu veux apporter quelque chose ?\nNaomi : Oui, je vais voir le Pont du Gard avec l’école.\nMme. Saby : Tu pars à quelle heure ?\nNaomi : Bonne nuit Madame !\nMme. Saby : Tu vas sortir ce week-end ?\nNaomi : Merci, c’est très gentil.\nMme. Saby : Allez, je te laisse. Bonne nuit Naomi.\nNaomi : Comme d’habitude, mais je vais certainement rentrer plus tard.\nMme. Saby : D’accord. Je vais préparer un bon poulet avec une soupe aux oignons. J’en laisserai dans le frigo.\nNaomi : Non, c’est gentil, on va acheter un sandwich sur la route.\n\n(iii) Complétez le texte en utilisant les mots/les expressions donnés :\n(voyage / coûte / confortable / prendre / moyens / dépend / seulement / même / moins / rapide)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "**(i) Invitation**\n\nChers amis,\n\nVous êtes cordialement invités à fêter le 25e anniversaire de ma sœur le samedi 20 avril à 19 h chez nous, au 14, rue des Lilas. Il y aura de la musique, des jeux et un délicieux gâteau. Venez nombreux !\n\nAmitiés,\nNina\n\n**(ii) Dialogue en ordre**\n\n- Mme Saby : Tu vas sortir ce week-end ?\n- Naomi : Oui, je vais voir le Pont du Gard avec l’école.\n- Mme Saby : Tu pars à quelle heure ?\n- Naomi : Comme d’habitude, mais je vais certainement rentrer plus tard.\n- Mme Saby : Très bien ! Tu veux apporter quelque chose ?\n- Naomi : Non, c’est gentil, on va acheter un sandwich sur la route.\n- Mme Saby : D’accord. Je vais préparer un bon poulet avec une soupe aux oignons. J’en laisserai dans le frigo.\n- Naomi : Merci, c’est très gentil.\n- Mme Saby : Allez, je te laisse. Bonne nuit Naomi.\n- Naomi : Bonne nuit Madame !\n\n**(iii) Texte complété**\n\nPour aller de Paris à Lyon, on peut **prendre** le train, l’avion, le bus et **même** le taxi. Le plus **rapide**, c’est l’avion. On met une heure pour aller de Paris à Lyon. C’est le plus rapide, mais c’est aussi le plus cher. Le **voyage** en avion coûte 150 euros pour un aller. Bien sûr, ça **dépend** des jours et des compagnies aériennes. Il y a un autre moyen de transport assez rapide, c’est le train. En plus c’est beaucoup **moins** cher que l’avion, ça **coûte** 42 euros l’aller simple. Le train est moins rapide que l’avion, c’est vrai, mais il met **seulement** deux heures. C’est donc plus rapide que le bus et c’est aussi plus **confortable**. Si le train et le taxi sont les **moyens** de transport les plus confortables, le moins cher c’est quand même le bus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Réponses correctes à deux des trois tâches de rédaction, avec format et contenu adéquats",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mélanger l’ordre du dialogue ou oublier une réplique.",
+    "Oublier les mots imposés dans le texte à compléter.",
+    "Faire une invitation sans date, lieu ou formule finale."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2023-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes entre parenthèses",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 4,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Conjuguez les verbes entre parenthèses (5 au choix) :\n\n(i) Je veux ______ (se coucher) tôt ce soir.\n(ii) Il y a une heure, nous ______ (compléter) l’affiche.\n(iii) ______ (Vouloir) écrire votre nom sur la fiche !\n(iv) Dans quelques instants, il ______ (présenter) son œuvre.\n(v) S’il ______ (faire) froid, il ne sortirait pas.\n(vi) Dès que l’actrice ______ (revenir), le réalisateur racontera l’histoire.\n(vii) L’année dernière, elles ______ (se rencontrer) dans la rue.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Je veux **me coucher** tôt ce soir. [pronominal verb in infinitive]\n\n(ii) Il y a une heure, nous **avons complété** l’affiche. [completed past action]\n\n(iii) **Veuillez** écrire votre nom sur la fiche ! [polite request in imperative form]\n\n(iv) Dans quelques instants, il **présentera** son œuvre. [future simple]\n\n(v) S’il **faisait** froid, il ne sortirait pas. [si + imparfait]\n\n(vi) Dès que l’actrice **sera revenue**, le réalisateur racontera l’histoire. [future anterior after dès que]\n\n(vii) L’année dernière, elles **se sont rencontrées** dans la rue. [passé composé with être; pronominal verb]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq conjugaisons correctes parmi les sept proposées",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple après si au lieu de l’imparfait.",
+    "Oublier l’accord avec être ou avec le participe passé réfléchi.",
+    "Confondre futur simple et futur antérieur après dès que."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2023-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Mettez les phrases au style direct ou indirect, selon le cas",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 5,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les phrases au style direct ou indirect, selon le cas (5 au choix) :\n\n(i) Je leur demande s’ils peuvent visiter mon école.\n(ii) Paul lui dit de l’accompagner au stade.\n(iii) Mon père me demande, « Qu’est-ce qui t’ennuie ? »\n(iv) « Faites-vous du yoga tous les jours ? », notre ami nous demande.\n(v) Ma mère me dit que je pourrai sortir sans elle.\n(vi) Harry lui demande ce qu’il voudrait comme cadeau.\n(vii) L’agent de police nous dit, « Il faut conduire prudemment ».",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Je leur demande : « Pouvez-vous visiter mon école ? » [passage du discours indirect au discours direct]\n\n(ii) Paul lui dit : « Accompagne-moi au stade. » [ordre direct à l’impératif]\n\n(iii) Mon père me demande ce qui m’ennuie. [question indirecte introduite par ce qui]\n\n(iv) Notre ami nous demande si nous faisons du yoga tous les jours. [question fermée au style indirect]\n\n(v) Ma mère me dit : « Tu pourras sortir sans moi. » [changement des pronoms au discours direct]\n\n(vi) Harry lui demande : « Qu’est-ce que tu voudrais comme cadeau ? » [question indirecte devenue question directe]\n\n(vii) L’agent de police nous dit qu’il faut conduire prudemment. [déclaration rapportée]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq transformations correctes parmi les sept proposées",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Garder les mêmes pronoms quand on passe du direct à l’indirect.",
+    "Employer que au lieu de si dans une question fermée.",
+    "Oublier les guillemets et la ponctuation du discours direct."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2023-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 6,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "6. (a) Trouvez la question :\n\n(i) Miriam arrive demain.\n(ii) Je mange la salade avec du pain.\n(iii) Parce qu’il fait très chaud.\n(iv) Les magasins sont fermés.\n(v) Elle a acheté des fleurs.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Quand** Miriam arrive-t-elle ? [question sur le complément de temps]\n\n(ii) **Avec quoi** est-ce que je mange la salade ? [question sur le complément de moyen]\n\n(iii) **Pourquoi** ne sort-il pas ? [question sur la cause]\n\n(iv) **Quels magasins** sont fermés ? [question sur le sujet]\n\n(v) **Qu’est-ce qu’elle a acheté ?** [question sur le COD]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Une question correcte pour chacun des cinq énoncés",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’inversion dans la question.",
+    "Employer quel au mauvais genre ou au mauvais nombre.",
+    "Faire une question sans mot interrogatif adapté."
+   ],
+   "alternative": {
+    "stem": "6. (b) Répondez aux questions suivantes à la forme négative :\n\n(i) Te couches-tu toujours à minuit ?\n(ii) Mets-tu du sucre dans ton café ?\n(iii) As-tu lu Astérix et Tintin ?\n(iv) Avez-vous déjà copié les dessins ?\n(v) Quelqu’un vient de frapper à la porte ?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Non, je ne me couche jamais à minuit.\n\n(ii) Non, je ne mets pas de sucre dans mon café.\n\n(iii) Non, je n’ai pas lu Astérix et Tintin.\n\n(iv) Non, nous n’avons pas encore copié les dessins.\n\n(v) Non, personne n’est venu frapper à la porte.",
+    "markingPoints": [
+     {
+      "text": "Une réponse négative correcte pour chacun des cinq énoncés",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2023-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Remplissez les blancs avec les adjectifs ou les pronoms possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 7,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "7. (a) Remplissez les blancs par les adjectifs ou les pronoms possessifs :\n\n(i) Je vais prendre ______ roman, prenez ______ aussi !\n(ii) Le garçon lui a servi ______ dessert, j’attends ______.\n(iii) Chers amis, où sont ______ photos ? Nous avons mis ______ dans la boîte.\n(iv) La jeune fille s’occupe bien de ______ parents, et lui, s’occupe-t-il de ______ ?\n(v) ______ voix est plus belle que ______.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Je vais prendre **mon** roman, prenez **le vôtre** aussi !\n\n(ii) Le garçon lui a servi **son** dessert, j’attends **le mien**.\n\n(iii) Chers amis, où sont **vos** photos ? Nous avons mis **les nôtres** dans la boîte.\n\n(iv) La jeune fille s’occupe bien de **ses** parents, et lui, s’occupe-t-il **des siens** ?\n\n(v) **Ta** voix est plus belle que **la mienne**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Un possessif correct pour chacun des cinq blancs",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre adjectif possessif et pronom possessif.",
+    "Oublier les formes contractées comme le vôtre / les nôtres / des siens.",
+    "Employer mon / ton / son sans tenir compte du nombre ou du genre."
+   ],
+   "alternative": {
+    "stem": "7. (b) Complétez avec les adjectifs ou les pronoms démonstratifs :\n\n(i) ______ boisson fraîche est meilleure que ______.\n(ii) J’aime ______ restaurant. ______ qui est derrière le musée est trop petit.\n(iii) J’ai emprunté 2 bandes dessinées, ______ pour toi et ______ pour moi.\n(iv) Voulez-vous visiter ______ maison ou ______ ?\n(v) Écoutes-tu ______ vieilles chansons et ______ d’Elvis Presley ?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) **Cette** boisson fraîche est meilleure que **celle-ci**.\n\n(ii) J’aime **ce** restaurant. **Celui** qui est derrière le musée est trop petit.\n\n(iii) J’ai emprunté 2 bandes dessinées, **celle-là** pour toi et **celle-ci** pour moi.\n\n(iv) Voulez-vous visiter **cette** maison ou **celle-là** ?\n\n(v) Écoutes-tu **ces** vieilles chansons et **celles** d’Elvis Presley ?",
+    "markingPoints": [
+     {
+      "text": "Un démonstratif correct pour chacun des cinq blancs",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2023-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Reliez les phrases avec les pronoms relatifs simples ou composés / Remplacez les noms soulignés par des pronoms personnels",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 8,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "8. (a) Reliez les phrases avec les pronoms relatifs simples ou composés :\n\n(i) J’ai assisté à ce concert. Tu m’as parlé de ce concert.\n(ii) Elle a reçu la lettre. Tu l’as écrite.\n(iii) Nous ne connaissons pas cette dame. Vous parlez avec elle.\n(iv) Le professeur a trouvé les erreurs. Je n’ai pas fait attention à ces erreurs.\n(v) Voilà Sophie. Elle m’a invité au dîner.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) J’ai assisté au concert **dont** tu m’as parlé.\n\n(ii) Elle a reçu la lettre **que** tu as écrite.\n\n(iii) Nous ne connaissons pas cette dame **avec laquelle** vous parlez.\n\n(iv) Le professeur a trouvé les erreurs **auxquelles** je n’ai pas fait attention.\n\n(v) Voilà Sophie **qui** m’a invité au dîner.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Un pronom relatif correct pour chacun des cinq couples de phrases",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer que après une préposition au lieu de dont, avec laquelle ou auxquelles.",
+    "Oublier l’accord du participe passé avec le COD placé avant.",
+    "Choisir qui au lieu de que quand le mot souligné est un COD."
+   ],
+   "alternative": {
+    "stem": "8. (b) Remplacez les noms soulignés par les pronoms personnels, y, en, etc. :\n\n(i) Kathy n’a pas accepté la bourse.\n(ii) Entre dans ce salon !\n(iii) Ma cousine va te donner des fleurs.\n(iv) Ce sont mes tantes qui rient.\n(v) Je ne montre pas ces peintures à mes camarades.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) Kathy ne **l’**a pas **acceptée**.\n\n(ii) Entre-**y** !\n\n(iii) Ma cousine va t’**en** donner.\n\n(iv) Ce sont **elles** qui rient.\n\n(v) Je ne **les** **leur** montre pas.",
+    "markingPoints": [
+     {
+      "text": "Un pronom personnel correct pour chacun des cinq énoncés",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2023-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Mettez au subjonctif",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 9,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez au subjonctif (5 au choix) :\n\n(i) Il faut que nous (savoir) le chemin.\n(ii) Elle ne pense pas que tu (venir) à la soirée.\n(iii) Je suis content que tes amis (être) à l’heure pour le concours.\n(iv) Elle ne veut pas que nous (avoir) du mal à la comprendre.\n(v) Il exige que je (finir) mon devoir.\n(vi) Claire souhaite que tu (voir) ce film avec elle.\n(vii) Nous sommes heureux qu’elle (pouvoir) chanter.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Il faut que nous **sachions** le chemin.\n\n(ii) Elle ne pense pas que tu **viennes** à la soirée.\n\n(iii) Je suis content que tes amis **soient** à l’heure pour le concours.\n\n(iv) Elle ne veut pas que nous **ayons** du mal à la comprendre.\n\n(v) Il exige que je **finisse** mon devoir.\n\n(vi) Claire souhaite que tu **voies** ce film avec elle.\n\n(vii) Nous sommes heureux qu’elle **puisse** chanter.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq formes du subjonctif correctes parmi les sept proposées",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif.",
+    "Oublier les formes irrégulières : sachions, soyons, ayons, finisse, voie, puisse.",
+    "Confondre la personne du verbe dans la subordonnée."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2023-q10",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Questions de culture générale et civilisation",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 10,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Répondez aux questions (5 au choix) (20 à 30 mots) :\n\n(i) À quel âge entre-t-on au primaire, au collège et au lycée en France ?\n(ii) Qui est Ieoh Ming Pei ?\n(iii) Pourquoi s’inscrit-on dans une bibliothèque ?\n(iv) Où se situe le musée d’Orsay ? Que peut-on y trouver ?\n(v) Comment pouvons-nous conserver de l’eau ?\n(vi) Qu’est-ce que c’est « la sécu » ?\n(vii) Quelles sont les responsabilités du Président en France ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) On entre au primaire à 6 ans, au collège à 11 ans et au lycée à 15 ans.\n\n(ii) Ieoh Ming Pei est un célèbre architecte sino-américain. Il a conçu la pyramide du Louvre.\n\n(iii) On s’inscrit dans une bibliothèque pour emprunter des livres, lire tranquillement et consulter des documents.\n\n(iv) Le musée d’Orsay se situe à Paris, sur la rive gauche de la Seine. On y trouve des peintures, des sculptures et des œuvres impressionnistes.\n\n(v) Nous pouvons conserver de l’eau en fermant le robinet, en réparant les fuites et en prenant des douches courtes.\n\n(vi) La sécu est la Sécurité sociale française. Elle rembourse une partie des frais médicaux et protège les citoyens.\n\n(vii) Le Président est le chef de l’État. Il nomme le Premier ministre, promulgue les lois et veille au respect de la Constitution.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq réponses culturelles correctes parmi les sept proposées, avec phrase complète et information exacte",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre par un mot isolé au lieu d’une phrase complète.",
+    "Confondre le musée d’Orsay avec le Louvre ou la tour Eiffel.",
+    "Donner une information approximative sur la France sans précision."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2023-q11",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Complétez à l’aide des mots donnés",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 11,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complétez à l’aide des mots donnés ci-dessous (5 au choix) :\n\n(répondeur / version / terre / musée / chaîne / nuit / Sénat)\n\n(i) Si je tombe sur le ________, je laisse un message.\n(ii) Le ________ est une des deux assemblées en France.\n(iii) Il faut absolument réduire le réchauffement de la ________.\n(iv) Je n’arrive pas à dormir, j’ai passé une ________ blanche.\n(v) Je vais regarder le film en ________ originale.\n(vi) Le Louvre reste le ________ le plus visité du monde.\n(vii) Canal+ est une ________ de télévision.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Si je tombe sur le **répondeur**, je laisse un message.\n\n(ii) Le **Sénat** est une des deux assemblées en France.\n\n(iii) Il faut absolument réduire le réchauffement de la **terre**.\n\n(iv) Je n’arrive pas à dormir, j’ai passé une **nuit** blanche.\n\n(v) Je vais regarder le film en **version** originale.\n\n(vi) Le Louvre reste le **musée** le plus visité du monde.\n\n(vii) Canal+ est une **chaîne** de télévision.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq complétions correctes parmi les sept proposées",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir un mot du banc sans vérifier le sens de la phrase.",
+    "Oublier l’article ou l’accord avec le mot choisi.",
+    "Confondre chaîne et canal / musée et monument."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2023-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Correspondance / vrai ou faux",
+   "source": {
+    "kind": "pyq",
+    "year": 2023,
+    "number": 12,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "12. (a) Faites correspondre les éléments de la colonne A avec ceux de la colonne B :\n\n**Colonne A**\n(i) Le Monde\n(ii) ARTE\n(iii) Fables\n(iv) passer un\n(v) le travail\n\n**Colonne B**\n- La Fontaine\n- journal\n- chaîne culturelle\n- intérim\n- concours",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Le Monde** — **journal**\n\n(ii) **ARTE** — **chaîne culturelle**\n\n(iii) **Fables** — **La Fontaine**\n\n(iv) **passer un** — **concours**\n\n(v) **le travail** — **intérim**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Une correspondance correcte pour chacun des cinq éléments",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Relier par ressemblance sonore et non par sens.",
+    "Oublier de garder les noms propres avec les majuscules.",
+    "Confondre concours et journal ou intérim et travail."
+   ],
+   "alternative": {
+    "stem": "12. (b) Écrivez vrai ou faux :\n\n(i) L’Express est un mensuel.\n(ii) Première est la deuxième année du lycée.\n(iii) On peut trouver des jeux vidéo dans une bibliothèque en France.\n(iv) Malgudi Days est une revue indienne.\n(v) Le médecin doit remplir des formulaires de sécu de son patient en France.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(i) **Faux** : L’Express est un **hebdomadaire**, pas un mensuel.\n\n(ii) **Vrai** : Première est la deuxième année du lycée.\n\n(iii) **Vrai** : On peut trouver des jeux vidéo dans une bibliothèque en France.\n\n(iv) **Faux** : Malgudi Days n’est pas une revue ; c’est une œuvre littéraire / un recueil de récits.\n\n(v) **Vrai** : Le médecin doit remplir des formulaires de sécu de son patient en France.",
+    "markingPoints": [
+     {
+      "text": "Une réponse Vrai/Faux correcte pour chacun des cinq énoncés",
+      "marks": 5
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1806 @@
+{
+ "subjectId": "maths",
+ "year": 2027,
+ "title": "CBSE Sample Paper 2026-27 (official answers)",
+ "statedQuestionCount": 38,
+ "statedMaxMarks": 80,
+ "kind": "sqp",
+ "session": "2026-27",
+ "officialScheme": "MS_sample_2026_27.pdf",
+ "questions": [
+  {
+   "id": "maths-sqp2026_27-q1",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Greatest common divisor from remainders",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The greatest number which divides both 134 and 188, leaving remainders 4 and 6 respectively, is:",
+   "options": [
+    "13",
+    "26",
+    "39",
+    "65"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Subtract the remainders from the numbers:\n\n$134-4=130$ and $188-6=182$.\n\nNow find the HCF of $130$ and $182$:\n\n$130=2\\times 5\\times 13$, $182=2\\times 7\\times 13$.\n\nSo, $\\gcd(130,182)=26$.\n\nHence, the required number is $26$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Subtract the remainders to get $130$ and $182$.",
+      "marks": 1
+     },
+     {
+      "text": "Find HCF $=26$.",
+      "marks": 0
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Finding HCF of 134 and 188 directly without removing remainders.",
+    "Choosing 13 instead of $26$ after prime factorisation.",
+    "Using LCM instead of HCF."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q2",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Zeroes of a quadratic polynomial",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $f(x)=px^2+qx+r$, $p\\ne 0$ and $p+r=q$, then one of the zeroes of $f(x)$ is:",
+   "options": [
+    "$\\dfrac{q}{p}$",
+    "$\\dfrac{r}{p}$",
+    "$-\\dfrac{r}{p}$",
+    "$-\\dfrac{q}{p}$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Since $q=p+r$, we substitute in $f(x)$:\n\n$$f(x)=px^2+(p+r)x+r$$\n$$=x(px+r)+1(px+r)?$$\n\nA simpler factorisation is:\n$$f(x)=px^2+(p+r)x+r=(x+1)(px+r).$$\n\nThus the zeroes are $x=-1$ and $x=-\\dfrac{r}{p}$.\n\nTherefore, one zero is $-\\dfrac{r}{p}$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Substitute $q=p+r$ in the polynomial.",
+      "marks": 0.5
+     },
+     {
+      "text": "Factorise as $(x+1)(px+r)$ or obtain the zeroes.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $\\dfrac{r}{p}$ instead of $-\\dfrac{r}{p}$.",
+    "Assuming $q=p-r$ from the condition.",
+    "Not checking the factorisation correctly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q3",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Consistency of pair of linear equations",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Tarun correctly solved a pair of linear equations in two variables and found their only point of intersection as $(5,-1)$. One of the lines was $x-y=6$. Which of the following could have been the other line?\n\nI: $3x-3y=18$\n\nII: $2x-3y=13$\n\nIII: $2x-3y=16$",
+   "options": [
+    "I only",
+    "II only",
+    "I and II",
+    "II and III"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Check which equations are satisfied by the point $(5,-1)$.\n\nFor I: $3(5)-3(-1)=15+3=18$, so the point lies on I. But I is just a multiple of $x-y=6$, so both lines are coincident, giving infinitely many solutions.\n\nFor II: $2(5)-3(-1)=10+3=13$, so the point lies on II.\n\nFor III: $2(5)-3(-1)=13\\ne 16$, so the point does not lie on III.\n\nSince the pair must have exactly one point of intersection, the other line is II only.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Verify the point $(5,-1)$ on each given line.",
+      "marks": 0.5
+     },
+     {
+      "text": "Reject I because it is coincident with $x-y=6$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Accept II only as the distinct intersecting line.",
+      "marks": 0.25
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing I because it passes through the point, ignoring that it is the same line.",
+    "Checking only the point without checking whether the lines are distinct.",
+    "Thinking III is correct because its coefficients look similar."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q4",
+   "subjectId": "maths",
+   "chapterId": "m-quad",
+   "inSyllabus": true,
+   "topic": "Root of a quadratic equation",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $(1-p)$ is a root of the quadratic equation $x^2+px+1-p=0$, then its roots are:",
+   "options": [
+    "$0,1$",
+    "$-1,1$",
+    "$0,-1$",
+    "$-1,2$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Since $(1-p)$ is a root, substitute $x=1-p$ in the equation:\n\n$$(1-p)^2+p(1-p)+1-p=0$$\n\nOn simplification, $p=1$.\n\nThen the quadratic becomes\n$$x^2+x=0$$\n$$x(x+1)=0$$\n\nSo the roots are $0$ and $-1$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Substitute the given root in the equation and obtain $p=1$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Reduce the equation to $x(x+1)=0$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not substituting the given root correctly.",
+    "Solving for $p$ incorrectly.",
+    "Missing the negative root $-1$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q5",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Middle term of an arithmetic progression",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The middle term of the A.P. $10,7,4,\\ldots,-62$ is:",
+   "options": [
+    "$-26$",
+    "$-29$",
+    "$-32$",
+    "$-35$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Here $a=10$, $d=-3$ and last term $l=-62$.\n\nUsing $a_n=a+(n-1)d$:\n$$-62=10+(n-1)(-3)$$\n$$-72=-3(n-1)$$\n$$n-1=24 \\Rightarrow n=25$$\n\nSince there are $25$ terms, the middle term is the $13$th term.\n\n$$a_{13}=10+12(-3)=10-36=-26$$\n\nHence, the middle term is $-26$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find the number of terms, $n=25$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Identify middle term as the $13$th term and evaluate it as $-26$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $12$th or $14$th term as the middle term.",
+    "Using the wrong common difference.",
+    "Solving for $n$ incorrectly from the last term."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q6",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Corresponding sides of similar triangles",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The perimeters of two similar triangles are $56$ cm and $70$ cm respectively. If one side of the first triangle is $14$ cm, then the corresponding side of the second triangle (in cm) is:",
+   "options": [
+    "5",
+    "7.5",
+    "10",
+    "17.5"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "For similar triangles, the ratio of corresponding sides equals the ratio of perimeters.\n\nSo,\n$$\\frac{\\text{side of second triangle}}{14}=\\frac{70}{56}=\\frac{5}{4}$$\n\nHence the corresponding side is\n$$14\\times \\frac{5}{4}=17.5\\text{ cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use ratio of perimeters of similar triangles.",
+      "marks": 0.5
+     },
+     {
+      "text": "Compute corresponding side as $17.5$ cm.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Inverting the ratio of perimeters.",
+    "Adding the perimeters instead of comparing them.",
+    "Using area ratio instead of perimeter ratio."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q7",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Perpendicular bisector",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The point which lies on the perpendicular bisector of the line segment joining the points $A(-3,-4)$ and $B(3,4)$ is:",
+   "options": [
+    "$(0,0)$",
+    "$(0,3)$",
+    "$(3,0)$",
+    "$(0,4)$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "A point on the perpendicular bisector is equidistant from $A$ and $B$; the midpoint of $AB$ lies on it.\n\nMidpoint of $A(-3,-4)$ and $B(3,4)$ is\n$$\\left(\\frac{-3+3}{2},\\frac{-4+4}{2}\\right)=(0,0).$$\n\nHence the point is $(0,0)$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find midpoint of $AB$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain $(0,0)$ as the point on the perpendicular bisector.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using slope instead of midpoint property.",
+    "Calculating midpoint incorrectly.",
+    "Choosing any point equidistant visually without proof."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q8",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Values of angles from tangent ratios",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 8,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $\\tan(A+B)=\\sqrt{3}$ and $\\tan(A-B)=\\dfrac{1}{\\sqrt{3}}$, $0^\\circ < A+B < 90^\\circ$, $A>B$, then the value of $A$ and $B$ respectively are:",
+   "options": [
+    "$60^\\circ,30^\\circ$",
+    "$60^\\circ,45^\\circ$",
+    "$45^\\circ,15^\\circ$",
+    "$60^\\circ,15^\\circ$"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Since $\\tan(A+B)=\\sqrt{3}$ and $0^\\circ<A+B<90^\\circ$,\n$$A+B=60^\\circ.$$\nAlso,\n$$\\tan(A-B)=\\frac{1}{\\sqrt{3}} \\Rightarrow A-B=30^\\circ.$$\nNow solving:\n$$A+B=60^\\circ$$\n$$A-B=30^\\circ$$\nAdding,\n$$2A=90^\\circ \\Rightarrow A=45^\\circ.$$ \nThen $B=15^\\circ$.\n\nSo, $A=45^\\circ$ and $B=15^\\circ$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify $A+B=60^\\circ$ and $A-B=30^\\circ$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Solve to get $A=45^\\circ$, $B=15^\\circ$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $A+B=30^\\circ$ from the tangent value.",
+    "Swapping $A$ and $B$.",
+    "Forgetting the condition $0^\\circ<A+B<90^\\circ$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q9",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with perfect squares and cubes",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 9,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "T-shirts marked with numbers $4$ to $99$ are placed in a box. Gunika is fond of numbers. She randomly takes out a T-shirt from this box. The probability that she gets a T-shirt marked with a number that is either a perfect square or a perfect cube is:",
+   "options": [
+    "$\\dfrac{1}{12}$",
+    "$\\dfrac{1}{32}$",
+    "$\\dfrac{11}{96}$",
+    "$\\dfrac{5}{48}$"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Total numbers from $4$ to $99$ are\n$$99-4+1=96.$$ \nPerfect squares are\n$$4,9,16,25,36,49,64,81$$\nso there are $8$.\nPerfect cubes are\n$$8,27,64$$\nso there are $3$.\nCommon number is $64$ (counted twice).\n\nFavourable outcomes $=8+3-1=10$.\n\nTherefore,\n$$P=\\frac{10}{96}=\\frac{5}{48}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Count total outcomes as $96$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Count favourable numbers correctly as $10$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Write probability as $\\frac{5}{48}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Counting $64$ twice.",
+    "Using numbers from $1$ to $99$ instead of $4$ to $99$.",
+    "Missing $81$ or $49$ among squares."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q10",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Revolutions of a wheel",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 10,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The diameter of a car wheel is $21$ cm. The number of complete revolutions it will make in moving $66$ km is:",
+   "options": [
+    "$10^4$",
+    "$10^5$",
+    "$10^6$",
+    "$10^7$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Circumference of wheel\n$$=\\pi d=\\frac{22}{7}\\times 21=66\\text{ cm}.$$ \nDistance travelled\n$$=66\\text{ km}=6600000\\text{ cm}.$$ \nNumber of revolutions\n$$=\\frac{6600000}{66}=100000=10^5.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find circumference as $66$ cm.",
+      "marks": 0.5
+     },
+     {
+      "text": "Divide total distance by circumference to get $10^5$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting to convert km to cm.",
+    "Using radius instead of diameter.",
+    "Using $\\pi=3.14$ and making arithmetic errors."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q11",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Surface area of a cuboid formed by two cubes",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 11,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Two cubes each of volume $64\\text{ cm}^3$ are joined end to end to form a solid. The surface area of the resultant cuboid is:",
+   "options": [
+    "$192\\text{ cm}^2$",
+    "$160\\text{ cm}^2$",
+    "$96\\text{ cm}^2$",
+    "$80\\text{ cm}^2$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Volume of each cube is $64\\text{ cm}^3$, so side\n$$a=\\sqrt[3]{64}=4\\text{ cm}.$$ \nJoining two cubes end to end gives a cuboid of dimensions $8\\text{ cm}\\times 4\\text{ cm}\\times 4\\text{ cm}$.\n\nTotal surface area\n$$=2(lb+bh+hl)$$\n$$=2(8\\cdot 4+4\\cdot 4+8\\cdot 4)$$\n$$=2(32+16+32)=160\\text{ cm}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find side of cube as $4$ cm.",
+      "marks": 0.25
+     },
+     {
+      "text": "Write dimensions of cuboid as $8\\times4\\times4$.",
+      "marks": 0.25
+     },
+     {
+      "text": "Compute TSA as $160\\text{ cm}^2$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using volume formula for the cuboid instead of surface area.",
+    "Taking side as $8$ cm from the combined volume.",
+    "Subtracting the overlapping faces incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q12",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mean of combined group",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 12,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The mean age of a combined group of men and women is $35$ years. If the mean ages of the men and women are $38$ years and $30$ years respectively, then the percentage of women in the group is:",
+   "options": [
+    "15",
+    "25.5",
+    "35",
+    "37.5"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Let the numbers of men and women be $x$ and $y$ respectively.\n\nGiven combined mean:\n$$\\frac{38x+30y}{x+y}=35.$$ \nSo,\n$$38x+30y=35x+35y$$\n$$3x=5y$$\n$$\\frac{y}{x+y}=\\frac{3}{8}.$$ \nTherefore percentage of women\n$$=\\frac{3}{8}\\times 100=37.5\\%.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the weighted mean equation.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find women as $\\frac{3}{8}$ of group, i.e. $37.5\\%$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Averaging 38 and 30 directly.",
+    "Interchanging men and women percentages.",
+    "Setting up the ratio incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q13",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability with two dice",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 13,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Two dice are rolled simultaneously. The probability of getting number less than $4$ on each die is:",
+   "options": [
+    "$\\dfrac{1}{4}$",
+    "$\\dfrac{1}{9}$",
+    "$\\dfrac{1}{36}$",
+    "$\\dfrac{1}{6}$"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "On one die, numbers less than $4$ are $1,2,3$.\nSo probability on one die is $\\frac{3}{6}=\\frac{1}{2}$.\n\nFor two independent dice,\n$$P=\\frac{1}{2}\\times\\frac{1}{2}=\\frac{1}{4}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Probability on one die is $\\frac12$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Multiply for both dice to get $\\frac14$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the probability as $\\frac{3}{6}$ only once.",
+    "Using addition instead of multiplication.",
+    "Including number $4$ in the sample space."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q14",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Length of median of a triangle",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 14,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "$PM$ is a median of $\\triangle PQR$ with vertices $P(5,-6)$, $Q(6,4)$ and $R(0,0)$. The length of $PM$ is:",
+   "options": [
+    "$2\\sqrt{17}$ units",
+    "$2\\sqrt{15}$ units",
+    "$\\sqrt{101}$ units",
+    "$10$ units"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Since $PM$ is a median, $M$ is the midpoint of $QR$.\n\n$$M=\\left(\\frac{6+0}{2},\\frac{4+0}{2}\\right)=(3,2).$$\n\nNow,\n$$PM=\\sqrt{(5-3)^2+(-6-2)^2}$$\n$$=\\sqrt{4+64}=\\sqrt{68}=2\\sqrt{17}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find midpoint $M$ of $QR$ as $(3,2)$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use distance formula to get $2\\sqrt{17}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking midpoint of $PQ$ or $PR$.",
+    "Using the wrong point order in the distance formula.",
+    "Simplifying $\\sqrt{68}$ incorrectly."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q15",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of sector from arc length",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 15,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "The arc of a circle is of length $6\\pi$ cm and the sector it bounds has an area of $24\\pi\\text{ cm}^2$. The radius of the circle is:",
+   "options": [
+    "4 cm",
+    "8 cm",
+    "16 cm",
+    "18 cm"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "For a sector, area $A=\\frac12 rl$, where $l$ is arc length.\n\nGiven $A=24\\pi$ and $l=6\\pi$.\n\nSo,\n$$24\\pi=\\frac12\\times r\\times 6\\pi$$\n$$24=r\\cdot 3$$\n$$r=8\\text{ cm}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use sector area formula $A=\\frac12 rl$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Obtain radius $8$ cm.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\pi r^2$ instead of sector area formula.",
+    "Taking arc length as diameter.",
+    "Forgetting $\\pi$ cancels."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q16",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Relation between mean, median and mode",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 16,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The mean and median of the data are $35.5$ and $32$ respectively. The value of mode for this data is:",
+   "options": [
+    "23",
+    "26",
+    "25",
+    "30"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Using the empirical relation:\n$$\\text{Mode}=3\\times \\text{Median}-2\\times \\text{Mean}.$$\n\nSo,\n$$\\text{Mode}=3(32)-2(35.5)=96-71=25.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Apply the empirical formula for mode.",
+      "marks": 0.5
+     },
+     {
+      "text": "Calculate mode as $25$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using mean and median in the wrong formula.",
+    "Computing $3\\times35.5-2\\times32$.",
+    "Rounding too early."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q17",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Height of a kite using trigonometry",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 17,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A flying kite is tied to a point on the ground with the help of a string. The string makes an angle $\\theta$ with the ground level such that $\\tan\\theta=\\dfrac{12}{5}$. If the length of the string is $52$ m, then the height of the kite above the ground is:",
+   "options": [
+    "40 m",
+    "45.5 m",
+    "48 m",
+    "50 m"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Given $\\tan\\theta=\\frac{12}{5}$, we take the right triangle in the ratio $5:12:13$.\nThus,\n$$\\sin\\theta=\\frac{12}{13}.$$ \nThe string is the hypotenuse $=52$ m.\n\nHence height of the kite:\n$$h=52\\times\\frac{12}{13}=48\\text{ m}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use trigonometric ratio to get $\\sin\\theta=\\frac{12}{13}$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Multiply by hypotenuse to get $48$ m.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\tan\\theta$ directly with the string length.",
+    "Taking height as $52\\times\\frac{5}{13}$.",
+    "Confusing perpendicular and hypotenuse."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q18",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability from a reduced deck of cards",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 18,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "2 cards of diamonds and 4 cards of spades are missing from a pack of 52 cards. A card is drawn at random from this pack. The probability of getting a card of heart is:",
+   "options": [
+    "$\\dfrac{13}{52}$",
+    "$\\dfrac{13}{46}$",
+    "$\\dfrac{11}{52}$",
+    "$\\dfrac{11}{46}$"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Total cards remaining $=52-(2+4)=46$.\n\nAll $13$ hearts are still present.\nTherefore,\n$$P(\\text{heart})=\\frac{13}{46}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find remaining cards as $46$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Probability of heart is $\\frac{13}{46}$.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Subtracting hearts also even though only diamonds and spades are missing.",
+    "Using $\\frac{13}{52}$.",
+    "Taking the denominator as the number of suits."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q19",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Fourth vertex of a parallelogram",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 19,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): If three vertices of a parallelogram taken in order are $(-1,-6)$, $(2,-5)$ and $(7,2)$, then its fourth vertex is $(4,1)$.\n\nReason (R): Diagonals of a parallelogram bisect each other.",
+   "options": [
+    "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+    "Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+    "Assertion (A) is true but Reason (R) is false.",
+    "Assertion (A) is false but Reason (R) is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Let the three vertices in order be $A(-1,-6)$, $B(2,-5)$ and $C(7,2)$.\nIn a parallelogram, diagonals bisect each other, so the midpoint of $AC$ equals the midpoint of $BD$.\n\nMidpoint of $AC$:\n$$\\left(\\frac{-1+7}{2},\\frac{-6+2}{2}\\right)=(3,-2).$$\nIf $D=(x,y)$, then midpoint of $BD$ is also $(3,-2)$:\n$$\\left(\\frac{2+x}{2},\\frac{-5+y}{2}\\right)=(3,-2).$$\nSo $x=4$ and $y=1$.\n\nThus the fourth vertex is $(4,1)$, so the assertion is true. The reason is also true and correctly explains it.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Show that the fourth vertex is $(4,1)$.",
+      "marks": 0.5
+     },
+     {
+      "text": "State that diagonals bisect each other, which explains the result.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the wrong order of vertices.",
+    "Finding the fourth vertex by vector addition incorrectly.",
+    "Saying the assertion is false because the coordinates look unfamiliar."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q20",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Reciprocal zeroes of a quadratic polynomial",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 20,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Assertion (A): If zeroes of the polynomial $(2k-1)x^2+4x-3$ are reciprocal of each other, then $k=-1$.\n\nReason (R): If $a=c$, then zeroes of the polynomial $ax^2+bx+c$, $a\\ne0$ are reciprocal of each other.",
+   "options": [
+    "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+    "Both Assertion (A) and Reason (R) are true but Reason (R) is not the correct explanation of Assertion (A).",
+    "Assertion (A) is true but Reason (R) is false.",
+    "Assertion (A) is false but Reason (R) is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "For a quadratic $ax^2+bx+c$, if the zeroes are reciprocals of each other, then their product is $1$.\n\nHere $a=2k-1$ and $c=-3$.\nSo,\n$$\\alpha\\beta=\\frac{c}{a}=\\frac{-3}{2k-1}=1.$$ \nThus,\n$$2k-1=-3 \\Rightarrow 2k=-2 \\Rightarrow k=-1.$$ \nHence the assertion is true.\n\nThe reason is also true: if $a=c$ in $ax^2+bx+c$, then $\\alpha\\beta=\\frac{c}{a}=1$, so the zeroes are reciprocal of each other. It correctly explains the assertion.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use product of zeroes $=\\frac{c}{a}=1$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Get $k=-1$ and justify the reason.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $a=c$ literally here, ignoring the condition of reciprocal roots.",
+    "Equating $2k-1$ to $3$ instead of $-3$.",
+    "Forgetting that reciprocal roots imply product $1$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q21",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "HCF of decimals / longest ruler",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 21,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A hall has a length of $9.75$ m, breadth of $6.75$ m and height of $5.25$ m. What is the length of the longest unmarked ruler that can exactly measure the dimensions of the hall?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Convert the dimensions into cm:\n\n$$9.75\\text{ m}=975\\text{ cm},\\quad 6.75\\text{ m}=675\\text{ cm},\\quad 5.25\\text{ m}=525\\text{ cm}.$$ \n\nThe longest ruler that can exactly measure all dimensions is the HCF of $975,675,525$.\n\nPrime factorisation:\n$$975=3\\times 5^2\\times 13,$$\n$$675=3^3\\times 5^2,$$\n$$525=3\\times 5^2\\times 7.$$ \n\nSo,\n$$\\text{HCF}=3\\times 5^2=75.$$ \n\nHence, the length of the longest unmarked ruler is $75$ cm $=0.75$ m.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Convert all dimensions to cm.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find HCF as $75$ cm.",
+      "marks": 1
+     },
+     {
+      "text": "State the answer in cm or m.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Not converting metres to centimetres.",
+    "Finding LCM instead of HCF.",
+    "Missing one dimension in the HCF calculation."
+   ],
+   "alternative": {
+    "stem": "There are three bells placed at different swings in a park, which toll at intervals of $5$, $6$ and $8$ minutes, respectively. They all toll together when the park opens for the visitors at $10:00$ a.m. How many more times do they all toll together till the park is closed at $7:00$ p.m.?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The bells toll together after an interval equal to the LCM of $5,6,8$.\n\n$$\\text{LCM}(5,6,8)=120\\text{ minutes}=2\\text{ hours}.$$ \n\nSo they toll together at $12:00$ noon, $2:00$ p.m., $4:00$ p.m. and $6:00$ p.m.\n\nThus, they toll together $4$ more times before $7:00$ p.m.",
+    "markingPoints": [
+     {
+      "text": "Find LCM of $5,6,8$ as $120$ minutes.",
+      "marks": 1
+     },
+     {
+      "text": "Count $4$ more common tolls till $7:00$ p.m.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-sqp2026_27-q22",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Trapezium and similarity of triangles",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 22,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "$ABCD$ is a trapezium in which $AB\\parallel DC$ and its diagonals intersect each other at the point $O$. Show that $\\dfrac{AO}{BO}=\\dfrac{CO}{DO}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A trapezium $ABCD$ with $AB \\parallel DC$; diagonals $AC$ and $BD$ intersect at $O$.",
+   "modelAnswer": "Consider triangles $\\triangle AOB$ and $\\triangle COD$.\n\nSince $AB\\parallel DC$,\n$$\\angle OAB=\\angle OCD$$\nand\n$$\\angle OBA=\\angle ODC.$$ \nTherefore, by AA similarity,\n$$\\triangle AOB\\sim\\triangle COD.$$ \nHence, corresponding sides are proportional:\n$$\\frac{AO}{CO}=\\frac{BO}{DO}.$$ \nCross-multiplying,\n$$\\frac{AO}{BO}=\\frac{CO}{DO}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Show two pairs of equal angles using parallel lines.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude similarity and derive $\\frac{AO}{BO}=\\frac{CO}{DO}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Comparing the wrong triangles.",
+    "Using SAS without establishing the needed sides.",
+    "Writing the ratio in the wrong order."
+   ],
+   "alternative": {
+    "stem": "In the given figure, if $\\angle PQR=\\angle QSP$, $PQ=6$ cm and $PS=3$ cm, then find the length of $PR$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "In $\\triangle PRQ$ and $\\triangle PQS$:\n\n$$\\angle PQR=\\angle QSP \\quad \\text{(given)}$$\nand\n$$\\angle QPR=\\angle QPS \\quad \\text{(common angle at }P\\text{)}.$$ \nSo,\n$$\\triangle PRQ\\sim\\triangle PQS.$$ \nTherefore, corresponding sides are proportional:\n$$\\frac{PQ}{PS}=\\frac{PR}{PQ}.$$ \nSubstitute $PQ=6$ cm and $PS=3$ cm:\n$$\\frac{6}{3}=\\frac{PR}{6}$$\n$$2=\\frac{PR}{6}$$\n$$PR=12\\text{ cm}.$$",
+    "markingPoints": [
+     {
+      "text": "Prove triangles are similar.",
+      "marks": 1
+     },
+     {
+      "text": "Use proportionality to get $PR=12$ cm.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-sqp2026_27-q23",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Trigonometric identity using secant and cosecant",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 23,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $\\tan\\theta=\\dfrac{1}{\\sqrt{5}}$, then find the value of $\\dfrac{\\csc^2\\theta-\\sec^2\\theta}{\\csc^2\\theta+\\sec^2\\theta}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Given\n$$\\tan\\theta=\\frac{1}{\\sqrt{5}}.$$ \nSo,\n$$\\sec^2\\theta=1+\\tan^2\\theta=1+\\frac{1}{5}=\\frac{6}{5}.$$ \nAlso, since $\\cot\\theta=\\sqrt{5}$,\n$$\\csc^2\\theta=1+\\cot^2\\theta=1+5=6.$$ \nNow,\n$$\\frac{\\csc^2\\theta-\\sec^2\\theta}{\\csc^2\\theta+\\sec^2\\theta}=\\frac{6-\\frac65}{6+\\frac65}$$\n$$=\\frac{\\frac{30-6}{5}}{\\frac{30+6}{5}}=\\frac{24}{36}=\\frac{2}{3}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $\\sec^2\\theta=\\frac65$ and $\\csc^2\\theta=6$.",
+      "marks": 1
+     },
+     {
+      "text": "Evaluate the given expression as $\\frac23$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\csc\\theta=\\frac{1}{\\sqrt5}$ instead of $\\cot\\theta=\\sqrt5$.",
+    "Forgetting to square the trigonometric values.",
+    "Incorrectly simplifying the fraction."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q24",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of sector from arc length",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 24,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Find the area of a sector of a circle with diameter $28$ cm, if the length of the corresponding arc is $22$ cm.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Diameter $=28$ cm, so radius $r=14$ cm.\n\nFor a sector,\n$$\\text{Area}=\\frac12 rl.$$ \nHere $l=22$ cm.\n\nThus,\n$$\\text{Area}=\\frac12\\times 14\\times 22=154\\text{ cm}^2.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find radius as $14$ cm.",
+      "marks": 0.5
+     },
+     {
+      "text": "Use $\\frac12 rl$ to get area $154\\text{ cm}^2$.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the full circle area formula.",
+    "Taking diameter instead of radius.",
+    "Using arc length as circumference."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q25",
+   "subjectId": "maths",
+   "chapterId": "m-prob",
+   "inSyllabus": true,
+   "topic": "Probability that product is prime",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 25,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Two dice are thrown simultaneously. Find the probability that the product of the numbers appearing on them is a prime number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For the product of two numbers to be prime, one factor must be $1$ and the other must be a prime number.\n\nPrime numbers on a die are $2,3,5$.\nSo favourable outcomes are:\n$$(1,2),(2,1),(1,3),(3,1),(1,5),(5,1).$$\nThus favourable outcomes $=6$.\n\nTotal outcomes when two dice are thrown $=36$.\n\nTherefore,\n$$P=\\frac{6}{36}=\\frac{1}{6}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify favourable outcomes correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Compute probability as $\\frac16$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including $(2,2)$ or $(3,3)$ as prime products.",
+    "Forgetting that one factor must be $1$.",
+    "Using the number of primes only, not ordered pairs."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q26",
+   "subjectId": "maths",
+   "chapterId": "m-real",
+   "inSyllabus": true,
+   "topic": "Proving irrationality",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 26,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Given that $\\sqrt{3}$ is irrational number, prove that $(2+3\\sqrt{3})$ is an irrational number.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let us assume that $2+3\\sqrt{3}$ is rational.\nThen there exist integers $a,b$ with $b\\ne0$ such that\n$$2+3\\sqrt{3}=\\frac{a}{b}.$$ \nSo,\n$$3\\sqrt{3}=\\frac{a}{b}-2=\\frac{a-2b}{b}.$$ \nHence,\n$$\\sqrt{3}=\\frac{a-2b}{3b}.$$ \nThe right-hand side is rational since $a$ and $b$ are integers.\nThis contradicts the fact that $\\sqrt{3}$ is irrational.\n\nTherefore, $2+3\\sqrt{3}$ is irrational.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Assume $2+3\\sqrt{3}$ is rational.",
+      "marks": 1
+     },
+     {
+      "text": "Derive an expression showing $\\sqrt3$ rational.",
+      "marks": 1
+     },
+     {
+      "text": "State contradiction and conclude irrationality.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming $\\sqrt3$ is rational instead of irrational.",
+    "Not writing the contradiction clearly.",
+    "Stopping after rearrangement without the final conclusion."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q27",
+   "subjectId": "maths",
+   "chapterId": "m-poly",
+   "inSyllabus": true,
+   "topic": "Using sum and product of zeroes",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 27,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "If $\\alpha$ and $\\beta$ are the zeroes of the quadratic polynomial $2x^2-8x+5$, then find the value of $(\\alpha+\\dfrac1\\beta)\\times(\\beta+\\dfrac1\\alpha)$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "For the polynomial $2x^2-8x+5$,\n$$\\alpha+\\beta=\\frac{8}{2}=4$$\nand\n$$\\alpha\\beta=\\frac{5}{2}.$$ \nNow,\n$$\\left(\\alpha+\\frac1\\beta\\right)\\left(\\beta+\\frac1\\alpha\\right)$$\n$$=\\frac{\\alpha\\beta+1}{\\beta}\\cdot\\frac{\\alpha\\beta+1}{\\alpha}$$\n$$=\\frac{(\\alpha\\beta+1)^2}{\\alpha\\beta}.$$ \nSubstitute $\\alpha\\beta=\\frac52$:\n$$=\\frac{\\left(\\frac52+1\\right)^2}{\\frac52}$$\n$$=\\frac{\\left(\\frac72\\right)^2}{\\frac52}$$\n$$=\\frac{49}{10}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find $\\alpha\\beta=\\frac52$.",
+      "marks": 1
+     },
+     {
+      "text": "Form the required product correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Evaluate to get $\\frac{49}{10}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $\\alpha+\\beta$ instead of $\\alpha\\beta$.",
+    "Expanding the product incorrectly.",
+    "Forgetting to invert when combining terms."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q28",
+   "subjectId": "maths",
+   "chapterId": "m-ap",
+   "inSyllabus": true,
+   "topic": "Exterior angles of polygon in A.P.",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 28,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Ridhi drew a polygon with $n$ sides. The smallest exterior angle is $8^\\circ$ and each subsequent exterior angle is $4^\\circ$ more than the previous exterior angle. Find the number of sides of the polygon that Ridhi had drawn.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The exterior angles are in A.P. with first term $a=8^\\circ$ and common difference $d=4^\\circ$.\n\nSum of all exterior angles of a polygon is $360^\\circ$.\nSo,\n$$S_n=\\frac{n}{2}[2a+(n-1)d]=360.$$ \nSubstitute values:\n$$\\frac{n}{2}[16+4(n-1)]=360$$\n$$\\frac{n}{2}(4n+12)=360$$\n$$n(2n+6)=360$$\n$$n^2+3n-180=0$$\n$$ (n+15)(n-12)=0.$$ \nSince $n>0$,\n$$n=12.$$ \nHence, the polygon has $12$ sides.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Set up the A.P. of exterior angles with $a=8$, $d=4$.",
+      "marks": 1
+     },
+     {
+      "text": "Use sum of exterior angles $=360^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve the quadratic to get $n=12$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using sum of interior angles instead of exterior angles.",
+    "Taking $n=-15$ as valid.",
+    "Writing the common difference as $8^\\circ$."
+   ],
+   "alternative": {
+    "stem": "Find the sum of integers between 1 and 400 that are multiples of 4 as well as of 5.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Numbers that are multiples of both $4$ and $5$ are multiples of $\\operatorname{lcm}(4,5)=20$.\n\nSo the required integers are\n$$20,40,60,\\ldots,380.$$ \nThis is an A.P. with $a=20$, $d=20$, last term $l=380$.\n\nNumber of terms:\n$$380=20+(n-1)20$$\n$$n=19.$$ \nSum:\n$$S_n=\\frac{n}{2}(a+l)=\\frac{19}{2}(20+380)=\\frac{19}{2}\\cdot 400=3800.$$",
+    "markingPoints": [
+     {
+      "text": "Identify the series $20,40,\\ldots,380$.",
+      "marks": 1
+     },
+     {
+      "text": "Find number of terms as $19$.",
+      "marks": 1
+     },
+     {
+      "text": "Compute sum as $3800$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-sqp2026_27-q29",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Parallelogram circumscribing a circle",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 29,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Prove that the parallelogram circumscribing a circle is a rhombus.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let $ABCD$ be a parallelogram circumscribing a circle, touching $AB,BC,CD,DA$ at $P,Q,R,S$ respectively.\n\nFrom the property of tangents from an external point:\n$$AS=AR,$$\n$$BP= BQ,$$\n$$CQ=CR,$$\n$$DS=DR.$$ \nAdding these, we get\n$$AB+CD=AD+BC.$$ \nBut in a parallelogram,\n$$AB=CD \\quad \\text{and} \\quad AD=BC.$$ \nSo,\n$$2AB=2AD \\Rightarrow AB=AD.$$ \nThus adjacent sides of the parallelogram are equal.\nTherefore, $ABCD$ is a rhombus.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use equal tangents from each vertex.",
+      "marks": 1
+     },
+     {
+      "text": "Derive $AB+CD=AD+BC$.",
+      "marks": 1
+     },
+     {
+      "text": "Conclude adjacent sides of the parallelogram are equal, hence rhombus.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the tangent property without naming equal segments.",
+    "Assuming a parallelogram with an incircle is automatically a rhombus without proof.",
+    "Mixing up the tangent points."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q30",
+   "subjectId": "maths",
+   "chapterId": "m-coord",
+   "inSyllabus": true,
+   "topic": "Section formula and x-axis division",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 30,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "In what ratio does the $x$-axis divide the line segment joining the points $(-4,-6)$ and $(-1,7)$? Also, find the coordinates of the point of division.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the $x$-axis divide the segment joining $A(-4,-6)$ and $B(-1,7)$ at $P(x,0)$ in the ratio $k:1$.\n\nUsing section formula for the $y$-coordinate:\n$$0=\\frac{k(7)+1(-6)}{k+1}.$$ \nSo,\n$$7k-6=0 \\Rightarrow k=\\frac67.$$ \nHence the ratio is $6:7$.\n\nNow the $x$-coordinate of $P$ is\n$$x=\\frac{k(-1)+1(-4)}{k+1}$$\n$$=\\frac{-\\frac67-4}{\\frac67+1}$$\n$$=\\frac{-\\frac{34}{7}}{\\frac{13}{7}}=-\\frac{34}{13}.$$ \nTherefore, the point of division is\n$$\\left(-\\frac{34}{13},0\\right).$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Let the point be on the $x$-axis, so $y=0$.",
+      "marks": 0.5
+     },
+     {
+      "text": "Find the ratio as $6:7$.",
+      "marks": 1
+     },
+     {
+      "text": "Find the coordinates as $\\left(-\\frac{34}{13},0\\right)$.",
+      "marks": 1.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the ratio as $7:6$.",
+    "Using the internal division formula incorrectly.",
+    "Forgetting that the point lies on the $x$-axis so $y=0$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q31",
+   "subjectId": "maths",
+   "chapterId": "m-trig",
+   "inSyllabus": true,
+   "topic": "Simplifying trigonometric expression",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 31,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "During a math class, Ms. Isha wrote the expression given below on the board and asked the students to simplify it.\n\n$$\\frac{\\cos\\theta}{1-\\sin\\theta}+\\frac{1-\\sin\\theta}{\\cos\\theta}$$\n\nJyoti solved it in her notebook as follows:\n\n$$\\frac{\\cos\\theta}{1-\\sin\\theta}+\\frac{1-\\sin\\theta}{\\cos\\theta}=\\frac{\\cos^2\\theta+(1-\\sin\\theta)^2}{(1-\\sin\\theta)\\cos\\theta}\\quad \\text{(step 1)}$$\n\n$$=\\frac{\\cos^2\\theta+\\cos^2\\theta}{(1-\\sin\\theta)\\cos\\theta}\\quad \\text{(step 2)}$$\n\n$$=\\frac{2\\cos^2\\theta}{(1-\\sin\\theta)\\cos\\theta}\\quad \\text{(step 3)}$$\n\n$$=\\frac{2\\cos\\theta}{1-\\sin\\theta}\\quad \\text{(step 4)}$$\n\nIdentify the step in which Jyoti has made error(s), if any. Rectify the same and find the correct answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Jyoti made an error in step 2.\n\nThe correct simplification is:\n$$\\frac{\\cos\\theta}{1-\\sin\\theta}+\\frac{1-\\sin\\theta}{\\cos\\theta}$$\n$$=\\frac{\\cos^2\\theta+(1-\\sin\\theta)^2}{(1-\\sin\\theta)\\cos\\theta}$$\n$$=\\frac{\\cos^2\\theta+1+\\sin^2\\theta-2\\sin\\theta}{(1-\\sin\\theta)\\cos\\theta}$$\n$$=\\frac{2-2\\sin\\theta}{(1-\\sin\\theta)\\cos\\theta}$$\n$$=\\frac{2(1-\\sin\\theta)}{(1-\\sin\\theta)\\cos\\theta}$$\n$$=\\frac{2}{\\cos\\theta}=2\\sec\\theta.$$ \n\nSo, the correct answer is $2\\sec\\theta$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify that error is in step 2.",
+      "marks": 1
+     },
+     {
+      "text": "Correct the algebraic simplification of $(1-\\sin\\theta)^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Obtain the final answer $2\\sec\\theta$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying step 1 is wrong instead of step 2.",
+    "Replacing $(1-\\sin\\theta)^2$ by $\\cos^2\\theta$.",
+    "Stopping at $\\frac{2\\cos\\theta}{1-\\sin\\theta}$ without further simplification."
+   ],
+   "alternative": {
+    "stem": "If $\\dfrac{1}{\\sin x-\\cos x}=\\dfrac{\\csc x}{\\sqrt2}$, then prove that $\\left(\\dfrac{1}{\\sin x+\\cos x}\\right)^2=\\dfrac{\\sec^2 x}{2}$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Given\n$$\\frac{1}{\\sin x-\\cos x}=\\frac{\\csc x}{\\sqrt2}.$$ \nSo,\n$$\\sin x-\\cos x=\\sqrt2\\sin x.$$ \nSquaring both sides:\n$$\\sin^2x-2\\sin x\\cos x+\\cos^2x=2\\sin^2x$$\n$$1-2\\sin x\\cos x=2\\sin^2x$$\n$$2\\sin x\\cos x=1-2\\sin^2x.$$ \nNow,\n$$\\left(\\frac{1}{\\sin x+\\cos x}\\right)^2=\\frac{1}{(\\sin x+\\cos x)^2}$$\n$$=\\frac{1}{1+2\\sin x\\cos x}$$\n$$=\\frac{1}{1+(1-2\\sin^2x)}$$\n$$=\\frac{1}{2\\cos^2x}$$\n$$=\\frac{\\sec^2x}{2}.$$",
+    "markingPoints": [
+     {
+      "text": "Use the given relation and square it correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Express $1+2\\sin x\\cos x$ in terms of $\\cos x$.",
+      "marks": 1
+     },
+     {
+      "text": "Arrive at $\\frac{\\sec^2x}{2}$.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-sqp2026_27-q32",
+   "subjectId": "maths",
+   "chapterId": "m-areas",
+   "inSyllabus": true,
+   "topic": "Area of grassy strip around a rectangular pool",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 32,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "In a rectangular park measuring $50\\text{ m} \\times 40\\text{ m}$, the gram panchayat plans to construct a rectangular swimming pool in the middle, surrounded by a uniform-width grass strip throughout the park. Find the dimensions of the swimming pool, if the area of the grassy strip is $1184\\text{ m}^2$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the uniform width of the grass strip be $x$ m.\n\nThen the dimensions of the swimming pool are:\n$$\\text{length}=50-2x,$$\n$$\\text{breadth}=40-2x.$$ \n\nArea of grass strip = area of park − area of pool.\n\nSo,\n$$50\\times 40-(50-2x)(40-2x)=1184.$$ \n$$2000-(2000-180x+4x^2)=1184$$\n$$180x-4x^2=1184$$\n$$4x^2-180x+1184=0$$\n$$x^2-45x+296=0.$$ \nFactorising:\n$$x^2-45x+296=(x-8)(x-37)=0.$$ \nSo $x=8$ or $x=37$.\n\nReject $x=37$ since it gives negative dimensions.\nHence $x=8$ m.\n\nTherefore, the dimensions of the swimming pool are:\n$$50-2(8)=34\\text{ m},$$\n$$40-2(8)=24\\text{ m}.$$ \n\nSo, the swimming pool is $34\\text{ m}\\times24\\text{ m}$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form the equation using area of grassy strip.",
+      "marks": 2
+     },
+     {
+      "text": "Solve for width $x=8$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Find pool dimensions $34\\text{ m}$ and $24\\text{ m}$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking the pool dimensions as $50-x$ and $40-x$.",
+    "Using area of grass strip as the pool area.",
+    "Accepting the invalid root $x=37$."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q33",
+   "subjectId": "maths",
+   "chapterId": "m-tri",
+   "inSyllabus": true,
+   "topic": "Basic proportionality theorem and trapezium",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 33,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Prove that a line drawn parallel to one side of a triangle to intersect the other two sides in distinct points, divides the other two sides in the same ratio.\nUsing the above theorem solve the following: $PQRS$ is a trapezium with $PQ \\parallel SR$. $X$ and $Y$ are points on non-parallel sides $PS$ and $QR$ respectively such that $XY \\parallel PQ$. Show that $\\dfrac{PX}{XS}=\\dfrac{QY}{YR}$.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A trapezium $PQRS$ with $PQ \\parallel SR$. Points $X$ on $PS$ and $Y$ on $QR$ such that $XY \\parallel PQ$ and hence $XY \\parallel SR$ as well.",
+   "modelAnswer": "To prove the theorem, consider a triangle with a line parallel to one side. The theorem states that such a line divides the other two sides in the same ratio.\n\nFor the given trapezium $PQRS$, draw a diagonal $PR$ meeting $XY$ at $M$.\n\nNow in $\\triangle PSR$, since $XM\\parallel SR$,\n$$\\frac{PX}{XS}=\\frac{PM}{MR} \\quad \\cdots (1)$$\n\nAlso in $\\triangle PQR$, since $MY\\parallel PQ$,\n$$\\frac{QY}{YR}=\\frac{PM}{MR} \\quad \\cdots (2)$$\n\nFrom (1) and (2),\n$$\\frac{PX}{XS}=\\frac{QY}{YR}.$$ \nHence proved.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "State or use the basic proportionality theorem correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Introduce an auxiliary line/diagonal and form similar triangles.",
+      "marks": 1
+     },
+     {
+      "text": "Derive $\\frac{PX}{XS}=\\frac{QY}{YR}$.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Trying to prove the result without adding the diagonal $PR$.",
+    "Using the wrong pair of similar triangles.",
+    "Confusing which segments are in proportion."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q34",
+   "subjectId": "maths",
+   "chapterId": "m-sav",
+   "inSyllabus": true,
+   "topic": "Surface area of a tent composed of cylinder and cone",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 34,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "A tent is in the shape of a cylinder surmounted by a conical top. If the height and radius of the cylindrical part are $3$ m and $14$ m respectively, and the total height of the tent is $13.5$ m, then find the area of the canvas required for making the tent, keeping a provision of $26\\text{ m}^2$ of canvas for stitching and wastage. Also, find the cost of the canvas to be purchased at the rate of ₹ $250$ per $\\text{m}^2$.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Height of the conical part\n$$=13.5-3=10.5\\text{ m}.$$ \n\nRadius of cone $=14$ m.\nSlant height of cone:\n$$l=\\sqrt{14^2+10.5^2}=\\sqrt{196+110.25}=17.5\\text{ m}.$$ \n\nCurved surface area of cone:\n$$\\pi rl=\\frac{22}{7}\\times 14\\times 17.5=770\\text{ m}^2.$$ \n\nCurved surface area of cylinder:\n$$2\\pi rh=2\\times\\frac{22}{7}\\times 14\\times 3=264\\text{ m}^2.$$ \n\nTotal canvas required including stitching and wastage:\n$$770+264+26=1060\\text{ m}^2.$$ \n\nCost:\n$$1060\\times 250=\\text{₹ }265000.$$ \n\nHence, canvas required $=1060\\text{ m}^2$ and cost $=\\text{₹ }265000$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Find height of cone as $10.5$ m and slant height as $17.5$ m.",
+      "marks": 2
+     },
+     {
+      "text": "Find CSA of cone and cylinder correctly.",
+      "marks": 2
+     },
+     {
+      "text": "Add wastage and calculate total cost as ₹ 265000.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the total height as the cone height.",
+    "Using total surface area instead of curved surface area.",
+    "Forgetting to add stitching and wastage area."
+   ],
+   "alternative": {
+    "stem": "A solid wooden toy is in the form of a hemisphere surmounted by a cone of the same radius. The radius of hemisphere is $3.5$ cm and the total wood used in making the toy is $166\\dfrac{5}{6}\\text{ cm}^3$. Find the height of the conical part. Also, find the cost of painting the hemispherical part of the toy at the rate of ₹ $15$ per $\\text{cm}^2$.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let the height of the conical part be $h$ cm.\n\nTotal volume of the toy = volume of cone + volume of hemisphere.\n\nGiven volume:\n$$166\\frac56=\\frac{1001}{6}\\text{ cm}^3.$$ \n\nRadius $r=3.5=\\frac72$ cm.\n\nSo,\n$$\\frac{1001}{6}=\\frac13\\pi r^2h+\\frac23\\pi r^3.$$ \nUsing $\\pi=\\frac{22}{7}$,\n$$\\frac{1001}{6}=\\frac13\\cdot\\frac{22}{7}\\cdot\\left(\\frac72\\right)^2 h+\\frac23\\cdot\\frac{22}{7}\\cdot\\left(\\frac72\\right)^3.$$ \nOn simplifying, $h=6$ cm.\n\nCurved surface area of hemisphere:\n$$2\\pi r^2=2\\times\\frac{22}{7}\\times\\left(\\frac72\\right)^2=77\\text{ cm}^2.$$ \n\nCost of painting:\n$$77\\times 15=\\text{₹ }1155.$$",
+    "markingPoints": [
+     {
+      "text": "Set up volume equation correctly and find $h=6$ cm.",
+      "marks": 2
+     },
+     {
+      "text": "Find CSA of hemisphere as $77\\text{ cm}^2$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculate painting cost as ₹ 1155.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-sqp2026_27-q35",
+   "subjectId": "maths",
+   "chapterId": "m-trigapp",
+   "inSyllabus": true,
+   "topic": "Heights and distances with angles of elevation",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 35,
+    "section": "D"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Manish is standing on level ground and observes a kite flying $200$ m away from him at an angle of elevation of $30^\\circ$. Mahesh, standing on the roof of a $50$ m high building on the opposite side of the kite, observes the same kite at an angle of elevation of $45^\\circ$. Find the distance between the kite and Mahesh.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the height of the kite be $h$ m.\n\nFrom Manish’s observation, the horizontal distance of the kite from Manish is $200$ m and angle of elevation is $30^\\circ$.\nSo,\n$$\\tan 30^\\circ=\\frac{h}{200}$$\n$$\\frac{1}{\\sqrt3}=\\frac{h}{200}$$\n$$h=\\frac{200}{\\sqrt3}\\text{ m}.$$ \n\nMahesh is on a roof of height $50$ m and sees the kite at $45^\\circ$.\nLet the distance between Mahesh and the kite be $d$.\nThen the vertical difference is $h-50$.\nUsing\n$$\\tan45^\\circ=\\frac{h-50}{d}=1,$$\nwe get\n$$d=h-50=\\frac{200}{\\sqrt3}-50.$$ \n\nSo, the distance between the kite and Mahesh is\n$$\\boxed{\\frac{200}{\\sqrt3}-50\\text{ m}}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use Manish’s observation to find the kite’s height relation.",
+      "marks": 2
+     },
+     {
+      "text": "Use Mahesh’s $45^\\circ$ angle to obtain the distance expression.",
+      "marks": 2
+     },
+     {
+      "text": "Write the final answer correctly.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the 200 m as the direct height instead of horizontal distance.",
+    "Treating the building height as the kite height.",
+    "Subtracting 50 from the horizontal distance rather than from the vertical height."
+   ],
+   "alternative": {
+    "stem": "The angles of depression of two ships from the top of a lighthouse and on the same side of it are found to be $45^\\circ$ and $30^\\circ$. If the ships are $200$ m apart and one ship is exactly behind the other then find the height of the lighthouse.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Let the height of the lighthouse be $h$ m.\n\nLet the nearer ship be at distance $x$ m from the foot of the lighthouse. Then the farther ship is at distance $x+200$ m.\n\nFor the nearer ship, angle of depression $=45^\\circ$ so angle of elevation $=45^\\circ$:\n$$\\tan45^\\circ=\\frac{h}{x}=1$$\n$$x=h.$$ \n\nFor the farther ship, angle of depression $=30^\\circ$:\n$$\\tan30^\\circ=\\frac{h}{x+200}=\\frac{1}{\\sqrt3}.$$ \nSubstitute $x=h$:\n$$\\frac{h}{h+200}=\\frac{1}{\\sqrt3}$$\n$$\\sqrt3h=h+200$$\n$$h(\\sqrt3-1)=200$$\n$$h=\\frac{200}{\\sqrt3-1}$$\n$$=\\frac{200(\\sqrt3+1)}{2}=100(\\sqrt3+1).$$ \n\nHence, the height of the lighthouse is $100(\\sqrt3+1)$ m.",
+    "markingPoints": [
+     {
+      "text": "Form equations using the two angles of depression.",
+      "marks": 2
+     },
+     {
+      "text": "Solve for $h$ using the distance difference $200$ m.",
+      "marks": 2
+     },
+     {
+      "text": "Obtain $100(\\sqrt3+1)$ m.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "maths-sqp2026_27-q36",
+   "subjectId": "maths",
+   "chapterId": "m-linear",
+   "inSyllabus": true,
+   "topic": "Linear equations from a business context",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 36,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A student entrepreneur started a company that manufactures sanitizers in two sizes – small and large. The cost of a small bottle of sanitizer is ₹10 and that of a large bottle is ₹15. In June, the company sold 1000 bottles and recorded a total sale of ₹12,750. Seeing the increased demand, the company decided to increase the price of both sanitizer bottles by ₹2 each. In the next month, the company sold 2500 bottles and recorded a total sale of ₹34,250.\n\nBased on the above information, answer the following questions:\n\n(i) Form a linear equation in two variables representing the sale for June.\n\n(ii) Form a linear equation in two variables representing the sale for July.\n\n(iii) (A) How many sanitizer bottles of each type were actually sold in June?\nOR\n(iii) (B) How many sanitizer bottles of each type were sold in July?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Let the number of small bottles and large bottles be $x$ and $y$ respectively.\n\n(i) For June, the sale equation is\n$$10x+15y=12750.$$ \n\n(ii) For July, after increasing each price by ₹2, the new prices are ₹12 and ₹17. So the sale equation is\n$$12x+17y=34250.$$ \n\n(iii) (A) For June,\n$$x+y=1000$$\nand\n$$10x+15y=12750.$$ \nSolving,\n$$2x+3y=2550,$$\n$$2x+2y=2000.$$ \nSubtracting,\n$$y=550,$$\nso\n$$x=450.$$ \nThus, in June the company sold $450$ small bottles and $550$ large bottles.\n\nOR\n\n(iii) (B) For July,\n$$x+y=2500$$\nand\n$$12x+17y=34250.$$ \nSolving,\n$$12x+12y=30000.$$ \nSubtracting,\n$$5y=4250 \\Rightarrow y=850,$$\nand hence\n$$x=1650.$$ \nThus, in July the company sold $1650$ small bottles and $850$ large bottles.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Form June equation $10x+15y=12750$.",
+      "marks": 1
+     },
+     {
+      "text": "Form July equation $12x+17y=34250$.",
+      "marks": 1
+     },
+     {
+      "text": "Solve the June or July system correctly.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using the original prices for July.",
+    "Interchanging the numbers of small and large bottles.",
+    "Setting up only one equation instead of two."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q37",
+   "subjectId": "maths",
+   "chapterId": "m-circ",
+   "inSyllabus": true,
+   "topic": "Tangents to a circle and angle between tangents",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 37,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "In a technology park in Hyderabad, a company installed a circular meditation garden for its employees as shown in the figure.\n\nArjun, a designer, stood at a point $P$ outside the garden and drew two tangents $PA$ and $PB$ to the circular boundary. The radius of the garden is $9$ m, and the distance of point $P$ from the centre $O$ is $18$ m. For preparing safety guidelines, Arjun needed the lengths of the tangents. During a demonstration to interns, he asked them to compute the angle formed between the two tangents using the properties of circle.\n\nBased on the above information, answer the following questions:\n\n(i) What is the measure of $\\angle OAP$?\n\n(ii) Calculate the length of the tangent $PA$.\n\n(iii) (A) Calculate the measure of $\\angle AOB$.\nOR\n(iii) (B) In the above design, if $PA$ and $PB$ were inclined at $60^\\circ$, then what would be their length?",
+   "options": null,
+   "correctOption": null,
+   "figure": "A circle with centre O and radius OA=OB=9 m. Point P is outside the circle such that OP=18 m. PA and PB are tangents touching the circle at A and B respectively.",
+   "modelAnswer": "(i) Since a radius is perpendicular to the tangent at the point of contact,\n$$\\angle OAP=90^\\circ.$$ \n\n(ii) In right-angled triangle $OAP$,\n$$OP^2=OA^2+AP^2.$$ \nSo,\n$$18^2=9^2+AP^2$$\n$$324=81+AP^2$$\n$$AP^2=243$$\n$$AP=9\\sqrt3\\text{ m}.$$ \n\n(iii) (A) In $\\triangle OAP$,\n$$\\cos\\angle OPA=\\frac{AP}{OP}=\\frac{9\\sqrt3}{18}=\\frac{\\sqrt3}{2}.$$ \nHence,\n$$\\angle OPA=30^\\circ.$$ \nSince $PA=PB$, the line $OP$ bisects the angle between the tangents, so\n$$\\angle APB=2\\angle OPA=60^\\circ.$$ \nNow, the angle between two tangents and the central angle satisfy\n$$\\angle AOB+\\angle APB=180^\\circ.$$ \nThus,\n$$\\angle AOB=180^\\circ-60^\\circ=120^\\circ.$$ \n\nOR\n\n(iii) (B) If the angle between tangents is $60^\\circ$, then each tangent makes $30^\\circ$ with $OP$.\nIn right triangle $OAP$,\n$$\\tan30^\\circ=\\frac{OA}{AP}=\\frac{9}{AP}.$$ \nSo,\n$$\\frac{1}{\\sqrt3}=\\frac{9}{AP}$$\n$$AP=9\\sqrt3\\text{ m}.$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Use radius perpendicular to tangent to get $\\angle OAP=90^\\circ$.",
+      "marks": 1
+     },
+     {
+      "text": "Use Pythagoras to find $PA=9\\sqrt3$ m.",
+      "marks": 1
+     },
+     {
+      "text": "Find $\\angle AOB=120^\\circ$ or the alternative tangent length correctly.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking $\\angle OAP$ as $0^\\circ$ or $30^\\circ$.",
+    "Using $OP$ as the tangent length.",
+    "Forgetting that $OP$ bisects the angle between the tangents."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "maths-sqp2026_27-q38",
+   "subjectId": "maths",
+   "chapterId": "m-stats",
+   "inSyllabus": true,
+   "topic": "Mean, median and mode of grouped data",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 38,
+    "section": "E"
+   },
+   "type": "case",
+   "marks": 4,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "A school conducted a weekly test for Class X students, before the commencement of the pre-board examination and recorded their scores (out of 50). To analyse performance patterns, the academic coordinator grouped the marks into intervals. The grouped frequency distribution is as below:\n\n- $0-10$: $3$\n- $10-20$: $6$\n- $20-30$: $12$\n- $30-40$: $15$\n- $40-50$: $14$\n\nThe academic coordinator computed the central tendencies to judge overall learning level, the most common performance range and to understand consistency across the batch for planning the remedial sessions.\n\nBased on the above information, answer the following questions:\n\n(i) Identify the class with the most common performance range.\n\n(ii) Find the class interval containing the median.\n\n(iii) (A) What is the average performance of the students?\nOR\n(iii) (B) Find the mode of the data.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Grouped frequency table with class intervals 0-10, 10-20, 20-30, 30-40, 40-50 and frequencies 3, 6, 12, 15, 14 respectively.",
+   "modelAnswer": "(i) The class with the highest frequency is $30-40$, so it is the most common performance range.\n\n(ii) Total frequency\n$$N=3+6+12+15+14=50.$$ \nSo,\n$$\\frac{N}{2}=25.$$ \nCumulative frequencies are $3,9,21,36,50$.\nThe first cumulative frequency greater than $25$ is $36$, corresponding to the class $30-40$.\nHence, the median class is $30-40$.\n\n(iii) (A) To find the mean, take class marks $x_i=5,15,25,35,45$.\nThen\n$$\\sum f_i x_i=3\\cdot5+6\\cdot15+12\\cdot25+15\\cdot35+14\\cdot45=1560.$$ \nTherefore,\n$$\\bar{x}=\\frac{1560}{50}=31.2.$$ \nSo, the average performance is $31.2$.\n\nOR\n\n(iii) (B) The modal class is $30-40$.\nHere $l=30$, $h=10$, $f_1=15$, $f_0=12$, $f_2=14$.\n\nMode formula:\n$$\\text{Mode}=l+\\frac{f_1-f_0}{2f_1-f_0-f_2}\\times h$$\n$$=30+\\frac{15-12}{2\\cdot15-12-14}\\times10$$\n$$=30+\\frac{3}{4}\\times10=37.5.$$ \nSo, the mode is $37.5$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify modal class as $30-40$.",
+      "marks": 1
+     },
+     {
+      "text": "Locate the median class as $30-40$.",
+      "marks": 1
+     },
+     {
+      "text": "Find mean $31.2$ or mode $37.5$ correctly.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing $20-30$ as the median class.",
+    "Using midpoints incorrectly in the mean calculation.",
+    "Applying the mode formula with wrong frequencies."
+   ],
+   "alternative": null
+  }
+ ]
+}

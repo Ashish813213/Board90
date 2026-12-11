@@ -1,0 +1,648 @@
+{
+ "subjectId": "french",
+ "year": 2024,
+ "title": "CBSE Class 10 French (018) — 2024, Set 4, Q.P. Code 20",
+ "statedQuestionCount": 7,
+ "statedMaxMarks": 80,
+ "questions": [
+  {
+   "id": "french-2024-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : texte et infographie sur l’intérêt d’apprendre les langues étrangères",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 1,
+    "section": "SECTION A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez le texte, regardez l’image donnée ci-dessous et ensuite répondez aux questions :\n\nPourquoi apprendre les langues étrangères ?\n\nNous sommes aujourd’hui dans un processus de mondialisation de notre planète. Ainsi, cela signifie qu’il y a plus d’échanges économiques, diplomatiques, culturels ou commerciaux entre les différentes régions du globe. Donc un besoin de communication entre les différentes populations mondiales est fort nécessaire !\n\nMais est-ce vraiment la seule raison pour apprendre les langues ?\n\nDe très nombreuses études scientifiques disent que l’apprentissage d’une langue stimule et améliore les capacités de votre cerveau. Ainsi, si vous connaissez plus d’une langue, cela montrera vos capacités en termes de patience et de persévérance.\n\nL’enseignement d’une seconde langue aux enfants dès l’école primaire, même maternelle, cherche à développer plus de tolérance vers les autres dans une société moderne aujourd’hui.\n\nApprendre une langue étrangère vous permettra de voyager beaucoup plus facilement. En fait, vous pourrez découvrir le monde vous-même. De plus, maîtriser la langue locale vous permettra de communiquer avec des personnes qui ne parlent pas forcément l’anglais.\n\nApprendre une nouvelle langue nous introduit naturellement vers la culture de l’autre. Par la langue, on apprend comment on peut vivre autrement, on découvre d’autres habitudes, une autre gastronomie aussi.\n\n(a) Répondez aux questions suivantes : (2 au choix)\n(i) Aujourd’hui, pourquoi est-il important d’apprendre plusieurs langues ?\n(ii) Pensez-vous que les petits enfants bénéficient d’apprendre des langues étrangères ? Justifiez votre réponse.\n(iii) Quels sont les avantages de connaître une langue étrangère quand on voyage ?\n\n(b) Écrivez vrai ou faux :\n(i) Parler une langue étrangère peut être utile dans beaucoup de domaines de la vie.\n(ii) Selon l’image, 300 millions de personnes parlent français.\n(iii) On n’a pas besoin de connaître plus d’une langue, selon le texte.\n(iv) D’après le texte, le voyage est plus intéressant si on parle la langue de la région.\n(v) Parler anglais est suffisant quand on voyage dans n’importe quel pays.\n(vi) On peut avoir de meilleures relations avec les autres si on parle leur langue.\n\n(c) Trouvez dans le texte : (3 au choix)\n(i) Une préposition - ________\n(ii) Un adjectif - ________\n(iii) La forme nominale de « étudier » - ________\n(iv) Le contraire de « ancienne » - ________\n(v) Le synonyme de « cuisine » - ________",
+   "options": null,
+   "correctOption": null,
+   "figure": "Infographie en bulles avec les mentions : « 2e langue étrangère la plus apprise », « +18% d’échanges commerciaux grâce à la langue française », « 5e langue la plus parlée au monde », « 4e langue d’internet » et « Nous sommes 300 millions de francophones sur les cinq continents » ; logo de l’Organisation internationale de la Francophonie.",
+   "modelAnswer": "(a)\n(i) Aujourd’hui, il est important d’apprendre plusieurs langues parce que la mondialisation multiplie les échanges et rend la communication entre les peuples indispensable.\n(ii) Oui, les petits enfants en bénéficient, car l’apprentissage d’une seconde langue développe la tolérance et stimule leur cerveau.\n(iii) Quand on voyage, connaître une langue étrangère permet de voyager plus facilement, de découvrir le monde et de communiquer avec les habitants.\n\n(b)\n(i) Vrai — « il y a plus d’échanges économiques, diplomatiques, culturels ou commerciaux ».\n(ii) Vrai — l’image dit : « Nous sommes 300 millions de francophones sur les cinq continents ».\n(iii) Faux — le texte dit au contraire que connaître plus d’une langue montre la patience et la persévérance.\n(iv) Vrai — « Apprendre une langue étrangère vous permettra de voyager beaucoup plus facilement ».\n(v) Faux — le texte précise qu’il faut aussi maîtriser la langue locale pour communiquer.\n(vi) Vrai — « maîtriser la langue locale vous permettra de communiquer avec des personnes qui ne parlent pas forcément l’anglais ».\n\n(c)\n(i) dans\n(ii) nombreuses\n(iii) études\n(iv) nouvelle\n(v) gastronomie",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Deux réponses correctes et justifiées parmi les trois questions du choix : 4 points.",
+      "marks": 4
+     },
+     {
+      "text": "(b) Les six affirmations sont évaluées Vrai/Faux avec appui textuel : 3 points au total (0,5 chacune).",
+      "marks": 3
+     },
+     {
+      "text": "(c) Trois mots exacts trouvés dans le texte parmi les cinq proposés : 3 points au total.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre avec des mots isolés sans phrase complète.",
+    "Oublier de justifier les réponses Vrai/Faux avec une phrase du texte.",
+    "Confondre « étude » et « études » ou écrire un mot absent du texte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2024-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : rester en pleine forme / système scolaire en France / bibliothèque",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 2,
+    "section": "SECTION B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Écrivez UNE lettre de 80 mots :\n\n(a) Écrivez à votre correspondant(e) canadien(ne), lui disant comment il/elle peut rester en pleine forme.\nOU\n(b) Écrivez une lettre à votre mère en Inde, lui décrivant le système scolaire en France.\nOU\n(c) Écrivez à votre ami/amie, lui disant pourquoi vous aimez aller à la bibliothèque.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 mars 2026\n\nCher ami,\n\nJ’espère que tu vas bien. Pour rester en pleine forme, il faut manger équilibré, boire beaucoup d’eau et faire du sport régulièrement. Je te conseille aussi de dormir suffisamment, de marcher davantage et d’éviter la malbouffe. Il vaut mieux aussi réduire le sucre et les boissons gazeuses, et prendre les escaliers au lieu de l’ascenseur. Moi, je fais du jogging trois fois par semaine et je vais au parc avec mes amis le week-end. Le repos est très important, car un bon sommeil aide le corps et l’esprit.\n\nÉcris-moi vite et dis-moi aussi comment tu restes en forme.\n\nAmitiés,\nAarav\n\nIdées pour les autres sujets :\n- (b) Le système scolaire français : école primaire, collège, lycée, baccalauréat, matières et horaires.\n- (c) La bibliothèque : le silence, les livres, l’étude, la culture et le calme.\n\nMots utiles : équilibré, régulièrement, éviter, suffisamment, santé, énergie",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation et introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, la salutation ou la formule finale.",
+    "Ne pas traiter tous les points demandés dans le sujet choisi.",
+    "Écrire une lettre trop courte ou hors sujet."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2024-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Refus et excuse / dialogue remis en ordre / texte à compléter",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 3,
+    "section": "SECTION B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Faites DEUX des questions suivantes :\n\n(a) C’est l’anniversaire de votre cousine. Vous ne pouvez pas assister à la soirée. Rédigez un refus et excusez-vous ! (30 mots)\nOU\n(b) Mettez le dialogue en ordre et réécrivez :\nPierre : Pourquoi as-tu quitté la Provence ?\nLucas : C’est vrai. Ici à Paris, tout est immense, il y a du monde partout.\nPierre : Moi, c’est Pierre. Bienvenue au collège Claude Debussy.\nLucas : Mon père a trouvé un emploi à Paris.\nPierre : Bonjour, ça va ? Comment t’appelles-tu ?\nLucas : Je viens de la Provence.\nPierre : Tu viens d’où ?\nLucas : Bonjour. Oui ça va. Je m’appelle Lucas. Et toi ?\nPierre : La Provence ? C’est loin de Paris ça !\nLucas : Merci, c’est gentil.\nOU\n(c) Complétez le texte en choisissant parmi les mots donnés ci-dessous et réécrivez :\n(beaucoup / fantastiques / acheter / prennent / surtout / pour / hiver)\nTout le monde aime les centres commerciaux. En été comme en ______, les gens visitent ces endroits ______ remplis de boutiques variées et d’animations diverses. En effet, même si vous ne voulez pas ______ quelque chose, il est toujours intéressant de passer du temps dans les centres commerciaux.\nLe centre commercial est l’endroit idéal ______ passer un bon moment avec la famille ou des amis. Les gens y vont ______ pour déguster un bon sandwich assis près de la fontaine ou tout en regardant un spectacle de danse.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Je suis désolé, mais je ne pourrai pas assister à la soirée d’anniversaire de ma cousine. J’ai un examen le lendemain et je dois réviser. J’espère que tu passeras une très belle fête. Excuse-moi encore et bon anniversaire !\n\n(b)\n1. Pierre : Bonjour, ça va ? Comment t’appelles-tu ?\n2. Lucas : Bonjour. Oui ça va. Je m’appelle Lucas. Et toi ?\n3. Pierre : Moi, c’est Pierre. Bienvenue au collège Claude Debussy.\n4. Lucas : Merci, c’est gentil.\n5. Pierre : Tu viens d’où ?\n6. Lucas : Je viens de la Provence.\n7. Pierre : La Provence ? C’est loin de Paris ça !\n8. Lucas : C’est vrai. Ici à Paris, tout est immense, il y a du monde partout.\n9. Pierre : Pourquoi as-tu quitté la Provence ?\n10. Lucas : Mon père a trouvé un emploi à Paris.\n\n(c)\nTout le monde aime les centres commerciaux. En été comme en **hiver**, les gens visitent ces endroits **fantastiques** remplis de boutiques variées et d’animations diverses. En effet, même si vous ne voulez pas **acheter** quelque chose, il est toujours intéressant de passer du temps dans les centres commerciaux.\n\nLe centre commercial est l’endroit idéal **pour** passer un bon moment avec la famille ou des amis. Les gens y vont **surtout** pour déguster un bon sandwich assis près de la fontaine ou tout en regardant un spectacle de danse.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Une première production correcte parmi les trois options proposées.",
+      "marks": 5
+     },
+     {
+      "text": "Une deuxième production correcte parmi les trois options proposées.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre les répliques du dialogue dans un ordre illogique.",
+    "Oublier de s’excuser ou de donner la raison du refus.",
+    "Choisir des mots hors liste pour le texte à compléter."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2024-q4a",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes entre parenthèses",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "SECTION C",
+    "part": "A"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "**(A)** (a) Conjuguez les verbes entre parenthèses : (5 au choix)\n(i) Le mois dernier, les chanteurs (se présenter) au directeur.\n(ii) Lorsque les crêpes seront prêtes, ils (déjeuner) déjà.\n(iii) Ne (se fâcher) pas, je te prie !\n(iv) En 2021, nous (étudier) souvent en ligne.\n(v) Dans une semaine, on (voir) ce film célèbre.\n(vi) Pauline me (téléphoner) si elle recevait la bonne nouvelle.\n(vii) Aussitôt que le train (arriver), nous sommes descendus avec nos valises.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Le mois dernier, les chanteurs **se sont présentés** au directeur. [Passé composé with être; pronominal verb.]\n\n(ii) Lorsque les crêpes seront prêtes, ils **auront déjeuné** déjà. [Future perfect after lorsque before a future action.]\n\n(iii) Ne **te fâche** pas, je te prie ! [Negative imperative with pronominal verb.]\n\n(iv) En 2021, nous **étudiions** souvent en ligne. [Imparfait for a past habit.]\n\n(v) Dans une semaine, on **verra** ce film célèbre. [Future simple for a future action.]\n\n(vi) Pauline me **téléphonerait** si elle recevait la bonne nouvelle. [Si + imparfait → conditionnel présent.]\n\n(vii) Aussitôt que le train **est arrivé**, nous sommes descendus avec nos valises. [Past action completed before another past action.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct conjugation in item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct conjugation in item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct conjugation in item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct conjugation in item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct conjugation in item (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’auxiliaire être avec les verbes pronominaux ou les accords du participe passé.",
+    "Employer le mauvais temps après si, quand, lorsque ou aussitôt que.",
+    "Confondre les pronoms relatifs ou les pronoms démonstratifs et possessifs."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2024-q4b",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Mettez les phrases au style direct ou indirect, selon le cas",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "SECTION C",
+    "part": "B"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "**(B)** (b) Mettez les phrases au style direct ou indirect, selon le cas : (5 au choix)\n(i) Son père lui dit : « Ne va pas seul. »\n(ii) Maman me demande : « Peux-tu me chercher de mon bureau ? »\n(iii) Nous te demandons à quelle heure arrive ton train.\n(iv) Gilles nous dit : « Je ne veux pas vous déranger. »\n(v) Le proviseur annonce que l’école sera fermée demain.\n(vi) Je demande à ma sœur : « Que fais-tu samedi soir ? »\n(vii) Je lui conseille de se reposer dans sa chambre.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(b)\n(i) Son père lui dit de ne pas aller seul. [Imperative → de + infinitive.]\n\n(ii) Maman me demande si je peux la chercher à son bureau. [Yes/no question in indirect speech.]\n\n(iii) Nous te demandons : « À quelle heure arrive ton train ? » [Indirect → direct question.]\n\n(iv) Gilles nous dit qu’il ne veut pas nous déranger. [Direct → indirect speech.]\n\n(v) Le proviseur annonce : « L’école sera fermée demain. » [Indirect → direct speech.]\n\n(vi) Je demande à ma sœur : « Que fais-tu samedi soir ? » [Indirect → direct question.]\n\n(vii) Je lui conseille : « Repose-toi dans ta chambre. » [Advice in direct speech.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct transformation for item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct transformation for item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct transformation for item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct transformation for item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct transformation for item (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le changement de personne ou de temps au style indirect.",
+    "Mal placer les pronoms dans l’ordre du style direct ou indirect.",
+    "Conserver une interrogation directe sans inversion ou sans changement de structure."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2024-q4c",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "SECTION C",
+    "part": "C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "**(C)** (c) (I) Trouvez la question :\n(i) Il fait très chaud.\n(ii) Elle arrive dans deux jours.\n(iii) Je vais sortir avec ma sœur.\n(iv) La leçon est difficile.\n(v) Les histoires sont intéressantes.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(c) (I)\n(i) **Quel temps fait-il ?** — Il fait très chaud. [Weather question.]\n\n(ii) **Quand arrive-t-elle ?** — Elle arrive dans deux jours. [Question about time.]\n\n(iii) **Avec qui vas-tu sortir ?** — Je vais sortir avec ma sœur. [Question about the person.]\n\n(iv) **Comment est la leçon ?** — La leçon est difficile. [Question about the adjective.]\n\n(v) **Quelles histoires sont intéressantes ?** — Les histoires sont intéressantes. [Question about the subject.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct question for item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct question for item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct question for item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct question for item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct question for item (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer une question sans inversion ou sans mot interrogatif approprié.",
+    "Confondre quand, comment, quel/quelle/quels/quelles et avec qui.",
+    "Oublier l’accord du pronom ou du mot interrogatif avec le sujet."
+   ],
+   "alternative": {
+    "stem": "(c) (II) Répondez aux questions suivantes à la forme négative :\n(i) Voulez-vous du sel ou du poivre ?\n(ii) Parlez-vous toujours en français avec vos parents ?\n(iii) Tout le monde sait nager dans votre classe ?\n(iv) Votre famille est déjà allée au Japon ?\n(v) Voulez-vous acheter des cartes-postales ?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(c) (II)\n(i) **Nous ne voulons ni sel ni poivre.** [Negative answer with ni...ni.]\n\n(ii) **Non, nous ne parlons pas toujours en français avec nos parents.** [Negative with pas toujours.]\n\n(iii) **Non, tout le monde ne sait pas nager dans notre classe.** [Negative present sentence.]\n\n(iv) **Non, notre famille n’est pas encore allée au Japon.** [Negative with pas encore.]\n\n(v) **Non, nous ne voulons pas acheter de cartes-postales.** [Negative with de after negation.],",
+    "markingPoints": [
+     {
+      "text": "Correct negative answer for item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct negative answer for item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct negative answer for item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct negative answer for item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct negative answer for item (v).",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2024-q4d",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Remplissez les blancs par les adjectifs ou les pronoms possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "SECTION C",
+    "part": "D"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "**(D)** (d) (I) Remplissez les blancs par les adjectifs ou les pronoms possessifs :\n(i) Ils parlent de ____ famille. Parlez-vous de ____ ?\n(ii) Je m’occupe toujours de ____ belles plantes, t’occupes-tu ____ ?\n(iii) Peux-tu me prêter ____ trousse ? Je ne trouve pas ____.\n(iv) Nous avons fait ____ peinture. Il n’a pas encore complété ____.\n(v) J’ai oublié ____ serviette de plage, me prêtes-tu ____ ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(d) (I)\n(i) Ils parlent de **leur** famille. Parlez-vous de **la vôtre** ? [Possessive adjective + possessive pronoun.]\n\n(ii) Je m’occupe toujours de **mes** belles plantes, t’occupes-tu **des tiennes** ? [Possessive forms with de.]\n\n(iii) Peux-tu me prêter **ta** trousse ? Je ne trouve pas **la mienne**. [Feminine singular possessive forms.]\n\n(iv) Nous avons fait **notre** peinture. Il n’a pas encore complété **la sienne**. [Agreement with singular feminine noun.]\n\n(v) J’ai oublié **ma** serviette de plage, me prêtes-tu **la tienne** ? [Possessive adjective + possessive pronoun.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct possessive form for item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct possessive form for item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct possessive form for item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct possessive form for item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct possessive form for item (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre adjectif possessif et pronom possessif.",
+    "Oublier l’accord en genre et en nombre.",
+    "Employer le mauvais article après de dans les formes pronominales."
+   ],
+   "alternative": {
+    "stem": "(d) (II) Complétez avec les adjectifs ou les pronoms démonstratifs :\n(i) ____ vacances étaient plus belles que ____ de l’année dernière.\n(ii) Je veux goûter ____, pas ____ !\n(iii) Melissa prend ____ lunettes. Elle laisse ____-la pour sa sœur.\n(iv) Nous avons visité ____ musée. Nous allons visiter ____ de Paris bientôt.\n(v) ____ station de radio a de meilleures émissions que ____-ci.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(d) (II)\n(i) **Ces** vacances étaient plus belles que **celles** de l’année dernière. [Plural demonstrative adjective + pronoun.]\n\n(ii) Je veux goûter **celle-ci**, pas **celle-là** ! [Demonstrative pronouns.]\n\n(iii) Melissa prend **ces** lunettes. Elle laisse **celles-là** pour sa sœur. [Plural demonstratives.]\n\n(iv) Nous avons visité **ce** musée. Nous allons visiter **celui** de Paris bientôt. [Masculine singular demonstrative adjective + pronoun.]\n\n(v) **Cette** station de radio a de meilleures émissions que **celle-ci**. [Feminine singular demonstrative adjective + pronoun.]",
+    "markingPoints": [
+     {
+      "text": "Correct demonstrative form for item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct demonstrative form for item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct demonstrative form for item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct demonstrative form for item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct demonstrative form for item (v).",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2024-q4e",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Reliez les phrases avec les pronoms relatifs simples ou composés",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "SECTION C",
+    "part": "E"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "**(E)** (e) (I) Reliez les phrases avec les pronoms relatifs simples ou composés :\n(i) J’adore ce jardin. Nous nous promenons dans ce jardin.\n(ii) Elle a bien réussi à ce contrôle. Elle avait fait bien attention à ce contrôle.\n(iii) Je viens de voir le documentaire. Il est magnifique.\n(iv) Veux-tu goûter ces tartes ? Maman vient de préparer ces tartes.\n(v) Voilà le lac. Nous passons nos vacances au bord de ce lac.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(e) (I)\n(i) J’adore ce jardin **dans lequel** nous nous promenons. [Relative pronoun with preposition.]\n\n(ii) Elle a bien réussi à ce contrôle **auquel** elle avait fait bien attention. [Relative pronoun after à.]\n\n(iii) **Le documentaire que je viens de voir est magnifique.** [COD relative pronoun.]\n\n(iv) Veux-tu goûter les tartes **que** Maman vient de préparer ? [Relative pronoun as COD.]\n\n(v) Voilà le lac **au bord duquel** nous passons nos vacances. [Composite relative pronoun with de/duquel.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct relative pronoun for item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct relative pronoun for item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct relative pronoun for item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct relative pronoun for item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct relative pronoun for item (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir qui au lieu de que, ou inversement.",
+    "Oublier les formes composées comme auquel, duquel, auquel, etc.",
+    "Ne pas faire la liaison avec la préposition exigée par le verbe."
+   ],
+   "alternative": {
+    "stem": "(e) (II) Remplacez les noms soulignés par les pronoms personnels, y, en, etc. :\n(i) Regardes-tu cette émission tous les soirs ?\n(ii) Ses parents, ils ne sortent pas beaucoup.\n(iii) Attendez-moi au restaurant !\n(iv) Je vais te donner mes coordonnées.\n(v) Il a fait des fautes d’orthographe.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "(e) (II)\n(i) **La** regardes-tu tous les soirs ? [COD pronoun for feminine singular noun.]\n\n(ii) **Les siens** ne sortent pas beaucoup. [Possessive pronoun replacing ses parents.]\n\n(iii) **Attendez-m’y !** [y replaces the place complement; affirmative imperative pronoun order.]\n\n(iv) Je vais te **les** donner. [COD plural before infinitive.]\n\n(v) Il **en** a fait. [en replaces des fautes d’orthographe.]",
+    "markingPoints": [
+     {
+      "text": "Correct pronoun replacement for item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct pronoun replacement for item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct pronoun replacement for item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct pronoun replacement for item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct pronoun replacement for item (v).",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2024-q4f",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Mettez au subjonctif",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 4,
+    "section": "SECTION C",
+    "part": "F"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "**(F)** (f) Mettez au subjonctif : (5 au choix)\n(i) Il est important que nous (pouvoir) assister à cette fête.\n(ii) Il est nécessaire que vous (savoir) les verbes.\n(iii) J’ai peur qu’elles (faire) des bêtises.\n(iv) Nous sommes contents que notre professeur (aller) en France.\n(v) Ma mère exige que nous (manger) ensemble.\n(vi) Il faut qu’un enfant (apprendre) plus d’une langue.\n(vii) Je veux que ma grand-mère (être) en bonne santé.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(f)\n(i) Il est important que nous **puissions** assister à cette fête. [Subjonctif after il est important que.]\n\n(ii) Il est nécessaire que vous **sachiez** les verbes. [Subjonctif after il est nécessaire que.]\n\n(iii) J’ai peur qu’elles **fassent** des bêtises. [Subjonctif after peur que.]\n\n(iv) Nous sommes contents que notre professeur **aille** en France. [Subjonctif after être content que.]\n\n(v) Ma mère exige que nous **mangions** ensemble. [Subjonctif after exiger que.]\n\n(vi) Il faut qu’un enfant **apprenne** plus d’une langue. [Subjonctif after il faut que.]\n\n(vii) Je veux que ma grand-mère **soit** en bonne santé. [Subjonctif after vouloir que.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct subjonctif form for item (i).",
+      "marks": 1
+     },
+     {
+      "text": "Correct subjonctif form for item (ii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct subjonctif form for item (iii).",
+      "marks": 1
+     },
+     {
+      "text": "Correct subjonctif form for item (iv).",
+      "marks": 1
+     },
+     {
+      "text": "Correct subjonctif form for item (v).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif après une expression de nécessité, de sentiment ou de volonté.",
+    "Oublier les formes irrégulières : puisse, sache, fasse, aille, soit.",
+    "Conjuguer le verbe à l’infinitif au lieu du subjonctif présent."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2024-q5",
+   "subjectId": "french",
+   "chapterId": "fr-l3",
+   "inSyllabus": true,
+   "topic": "Culture et civilisation : chômage, carte de lecteur, médias, musée d’Orsay, eau, Président français, mensuel et quotidien",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 5,
+    "section": "SECTION D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Répondez aux questions : (5 au choix) (20 à 30 mots)\n\n(i) Que faut-il faire si on est au chômage en France ?\n(ii) Comment peut-on avoir une carte de lecteur en France ?\n(iii) Qu’est-ce qui constitue les médias ? Nommez 2 chaînes de télévision française.\n(iv) Que savez-vous du musée d’Orsay ?\n(v) Comment peut-on réduire le gaspillage d’eau ?\n(vi) Quels sont les responsabilités du Président français ? Nommez-en deux.\n(vii) Qu’est-ce que c’est (a) un mensuel, (b) un quotidien ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) Si on est au chômage en France, il faut s’inscrire à Pôle emploi, chercher des annonces et préparer un CV pour trouver un travail. (L3)\n(ii) Pour avoir une carte de lecteur, il faut s’inscrire à la bibliothèque, remplir un formulaire et montrer une pièce d’identité. (L4)\n(iii) Les médias comprennent la télévision, la radio, la presse écrite et Internet. Deux chaînes françaises sont TF1 et France 2. (L5)\n(iv) Le musée d’Orsay est un musée parisien installé dans une ancienne gare ; il est célèbre pour ses peintures impressionnistes. (L4)\n(v) On réduit le gaspillage d’eau en fermant le robinet, en réparant les fuites et en prenant des douches courtes. (L8)\n(vi) Le Président français nomme le Premier ministre et signe les lois ; il est aussi le chef des armées. (L10)\n(vii) Un mensuel paraît une fois par mois et un quotidien paraît chaque jour. (L5)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq réponses culturelles correctes, complètes et en français parmi les sept questions au choix : 2 points chacune.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre par des mots isolés au lieu de phrases complètes.",
+    "Mélanger des faits de plusieurs leçons sans donner deux éléments précis.",
+    "Oublier de citer deux chaînes de télévision ou deux responsabilités quand la question le demande."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2024-q6",
+   "subjectId": "french",
+   "chapterId": "fr-l4",
+   "inSyllabus": true,
+   "topic": "Complétez avec les mots donnés : lessive, dents, répondeur, Malgudi Days, Monde, jardinage, retraite",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 6,
+    "section": "SECTION D"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Complétez à l’aide des mots donnés ci-dessous : (5 au choix)\n\n(lessive / dents / répondeur / Malgudi Days / Monde / jardinage / retraite)\n\n(i) ______ est écrit par R.K. Narayan.\n(ii) On laisse un message si on tombe sur un ______.\n(iii) Il va chez le dentiste car il a mal aux ______.\n(iv) La Sécu garantit une ______ aux travailleurs.\n(v) Faire la ______ est une tâche ménagère.\n(vi) J’aime faire le ______, c’est mon passe-temps favori.\n(vii) Le ______ est un journal français.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(i) **Malgudi Days** est écrit par R.K. Narayan.\n(ii) On laisse un message si on tombe sur un **répondeur**.\n(iii) Il va chez le dentiste car il a mal aux **dents**.\n(iv) La Sécu garantit une **retraite** aux travailleurs.\n(v) Faire la **lessive** est une tâche ménagère.\n(vi) J’aime faire le **jardinage**, c’est mon passe-temps favori.\n(vii) Le **Monde** est un journal français.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq mots exacts parmi les sept proposés.",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir le mauvais mot de la liste à cause du sens du contexte.",
+    "Oublier la majuscule de « Le Monde ».",
+    "Écrire un mot non proposé ou mal orthographié."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2024-q7",
+   "subjectId": "french",
+   "chapterId": "fr-l2",
+   "inSyllabus": true,
+   "topic": "Association des éléments et vrai/faux sur l’éducation, les médias et les institutions françaises",
+   "source": {
+    "kind": "pyq",
+    "year": 2024,
+    "number": 7,
+    "section": "SECTION D"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "7. (a) Faites correspondre les éléments de la Colonne A avec ceux de la Colonne B :\n\nColonne A\n(i) Baccalauréat\n(ii) IUT\n(iii) Récit\n(iv) Fable\n(v) ARTE\n\nColonne B\n- Reportage culturel\n- Le Petit Prince\n- Lycée\n- Études supérieures\n- Panchatantra\n\nOU\n\n(b) Écrivez vrai ou faux :\n(i) Zapper, c’est passer d’une chaîne à une autre.\n(ii) PSG est un métro rapide en France.\n(iii) L’Express est un hebdomadaire.\n(iv) Tournesol est un roman français.\n(v) Le Palais Bourbon est le siège de l’Assemblée Nationale.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Baccalauréat — Lycée\n(ii) IUT — Études supérieures\n(iii) Récit — Le Petit Prince\n(iv) Fable — Panchatantra\n(v) ARTE — Reportage culturel\n\n(b)\n(i) Vrai — « zapper » signifie passer d’une chaîne à une autre.\n(ii) Faux — le PSG est un club de football, pas un métro.\n(iii) Vrai — L’Express est un hebdomadaire.\n(iv) Faux — Tournesol est un personnage de bande dessinée, pas un roman.\n(v) Vrai — le Palais Bourbon est le siège de l’Assemblée Nationale.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Une option complète correctement traitée : soit l’association de (a), soit le Vrai/Faux de (b).",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre Baccalauréat avec « études supérieures » au lieu de « lycée ».",
+    "Écrire « faux » sans justifier brièvement.",
+    "Penser que PSG désigne un métro rapide au lieu d’un club de football."
+   ],
+   "alternative": null
+  }
+ ]
+}

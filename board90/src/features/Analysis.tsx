@@ -35,7 +35,8 @@ export function Analysis() {
 function Trends({ sid }: { sid: string }) {
   const [range, setRange] = useState<'recent' | 'all'>('recent');
   const [open, setOpen] = useState<string | null>(null);
-  const pool = useMemo(() => questionsOf(sid).filter((q) => q.inSyllabus && (range === 'all' || (q.source.year ?? 0) >= 2018)), [sid, range]);
+  // Board-trend analysis uses real board papers only (official sample papers have no exam year).
+  const pool = useMemo(() => questionsOf(sid).filter((q) => q.inSyllabus && q.source.kind !== 'sqp' && (range === 'all' || (q.source.year ?? 0) >= 2018)), [sid, range]);
   const chs = chaptersOf(sid);
   const m = useMemo(() => trendMatrix(pool, chs), [pool, chs]);
   const od = overdue(m).slice(0, 8);

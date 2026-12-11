@@ -971,27 +971,27 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "This is from an out-of-syllabus chapter in the current syllabus.\n\nConvert speed of water:\n\n$$4\\text{ km/h}=4000\\text{ m/h}$$\nIn $10$ minutes $=\\frac16$ hour, distance covered:\n\n$$4000\\times \\frac16=\\frac{2000}{3}\\text{ m}.$$ \nVolume of water delivered:\n\n$$\\text{Cross-sectional area} \\times \\text{distance} = (6\\times 1.5)\\times \\frac{2000}{3}=9\\times \\frac{2000}{3}=6000\\text{ m}^3.$$ \nIf standing water of depth $8$ cm $=0.08$ m is needed, then irrigated area is\n\n$$\\frac{6000}{0.08}=75000\\text{ m}^2.$$",
+   "modelAnswer": "### Given\n- Width of canal $= 6\\,\\text{m}$\n- Depth of canal $= 1.5\\,\\text{m}$\n- Speed of water $= 4\\,\\text{km/h}$\n- Time $= 10\\,\\text{min}$\n- **Standing water needed for irrigation** $= 8\\,\\text{cm} = 0.08\\,\\text{m}$\n\n### Step 1: Find the volume of water flowing in $10$ minutes\nCross-sectional area of canal,\n\\[\nA = 6 \\times 1.5 = 9\\,\\text{m}^2\n\\]\n\nSpeed of water,\n\\[\n4\\,\\text{km/h} = \\frac{4000}{60}\\,\\text{m/min}\n\\]\n\nDistance covered in $10$ minutes,\n\\[\n\\text{Distance} = \\frac{4000}{60} \\times 10 = \\frac{2000}{3}\\,\\text{m}\n\\]\n\nSo, volume of water flowing in $10$ minutes,\n\\[\nV = \\text{cross-sectional area} \\times \\text{distance}\n= 9 \\times \\frac{2000}{3}\n= 6000\\,\\text{m}^3\n\\]\n\n### Step 2: Find the area irrigated\nLet the required area be $x\\,\\text{m}^2$.\n\nSince $8\\,\\text{cm}$ of **standing water** is needed,\n\\[\n\\text{Volume} = \\text{Area} \\times \\text{Height}\n\\]\n\\[\n6000 = x \\times 0.08\n\\]\n\\[\nx = \\frac{6000}{0.08} = 75000\\,\\text{m}^2\n\\]\n\n### Answer\n\\[\n\\boxed{75000\\,\\text{m}^2}\n\\]\nor\n\\[\n\\boxed{7.5\\,\\text{hectares}}\n\\]",
    "markingScheme": {
     "points": [
      {
-      "text": "Find volume of water flowing in 10 minutes",
+      "text": "**Cross-sectional area** of canal $= 6 \\times 1.5 = 9\\,\\text{m}^2$ and distance in $10$ min $= \\frac{2000}{3}\\,\\text{m}$, hence volume $= 6000\\,\\text{m}^3$.",
       "marks": 1
      },
      {
-      "text": "Convert 8 cm to 0.08 m",
+      "text": "Convert **standing water** to metres: $8\\,\\text{cm} = 0.08\\,\\text{m}$ and use $\\text{Area} = \\frac{\\text{Volume}}{\\text{Height}}$.",
       "marks": 1
      },
      {
-      "text": "Compute irrigated area",
+      "text": "Correct final area $= \\frac{6000}{0.08} = 75000\\,\\text{m}^2$ $= 7.5$ hectares.",
       "marks": 1
      }
     ]
    },
    "commonMistakes": [
-    "Using $10$ minutes as $10/60$ without converting speed correctly",
-    "Forgetting to multiply width by depth to get cross-sectional area",
-    "Keeping standing water depth as $8$ instead of $0.08$ m"
+    "Using $10$ hours instead of $10$ minutes while finding distance travelled by water.",
+    "Not converting $4\\,\\text{km/h}$ into metres per minute correctly.",
+    "Taking $8\\,\\text{cm}$ as $8\\,\\text{m}$ or forgetting to convert it to $0.08\\,\\text{m}$."
    ],
    "alternative": null
   },
@@ -1419,27 +1419,31 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "This question is from an out-of-syllabus chapter in the current syllabus.\n\nVolume of $150$ marbles:\nEach marble has radius $0.7$ cm.\n\n$$V_1=\\frac43\\pi(0.7)^3$$\nFor $150$ marbles,\n\n$$V=150\\cdot \\frac43\\pi(0.7)^3.$$ \nIf the water rises by $h$ cm in a cylindrical vessel of radius $3.5$ cm, then displaced volume is\n\n$$\\pi(3.5)^2h.$$ \nEquating volumes,\n\n$$\\pi(3.5)^2h=150\\cdot \\frac43\\pi(0.7)^3$$\n$$12.25h=150\\cdot \\frac43\\cdot 0.343$$\n$$12.25h=68.6$$\n$$h=5.6\\text{ cm}.$$",
+   "modelAnswer": "## Solution\n\nLet the **radius** of each marble be\n\\[\nr=\\frac{1.4}{2}=0.7\\text{ cm}\n\\]\n\nSince the marbles are **completely immersed**, the rise in water level is equal to the **volume of water displaced** by the marbles.\n\n### Step 1: Volume of one spherical marble\n\\[\nV_1=\\frac{4}{3}\\pi r^3\n=\\frac{4}{3}\\pi (0.7)^3\n=\\frac{4}{3}\\pi \\cdot \\frac{343}{1000}\n=\\frac{343\\pi}{750}\\text{ cm}^3\n\\]\n\n### Step 2: Volume of 150 marbles\n\\[\nV=150\\times \\frac{343\\pi}{750}\n=\\frac{343\\pi}{5}\\text{ cm}^3\n\\]\n\n### Step 3: Volume of water risen in the cylindrical vessel\nLet the rise in water level be $h$ cm.\n\nThe **radius of the cylinder** is\n\\[\nR=\\frac{7}{2}=3.5\\text{ cm}\n\\]\n\nSo, the volume of the cylindrical portion filled by the risen water is\n\\[\n\\pi R^2 h=\\pi (3.5)^2 h=\\frac{49\\pi}{4}h\n\\]\n\nSince this equals the displaced volume,\n\\[\n\\frac{49\\pi}{4}h=\\frac{343\\pi}{5}\n\\]\n\n\\[\nh=\\frac{343\\pi}{5}\\times\\frac{4}{49\\pi}\n=\\frac{28}{5}\n=5.6\n\\]\n\n## Answer\n\\[\n\\boxed{\\text{The rise in the level of water in the vessel is }5.6\\text{ cm.}}\n\\]",
    "markingScheme": {
     "points": [
      {
-      "text": "Find total volume of the marbles",
+      "text": "Find the **radius** of each marble as $0.7$ cm and use the **volume of sphere** formula $\\frac{4}{3}\\pi r^3$.",
       "marks": 1
      },
      {
-      "text": "Set displaced volume equal to cylinder rise volume",
-      "marks": 2
+      "text": "Calculate the **total displaced volume** of 150 marbles correctly as $\\frac{343\\pi}{5}$ cm$^3$.",
+      "marks": 1
      },
      {
-      "text": "Compute rise as $5.6$ cm",
+      "text": "Use the **area of base** of cylindrical vessel: radius $3.5$ cm, so base area $=\\pi(3.5)^2=\\frac{49\\pi}{4}$.",
+      "marks": 1
+     },
+     {
+      "text": "Equate displaced volume to cylinder volume $\\pi R^2 h$ and obtain the correct rise $h=5.6$ cm.",
       "marks": 1
      }
     ]
    },
    "commonMistakes": [
-    "Using diameter instead of radius of marbles",
-    "Using cylinder diameter as radius",
-    "Forgetting that all marbles are completely immersed"
+    "Using the diameter $1.4$ cm as the radius in the sphere volume formula.",
+    "Taking the curved surface area of the cylinder instead of the **area of base** for finding the rise in water level.",
+    "Forgetting that the marbles are completely immersed, so the displaced volume equals the total volume of all 150 marbles."
    ],
    "alternative": null
   },

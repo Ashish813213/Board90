@@ -1,0 +1,367 @@
+{
+ "subjectId": "french",
+ "year": 2022,
+ "title": "CBSE Classe 10 Français 2022 – SET 4 (Q.P. Code 20)",
+ "questions": [
+  {
+   "id": "french-2022-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : le sommeil des adolescents et l’importance du sommeil",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 1,
+    "section": "Section A"
+   },
+   "type": "passage",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Regardez l’image, lisez le texte et répondez aux questions suivantes. (5 au choix)\n\n(a) D’après l’image, pour quelles raisons les adolescents perdent leur sommeil ?\n(b) Pourquoi faut-il bien dormir ? Donner une raison.\n(c) Si on dort mal, qu’est-ce qui peut arriver ?\n(d) Comment notre sommeil peut-il être affecté ?\n(e) Que favorise le sommeil paradoxal ?\n(f) Comment profitons-nous d’un « bon sommeil » ?\n(g) Dormez-vous bien ? Pour combien d’heures dormez-vous ?",
+   "options": null,
+   "correctOption": null,
+   "figure": "Infographie intitulée « Dormir, à quoi ça sert ? » : un graphique en barres horizontales montre quatre causes du manque de sommeil chez les adolescents avec les pourcentages suivants : 55 % le stress, 41 % regarder des écrans avant de dormir, 36 % se coucher après minuit, 22 % l’école. À droite, il y a aussi un dessin de deux adolescents debout près d’un lit.",
+   "modelAnswer": "(a) Les adolescents perdent leur sommeil à cause du stress, des écrans avant de dormir, du fait de se coucher après minuit et de l’école.\n\n(b) Il faut bien dormir parce qu’une nuit de bon sommeil aide à être actif pendant toute la journée.\n\n(c) Si on dort mal, notre état mental et notre état physique peuvent être affectés.\n\n(d) Notre sommeil peut être affecté par le travail, l’école, la famille et toutes les autres préoccupations de la vie quotidienne.\n\n(e) Le sommeil paradoxal favorise la créativité.\n\n(f) Grâce à un bon sommeil, on apprend mieux, on est de bonne humeur et le risque des maladies diminue.\n\n(g) Oui, je dors bien pendant huit heures par nuit.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Causes du manque de sommeil citées : stress, écrans, coucher après minuit et école.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Une bonne raison de bien dormir : cela aide à être actif toute la journée.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Un mauvais sommeil peut affecter l’état mental et physique.",
+      "marks": 1
+     },
+     {
+      "text": "(d) Le sommeil est affecté par le travail, l’école, la famille et les préoccupations quotidiennes.",
+      "marks": 1
+     },
+     {
+      "text": "(e) Le sommeil paradoxal favorise la créativité.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier une des causes données dans l’image, surtout les écrans ou le stress.",
+    "Confondre sommeil paradoxal et sommeil profond.",
+    "Répondre sans phrase complète ou sans reprendre l’idée du texte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2022-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : le plaisir de lire, la maladie ou l’environnement",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 2,
+    "section": "Section B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une lettre de 80 mots (1 au choix).\n\n(a) Vous partagez « le plaisir de lire » avec votre cousin/cousine. Dites-lui pourquoi vous aimez aller à la bibliothèque.\n(b) Votre ami/amie est tombé(e) malade. Dites-lui ce qu’il/elle doit faire pour se rétablir en pleine forme. Encouragez-le/la !\n(c) Vous savez que notre planète souffre. Écrivez une lettre à votre correspondant/correspondante pour lui dire ce qu’on doit faire pour sauver la Terre.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 mars 2026\n\nCher Rohan,\n\nJ’espère que tu vas bien. Tu m’as demandé pourquoi j’aime aller à la bibliothèque. J’aime cet endroit parce qu’il est calme et agréable. Je peux y lire des romans, des journaux et des bandes dessinées. J’y trouve aussi des livres pour mes études. En lisant, j’apprends de nouveaux mots et j’améliore mon français. La bibliothèque m’aide à me concentrer et à découvrir de nouveaux auteurs. Le silence me plaît beaucoup et je peux y passer une heure sans m’ennuyer.\n\nRéponds-moi vite et dis-moi si tu aimes lire aussi.\n\nAmitiés,\nAmit\n\n**Idées pour les autres sujets :**\n- Pour la maladie : se reposer, boire beaucoup d’eau, manger sainement et suivre le traitement du médecin.\n- Pour sauver la Terre : économiser l’eau et l’électricité, recycler, éviter le plastique et planter des arbres.\n- Pour être en forme : faire un peu d’exercice et dormir suffisamment.\n\n**Mots utiles** : la bibliothèque, un roman, un journal, se concentrer, découvrir, emprunter.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le lieu, la date ou la formule finale.",
+    "Écrire une lettre trop formelle au lieu d’une lettre amicale.",
+    "Ne traiter qu’un seul point du sujet au lieu de développer toutes les idées demandées."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2022-q3",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjugaison des verbes : futur simple, passé composé, futur antérieur, impératif et plus-que-parfait",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 3,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Conjuguez les verbes entre parenthèses (5 au choix) :\n\n(a) Elle ________ dans une semaine. (revenir)\n(b) Mon frère ________ l’article hier. (lire)\n(c) Il y a quelques secondes, ton portable ________. (sonner)\n(d) Aussitôt que les acteurs ________ sur la scène, nous prendrons les photos. (monter)\n(e) « ________ attendre un peu, s’il vous plaît » dit le secrétaire. (vouloir)\n(f) Je ________ dans une heure. (se coucher)\n(g) Quand les éléphants ont traversé le chemin, le train ________. (déjà passer)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Elle **reviendra** dans une semaine. [future simple for an action in the future]\n\n(b) Mon frère **a lu** l’article hier. [passé composé for a completed past action]\n\n(c) Il y a quelques secondes, ton portable **a sonné**. [passé composé]\n\n(d) Aussitôt que les acteurs **seront montés** sur la scène, nous prendrons les photos. [futur antérieur after « aussitôt que »]\n\n(e) « **Veuillez** attendre un peu, s’il vous plaît », dit le secrétaire. [polite imperative form]\n\n(f) Je **me coucherai** dans une heure. [future simple]\n\n(g) Quand les éléphants ont traversé le chemin, le train **était déjà passé**. [plus-que-parfait before another past action]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) reviendra",
+      "marks": 1
+     },
+     {
+      "text": "(b) a lu",
+      "marks": 1
+     },
+     {
+      "text": "(c) a sonné",
+      "marks": 1
+     },
+     {
+      "text": "(d) seront montés",
+      "marks": 1
+     },
+     {
+      "text": "(e) Veuillez",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple au lieu du futur antérieur après « aussitôt que ».",
+    "Oublier l’auxiliaire être avec « monter » et les verbes pronominaux.",
+    "Écrire « je coucherai » au lieu de « je me coucherai »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2022-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Style direct et indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 4,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les phrases au style direct ou indirect, selon le cas :\n\n(a) Le directeur lui dit de ne pas regarder la réponse.\n(b) Elle te demande, « Peux-tu m’envoyer la lettre ? »\n(c) Jean me demande quel temps il fait dans ma ville.\n(d) Elena nous dit, « Je vais vous téléphoner ce soir. »\n(e) Je te dis, « Voyage avec moi ! »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Le directeur lui dit : « Ne regarde pas la réponse. » [Indirect → direct command]\n\n(b) Elle te demande si tu peux lui envoyer la lettre. [Direct question → indirect question with si]\n\n(c) Jean me demande : « Quel temps fait-il dans ta ville ? » [Indirect → direct question]\n\n(d) Elena nous dit qu’elle va nous téléphoner ce soir. [Direct → indirect speech with present tense]\n\n(e) Je te dis de voyager avec moi. [Imperative → infinitive in indirect speech]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Le directeur lui dit : « Ne regarde pas la réponse. »",
+      "marks": 1
+     },
+     {
+      "text": "(b) Elle te demande si tu peux lui envoyer la lettre.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Jean me demande : « Quel temps fait-il dans ta ville ? »",
+      "marks": 1
+     },
+     {
+      "text": "(d) Elena nous dit qu’elle va nous téléphoner ce soir.",
+      "marks": 1
+     },
+     {
+      "text": "(e) Je te dis de voyager avec moi.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Conserver les pronoms du discours direct au lieu de les changer.",
+    "Garder les guillemets et l’ordre direct dans une phrase indirecte.",
+    "Oublier d’utiliser « si » pour une question fermée."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2022-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 5,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Trouvez la question :\n\n(a) Il a des cheveux blonds.\n(b) Elle cuisine avec de l’huile d’olive.\n(c) Ils sont arrivés de Montréal.\n(d) Il fait un temps merveilleux !\n(e) Ces croissants sont délicieux.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **De quelle couleur sont ses cheveux ?** [asks about hair color]\n\n(b) **Avec quoi cuisine-t-elle ?** [asks about the ingredient used]\n\n(c) **D’où sont-ils arrivés ?** [asks about the place of origin]\n\n(d) **Quel temps fait-il ?** [asks about the weather]\n\n(e) **Quels croissants sont délicieux ?** [asks about the noun phrase]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) De quelle couleur sont ses cheveux ?",
+      "marks": 1
+     },
+     {
+      "text": "(b) Avec quoi cuisine-t-elle ?",
+      "marks": 1
+     },
+     {
+      "text": "(c) D’où sont-ils arrivés ?",
+      "marks": 1
+     },
+     {
+      "text": "(d) Quel temps fait-il ?",
+      "marks": 1
+     },
+     {
+      "text": "(e) Quels croissants sont délicieux ?",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Utiliser un mauvais mot interrogatif, par exemple « qui » au lieu de « d’où » ou « avec quoi ».",
+    "Oublier l’inversion du sujet-verbe dans la question.",
+    "Ne pas reprendre correctement l’élément souligné."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2022-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Les pronoms possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 6,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Remplacez les mots soulignés par les pronoms possessifs :\n\n(a) J’ai parlé à mon professeur et tu dois parler à ton professeur.\n(b) Où avez-vous garé votre voiture ? Notre voiture est au sous-sol.\n(c) Je préfère tes poèmes, mes poèmes sont ennuyeux.\n(d) Ma mère vient de rencontrer ta mère.\n(e) Elle se souvient de son séjour en France. Vous souvenez-vous de votre séjour ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) J’ai parlé à mon professeur et tu dois parler **au tien**. [Possessive pronoun after « à »]\n\n(b) Où avez-vous garé votre voiture ? **La nôtre** est au sous-sol. [Possessive pronoun as subject]\n\n(c) Je préfère tes poèmes, **les miens** sont ennuyeux. [Plural possessive pronoun]\n\n(d) Ma mère vient de rencontrer **la tienne**. [Feminine singular possessive pronoun]\n\n(e) Elle se souvient de son séjour en France. Vous souvenez-vous **du vôtre** ? [« de + le vôtre » contraction]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) au tien",
+      "marks": 1
+     },
+     {
+      "text": "(b) la nôtre",
+      "marks": 1
+     },
+     {
+      "text": "(c) les miens",
+      "marks": 1
+     },
+     {
+      "text": "(d) la tienne",
+      "marks": 1
+     },
+     {
+      "text": "(e) du vôtre",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’adjectif possessif au lieu du pronom possessif.",
+    "Oublier l’accord en genre et en nombre du pronom.",
+    "Ne pas faire la contraction correcte avec « à » ou « de »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2022-q7",
+   "subjectId": "french",
+   "chapterId": "fr-l8",
+   "inSyllabus": true,
+   "topic": "Culture et civilisation : environnement, lecture, santé, médias et services",
+   "source": {
+    "kind": "pyq",
+    "year": 2022,
+    "number": 7,
+    "section": "Section D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Répondez aux questions suivantes (5 au choix) :\n\n(a) Comment contribuons-nous au réchauffement de la terre ?\n(b) Qui est Jules Verne ? Nommez un de ses romans.\n(c) Qui a écrit Les Fables ? Nommez une de ces fables.\n(d) Que savez-vous de la sécurité sociale ?\n(e) Que mangez-vous pour rester en bonne forme ?\n(f) Lisez-vous le journal ? Donnez deux rubriques que nous pouvons y trouver.\n(g) De quoi avons-nous besoin pour nous inscrire dans une bibliothèque en France ?\n(h) Pourquoi va-t-on à la pharmacie ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) On contribue au réchauffement de la Terre en utilisant trop de voitures, en coupant des arbres et en gaspillant l’énergie. (L.8)\n\n(b) Jules Verne est un écrivain français célèbre. Il a écrit Vingt mille lieues sous les mers. (L.4)\n\n(c) Jean de La Fontaine a écrit Les Fables. Une fable célèbre est Le Corbeau et le Renard. (L.4)\n\n(d) La sécurité sociale aide à payer une partie des frais médicaux et des médicaments. Elle protège les personnes malades et les familles. (L.7)\n\n(e) Pour rester en bonne forme, je mange des fruits, des légumes, des aliments équilibrés et je bois beaucoup d’eau. (L.7)\n\n(f) Oui, je lis le journal. On peut y trouver les sports et la politique, par exemple. (L.5)\n\n(g) Pour s’inscrire dans une bibliothèque en France, nous avons besoin d’une pièce d’identité et, souvent, d’un justificatif de domicile. (L.4)\n\n(h) On va à la pharmacie pour acheter des médicaments et demander des conseils au pharmacien. (L.7)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Expliquer comment on contribue au réchauffement de la Terre.",
+      "marks": 2
+     },
+     {
+      "text": "(b) Dire qui est Jules Verne et nommer un roman.",
+      "marks": 2
+     },
+     {
+      "text": "(c) Dire qui a écrit Les Fables et nommer une fable.",
+      "marks": 2
+     },
+     {
+      "text": "(d) Expliquer le rôle de la sécurité sociale.",
+      "marks": 2
+     },
+     {
+      "text": "(e) Dire quoi manger pour rester en bonne forme.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre Jean de La Fontaine et Jules Verne.",
+    "Donner une réponse trop vague, sans exemple concret.",
+    "N’indiquer qu’un seul élément quand la question en demande deux."
+   ],
+   "alternative": null
+  }
+ ]
+}

@@ -6,89 +6,51 @@
  "sections": [
   {
    "label": "A",
-   "title": "Multiple choice",
-   "guideMin": 25,
+   "title": "History",
+   "guideMin": 45,
    "slots": [
-    {
-     "types": [
-      "mcq",
-      "assertion_reason"
-     ],
-     "marks": 1,
-     "count": 20
-    }
+    { "types": ["mcq", "assertion_reason"], "marks": 1, "count": 4, "chapters": ["h-europe", "h-india", "h-global", "h-industry", "h-print"] },
+    { "types": ["vsa", "sa"], "marks": 2, "count": 1, "chapters": ["h-europe", "h-india", "h-global", "h-industry", "h-print"] },
+    { "types": ["map"], "marks": 2, "count": 1, "chapters": ["h-europe", "h-india", "h-global", "h-industry", "h-print"], "note": "History map (2 marks)" },
+    { "types": ["sa"], "marks": 3, "count": 1, "chapters": ["h-europe", "h-india", "h-global", "h-industry", "h-print"] },
+    { "types": ["case"], "marks": 4, "count": 1, "chapters": ["h-europe", "h-india", "h-global", "h-industry", "h-print"] },
+    { "types": ["la"], "marks": 5, "count": 1, "chapters": ["h-europe", "h-india", "h-global", "h-industry", "h-print"] }
    ]
   },
   {
    "label": "B",
-   "title": "Very short answer",
-   "guideMin": 15,
+   "title": "Geography",
+   "guideMin": 45,
    "slots": [
-    {
-     "types": [
-      "vsa"
-     ],
-     "marks": 2,
-     "count": 4
-    }
+    { "types": ["mcq", "assertion_reason"], "marks": 1, "count": 6, "chapters": ["g-resources", "g-forest", "g-water", "g-agri", "g-minerals", "g-manuf", "g-lifelines"] },
+    { "types": ["vsa", "sa"], "marks": 2, "count": 1, "chapters": ["g-resources", "g-forest", "g-water", "g-agri", "g-minerals", "g-manuf", "g-lifelines"] },
+    { "types": ["map"], "marks": 3, "count": 1, "chapters": ["g-resources", "g-forest", "g-water", "g-agri", "g-minerals", "g-manuf", "g-lifelines"], "note": "Geography map (3 marks)" },
+    { "types": ["case"], "marks": 4, "count": 1, "chapters": ["g-resources", "g-forest", "g-water", "g-agri", "g-minerals", "g-manuf", "g-lifelines"] },
+    { "types": ["la"], "marks": 5, "count": 1, "chapters": ["g-resources", "g-forest", "g-water", "g-agri", "g-minerals", "g-manuf", "g-lifelines"] }
    ]
   },
   {
    "label": "C",
-   "title": "Short answer",
-   "guideMin": 30,
+   "title": "Political Science",
+   "guideMin": 45,
    "slots": [
-    {
-     "types": [
-      "sa"
-     ],
-     "marks": 3,
-     "count": 5
-    }
+    { "types": ["mcq", "assertion_reason"], "marks": 1, "count": 4, "chapters": ["p-power", "p-federal", "p-gender", "p-parties", "p-outcomes"] },
+    { "types": ["vsa", "sa"], "marks": 2, "count": 2, "chapters": ["p-power", "p-federal", "p-gender", "p-parties", "p-outcomes"] },
+    { "types": ["sa"], "marks": 3, "count": 1, "chapters": ["p-power", "p-federal", "p-gender", "p-parties", "p-outcomes"] },
+    { "types": ["case"], "marks": 4, "count": 1, "chapters": ["p-power", "p-federal", "p-gender", "p-parties", "p-outcomes"] },
+    { "types": ["la"], "marks": 5, "count": 1, "chapters": ["p-power", "p-federal", "p-gender", "p-parties", "p-outcomes"] }
    ]
   },
   {
    "label": "D",
-   "title": "Long answer",
-   "guideMin": 50,
+   "title": "Economics",
+   "guideMin": 45,
    "slots": [
-    {
-     "types": [
-      "la"
-     ],
-     "marks": 5,
-     "count": 4
-    }
-   ]
-  },
-  {
-   "label": "E",
-   "title": "Case / source based",
-   "guideMin": 30,
-   "slots": [
-    {
-     "types": [
-      "case"
-     ],
-     "marks": 4,
-     "count": 3
-    }
-   ]
-  },
-  {
-   "label": "F",
-   "title": "Map work",
-   "guideMin": 10,
-   "slots": [
-    {
-     "types": [
-      "map"
-     ],
-     "marks": 5,
-     "count": 1
-    }
+    { "types": ["mcq", "assertion_reason"], "marks": 1, "count": 6, "chapters": ["e-dev", "e-sectors", "e-money", "e-global"] },
+    { "types": ["sa"], "marks": 3, "count": 3, "chapters": ["e-dev", "e-sectors", "e-money", "e-global"] },
+    { "types": ["la"], "marks": 5, "count": 1, "chapters": ["e-dev", "e-sectors", "e-money", "e-global"] }
    ]
   }
  ],
- "verifiedFrom": "CBSE 2024 board paper general instructions; re-check against the 2026-27 Sample Question Paper"
+ "verifiedFrom": "CBSE Social Science (087) Sample Question Paper 2026-27 and its marking scheme (38 questions in 4 sections of 20 marks: History, Geography, Political Science, Economics; map Q9 History 2 marks + Q19 Geography 3 marks). CBSE: no change in design for 2026-27."
 }

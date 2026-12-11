@@ -183,16 +183,24 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the syllabus.",
+   "modelAnswer": "**(i) Forests:** Conserving forests helps in maintaining **ecological balance** and prevents **soil erosion** and **floods**.\n\n**(ii) Wildlife:** Conserving wildlife helps in preserving **biodiversity** and prevents the **extinction** of species.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus",
-      "marks": 2
+      "text": "Any one correct advantage of conserving **forests**, such as maintaining **ecological balance** / preventing **soil erosion** / checking **floods** / regulating climate.",
+      "marks": 1
+     },
+     {
+      "text": "Any one correct advantage of conserving **wildlife**, such as preserving **biodiversity** / preventing the **extinction** of species / maintaining the food chain.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing general statements like \"forests and wildlife are important\" without giving advantages.",
+    "Giving only one part of the answer (only forests or only wildlife).",
+    "Confusing conservation advantages with methods like afforestation, banning hunting, or saying they are sources of wood/meat."
+   ],
    "alternative": null
   },
   {
@@ -215,16 +223,24 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the syllabus.",
+   "modelAnswer": "At the **community level**, water harvesting has two main advantages:\n\n1. It **recharges the groundwater** by allowing rainwater to **percolate** into the soil, which raises the **water table** and makes wells and handpumps available even in dry months.\n2. It **reduces surface runoff**, thereby preventing **flooding** and **soil erosion**, and helps in conserving water for local use.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus",
-      "marks": 2
+      "text": "States that water harvesting **recharges groundwater** / raises the **water table** through **percolation**.",
+      "marks": 1
+     },
+     {
+      "text": "States that it **reduces surface runoff** and prevents **flooding** / **soil erosion** or conserves water for community use.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing only one advantage in different words, instead of two distinct points.",
+    "Mentioning personal/household benefits only, without linking to the **community level**.",
+    "Saying it creates water or increases rainfall, which is scientifically incorrect."
+   ],
    "alternative": null
   },
   {
@@ -687,16 +703,28 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of the syllabus.",
+   "modelAnswer": "**(a)** To create awareness in my neighbourhood, I would suggest:\n\n1. **Organise a rally / street play** on **water conservation** with slogans like *“Save Water, Save Life”*.\n2. **Put up posters, charts and distribute pamphlets** showing simple **water-saving measures** like closing taps, fixing leakage and using water judiciously.\n\n**(b)** One way to stop the underground water table from going down further is **rainwater harvesting**.\n\nIn this method, **rainwater** from rooftops and open areas is collected and allowed to seep into the ground through **recharge pits / recharge wells**. This **replenishes groundwater** and helps maintain the **water table**.",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus",
-      "marks": 3
+      "text": "Any one correct awareness method for neighbourhood, e.g. **organise a rally/street play** or similar water-conservation awareness activity.",
+      "marks": 1
+     },
+     {
+      "text": "Any one correct awareness method for neighbourhood, e.g. **posters/charts/pamphlets/slogans** highlighting **water-saving measures**.",
+      "marks": 1
+     },
+     {
+      "text": "For underground water table: **rainwater harvesting** named and explained as collecting rainwater and allowing it to percolate through **recharge pits/wells** to **replenish groundwater**.",
+      "marks": 1
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing only general statements like “save water” without suggesting an actual awareness activity.",
+    "Naming a method such as drip irrigation for part (b) without explaining how it prevents the groundwater table from falling.",
+    "Explaining rainwater harvesting vaguely without using NCERT keywords like **recharge**, **percolation**, or **groundwater**."
+   ],
    "alternative": null
   },
   {

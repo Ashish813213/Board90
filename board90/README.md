@@ -1,12 +1,12 @@
 # Board90: CBSE Class 10 exam prep (target 90%+)
 
-An offline-first study app, available as an Electron desktop app and a web app from one codebase. It is built from 39 solved CBSE board papers (2014–2024) and the 2026-27 syllabus and date sheet.
+An offline-first study app, available as an Electron desktop app and a web app from one codebase. It covers Maths, Science, English, Social Science and French (018). It is built from 66 papers: CBSE board papers (2010–2026) plus the official CBSE sample papers with their marking schemes, along with the 2026-27 syllabus and date sheet.
 
 | # | Screen | What it does |
 |---|---|---|
 | 01 | Today | Projected board %, days to the next exam, today's plan tasks, weakest chapters, chapters due for revision, streak |
-| 02 | Notes | 79 chapter notes: concepts, formulas, diagrams, common mistakes, PYQ hotlist, last-night revision. Includes a last-night mode and an AI tutor |
-| 03 | Question bank | About 1,040 past questions with model answers and step-wise marking schemes. Filters, plus custom tests from a selection |
+| 02 | Notes | 99 chapter notes: concepts, formulas, diagrams, common mistakes, PYQ hotlist, last-night revision. Includes a last-night mode and an AI tutor |
+| 03 | Question bank | About 1,547 past and sample-paper questions with model answers and step-wise marking schemes. Filters, plus custom tests from a selection |
 | 04 | Tests | Chapter tests, mixed revision tests, blueprint-exact full mocks and real past papers. Timed exam mode, self/parent/AI marking, mistake tags, CBSE-style printing |
 | 05 | Predicted papers | Blueprint-exact papers weighted by chapter frequency, years since last asked, unit weightage and your weak chapters. Each question shows why it was picked |
 | 06 | Paper analysis | Chapter × year marks heat map, overdue chapters, repeated questions, question-type mix. Your own losses by reason, chapter and type, plus "easy to recover" marks |
@@ -108,9 +108,52 @@ npm run notes                         # content/notes/<subject>/<chapter>.json f
 
 To add a new paper (for example the 2026-27 sample paper), save it as `../CBSE_PYQs/<Maths|Science|SST|English>_PYQs_<year>.pdf` and run `npm run extract -- maths --years 2026`. Then run `npm run notes -- maths --force` to refresh the notes. The app picks up the new files at the next build or dev reload.
 
-The blueprints are in `content/blueprints/*.json` and follow the 2024 board-paper instructions. Check them against the 2026-27 sample question papers when CBSE releases them. Exam dates in `content/config.json` come from the CBSE date sheet of 06.11.2026.
+Official CBSE material lives in `../CBSE_Resources/<Subject>_official/`:
+- **Sample papers and marking schemes:** `SQP_sample_<session>.pdf` + `MS_sample_<session>.pdf`, from cbseacademic.nic.in.
+- **Board marking schemes:** `MS_board_<year>.pdf`, from cbse.gov.in.
+
+```bash
+npm run extract -- maths --years sqp2026_27            # an official sample paper -> content/questions/maths/sqp-2026-27.json
+py -I scripts/french_postprocess.py                    # French: split multi-topic grammar questions, fix choice marks, tag lessons
+py -I scripts/repair_points.py                         # marking points must add up to the question's marks (AI marking relies on it)
+py -I scripts/fill_answers.py                          # write answers for in-syllabus questions whose solved PDF had none
+py -I scripts/validate_questions.py                    # counts, marks, points, empty answers, duplicate ids, untagged chapters
+```
+
+- **Official marking schemes:** when a paper has one, extraction uses it as the answer authority. Sample papers carry no board year, so they stay out of the board-trend analysis.
+- **Blueprints:** in `content/blueprints/*.json`, verified against the CBSE 2026-27 sample papers:
+  - Science has 3 sections: Biology 30, Chemistry 25, Physics 25.
+  - Social Science has 4 sections of 20 marks: History, Geography, Political Science, Economics. The map question is split into 2 + 3 marks.
+  - A slot can be limited to certain chapters (`chapters`) and can require different topics (`distinct`). French uses both: verbs compulsory, then six different grammar topics.
+- **Exam dates:** in `content/config.json`, from the CBSE date sheet of 06.11.2026. French (018) is on 6 March 2027.
+
+## French (018)
+
+**Source papers:**
+- 14 board papers (2010–2026, from `../CBSE_PYQs/French_PYQs_<year>.pdf`).
+- 5 official CBSE sample papers (2022-23 to 2026-27), each with its official marking scheme.
+- The 2025 board paper is aligned to the official CBSE 2025 marking scheme. CBSE has not published other board years.
+
+**Syllabus:** the official 2025-26 French syllabus, which continues in 2026-27:
+| Section | Content | Marks |
+|---|---|---|
+| A | Compréhension | 10 |
+| B | Expression écrite: letter 10, plus two short compositions | 20 |
+| C | Grammaire: 9 topics, verbs compulsory | 30 |
+| D | Culture et civilisation: *Entre Jeunes* X, lessons 2–8 and 10 | 20 |
+
+**Model answers** are in French and complete:
+- full model letters in CBSE format;
+- every grammar item answered in full, with a short English reason;
+- marking points that follow the official CBSE French rubric (letter: format 4, ideas 4, content 2; message: format 2, content 3; grammar 1 mark per item).
+
+**In the app:**
+- Choose French as the second language in Settings (or onboarding). Existing installs get a one-time "Add French" prompt on Today.
+- The AI examiner applies CBSE's French leniency: minor spelling and accent slips are overlooked in free writing, and "n au choix" sets accept any correct items.
 
 ## Known limits
-- Second-language (Hindi/Sanskrit) content is not loaded yet. Its exam date is kept for planning.
+- **English 2017:** the source PDF is missing questions 1–2.
+- **French L.6 *Chacun ses goûts*:** it has notes but no past questions, because no paper set one.
+- Hindi and Sanskrit content is not loaded yet (no papers have been added). Their exam dates are kept for planning. French is complete.
 - Maths Basic uses the Standard question pool.
 - Figures from the papers are stored as precise text descriptions, not images.

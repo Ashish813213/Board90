@@ -1,0 +1,945 @@
+{
+ "subjectId": "french",
+ "year": 2017,
+ "title": "CBSE Class 10 French 2017 – Set 4, Code 20",
+ "questions": [
+  {
+   "id": "french-2017-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : L’île de Bali",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 1,
+    "section": "Section A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "1. Lisez bien le texte et répondez aux questions qui suivent :\n\nL’île de Bali se trouve à 3,2 km à l’est de Java. C’est le détroit de Bali qui fait la séparation entre Bali et Java.\n\nLa chaîne montagneuse du centre de Bali comprend plusieurs pics de plus de 2000 mètres d’altitude. Le plus haut est l’Agung, un volcan actif baptisé la « mère montagne ». La nature volcanique de Bali contribue à son exceptionnelle fertilité et ses hautes chaînes montagneuses provoquent les fortes précipitations favorisant la forte production du secteur agricole. La vaste zone descendant du côté sud des montagnes est consacrée à la culture du riz. Le fleuve le plus long est la rivière Ayung. Bali n’a pas de voies navigables importantes.\n\nL’île est entourée de récifs coralliens*. Les plages du sud sont de sable blanc et celles du nord et de l’est sont de sable noir. Les plages de sable noir entre Pasut et Klatingdukuh ont été développées pour le tourisme.\n\nTrois petites îles situées au sud-est sont Nusa Penida, Nusa Lembongan et Nusa Ceningan. Elles sont séparées de Bali par le détroit de Badung.\n\n(récifs coralliens : coral reefs)\n\n1.1 Répondez aux questions :\n(a) Quelle est l’importance des hautes chaînes montagneuses dans l’île de Bali ?\n(b) Quelle est la différence entre les plages du sud et les plages du nord ?\n\n1.2 Trouvez dans le texte un mot qui veut dire :\n(a) une céréale très populaire en Inde.\n(b) une masse de terre entourée d’eau.\n\n1.3 Cherchez dans le texte le contraire des mots :\n(a) bas\n(b) passif\n(c) faible\n(d) montant\n\n1.4 Trouvez du texte la forme nominale des verbes :\n(a) produire\n(b) précipiter\n(c) cultiver\n(d) séparer\n\n1.5 Dites « Vrai » ou « Faux » :\n(a) On appelle l’Agung, la « mère montagne ».\n(b) La nature volcanique de Bali contribue à sa fertilité.\n(c) Les récifs coralliens entourent l’île de Bali.\n(d) Le détroit de Badung sépare Bali et Java.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1.1\n(a) Les hautes chaînes montagneuses provoquent de fortes précipitations et favorisent la forte production du secteur agricole.\n(b) Les plages du sud sont de sable blanc, tandis que celles du nord sont de sable noir.\n\n1.2\n(a) **riz**\n(b) **île**\n\n1.3\n(a) **haut**\n(b) **actif**\n(c) **fort**\n(d) **descendant**\n\n1.4\n(a) **production**\n(b) **précipitations**\n(c) **culture**\n(d) **séparation**\n\n1.5\n(a) **Vrai** — « Le plus haut est l’Agung, un volcan actif baptisé la “mère montagne”. »\n(b) **Vrai** — « La nature volcanique de Bali contribue à son exceptionnelle fertilité. »\n(c) **Vrai** — « L’île est entourée de récifs coralliens. »\n(d) **Faux** — c’est le détroit de Bali qui sépare Bali et Java ; le détroit de Badung sépare Bali des petites îles du sud-est.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "1.1(a) Les chaînes montagneuses provoquent de fortes précipitations et favorisent la production agricole.",
+      "marks": 1
+     },
+     {
+      "text": "1.1(b) Les plages du sud sont de sable blanc et celles du nord de sable noir.",
+      "marks": 1
+     },
+     {
+      "text": "1.2(a) riz.",
+      "marks": 1
+     },
+     {
+      "text": "1.2(b) île.",
+      "marks": 1
+     },
+     {
+      "text": "1.3(a) haut.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(b) actif.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(c) fort.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.3(d) descendant.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(a) production.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(b) précipitations.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(c) culture.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.4(d) séparation.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.5(a) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.5(b) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.5(c) Vrai.",
+      "marks": 0.5
+     },
+     {
+      "text": "1.5(d) Faux.",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre le détroit de Bali et le détroit de Badung.",
+    "Oublier que l’on demande le contraire exact du mot dans le texte.",
+    "Écrire le verbe au lieu de la forme nominale, par exemple « produire » au lieu de « production »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : système politique en France / fête au lycée",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 2,
+    "section": "Section B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "2. Écrivez une lettre d’environ 80 mots :\n(a) À votre cousin(e) décrivant le système politique en France.\nOU\n(b) À votre correspondant(e) français(e) décrivant une fête au lycée.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 mars 2026\n\nCher Paul,\n\nMerci pour ta lettre. Tu m’as demandé de te parler du système politique en France. La France est une république démocratique. Le président est le chef de l’État et le Premier ministre dirige le gouvernement. Le Parlement comprend l’Assemblée nationale et le Sénat. Les citoyens élisent leurs représentants au suffrage universel. Ils participent donc activement à la vie politique du pays. Les valeurs de liberté, d’égalité et de fraternité restent très importantes.\n\nJ’espère que ces informations te seront utiles. Comment vas-tu ? Réponds-moi vite.\n\nAmitiés,\nRahul",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : explication correcte du système politique français ou du sujet choisi.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le format de la lettre informelle.",
+    "Ne pas traiter tous les points du sujet choisi.",
+    "Écrire un texte trop court ou sans liaison logique."
+   ],
+   "alternative": {
+    "stem": "2(b) À votre correspondant(e) français(e) décrivant une fête au lycée.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Idées pour la fête au lycée :\n- Organiser une petite cérémonie d’ouverture.\n- Décorer le lycée avec des ballons, des fleurs et des affiches.\n- Préparer des chansons, des danses et des jeux.\n- Inviter les professeurs, les élèves et les parents.",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : fête au lycée bien décrite.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2017-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Mettre le dialogue en ordre",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 3,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "3. Mettez ce dialogue en ordre :\n- Est-ce vrai ? Pourquoi ?\n- Allons au restaurant ce soir, Min Chin ! Nous mangerons des burgers et des chips !\n- Et c’est pourquoi tu es en pleine forme ! Tu as raison, Min Chin !\n- Je suis désolée Maryam ! Je ne mange plus de fast-food !\n- Parce que le fast-food n’est pas bon pour la santé. Je mange des légumes et des fruits.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "1. Allons au restaurant ce soir, Min Chin ! Nous mangerons des burgers et des chips !\n\n2. Je suis désolée Maryam ! Je ne mange plus de fast-food !\n\n3. Est-ce vrai ? Pourquoi ?\n\n4. Parce que le fast-food n’est pas bon pour la santé. Je mange des légumes et des fruits.\n\n5. Et c’est pourquoi tu es en pleine forme ! Tu as raison, Min Chin !",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Première réplique correcte.",
+      "marks": 1
+     },
+     {
+      "text": "Deuxième réplique correcte.",
+      "marks": 1
+     },
+     {
+      "text": "Troisième réplique correcte.",
+      "marks": 1
+     },
+     {
+      "text": "Quatrième réplique correcte.",
+      "marks": 1
+     },
+     {
+      "text": "Cinquième réplique correcte.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Commencer par la réponse au lieu de l’invitation.",
+    "Oublier la réplique de conclusion.",
+    "Ne pas respecter la logique du dialogue."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q4",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Refus / invitation",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 4,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "4. (a) Deepti vous invite pour regarder une bonne pièce au théâtre avec elle. Mais vous ne pouvez pas y aller. Rédigez le refus. (30 mots)\nOU\n(b) Invitez votre ami(e) pour passer quelques jours chez vous à la campagne. Rédigez l’invitation. (30 mots)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Chère Deepti,\n\nMerci pour ton invitation à la pièce de théâtre. Je suis désolé(e), mais je ne peux pas venir ce soir parce que j’ai un devoir très important à finir. J’espère que la pièce sera excellente et que vous passerez un bon moment. On ira au théâtre ensemble une autre fois.\n\nAmitiés,\nAnita",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Salutation, formule de politesse et présentation du refus.",
+      "marks": 1
+     },
+     {
+      "text": "Raison claire et pertinente du refus.",
+      "marks": 2
+     },
+     {
+      "text": "Conclusion polie et cohérente.",
+      "marks": 1
+     },
+     {
+      "text": "Langue correcte et présentation soignée.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la politesse de départ et de clôture.",
+    "Ne pas donner de raison claire pour le refus.",
+    "Écrire un texte trop long ou trop formel."
+   ],
+   "alternative": {
+    "stem": "4(b) Invitez votre ami(e) pour passer quelques jours chez vous à la campagne. Rédigez l’invitation. (30 mots)",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Cher Rohan,\n\nJe t’invite à passer quelques jours chez nous à la campagne pendant les vacances. Nous ferons de belles promenades, nous jouerons au jardin et nous visiterons le village. J’espère que tu pourras venir. Réponds-moi vite.\n\nAmitiés,\nAnita",
+    "markingPoints": [
+     {
+      "text": "Salutation, formule de politesse et présentation de l’invitation.",
+      "marks": 1
+     },
+     {
+      "text": "Détails sur le séjour à la campagne.",
+      "marks": 2
+     },
+     {
+      "text": "Conclusion polie et invitation claire.",
+      "marks": 1
+     },
+     {
+      "text": "Langue correcte et présentation soignée.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2017-q5",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Compléter un texte",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 5,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "5. Complétez le texte à l’aide des mots / des expressions donnés :\n(riz, Indien, Indonésie, nom, époque)\n\nJava, est une île d’________ faisant partie de l’Insulinde, baignée au sud par l’océan ________ et au nord par la mer de Java et entourée par Sumatra au nord-ouest, Bali à l’est et Bornéo au nord. Son ________ viendrait du sanscrit Javadvipa, « l’île du millet ». À cette ________, ils pratiquaient déjà la culture du millet. Ce n’est que plus tard que la culture du ________ aurait été introduite à Java.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Java est une île d’**Indonésie** faisant partie de l’Insulinde, baignée au sud par l’océan **Indien** et au nord par la mer de Java et entourée par Sumatra au nord-ouest, Bali à l’est et Bornéo au nord. Son **nom** viendrait du sanscrit Javadvipa, « l’île du millet ». À cette **époque**, ils pratiquaient déjà la culture du millet. Ce n’est que plus tard que la culture du **riz** aurait été introduite à Java.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Indonésie.",
+      "marks": 1
+     },
+     {
+      "text": "Indien.",
+      "marks": 1
+     },
+     {
+      "text": "nom.",
+      "marks": 1
+     },
+     {
+      "text": "époque.",
+      "marks": 1
+     },
+     {
+      "text": "riz.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre les mots dans le mauvais ordre.",
+    "Oublier l’apostrophe dans « d’Indonésie ».",
+    "Confondre « nom » et « époque »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q6",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Prépositions",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 6,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "6. Complétez avec les prépositions :\n(sur, de, derrière, en, chez)\n\n(a) On admire les grands palmiers ________ l’île.\n(b) Les enfants vont passer les vacances ________ leurs grands-parents.\n(c) La chaleur est insupportable ________ été à Delhi.\n(d) Regarde le bel oiseau perché ________ cet arbre !\n(e) Son chien est mignon. Il court ________ le petit chat !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) On admire les grands palmiers **sur** l’île. [location on/over a place]\n\n(b) Les enfants vont passer les vacances **chez** leurs grands-parents. [with people at their home]\n\n(c) La chaleur est insupportable **en** été à Delhi. [time expression]\n\n(d) Regarde le bel oiseau perché **derrière** cet arbre ! [position behind]\n\n(e) Son chien est mignon. Il court **derrière** le petit chat ! [running after]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) sur",
+      "marks": 1
+     },
+     {
+      "text": "(b) chez",
+      "marks": 1
+     },
+     {
+      "text": "(c) en",
+      "marks": 1
+     },
+     {
+      "text": "(d) derrière",
+      "marks": 1
+     },
+     {
+      "text": "(e) derrière",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « sur » et « chez ».",
+    "Employer une préposition anglaise au lieu de la préposition française correcte.",
+    "Mettre « de » au lieu de « en » pour l’expression du temps."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q7",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Reconstitution de phrases",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 7,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "7. Trouvez la phrase et récrivez :\n(a) du / matins / le / boive / tous / lait / médecin / qu’ / exige / les / il.\n(b) Consulat / lève / au / -toi / Général / heure / pour / France / de / de / aller / bonne.\n(c) une / nous / nouvelle / devons / langue / apprendre / aidera / nous / qui.\n(d) Italie / si / serait / vacances / eu / Shiva / il / avait / en / des / parti.\n(e) j’ / achetée / la / est / peinture / ai / chère / que / très.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Le médecin exige qu’il boive du lait tous les matins.** [word order; subjunctive after « exiger que »]\n\n(b) **Lève-toi de bonne heure pour aller au Consulat Général de France.** [word order; imperative with pronominal verb]\n\n(c) **Nous devons apprendre une nouvelle langue qui nous aidera.** [word order; relative clause]\n\n(d) **Shiva serait parti en vacances en Italie s’il avait eu des vacances.** [« si » + plus-que-parfait → conditionnel passé]\n\n(e) **La peinture que j’ai achetée est très chère.** [relative clause; past participle agrees with preceding COD]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Phrase correcte.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Phrase correcte.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Phrase correcte.",
+      "marks": 1
+     },
+     {
+      "text": "(d) Phrase correcte.",
+      "marks": 1
+     },
+     {
+      "text": "(e) Phrase correcte.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas respecter l’ordre des mots imposé.",
+    "Oublier le subjonctif après « exiger que ».",
+    "Mettre le conditionnel présent au lieu du conditionnel passé dans la phrase avec « si »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Adjectifs et pronoms possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 8,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "8. Complétez les phrases avec les adjectifs ou les pronoms possessifs :\n(son, vos, sa, ma, leurs, aux siens, les miens, la tienne, la vôtre, au nôtre)\n\n(a) Vous avez déjà complété ________ travaux. Je n’ai pas encore fait ________.\n(b) Elles viennent de téléphoner à ________ amis, mais lui, il doit téléphoner ________.\n(c) J’ai perdu ________ carte de lecteur. Avez-vous ________ ?\n(d) Ils parlent à ________ proviseur. Nous n’allons pas parler ________.\n(e) Meghna sortira avec ________ famille. Sortiras-tu avec ________ ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Vous avez déjà complété **vos** travaux. Je n’ai pas encore fait **les miens**. [plural possessive; possessive pronoun]\n\n(b) Elles viennent de téléphoner à **nos** amis, mais lui, il doit téléphoner **aux siens**. [possessive adjective and pronoun]\n\n(c) J’ai perdu **ma** carte de lecteur. Avez-vous **la vôtre** ? [feminine singular]\n\n(d) Ils parlent à **leur** proviseur. Nous n’allons pas parler **au nôtre**. [their / our one]\n\n(e) Meghna sortira avec **sa** famille. Sortiras-tu avec **la tienne** ? [feminine singular; possessive pronoun]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) vos",
+      "marks": 0.5
+     },
+     {
+      "text": "(a) les miens",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) nos",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) aux siens",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) ma",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) la vôtre",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) leur",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) au nôtre",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) sa",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) la tienne",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre l’adjectif possessif et le pronom possessif.",
+    "Oublier l’accord avec le nom possédé.",
+    "Employer « votre » au lieu de « la vôtre » ou « les miens »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-negation",
+   "inSyllabus": true,
+   "topic": "La négation",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 9,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "9. Mettez au négatif :\n(a) Il a déjà envoyé les cartes d’invitations.\n(b) Tout le monde regarde la télé toute la journée.\n(c) Mon grand-père aimerait la salade verte et poulet pour le dîner.\n(d) Maman va mettre beaucoup de choses dans cette valise.\n(e) Damien téléphone souvent à sa cousine.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Il n’a **pas encore** envoyé les cartes d’invitations. [« déjà » → « pas encore »]\n\n(b) **Tout le monde ne regarde pas** la télé toute la journée. [direct negation]\n\n(c) Mon grand-père n’**aimerait pas** la salade verte et le poulet pour le dîner. [negative with conditional]\n\n(d) Maman ne va **pas** mettre beaucoup de choses dans cette valise. [negative with futur proche]\n\n(e) Damien ne téléphone **pas souvent** à sa cousine. [negative with adverb of frequency]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) pas encore",
+      "marks": 1
+     },
+     {
+      "text": "(b) ne ... pas",
+      "marks": 1
+     },
+     {
+      "text": "(c) n’ ... pas",
+      "marks": 1
+     },
+     {
+      "text": "(d) ne ... pas",
+      "marks": 1
+     },
+     {
+      "text": "(e) ne ... pas souvent",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier de remplacer « déjà » par « pas encore ».",
+    "Ne pas placer correctement « ne » et « pas » autour du verbe.",
+    "Confondre la négation simple et la négation de fréquence."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Les verbes et les temps",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 10,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "10. Mettez les verbes aux temps convenables :\n(a) M. Bennet a vu quelqu’un ________ (cachant, en se cachant, se cachant) derrière le mur.\n(b) Dès que j’________ (ai reçu, avais reçu, recevrai) la lettre, j’ai téléphoné à mes parents.\n(c) Si tu avais complété ton travail à l’heure, tu ________ (aurais pu, pourrais, pourras) envoyer le mél.\n(d) Aussitôt que papa sera rentré à la maison, il ________ (apercevra, aura aperçu, aperçoit) le grand paquet sur la table.\n(e) ________ (Vous dépêchez, Vous vous dépêchez, Dépêchez-vous), monsieur ! Sinon, vous allez rater le vol !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) M. Bennet a vu quelqu’un **se cachant** derrière le mur. [participe présent after « voir quelqu’un »]\n\n(b) Dès que j’**ai reçu** la lettre, j’ai téléphoné à mes parents. [action completed before the next action]\n\n(c) Si tu avais complété ton travail à l’heure, tu **aurais pu** envoyer le mél. [« si » + plus-que-parfait → conditionnel passé]\n\n(d) Aussitôt que papa sera rentré à la maison, il **apercevra** le grand paquet sur la table. [future simple after future perfect]\n\n(e) **Dépêchez-vous**, monsieur ! Sinon, vous allez rater le vol ! [imperative form]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) se cachant",
+      "marks": 1
+     },
+     {
+      "text": "(b) ai reçu",
+      "marks": 1
+     },
+     {
+      "text": "(c) aurais pu",
+      "marks": 1
+     },
+     {
+      "text": "(d) apercevra",
+      "marks": 1
+     },
+     {
+      "text": "(e) Dépêchez-vous",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le mauvais temps après « si ».",
+    "Choisir « aura aperçu » au lieu de « apercevra ».",
+    "Oublier l’impératif pronominal « Dépêchez-vous »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q11",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Le discours direct et indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 11,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "11. Changez au discours directe ou indirect selon le cas :\n(a) Je demande : « Papa, pensez-vous qu’il va pleuvoir ce matin ? »\n(b) Zoé demande au professeur si elle peut entrer dans la classe.\n(c) Le PDG dit : « Montrez-moi votre CV, M. Gupta ! »\n(d) Arvind dit à son frère d’acheter de bons souvenirs de Paris.\n(e) Mme Julienne demande à sa sœur : « Que feras-tu en Inde ? »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Je demande à papa s’**il pense qu’il va pleuvoir ce matin**. [question indirecte avec « si »]\n\n(b) Zoé demande au professeur : **« Puis-je entrer dans la classe ? »** [question directe]\n\n(c) Le PDG dit à M. Gupta **de lui montrer son CV**. [impératif au discours indirect]\n\n(d) Arvind dit à son frère : **« Achète de bons souvenirs de Paris. »** [impératif au discours direct]\n\n(e) Mme Julienne demande à sa sœur **ce qu’elle fera en Inde**. [question indirecte avec futur]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) s’il pense qu’il va pleuvoir ce matin",
+      "marks": 1
+     },
+     {
+      "text": "(b) Puis-je entrer dans la classe ?",
+      "marks": 1
+     },
+     {
+      "text": "(c) de lui montrer son CV",
+      "marks": 1
+     },
+     {
+      "text": "(d) Achète de bons souvenirs de Paris.",
+      "marks": 1
+     },
+     {
+      "text": "(e) ce qu’elle fera en Inde",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le mot de liaison « si » ou « ce que » dans le discours indirect.",
+    "Ne pas changer correctement les pronoms personnels.",
+    "Conserver le mode direct au lieu du mode indirect."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q12",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Le subjonctif",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 12,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "12. Mettez les verbes au subjonctif :\n(a) La mère de Katie veut qu’elle ________ (être) gentille avec son petit frère.\n(b) Le professeur est heureux que Jean-Pierre ________ (pouvoir) parler japonais si bien.\n(c) Mme la Directrice exige que tout le monde ________ (écrire) soigneusement pendant les examens.\n(d) Il est nécessaire que vous ________ (remplir) les formulaires tout de suite.\n(e) Pour être en bonne santé, il est important que je ________ (prendre) mon dîner à l’heure.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) La mère de Katie veut qu’elle **soit** gentille avec son petit frère. [« vouloir que » + subjonctif]\n\n(b) Le professeur est heureux que Jean-Pierre **puisse** parler japonais si bien. [émotion + que]\n\n(c) Mme la Directrice exige que tout le monde **écrive** soigneusement pendant les examens. [« exiger que » + subjonctif]\n\n(d) Il est nécessaire que vous **remplissiez** les formulaires tout de suite. [nécessité + subjonctif]\n\n(e) Pour être en bonne santé, il est important que je **prenne** mon dîner à l’heure. [« il est important que » + subjonctif]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) soit",
+      "marks": 1
+     },
+     {
+      "text": "(b) puisse",
+      "marks": 1
+     },
+     {
+      "text": "(c) écrive",
+      "marks": 1
+     },
+     {
+      "text": "(d) remplissiez",
+      "marks": 1
+     },
+     {
+      "text": "(e) prenne",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif.",
+    "Oublier l’accord correct avec « vous ».",
+    "Confondre les terminaisons du subjonctif présent."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q13",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Questions de civilisation : diversité, Internet, jeunes, environnement et sport",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 13,
+    "section": "Section D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "13. Répondez à cinq des questions suivantes :\n(a) Pourquoi la date, 21 mai, est-elle importante ?\n(b) Est-ce que Internet est important dans votre vie ? Pourquoi ?\n(c) Naomi habite en France. Elle téléphone à son amie, Simran à Delhi. Aux quelles problèmes peut-elle faire face ? Nommez-en deux.\n(d) Comment est la vie des jeunes en France ?\n(e) Comment pouvons-nous protéger notre planète ?\n(f) Quels sports faites-vous pour rester en forme ? Nommez-en deux.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Le 21 mai est important parce que c’est la Journée mondiale de la diversité culturelle pour le dialogue et le développement. (L10)\n\n(b) Oui, Internet est important dans ma vie parce qu’il me permet de chercher des informations, de communiquer avec mes amis et de me divertir. (L5)\n\n(c) Elle peut faire face au décalage horaire et aux frais élevés des appels téléphoniques. (L5)\n\n(d) La vie des jeunes en France est libre et dynamique. Ils aiment étudier, sortir avec leurs amis et faire du sport. (L2)\n\n(e) Nous pouvons protéger notre planète en recyclant, en économisant l’eau et l’électricité et en plantant des arbres. (L8)\n\n(f) Je fais du jogging et du football pour rester en forme. (L7)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Réponse correcte à une question choisie parmi les six.",
+      "marks": 2
+     },
+     {
+      "text": "Réponse correcte à une question choisie parmi les six.",
+      "marks": 2
+     },
+     {
+      "text": "Réponse correcte à une question choisie parmi les six.",
+      "marks": 2
+     },
+     {
+      "text": "Réponse correcte à une question choisie parmi les six.",
+      "marks": 2
+     },
+     {
+      "text": "Réponse correcte à une question choisie parmi les six.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre sans phrase complète.",
+    "Oublier de donner exactement deux exemples quand cela est demandé.",
+    "Confondre les thèmes de plusieurs leçons."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q14",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Associations lexicales",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 14,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "14. Reliez les colonnes A et B et récrivez :\n\nColonne A\n(a) respecter\n(b) ouvrir\n(c) donner\n(d) gagner\n(e) arroser\n(f) attraper\n\nColonne B\n(i) de l’argent\n(ii) la différence\n(iii) le jardin\n(iv) un rhume\n(v) le site\n(vi) un coup de fil",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) respecter — la différence\n(b) ouvrir — le site\n(c) donner — un coup de fil\n(d) gagner — de l’argent\n(e) arroser — le jardin\n(f) attraper — un rhume",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) respecter — la différence",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) ouvrir — le site",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) donner — un coup de fil",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) gagner — de l’argent",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) arroser — le jardin",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) attraper — un rhume",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre les collocations habituelles.",
+    "Mettre une préposition inutile.",
+    "Associer les mots au hasard sans respecter le sens."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q15",
+   "subjectId": "french",
+   "chapterId": "fr-l8",
+   "inSyllabus": true,
+   "topic": "Compléter des phrases de vocabulaire",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 15,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "15. Complétez ces phrases avec la bonne réponse :\n(a) Il faut lutter contre les ________.\n(b) Votre ________ ne marche pas. Vous avez un problème de connexion.\n(c) En France, le ________ représente le pays tout entier.\n(d) Bengaluru est la ville de la ________.\n(e) Il faut réduire le ________ de la terre.\n(f) On peut acheter les médicaments chez le ________.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Il faut lutter contre les **maladies**.\n(b) Votre **ordinateur** ne marche pas. Vous avez un problème de connexion.\n(c) En France, le **drapeau** représente le pays tout entier.\n(d) Bengaluru est la ville de la **technologie**.\n(e) Il faut réduire le **réchauffement** de la terre.\n(f) On peut acheter les médicaments chez le **pharmacien**.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) maladies",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) ordinateur",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) drapeau",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) technologie",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) réchauffement",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) pharmacien",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir un mot proche mais incorrect, par exemple « pharmacie » au lieu de « pharmacien ».",
+    "Oublier l’article ou le genre du mot attendu.",
+    "Confondre « réchauffement » et « pollution »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2017-q16",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Vrai/Faux sur la santé, le civisme et la diversité",
+   "source": {
+    "kind": "pyq",
+    "year": 2017,
+    "number": 16,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "16. Dites « Vrai » ou « Faux » :\n(a) Henri boit beaucoup d’eau en été. Il est sage.\n(b) M. Gupta ne s’arrête jamais at feu rouge et il conduit très vite. Il est un mauvais citoyen.\n(c) Connaître une autre culture nous enrichit.\n(d) Klaxonner devant l’hôpital est très bon pour les malades.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Vrai** — il boit beaucoup d’eau en été. (L7)\n(b) **Vrai** — il ne s’arrête jamais au feu rouge. (L10)\n(c) **Vrai** — connaître une autre culture nous enrichit. (L10)\n(d) **Faux** — klaxonner devant l’hôpital gêne les malades. (L7)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Vrai.",
+      "marks": 1
+     },
+     {
+      "text": "(b) Vrai.",
+      "marks": 1
+     },
+     {
+      "text": "(c) Vrai.",
+      "marks": 1
+     },
+     {
+      "text": "(d) Faux.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre sans tenir compte du sens moral de la phrase.",
+    "Confondre « Vrai » et « Faux » sur des phrases de civisme.",
+    "Ne pas lire la phrase entière avant de répondre."
+   ],
+   "alternative": null
+  }
+ ]
+}

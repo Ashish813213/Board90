@@ -1,0 +1,1744 @@
+{
+ "subjectId": "science",
+ "year": 2027,
+ "title": "CBSE Sample Paper 2026-27 (official answers)",
+ "statedQuestionCount": 39,
+ "statedMaxMarks": 80,
+ "kind": "sqp",
+ "session": "2026-27",
+ "officialScheme": "MS_sample_2026_27.pdf",
+ "questions": [
+  {
+   "id": "science-sqp2026_27-q1",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Photosynthesis and redox changes",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 1,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "During photosynthesis, what happens to carbon dioxide and water as glucose is formed?",
+   "options": [
+    "Carbon dioxide gains hydrogen, while water loses electrons.",
+    "Carbon dioxide loses oxygen, while water gains oxygen.",
+    "Carbon dioxide is oxidised, while water is reduced.",
+    "Both carbon dioxide and water undergo reduction."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Carbon dioxide gains hydrogen, while water loses electrons.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: A",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q2",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Experiment to show sunlight is necessary for photosynthesis",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 2,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lime water turns cloudy in the presence of a gas, which is a by-product of respiration. Shown below are four setups kept in sunlight for 24 hours. In which setup is lime water expected to be the cloudiest?\n\nFor visually impaired students: Which of the following statement is incorrect concerning the experiment to show that sunlight is necessary for photosynthesis?",
+   "options": [
+    "P",
+    "Q",
+    "R",
+    "S"
+   ],
+   "correctOption": 2,
+   "figure": "Four bell-jar setups labeled P, Q, R and S. The setup with a plant under a bell jar covered with black paint and a dish of limewater is labeled R; the others vary by presence/absence of plant and light.",
+   "modelAnswer": "The lime water will be cloudiest in setup R because the plant respires and releases carbon dioxide, and the coated jar prevents photosynthesis from using it up. In the visually impaired version, the incorrect statement is: the leaf kept in darkness will show the presence of starch.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: R",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing the setup with the plant exposed to sunlight, forgetting that photosynthesis uses up carbon dioxide.",
+    "Confusing respiration with photosynthesis.",
+    "For the text version, selecting the statement that a leaf kept in darkness will show starch, which is false."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q3",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Tubular reabsorption in kidneys",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 3,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "During urine formation, tubular reabsorption and secretion take place in the kidneys. Which of the following sets correctly indicates both the substances that are reabsorbed in the kidneys?",
+   "options": [
+    "Glucose and salts",
+    "Glucose and starch",
+    "Glycogen and salts",
+    "Glycogen and starch"
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Glucose and salts are reabsorbed in the kidneys.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: Glucose and salts",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing starch or glycogen, which are not normally filtered/reabsorbed as stated in this context.",
+    "Thinking all substances are excreted in urine."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q4",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Pollination and seed formation",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 4,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "In a controlled experiment, the anthers of a mustard plant's flowers were carefully removed in the bud stage before they matured. The bud was covered with a paper bag. What will be the most likely result for these flowers?",
+   "options": [
+    "They will still produce seeds and fruit through self-pollination.",
+    "They will attract more insects and produce larger flowers but no fruit.",
+    "They will not produce any seeds or fruits.",
+    "They will produce seeds and fruits that are genetically identical to the parent."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "They will not produce any seeds or fruits because the male gametes are prevented from reaching the stigma, so fertilisation cannot occur.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: They will not produce any seeds or fruits.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming self-pollination can still occur after anther removal.",
+    "Confusing fruit development with vegetative growth."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q5",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Contraception: vasectomy and tubectomy",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 5,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The Vas deferens and the Oviduct are both targets for surgical contraception (Vasectomy and Tubectomy respectively). Analysing the process of reproduction, what common biological event is prevented by blocking both these structures?",
+   "options": [
+    "The production of gametes (sperm and egg).",
+    "The implantation of the fertilized egg into the uterine wall.",
+    "The successful meeting and fusion of the male and the female gametes.",
+    "The release of hormones - testosterone and estrogen."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Blocking the vas deferens and oviduct prevents the sperm and egg from meeting and fusing, so fertilisation cannot take place.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: The successful meeting and fusion of the male and the female gametes.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing implantation, which happens after fertilisation.",
+    "Thinking gamete production stops."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q6",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Chromosome number in gametes and adult plant",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 6,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "The male gamete of an apple plant has seventeen chromosomes. What is the number of chromosomes in the female gamete and in the cells of the adult plant respectively?",
+   "options": [
+    "17,17",
+    "17,34",
+    "34,34",
+    "34,51"
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "If the male gamete has 17 chromosomes, the female gamete also has 17 chromosomes, and the adult plant cells have 34 chromosomes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: 17, 34",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Taking gametes and adult body cells to have the same chromosome number.",
+    "Forgetting that gametes are haploid and somatic cells are diploid."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q7",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Food chain and trophic level",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 7,
+    "section": "A"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A fish living in a pond ecosystem feeds on small aquatic insects (larvae). These insect larvae, in turn, feed on green algae and small photosynthetic bacteria. In this specific food chain, what is the trophic level classification of fish?",
+   "options": [
+    "Producer",
+    "Primary Consumer",
+    "Secondary Consumer",
+    "Tertiary Consumer"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The fish eats larvae, which are primary consumers, so the fish is a secondary consumer.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: Secondary Consumer",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Calling the fish a primary consumer because it eats animals.",
+    "Ignoring the trophic level of the larvae."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q8",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Breathing in aquatic organisms",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 8,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): The rate of breathing in aquatic organisms is much lower than in the terrestrial organisms.\nReason (R): The amount of oxygen dissolved in water is less as compared to the amount of oxygen in air.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, and R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Assertion is false because aquatic organisms generally breathe faster to obtain sufficient oxygen from water. The reason is true because water contains less dissolved oxygen than air.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: A is false but R is true.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming aquatic organisms breathe more slowly because they live in water.",
+    "Not linking low dissolved oxygen to faster breathing."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q9",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Energy flow in ecosystem",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 9,
+    "section": "A"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): In an ecosystem, 1% of energy is available for transfer from one trophic level to the next.\nReason (R): An average of 10% of the food eaten by organisms is available for flow in the form of chemical energy.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, and R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "The assertion is false because about 10% of energy is transferred from one trophic level to the next, not 1%. The reason is also false as stated.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: A is false but R is true.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Memorising 1% instead of 10%.",
+    "Mixing up food eaten with energy transferred."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q10",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Role of bile and intestinal length",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 10,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A. Due to narrowing of the bile duct, the bile secretion from the liver to the small intestine was obstructed. How will the process of digestion be affected?\nB. How does the length of the intestine depend on the nature of food habit in different animals?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. Bile juice from the liver makes the food alkaline for the pancreatic enzymes to act. In addition, bile salts break down fats into smaller globules, increasing the efficiency of enzyme action. If the bile duct is obstructed, it can lead to improper digestion of fats.\n\nB. Herbivores eating grass need a longer small intestine to allow cellulose to be digested. Meat is easier to digest, hence carnivores like tigers have a shorter small intestine.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Bile makes food alkaline for pancreatic enzymes and emulsifies fats; obstruction causes poor fat digestion.",
+      "marks": 1
+     },
+     {
+      "text": "Herbivores have a longer small intestine; carnivores have a shorter small intestine.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that bile digests fats directly.",
+    "Reversing the length relation for herbivores and carnivores."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q11",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Involuntary actions and touch response in sensitive plant",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 11,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Students to attempt either option A or B.\nA. Which parts of the brain perform certain actions for which we do not have any thinking control? What are such actions called, give two examples.\nOR\nB. How is the information of touch in the ‘sensitive plant' controlled and coordinated?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. The actions on which we do not have any thinking control are controlled by the mid-brain and hind-brain. These are called involuntary actions. Examples (any two): blood pressure, salivation and vomiting.\n\nOR\n\nB. The information of touch is communicated by electrical-chemical means from cell to cell. Plant cells change shape by changing the amount of water in them, resulting in swelling or shrinking, thus changing shapes and causing movement.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Involuntary actions are controlled by the mid-brain and hind-brain.",
+      "marks": 1
+     },
+     {
+      "text": "Any two examples such as blood pressure, salivation or vomiting, OR explanation of electrical-chemical signalling and change in cell shape due to water movement in sensitive plant.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying the cerebrum controls involuntary actions.",
+    "Calling the response in sensitive plant a nervous reflex."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q12",
+   "subjectId": "science",
+   "chapterId": "s-repro",
+   "inSyllabus": true,
+   "topic": "Changes in uterus after implantation",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 12,
+    "section": "A"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "What changes are observed in the uterus subsequent to implantation of the young embryo in a human female?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "The uterine lining thickens and becomes richly supplied with blood vessels to nourish the embryo. A placental connection is developed between the uterus and embryo.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Uterine lining thickens and becomes richly supplied with blood vessels.",
+      "marks": 1
+     },
+     {
+      "text": "Placental connection develops between uterus and embryo.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mentioning menstruation after implantation.",
+    "Writing that the embryo is nourished directly by the mother’s blood without placental connection."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q13",
+   "subjectId": "science",
+   "chapterId": "s-control",
+   "inSyllabus": true,
+   "topic": "Muscle movement and response to nerve impulses",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 13,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "How do muscles move at the cellular level and respond when processed messages are received from the brain?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "When a nerve impulse reaches the muscle, the muscle cells move by changing their shape so that they shorten. Muscle cells have special proteins that change both their shape and their arrangement in the cell in response to nervous electrical impulses. When this happens, new arrangements of these proteins give the muscle cells a shorter form.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Nerve impulse reaches the muscle and causes it to shorten/change shape.",
+      "marks": 1
+     },
+     {
+      "text": "Special proteins in muscle cells change shape and arrangement in response to impulses.",
+      "marks": 1
+     },
+     {
+      "text": "These new arrangements make the muscle cell shorter, producing movement.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying muscles move because cells grow longer.",
+    "Omitting the role of contractile proteins."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q14",
+   "subjectId": "science",
+   "chapterId": "s-env",
+   "inSyllabus": true,
+   "topic": "Food chain, energy pyramid and biomagnification",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 14,
+    "section": "A"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Study the food chain given below:\n\n$\\text{Phytoplankton} \\rightarrow \\text{zooplankton} \\rightarrow \\text{small fishes} \\rightarrow \\text{large fish}$\n\nA. In the given food chain, the amount of energy available at the fourth trophic level is $10\\,\\text{kJ}$, what will be the energy available at the producer level?\nB. Is it possible to have three more trophic levels in the above food chain? Justify.\nC. Which of these trophic levels will have the maximum amount of pesticide, if it had washed down in the water body from agricultural fields. Why?",
+   "options": null,
+   "correctOption": null,
+   "figure": "Food chain: phytoplankton (producer) → zooplankton → small fishes → large fish. Four trophic levels are shown.",
+   "modelAnswer": "A. By the 10% law, energy decreases by a factor of 10 at each trophic level. If the fourth trophic level has $10\\,\\text{kJ}$, then the producer level has $10000\\,\\text{kJ}$.\n\nB. No. The loss of energy at each step is so much that very little usable energy will be left, so three more trophic levels are not possible.\n\nC. Large fish will have the maximum amount of pesticide due to biological magnification.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Producer level energy = $10000\\,\\text{kJ}$.",
+      "marks": 1
+     },
+     {
+      "text": "No, because too much energy is lost at each transfer.",
+      "marks": 1
+     },
+     {
+      "text": "Large fish have maximum pesticide due to biomagnification.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Applying 1% instead of 10% energy transfer.",
+    "Thinking producers have the least energy.",
+    "Confusing food chain extension with increase in energy."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q15",
+   "subjectId": "science",
+   "chapterId": "s-hered",
+   "inSyllabus": true,
+   "topic": "Monohybrid and dihybrid crosses in pea plants",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 15,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "In order to study patterns of inheritance, Neha had performed typical Mendelian experiments with pea plants in the field. In experiment one, she crossed a pea plant having white flowers ($vv$) with another pea plant bearing violet flowers ($VV$). In another experiment, in addition to the colour of the flower she also focussed on the height of the pea plant. This time she crossed a pea plant having violet flowers and tall height ($VVTT$) with another pea plant having white flowers and short height ($vvtt$).\n\nWhat percentage is expected for the following traits as a result of these experiments? Give a reason.\nA. Violet flowers in F1 and F2 generation in experiment one?\nB. Tall height plants with white flowers in F2 generation in experiment two?\nAttempt either sub-part C or D.\nC. Percentage of medium height plants with light violet flowers in F1 and F2 generations in experiment two? Give a reason.\nOR\nD. Percentage of short height plants with white flowers in F1 and F2 generations in experiment two?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. In experiment one, all F1 plants will be violet because violet is dominant over white. In F2, violet flowers will appear in 75% of plants (1/4 VV and 2/4 Vv).\n\nB. In the dihybrid cross, tall white plants in F2 will be $3/16$ or $18.75\\%$.\n\nC. No plants with medium height and light violet flowers will be produced in F1 or F2, so the percentage is 0. In pea plants, no half-way characteristics are produced because even a single dominant allele produces the dominant trait.\n\nOR\n\nD. In F1, no short white plants will be produced. In F2, $1/16$ or $6.25\\%$ plants will be short with white flowers ($vvtt$), since both traits are recessive.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "F1 violet = 100% and F2 violet = 75% with reason that violet is dominant.",
+      "marks": 1
+     },
+     {
+      "text": "Tall white in F2 = $3/16$ or $18.75\\%$.",
+      "marks": 1
+     },
+     {
+      "text": "No medium height/light violet plants in F1 or F2; reason: no blending of traits.",
+      "marks": 1
+     },
+     {
+      "text": "OR short white plants: F1 = 0%, F2 = $1/16$ or $6.25\\%$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Treating dominance as blending.",
+    "Writing the F2 percentages as 50% for monohybrid traits.",
+    "Forgetting to distinguish F1 and F2."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q16",
+   "subjectId": "science",
+   "chapterId": "s-life",
+   "inSyllabus": true,
+   "topic": "Heart structure and respiration",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 16,
+    "section": "A"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Attempt either option A or B.\n\nA. Observe the structure of hearts A, B and C shown above and answer the following questions:\nI. Which of the hearts depicted above is present in both birds and Mammals and how are they able to maintain their body temperature? Give reason for your answer.\nII. Which of the hearts depicted above is present in fishes, how does circulation of blood take place in them?\nOR\nB.\nI. Observe both the diagrams A and B. Which diagram indicates inhalation? Describe how it occurs.\nII. If diffusion were to move oxygen in our body, it is estimated that it would take 3 years for a molecule of oxygen to get to our toes from our lungs. Then, how is oxygen delivered to all parts of our body?",
+   "options": null,
+   "correctOption": null,
+   "figure": "Three heart diagrams are shown. A is a two-chambered heart, B is a three-chambered heart, and C is a four-chambered heart. In the respiration sub-part, diagram A shows ribs moving outward/up and diaphragm flattening (inhalation), while B shows exhalation.",
+   "modelAnswer": "A. C is the four-chambered heart found in birds and mammals. The separation of the right and left sides prevents mixing of oxygenated and deoxygenated blood, allowing an efficient supply of oxygen. This supports a high metabolic rate and helps maintain body temperature.\n\nII. A is the two-chambered heart found in fishes. Blood is pumped to the gills, gets oxygenated there, and then passes directly to the rest of the body. Thus, blood passes through the heart only once in one complete circulation.\n\nOR\n\nB. A depicts inhalation. During inhalation, ribs get lifted, the diaphragm flattens, the chest cavity becomes larger, and air is sucked in. The exchange of gases takes place on the surface provided by the alveoli, whose walls have an extensive network of blood vessels, so the lungs maximize the area for gaseous exchange.\n\nII. In human beings, haemoglobin in red blood corpuscles has a very high affinity for oxygen. This oxygen-rich blood is pumped by the heart to the rest of the body.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "C is the four-chambered heart found in birds and mammals; the separation of the right and left sides prevents mixing of oxygenated and deoxygenated blood, allowing an efficient supply of oxygen.",
+      "marks": 3
+     },
+     {
+      "text": "This supports a high metabolic rate and helps maintain body temperature.",
+      "marks": 1
+     },
+     {
+      "text": "A is the two-chambered heart found in fishes; blood is pumped to the gills, gets oxygenated there, and then passes directly to the rest of the body, so blood passes through the heart only once in one complete circulation.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up the heart types of fishes and mammals.",
+    "Saying birds and mammals have three-chambered hearts.",
+    "For inhalation, writing that the diaphragm moves up instead of down/flat."
+   ],
+   "alternative": {
+    "stem": "B.\nI. Observe both the diagrams A and B. Which diagram indicates inhalation? Describe how it occurs.\nII. If diffusion were to move oxygen in our body, it is estimated that it would take 3 years for a molecule of oxygen to get to our toes from our lungs. Then, how is oxygen delivered to all parts of our body?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "A depicts inhalation. During inhalation, ribs get lifted, the diaphragm flattens, the chest cavity becomes larger, and air is sucked in. The exchange of gases can take place on the surface provided by the alveoli. Their walls are supplied with an extensive network of blood vessels, so lungs maximise the area for gaseous exchange. In human beings, haemoglobin in red blood corpuscles has a very high affinity for oxygen. This oxygen-rich blood is then pumped by the heart to the rest of the body.",
+    "markingPoints": [
+     {
+      "text": "A shows inhalation and the correct mechanism.",
+      "marks": 2
+     },
+     {
+      "text": "Alveoli provide a large surface area and rich blood supply for gas exchange.",
+      "marks": 1
+     },
+     {
+      "text": "Haemoglobin carries oxygen in RBCs; heart pumps oxygenated blood to all parts.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2026_27-q17",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Change in colour of chameleon",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 17,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Chameleons contain crystals that reflect light and produce colour. Adjusting the spacing between these crystals, they can alter the wavelengths of light reflected, thus changing their skin colour. Based on the above information, we can infer that the change in colour by chameleons is a:",
+   "options": [
+    "chemical change because change in colour takes place.",
+    "chemical change because wavelength of reflected light changes.",
+    "physical change because the space between crystals is adjusted.",
+    "physical change because light is reflected by crystals."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "The change is a physical change because only the spacing between crystals changes; no new substance is formed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: physical change because the space between crystals is adjusted.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming any colour change is chemical.",
+    "Thinking reflection itself implies chemical change."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q18",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Chlor-alkali process products and uses",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 18,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Rishita summarizes the chlor-alkali process in the following table. Identify the options that are correctly matched.\n\nI. Hydrogen — At cathode — Used as a fuel\nII. Chlorine — At anode — Used to make margarines\nIII. Sodium Hydroxide — Near cathode — To make soap\nIV. Sodium Hydroxide — Near anode — To make bleaching powder",
+   "options": [
+    "I, II and III",
+    "I and III",
+    "II and IV",
+    "I, II, III and IV"
+   ],
+   "correctOption": 1,
+   "figure": "A table of four option rows describing products of the chlor-alkali process, their formation sites and uses.",
+   "modelAnswer": "I and III are correct. Hydrogen is formed at the cathode and is used as a fuel. Sodium hydroxide is formed near the cathode and is used to make soap. II and IV are incorrect.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: I and III",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking chlorine is used to make margarine; hydrogenated vegetable oils are made using hydrogen, not chlorine.",
+    "Placing sodium hydroxide near the anode instead of near the cathode."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q19",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Soap and detergent in hard water",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 19,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Manjeet wants to wash clothes, but the water available is hard. He compares the action of soap and detergent in hard water, to decide which one to use for washing his clothes. He observes:\n• Soap forms scum in hard water.\n• Detergent produces lather easily in hard water.\nWhich of the following inferences is correct?",
+   "options": [
+    "$Ca^{2+}$ and $Mg^{2+}$ ions react with soap, forming insoluble compounds, whereas detergents do not form such insoluble salts.",
+    "Soap is acidic, and detergents are basic.",
+    "Soap react with $Na^+$ ions in hard water to form scum while detergents do not react with $Na^+$ ions.",
+    "Detergents form lather easily because they are ionic compounds and react with $Ca^{2+}$ and $Mg^{2+}$ ions while soaps do not react with hard water."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "$Ca^{2+}$ and $Mg^{2+}$ ions react with soap, forming insoluble compounds, whereas detergents do not form such insoluble salts.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: $Ca^{2+}$ and $Mg^{2+}$ ions react with soap, forming insoluble compounds, whereas detergents do not form such insoluble salts.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking soap reacts with sodium ions in hard water.",
+    "Believing detergents are ineffective in hard water."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q20",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Water of crystallisation",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 20,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Which of the following salts contain water of crystallisation: (i) Plaster of Paris, (ii) Washing soda, (iii) Baking soda and (iv) Gypsum.",
+   "options": [
+    "(i), (ii) and (iii)",
+    "(i), (iii) and (iv)",
+    "(ii), (iii) and (iv)",
+    "(i), (ii) and (iv)"
+   ],
+   "correctOption": 3,
+   "figure": null,
+   "modelAnswer": "Plaster of Paris, washing soda and gypsum contain water of crystallisation.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: (i), (ii) and (iv)",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Including baking soda, which does not contain water of crystallisation.",
+    "Confusing plaster of Paris with gypsum."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q21",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Isomers and structural formula",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 21,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Which of the following pair of compounds are isomers?\n\nFor visually impaired students: The unsaturated hydrocarbon with three carbon atoms is:",
+   "options": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "correctOption": 0,
+   "figure": "Four pairs of hydrocarbon structures are shown. Option A shows butane and methylpropane (same molecular formula, different structural arrangement). Option B shows a pair with different carbon counts. Option C shows an alkane and an alkene of different formulas. Option D shows identical or non-isomeric structures.",
+   "modelAnswer": "The pair in option A are isomers because they have the same molecular formula but different structural formulae. For the visually impaired version, the unsaturated hydrocarbon with three carbon atoms is propene.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: A",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing compounds with different molecular formulae.",
+    "Not recognising chain isomerism."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q22",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Food additives and antioxidants",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 22,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A food label is given below. E304 and E307b are added to the flavoured biscuits. Which of the following is added to food packets for the same reason?",
+   "options": [
+    "salt",
+    "vinegar",
+    "nitrogen",
+    "vanilla"
+   ],
+   "correctOption": 2,
+   "figure": "A biscuit packet label showing antioxidants E304 and E307b among ingredients.",
+   "modelAnswer": "Nitrogen is added to food packets for the same reason, because it acts as an antioxidant and helps prevent oxidation of food.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: nitrogen",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Selecting salt because it is commonly added to food.",
+    "Confusing antioxidant with preservative or flavouring."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q23",
+   "subjectId": "science",
+   "chapterId": "s-metal",
+   "inSyllabus": true,
+   "topic": "Corrosion resistance of aluminium",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 23,
+    "section": "B"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Electrical wires made of aluminum",
+   "options": [
+    "corrode easily as aluminium is a very reactive metal.",
+    "corrode easily because porous flaky aluminium oxide is formed.",
+    "do not corrode easily as aluminium oxide forms a protective layer.",
+    "do not corrode easily as aluminium is less reactive than metals like sodium, magnesium and zinc."
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Aluminium does not corrode easily because a thin protective layer of aluminium oxide forms on its surface.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: do not corrode easily as aluminium oxide forms a protective layer.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking aluminium does not react at all.",
+    "Saying it is less reactive than zinc and magnesium in general."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q24",
+   "subjectId": "science",
+   "chapterId": "s-acid",
+   "inSyllabus": true,
+   "topic": "Olfactory indicator",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 24,
+    "section": "B"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): Onion extract loses its smell, when it is added to baking soda solution whereas it retains its smell when added to lemon juice.\nReason (R): Onion acts as an olfactory indicator.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, and R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Both statements are true, but the reason only states the property of onion as an olfactory indicator; it does not by itself explain the change in smell in basic and acidic solutions.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: Both A and R are true, and R is not the correct explanation of A.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Assuming every true statement is automatically the explanation.",
+    "Confusing smell change with colour change indicators."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q25",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Catenation in carbon vs silicon",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 25,
+    "section": "B"
+   },
+   "type": "vsa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Carbon forms millions of compounds whereas silicon, which is just below it in the Periodic Table, forms a few compounds. Explain the reason for the difference in their ability to form compounds.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "Carbon forms millions of compounds because it has a small atomic size, so it forms strong and stable C–C bonds and shows extensive catenation. Silicon is larger in size, so it forms weaker Si–Si bonds and cannot show catenation to the same extent, so it forms fewer compounds.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Carbon has small atomic size and strong C–C bonds, so extensive catenation occurs.",
+      "marks": 1
+     },
+     {
+      "text": "Silicon forms weaker Si–Si bonds, so fewer compounds are formed.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing that carbon and silicon have the same bonding strength.",
+    "Using electronegativity instead of catenation as the main explanation."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q26",
+   "subjectId": "science",
+   "chapterId": "s-carbon",
+   "inSyllabus": true,
+   "topic": "Ethanol, esterification and dehydration/hydrogenation",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 26,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Attempt either option A or B.\nA. An organic compound “X” with formula $C_2H_6O$ is used to blend with petrol in order to reduce the dependence on fossil fuels and lower down the harmful emissions from the cars. It is also used as a solvent in medicines such as tincture iodine, cough syrups and many tonics.\n(i) Draw the electron dot structure of “X”.\n(ii) Write the name and formula of the next homologue of “X”.\n(iii) Write the reaction of “X” with acetic acid to form a sweet smelling substance.\nOR\nB. Ramya performs an experiment in the following two steps:\nStep 1: Heats ethanol with conc. $H_2SO_4$ at $170^\\circ C$ to get product A.\nStep 2: Passes hydrogen gas over product A, using Ni as a catalyst and gets product B.\n(i) Name the products A and B.\n(ii) Write the reactions involved in both the steps.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. The compound X is ethanol. Its electron dot structure shows $C_2H_5$ linked to $OH$, with shared electron pairs between atoms. The next homologue is propanol, $C_3H_7OH$.\n\nThe reaction with acetic acid is:\n$$C_2H_5OH + CH_3COOH \\xrightarrow[ ]{conc.\\ H_2SO_4} CH_3COOC_2H_5 + H_2O$$\n\nOR\n\nB. Product A is ethene and product B is ethane.\nThe reactions are:\n$$CH_3CH_2OH \\xrightarrow[170^\\circ C]{conc.\\ H_2SO_4} CH_2=CH_2 + H_2O$$\n$$CH_2=CH_2 + H_2 \\xrightarrow{Ni} CH_3CH_3$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identify X as ethanol / draw correct electron-dot representation.",
+      "marks": 1
+     },
+     {
+      "text": "Next homologue: propanol, $C_3H_7OH$.",
+      "marks": 1
+     },
+     {
+      "text": "Correct esterification reaction with acetic acid to form ethyl ethanoate.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing methanol as the next homologue.",
+    "Forgetting the concentrated $H_2SO_4$ catalyst in esterification.",
+    "Naming product A as ethane instead of ethene."
+   ],
+   "alternative": {
+    "stem": "B. Ramya performs an experiment in the following two steps:\nStep 1: Heats ethanol with conc. $H_2SO_4$ at $170^\\circ C$ to get product A.\nStep 2: Passes hydrogen gas over product A, using Ni as a catalyst and gets product B.\n(i) Name the products A and B.\n(ii) Write the reactions involved in both the steps.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Product A is ethene and product B is ethane.\n$$CH_3CH_2OH \\xrightarrow[170^\\circ C]{conc.\\ H_2SO_4} CH_2=CH_2 + H_2O$$\n$$CH_2=CH_2 + H_2 \\xrightarrow{Ni} CH_3CH_3$$",
+    "markingPoints": [
+     {
+      "text": "Product A = ethene; product B = ethane.",
+      "marks": 1
+     },
+     {
+      "text": "Correct dehydration reaction of ethanol.",
+      "marks": 1
+     },
+     {
+      "text": "Correct hydrogenation of ethene to ethane.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2026_27-q27",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Reasons: conductivity, limewater, rusting",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 27,
+    "section": "B"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Give reason for the following:\nA. A solution of sports electrolyte drink conducts electricity, but coconut oil does not.\nB. Milkiness disappears when excess of carbon dioxide is passed through lime water.\nC. An iron bridge near the sea rusts much faster than an iron bridge located in a dry hilly region.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A sports drink contains ions (electrolytes) which help conduct electricity. Coconut oil does not contain ions so it cannot conduct electricity.\n\nLime water turns milky due to the formation of insoluble calcium carbonate ($CaCO_3$). When excess $CO_2$ is passed, calcium carbonate reacts further to form soluble calcium hydrogen carbonate, causing the milkiness to disappear.\n\nAir near the sea contains high moisture (humidity), which speeds up rusting. In a dry hilly region, moisture is low, so rusting occurs much more slowly.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Sports drink contains ions; coconut oil lacks ions, so no conduction.",
+      "marks": 1
+     },
+     {
+      "text": "Milkiness disappears due to formation of soluble calcium hydrogen carbonate on passing excess $CO_2$.",
+      "marks": 1
+     },
+     {
+      "text": "Sea air has more moisture/humidity, so rusting is faster.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying coconut oil conducts because it is a liquid.",
+    "Writing that excess $CO_2$ forms more $CaCO_3$ instead of soluble bicarbonate.",
+    "Ignoring the role of moisture in rusting."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q28",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Thermal conductivity of metals; control of variables",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 28,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Aavya and Vihan are studying the properties of metals in school. They decide to design and conduct an experiment to test the relative conduction of heat by metals. They use the apparatus with rods of five different metals aluminium, silver, copper, iron and zinc attached to a central point. This central point is heated using a burner. The metal rods are of equal length and thickness. They observe that the candles at the end of the rods fall at different times.\nA. On the basis of the graph obtained, which metal is the best conductor of heat?\nB. Gold is a better conductor of heat than aluminium but it is not as good as copper. The time taken for the candle to drop if one of the rods were made of gold would have been:\n(i) 15 s\n(ii) 20 s\n(iii) 35 s\n(iv) 10 s\nAttempt either sub-part C or D.\nC. The length of all the metal rods is increased by 20% without any change in the thickness. Will the time required for the candles to drop be affected? How and why?\nOR\nD. Mayank tries the experiment with an apparatus similar to figure (1). He ensures the length of all metal rods is the same. However, the thickness of rods is not the same in his apparatus. Will the inference he draws on the basis of his experiment be correct? Justify your answer.",
+   "options": null,
+   "correctOption": null,
+   "figure": "An apparatus with five equal metal rods (silver, copper, aluminium, zinc, iron) radiating from a heated central point. A bar graph shows time to drop: silver 10 s, copper 15 s, aluminium 30 s, zinc 50 s, iron 60 s.",
+   "modelAnswer": "A. Silver is the best conductor of heat because the candle at the end of the silver rod drops first.\n\nB. The time taken would be 20 s because gold conducts heat better than aluminium but not as well as copper, so its time lies between 15 s and 30 s.\n\nC. Yes, the time required for the candles to drop will increase for all the metals. The order of falling of the candles will remain the same. Conduction of heat will take more time from one end to the other because the heat has to travel through a longer distance.\n\nOR\n\nD. No, the inference will not be correct. The dimensions of the rods have to be the same. A thicker rod will take more time to conduct heat, so different thickness changes the result and makes comparison unfair.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Silver is the best conductor of heat.",
+      "marks": 1
+     },
+     {
+      "text": "Gold would take 20 s.",
+      "marks": 1
+     },
+     {
+      "text": "If length increases by 20%, time increases because heat has to travel farther; order remains same.",
+      "marks": 1
+     },
+     {
+      "text": "OR thickness must be same; otherwise inference is not valid because thickness affects conduction.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choosing the metal with the largest time as best conductor.",
+    "Saying higher length reduces time.",
+    "Ignoring the need to keep thickness constant in a fair test."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q29",
+   "subjectId": "science",
+   "chapterId": "s-chem",
+   "inSyllabus": true,
+   "topic": "Redox reactions, equation balancing, displacement and decomposition",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 29,
+    "section": "B"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "Attempt either option A or B.\nA.\nI. Refer to the dialogue between Alisha, Drishti and Bhushan in the chemistry lab. They are discussing rusting of iron and formation of ammonia gas. Who all do you agree with and why?\nAlisha: The formation of ammonia by reaction of nitrogen with hydrogen is a reduction reaction.\nDrishti: Both rusting of iron and formation of ammonia are redox reactions.\nBhushan: Rusting of iron is an oxidation reaction.\nII. Assess the following chemical equations. Identify the error(s) and rewrite the equation after correction.\n(i) $MgCl_2 + AgNO_3 \\rightarrow AgCl_2 + MgNO_3$\n(ii) $Al + H_2SO_4 \\rightarrow Al_2SO_4 + H_2O$\nOR\nB.\nI. Refer to the dialogue between Daljeet and Avik in the chemistry lab. They have learnt about decomposition reactions. Who has understood decomposition reactions correctly? Justify your answer.\nDaljeet: During a decomposition reaction, a substance decomposes to give two simpler compounds. $MgCO_3$ decomposes on heating to magnesium oxide and carbon dioxide.\nAvik: No, during a decomposition reaction, a substance decomposes to give two elements. Water on electrolysis gives hydrogen and oxygen, both are elements.\nII. Analyse the observations given in following two cases. Are these observations correct? Give reasons to support your answer.\n(i) Iron fillings are added to an aqueous solution of magnesium sulphate.\nObservation: The colourless solution turns greenish due to formation of iron sulphate.\n(ii) Aluminium metal is added to dilute sulphuric acid\nObservation: Brisk effervescence are seen due to evolution of a gas.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. I agree with Drishti. Alisha and Bhushan are partially correct. Oxidation and reduction go hand in hand, so both rusting of iron and formation of ammonia are redox reactions. In the formation of ammonia, nitrogen is reduced and hydrogen is oxidised. In rusting, iron is oxidised and oxygen is reduced.\n\nII. The corrected equations are:\n$$MgCl_2 + 2AgNO_3 \\rightarrow 2AgCl + Mg(NO_3)_2$$\n$$2Al + 3H_2SO_4 \\rightarrow Al_2(SO_4)_3 + 3H_2$$\n\nOR\n\nB. Both have understood decomposition partially. A decomposition reaction is when a single substance breaks down into simpler substances. The single substance undergoing decomposition has to be a compound while the products formed can be either elements or compounds. So $MgCO_3$ decomposes to magnesium oxide and carbon dioxide, and water on electrolysis gives hydrogen and oxygen.\n\nII. (i) The observation is incorrect because iron is less reactive than magnesium, so it cannot displace magnesium from magnesium sulphate.\n(ii) The observation is correct because aluminium reacts with dilute sulphuric acid to evolve hydrogen gas, causing effervescence.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "A-I: I agree with Drishti. Alisha and Bhushan are partially correct. Oxidation and reduction go hand in hand, so both rusting of iron and formation of ammonia are redox reactions. In the formation of ammonia, nitrogen is reduced and hydrogen is oxidised. In rusting, iron is oxidised and oxygen is reduced.",
+      "marks": 3
+     },
+     {
+      "text": "A-II(i): $MgCl_2 + 2AgNO_3 \\rightarrow 2AgCl + Mg(NO_3)_2$.",
+      "marks": 1
+     },
+     {
+      "text": "A-II(ii): $2Al + 3H_2SO_4 \\rightarrow Al_2(SO_4)_3 + 3H_2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking rusting is only oxidation and not redox.",
+    "Writing products with wrong formulas like $AgCl_2$ or $MgNO_3$.",
+    "Assuming decomposition products must always be elements."
+   ],
+   "alternative": {
+    "stem": "B.\nI. Refer to the dialogue between Daljeet and Avik in the chemistry lab. They have learnt about decomposition reactions. Who has understood decomposition reactions correctly? Justify your answer.\nDaljeet: During a decomposition reaction, a substance decomposes to give two simpler compounds. $MgCO_3$ decomposes on heating to magnesium oxide and carbon dioxide.\nAvik: No, during a decomposition reaction, a substance decomposes to give two elements. Water on electrolysis gives hydrogen and oxygen, both are elements.\nII. Analyse the observations given in following two cases. Are these observations correct? Give reasons to support your answer.\n(i) Iron fillings are added to an aqueous solution of magnesium sulphate.\nObservation: The colourless solution turns greenish due to formation of iron sulphate.\n(ii) Aluminium metal is added to dilute sulphuric acid\nObservation: Brisk effervescence are seen due to evolution of a gas.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Both have understood decomposition partially. Decomposition reaction is when a single substance breaks down into simpler substances. The single substance undergoing decomposition has to be a compound while the products formed can be either elements or compounds. $MgCO_3$ decomposes on heating to magnesium oxide and carbon dioxide, even though both products are compounds. Water on electrolysis gives hydrogen and oxygen, which are elements.\n\n(i) The observation is incorrect because iron is less reactive than magnesium, so it cannot displace magnesium from magnesium sulphate.\n(ii) The observation is correct because aluminium reacts with dilute sulphuric acid and hydrogen gas is evolved.",
+    "markingPoints": [
+     {
+      "text": "Correctly explains decomposition as breaking of one compound into simpler substances; products may be elements or compounds.",
+      "marks": 2
+     },
+     {
+      "text": "MgCO3 example and water electrolysis example are both valid.",
+      "marks": 1
+     },
+     {
+      "text": "Iron cannot displace magnesium; aluminium + dilute sulphuric acid evolves hydrogen.",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2026_27-q30",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Finding focal length of a convex lens using sunlight",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 30,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "A student wants to determine the focal length of a convex lens using sunlight. Which of the following practical procedures will give the most accurate result?",
+   "options": [
+    "Move the lens close to a wall and measure the blurred circle.",
+    "Hold the lens above a sheet of paper and adjust until the smallest, brightest spot is formed.",
+    "Measure the thickness of the lens with a scale.",
+    "Look through the lens at a distant object."
+   ],
+   "correctOption": 1,
+   "figure": null,
+   "modelAnswer": "Hold the lens above a sheet of paper and adjust until the smallest, brightest spot is formed.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: hold the lens above a sheet of paper and adjust until the smallest, brightest spot is formed.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confusing image formation with lens thickness.",
+    "Using a distant object instead of the Sun for focal-length determination."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q31",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Electric power and current",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 31,
+    "section": "C"
+   },
+   "type": "mcq",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "An electrical appliance rated 1000 W is operated at 250 V. What current does it draw?",
+   "options": [
+    "0.25 A",
+    "2.5 A",
+    "4.0 A",
+    "10 A"
+   ],
+   "correctOption": 2,
+   "figure": null,
+   "modelAnswer": "Using $P=VI$, $I=\\frac{P}{V}=\\frac{1000}{250}=4.0\\,\\text{A}$.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: 4.0 A",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using $I=P/V$ but dividing wrongly.",
+    "Forgetting units."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q32",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Apparent depth and refraction",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 32,
+    "section": "C"
+   },
+   "type": "assertion_reason",
+   "marks": 1,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "Assertion (A): The apparent depth of a coin in water is less than its real depth.\nReason (R): Light bends away from the normal when it travels from water to air.",
+   "options": [
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, and R is not the correct explanation of A.",
+    "A is true but R is false.",
+    "A is false but R is true."
+   ],
+   "correctOption": 0,
+   "figure": null,
+   "modelAnswer": "Both A and R are true, and R correctly explains the apparent depth being less than the real depth because light bends away from the normal on emerging from water to air.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Correct option: Both A and R are true, and R is the correct explanation of A.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking apparent depth is greater than real depth.",
+    "Confusing bending away from the normal with bending toward the normal."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q33",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Snell's law and refractive index",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 33,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A. State Snell’s Law of refraction.\nB. Define the refractive index of a material with respect to another material giving the mathematical expression.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. The ratio of the sine of the angle of incidence to the sine of the angle of refraction is a constant for light of a given colour and for a given pair of media.\n\nB. If a ray of light travels from medium 1 into medium 2, and $v_1$ and $v_2$ are the speeds of light in the two media, then the refractive index of medium 2 with respect to medium 1 is:\n$$n_{21}=\\frac{v_1}{v_2}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States Snell’s law correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Defines relative refractive index and writes $n_{21}=v_1/v_2$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Writing the wrong ratio as $\\sin r/\\sin i$.",
+    "Using refractive index as a unitless quantity but not giving the formula."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q34",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Joule's law of heating / resistivity",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 34,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 2,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Attempt either option A or B.\nA.\nI. State Joule’s Law of heating.\nII. What happens to the heat produced in a conductor if the resistance is doubled while keeping other variables constant?\nOr\nB.\nI. Define resistivity.\nII. Justify with an example why resistivity is an intrinsic property of a material.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. Joule’s law of heating states that heat produced in a resistor is directly proportional to the square of current, resistance, and time: $H=I^2Rt$.\nIf resistance is doubled while other variables are constant, heat also doubles because $H=I^2(2R)t=2I^2Rt$.\n\nOR\n\nB. Resistivity ($\\rho$) is the resistance of a wire of unit length and unit cross-sectional area, with $R=\\rho \\frac{L}{A}$.\nIt is intrinsic because it depends only on the material, not on its size or shape. For example, two copper wires of different lengths and thicknesses have the same resistivity.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Joule’s law of heating: heat produced in a resistor is directly proportional to the square of current, resistance and time; $H=I^2Rt$.",
+      "marks": 1
+     },
+     {
+      "text": "If resistance is doubled while other variables remain constant, heat produced doubles; $H=I^2(2R)t=2I^2Rt$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Saying heat becomes four times when resistance doubles.",
+    "Confusing resistance with resistivity."
+   ],
+   "alternative": {
+    "stem": "B.\nI. Define resistivity.\nII. Justify with an example why resistivity is an intrinsic property of a material.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "Resistivity ($\\rho$) is defined as the resistance of a wire of unit length and unit cross-sectional area. It is given by $R=\\rho\\frac{L}{A}$.\n\nIt is an intrinsic property because it depends only on the nature of the material and not on its dimensions. For example, two copper wires of different lengths and thicknesses still have the same resistivity.",
+    "markingPoints": [
+     {
+      "text": "Definition of resistivity and formula $R=\\rho L/A$.",
+      "marks": 1
+     },
+     {
+      "text": "Explains that resistivity depends only on material, not dimensions, with an example.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2026_27-q35",
+   "subjectId": "science",
+   "chapterId": "s-light",
+   "inSyllabus": true,
+   "topic": "Concave lens image formation and focal length",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 35,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "A concave lens forms an image that is 1/3rd the size of the object, as shown in the diagram. If the object is placed 24 cm in front of the lens, determine:\nA. the type of lens.\nB. the image distance\nC. the focal length of the lens\n\nFor visually impaired students: A student places an object 24 cm from a convex lens of focal length 12 cm. Calculate the image position and determine whether the image is real or virtual.",
+   "options": null,
+   "correctOption": null,
+   "figure": "A concave lens is shown with object AB on the left. A virtual, diminished, upright image A'B' is formed on the same side of the lens between the optical centre O and focus F1. The object is 24 cm from the lens and image is one-third the size.",
+   "modelAnswer": "A. The lens is a concave (diverging) lens.\n\nB. Magnification $m=\\frac{h_i}{h_o}=\\frac{v}{u}$. For a concave lens the image is upright and diminished, so $m=+\\frac{1}{3}$. With sign convention $u=-24\\,\\text{cm}$,\n$$v=mu=\\frac{1}{3}\\times(-24)=-8\\,\\text{cm}$$\nSo the image is 8 cm on the same side of the lens as the object and is virtual.\n\nC. Using the lens formula,\n$$\\frac{1}{f}=\\frac{1}{v}+\\frac{1}{u}$$\n$$\\frac{1}{f}=\\frac{1}{-8}+\\frac{1}{-24}=-\\frac{1}{8}-\\frac{1}{24}=-\\frac{1}{12}$$\nHence, $f=-12\\,\\text{cm}$.\n\nFor the visually impaired version: with a convex lens of focal length 12 cm and object distance 24 cm, the image is formed at 24 cm on the other side of the lens and is real.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Identifies concave lens.",
+      "marks": 1
+     },
+     {
+      "text": "Calculates image distance as $v=-8\\,\\text{cm}$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculates focal length as $f=-12\\,\\text{cm}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Using a positive sign for image distance in a concave lens.",
+    "Forgetting that the image formed by a concave lens is virtual and diminished.",
+    "Using lens formula with wrong sign convention."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q36",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Right-hand thumb rule and magnetic field around conductor",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 36,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "A. State the Right-Hand Thumb Rule and describe how it helps determine the direction of magnetic field around a current-carrying conductor.\nB. Explain how the magnetic field changes with distance from the conductor.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A. Imagine holding a current-carrying straight conductor in your right hand such that the thumb points in the direction of current. The curled fingers then show the direction of the magnetic field lines around the conductor. This helps determine the direction of the magnetic field.\n\nB. The magnetic field around a long straight conductor decreases with distance from the conductor; its magnitude is inversely proportional to the distance from the wire.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "States the right-hand thumb rule correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Explains how curled fingers give the magnetic field direction.",
+      "marks": 1
+     },
+     {
+      "text": "Field decreases with distance, approximately inversely proportional to distance.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Pointing the thumb in the direction of magnetic field instead of current.",
+    "Saying field strength increases with distance."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q37",
+   "subjectId": "science",
+   "chapterId": "s-elec",
+   "inSyllabus": true,
+   "topic": "Equivalent resistance and current in a circuit",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 37,
+    "section": "C"
+   },
+   "type": "sa",
+   "marks": 3,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "The figure shows a circuit with a 15 V battery connected to several resistors. Using the given circuit diagram:\nA. Find the total current supplied by the battery.\nB. Calculate the potential difference between points A and B.\n\nFor visually impaired students: A 15 V battery is connected in series with three resistors of $2\\,\\Omega$, $3\\,\\Omega$, and $5\\,\\Omega$. Calculate:\nA. The total resistance in the circuit.\nB. The total current supplied by the battery.\nC. The voltage drop across the $3\\,\\Omega$ resistor.",
+   "options": null,
+   "correctOption": null,
+   "figure": "Circuit with a 15 V battery. Between A and B, a $2\\,\\Omega$ resistor is in parallel with two $1\\,\\Omega$ resistors in series through the upper branch. From B to the right, two $3\\,\\Omega$ resistors form a parallel arrangement. A $5\\,\\Omega$ resistor is in series on the left side.",
+   "modelAnswer": "For the given circuit, the two $1\\,\\Omega$ resistors are in series, giving $2\\,\\Omega$, and this is in parallel with the $2\\,\\Omega$ resistor between A and B. So\n$$R_{AB}=\\frac{2\\times 2}{2+2}=1\\,\\Omega$$\nThe two $3\\,\\Omega$ resistors on the right are in parallel, so\n$$R=\\frac{3\\times 3}{3+3}=1.5\\,\\Omega$$\nThese are in series with the $5\\,\\Omega$ resistor, so total resistance is\n$$R_{\\text{total}}=5+1+1.5=7.5\\,\\Omega$$\nHence total current,\n$$I=\\frac{V}{R}=\\frac{15}{7.5}=2\\,\\text{A}$$\nPotential difference between A and B:\n$$V_{AB}=IR_{AB}=2\\times 1=2\\,\\text{V}$$\n\nFor the visually impaired version:\n$$R_{\\text{total}}=2+3+5=10\\,\\Omega$$\n$$I=\\frac{15}{10}=1.5\\,\\text{A}$$\nVoltage across $3\\,\\Omega$ resistor:\n$$V=IR=1.5\\times 3=4.5\\,\\text{V}$$",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Finds equivalent resistance of A-B branch and the right-hand branch correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Calculates total resistance as $7.5\\,\\Omega$ and current as $2\\,\\text{A}$.",
+      "marks": 1
+     },
+     {
+      "text": "Calculates $V_{AB}=2\\,\\text{V}$.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Adding parallel resistors directly without using reciprocal formula.",
+    "Forgetting to include the $5\\,\\Omega$ resistor in series.",
+    "Using battery voltage directly across A and B."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "science-sqp2026_27-q38",
+   "subjectId": "science",
+   "chapterId": "s-magnet",
+   "inSyllabus": true,
+   "topic": "Solenoid, magnetic field and electromagnetic lock",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 38,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 4,
+   "difficulty": 3,
+   "competency": true,
+   "stem": "A school has installed an automatic electromagnetic door-locking system at the main entrance. The locking mechanism uses a solenoid controlled by a switch at the security desk. When electricity flows through the solenoid, it creates a magnetic field strong enough to pull an iron bolt, unlocking the door. As soon as the switch is turned off, the magnetic field disappears, and a spring pushes the bolt back, locking the door.\n\nA. Why is an iron core kept inside the solenoid in this locking mechanism?\nB. How can we determine the magnetic poles in this solenoid?\nAttempt either subpart (C) or (D).\nC. If the current in the solenoid is increased from 1 A to 2 A, explain how the magnetic effect changes and its effect on unlocking the door.\nOR\nD. If the source of the current is fixed, how can we increase the magnetic field in the solenoid?\n\nFor visually impaired students: A compass placed near a current-carrying wire deflects. Explain the reason, what happens when current is switched off, effect of current magnitude, and effect of reversing current direction using the Right-Hand Thumb Rule.",
+   "options": null,
+   "correctOption": null,
+   "figure": "An electromagnetic lock with a solenoid coil around a soft iron core and a plunger/iron bolt mechanism. When current flows, the plunger is pulled; when current is off, a spring returns the bolt.",
+   "modelAnswer": "A. An iron core is kept inside the solenoid because it concentrates and amplifies the magnetic field, producing a stronger pulling force on the iron bolt.\n\nB. The poles of the solenoid can be determined by the right-hand thumb rule: curl the fingers of the right hand in the direction of current, and the thumb points to the north pole of the solenoid. A bar magnet with a known pole may also be used; repulsion indicates like poles.\n\nC. If the current increases from 1 A to 2 A, the magnetic field becomes stronger because magnetic field is directly proportional to current. Therefore, the pulling force increases and the door unlocks more effectively.\n\nOR\n\nD. If the current source is fixed, the magnetic field can be increased by increasing the number of turns of the coil, reducing the coil length, or inserting a soft iron core.\n\nFor the visually impaired version: the compass deflects because the current in the wire produces a magnetic field. When current is switched off, the compass returns to the north-south direction. Greater current produces greater deflection. If current is reversed, the magnetic field direction reverses as explained by the right-hand thumb rule, so the compass deflects in the opposite direction.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Iron core strengthens the solenoid’s magnetic field and force.",
+      "marks": 1
+     },
+     {
+      "text": "Determines poles using the right-hand thumb rule or known magnet repulsion.",
+      "marks": 1
+     },
+     {
+      "text": "If current doubles, magnetic effect increases and unlocking becomes stronger.",
+      "marks": 1
+     },
+     {
+      "text": "OR: increase turns / reduce length / insert soft iron core to increase field.",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Thinking the iron core itself supplies magnetism permanently.",
+    "Using the left-hand rule instead of the right-hand thumb rule.",
+    "Saying increasing current weakens the field."
+   ],
+   "alternative": {
+    "stem": "D. If the source of the current is fixed, how can we increase the magnetic field in the solenoid?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "The magnetic field in a solenoid can be increased by increasing the number of turns of the coil, reducing the length of the coil, or inserting a soft iron core.",
+    "markingPoints": [
+     {
+      "text": "Increasing the number of turns of the coil.",
+      "marks": 1.5
+     },
+     {
+      "text": "Reducing the length of the coil.",
+      "marks": 1.5
+     },
+     {
+      "text": "Inserting a soft iron core.",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "science-sqp2026_27-q39",
+   "subjectId": "science",
+   "chapterId": "s-eye",
+   "inSyllabus": true,
+   "topic": "Accommodation, myopia and dispersion",
+   "source": {
+    "kind": "sqp",
+    "session": "2026-27",
+    "number": 39,
+    "section": "C"
+   },
+   "type": "la",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Attempt either option A or B.\nA.\nI. What is meant by accommodation of the human eye?\nII. What is the near point of a normal eye and what does it signify?\nIII. Name which type of lens is used to correct the defect in which a person cannot see distant objects clearly.\nIV. Draw a diagram to show how the choice of your lens in (d) helps to see distant objects clearly?\nOR\nB.\nI. What is dispersion of light?\nII. Which colour of light deviates the least during dispersion through a prism?\nIII. State why the sky appears dark to an astronaut in outer space.\nIV. Draw a simple labelled diagram to show how white light splits into different colours while passing through a glass prism.\n\nFor visually impaired students:\nA.\nI. What is meant by hypermetropia (long-sightedness)?\nII. What is the far point of a normal human eye and what does it signify?\nIII. Name the type of lens used to correct hypermetropia.\nIV. Explain why a hypermetropic eye is unable to focus nearby objects on the retina.\nOR\nB.\nI. Why does Earth’s atmosphere exhibit Tyndall’s effect?\nII. Which colour of light has the shortest wavelength?\nIII. Why do danger/stop signs use red colour?\nIV. State why the sky appears blue even though sunlight is white.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "A.\nI. Accommodation is the ability of the eye lens to change its focal length so that objects at different distances are focused on the retina.\n\nII. The near point of a normal eye is about 25 cm. It is the nearest distance at which an object can be seen clearly and comfortably.\n\nIII. A diverging or concave lens is used to correct myopia (short-sightedness), in which a person cannot see distant objects clearly.\n\nIV. The concave lens diverges the incoming rays before they enter the eye, so the eye lens can focus them on the retina.\n\nOR\n\nB.\nI. Dispersion of light is the splitting of white light into its component colours due to refraction.\n\nII. Red light deviates the least during dispersion through a prism.\n\nIII. The sky appears dark to an astronaut in outer space because there is no atmosphere to scatter sunlight.\n\nIV. A prism diagram should show a beam of white light entering a triangular glass prism and emerging as a spectrum of seven colours.\n\nFor visually impaired students:\nA.\nI. Hypermetropia is a defect of vision in which a person can see distant objects clearly but cannot see nearby objects clearly.\n\nII. The far point of a normal human eye is at infinity. It signifies that a normal eye can see objects clearly even when they are extremely far away.\n\nIII. A convex (converging) lens is used to correct hypermetropia.\n\nIV. A hypermetropic eye cannot focus nearby objects on the retina because the eye lens is not converging enough or the eyeball is too short; hence the image forms behind the retina.\n\nOR\n\nB.\nI. Earth’s atmosphere exhibits Tyndall’s effect because it contains dust particles, water droplets and other tiny suspended particles that scatter light.\n\nII. Violet light has the shortest wavelength.\n\nIII. Red light is least scattered and is visible from long distances, so danger/stop signs use red.\n\nIV. The sky appears blue because shorter wavelengths like blue are scattered more than longer wavelengths.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "A-I: Accommodation is the ability of the eye lens to change its focal length so that objects at different distances are focused on the retina.",
+      "marks": 1
+     },
+     {
+      "text": "A-II: The near point of a normal eye is about 25 cm. It is the nearest distance at which an object can be seen clearly and comfortably.",
+      "marks": 1
+     },
+     {
+      "text": "A-III: A diverging or concave lens is used to correct myopia (short-sightedness), in which a person cannot see distant objects clearly.",
+      "marks": 1
+     },
+     {
+      "text": "A-IV: The concave lens diverges the incoming rays before they enter the eye, so the eye lens can focus them on the retina.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mixing up myopia and hypermetropia.",
+    "Using a convex lens to correct myopia.",
+    "Saying the sky is blue because air itself is blue."
+   ],
+   "alternative": {
+    "stem": "B.\nI. What is dispersion of light?\nII. Which colour of light deviates the least during dispersion through a prism?\nIII. State why the sky appears dark to an astronaut in outer space.\nIV. Draw a simple labelled diagram to show how white light splits into different colours while passing through a glass prism.\n\nFor visually impaired students:\nB.\nI. Why does Earth’s atmosphere exhibit Tyndall’s effect?\nII. Which colour of light has the shortest wavelength?\nIII. Why do danger/stop signs use red colour?\nIV. State why the sky appears blue even though sunlight is white.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "I. Dispersion is the splitting of white light into its component colours due to wavelength-dependent refraction.\nII. Red deviates the least during dispersion through a prism.\nIII. The sky appears dark to an astronaut in outer space because there is no atmosphere to scatter sunlight.\nIV. The diagram should show a prism splitting white light into the seven colours of the spectrum.\n\nFor visually impaired students:\nEarth’s atmosphere exhibits Tyndall’s effect because it contains tiny suspended particles that scatter light. Violet light has the shortest wavelength. Red is used in danger/stop signs because it is least scattered and can be seen from far away. The sky appears blue because shorter wavelengths are scattered more than longer wavelengths.",
+    "markingPoints": [
+     {
+      "text": "Defines dispersion correctly.",
+      "marks": 1
+     },
+     {
+      "text": "Red deviates least.",
+      "marks": 1
+     },
+     {
+      "text": "Outer space has no atmosphere, so the sky appears dark.",
+      "marks": 1
+     },
+     {
+      "text": "Mentions scattering and blue sky correctly.",
+      "marks": 2
+     }
+    ]
+   }
+  }
+ ]
+}

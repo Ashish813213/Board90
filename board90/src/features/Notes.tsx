@@ -69,11 +69,11 @@ export function ChapterNote() {
 
   if (!ch) return <div className="page"><Empty>Chapter not found.</Empty></div>;
   const pyqs = questions.filter((q) => q.chapterId === ch.id);
-  const years = [...new Set(pyqs.map((q) => q.source.year))].sort().reverse();
+  const years = [...new Set(pyqs.map((q) => q.source.year).filter(Boolean))].sort().reverse();
   return (
     <div className="page">
       <PageHeader index="02" kicker={`Notes · ${subjectById.get(subjectId)?.name}`} title={ch.title}
-        meta={<>{ch.unit} · {ch.weightage} marks<br />Mastery {pct(mastery.get(ch.id))} · asked in {years.length} papers</>} />
+        meta={<>{ch.unit} · {+ch.weightage.toFixed(1)} marks<br />Mastery {pct(mastery.get(ch.id))} · asked in {years.length} papers</>} />
       {ch.note && <div className="callout" style={{ marginBottom: 32 }}>{ch.note}</div>}
       <div className="row no-print" style={{ marginBottom: 40 }}>
         <Link className="btn" to={`/tests?chapter=${ch.id}`}>Take chapter test</Link>
@@ -138,7 +138,7 @@ export function LastNight() {
           const s = notes.get(c.id)?.sections.find((x) => x.kind === 'last_night');
           return (
             <section key={c.id} className="section" style={{ marginTop: i ? 56 : 0 }}>
-              <SectionHead index={String(i + 1).padStart(2, '0')} title={c.title} right={`${c.weightage} marks`} />
+              <SectionHead index={String(i + 1).padStart(2, '0')} title={c.title} right={`${+c.weightage.toFixed(1)} marks`} />
               {s ? <Markdown text={s.body} /> : <p className="muted">Notes pending.</p>}
             </section>
           );

@@ -1,0 +1,862 @@
+{
+ "subjectId": "french",
+ "year": 2018,
+ "title": "CBSE Classe 10 – Français 2018, Set 4 (Code 20)",
+ "questions": [
+  {
+   "id": "french-2018-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension sur la pollution de l’air",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 1,
+    "section": "Section A – Compréhension écrite"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez bien le texte :\n\nDe Pékin à Londres, en passant par New Delhi ou Barcelone, de plus en plus de grandes villes dans le monde sont touchées par la pollution de l’air.\n\nSelon le rapport de l’Organisation mondiale de la santé (OMS) sur la qualité de l’air dans le monde, moins de 12 % de la population mondiale respirerait un air sain. La pollution de l’air serait responsable de la mort de 3,3 millions de personnes chaque année.\n\nDans des zones urbaines récemment industrialisées, comme à Pékin ou à New Delhi, la situation est particulièrement critique. Après les fêtes de Diwali du mois d’octobre 2016, le site américain CNN titrait : « New Delhi est la ville la plus polluée sur terre aujourd’hui. » De la même manière, en Chine, malgré les efforts récents du gouvernement central, 23 villes ont été placées en alerte rouge en décembre. À Londres, le taux de particules fines a dépassé celui de Pékin en janvier 2017. Sur l’ensemble du Royaume-Uni, les problèmes de santé causés par la pollution coûteraient chaque année 15 milliards de livres au pays.\n\ntaux* : degré\n\n(a) Répondez aux questions :\n(i) Selon le rapport de l’Organisation mondiale de la santé, de quoi est-ce que la pollution de l’air serait responsable ?\n(ii) En janvier 2017, qu’est-ce qui s’est passé à Londres ?\n\n(b) Trouvez les contraires du texte :\n(i) moins en moins\n(ii) seul\n(iii) solutions\n(iv) rurales\n\n(c) Trouvez dans le texte :\n(i) un gérondif\n(ii) une fête\n(iii) deux pays\n\n(d) Cherchez dans le texte :\n(i) la forme nominale de « mourir », « situer »\n(ii) la forme verbale de « respiration », « titre »\n\n(e) Dites vrai ou faux :\n(i) En Chine, 32 villes ont été placées en alerte rouge en décembre.\n(ii) Selon le rapport de l’OMS sur la qualité de l’air dans le monde, moins de 12 % de la population mondiale respirerait un air sain.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a)\n(i) Selon le rapport de l’OMS, la pollution de l’air serait responsable de la mort de 3,3 millions de personnes chaque année.\n(ii) À Londres, le taux de particules fines a dépassé celui de Pékin en janvier 2017.\n\n(b)\n(i) de plus en plus\n(ii) plusieurs\n(iii) problèmes\n(iv) urbaines\n\n(c)\n(i) en passant\n(ii) Diwali\n(iii) la Chine et le Royaume-Uni\n\n(d)\n(i) la mort ; la situation\n(ii) respirerait ; titrait\n\n(e)\n(i) Faux : en Chine, 23 villes ont été placées en alerte rouge en décembre.\n(ii) Vrai : selon le rapport de l’OMS, moins de 12 % de la population mondiale respirerait un air sain.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a)(i) Pollution responsable de la mort de 3,3 millions de personnes chaque année (1).",
+      "marks": 1
+     },
+     {
+      "text": "(a)(ii) À Londres, le taux de particules fines a dépassé celui de Pékin en janvier 2017 (1).",
+      "marks": 1
+     },
+     {
+      "text": "(b)(i) Opposé de « moins en moins » : « de plus en plus » (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(b)(ii) Opposé de « seul » : « plusieurs » (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(b)(iii) Opposé de « solutions » : « problèmes » (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(b)(iv) Opposé de « rurales » : « urbaines » (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(c)(i) Gérondif : « en passant » (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(c)(ii) Fête : « Diwali » (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(c)(iii) Deux pays : « la Chine et le Royaume-Uni » (1).",
+      "marks": 1
+     },
+     {
+      "text": "(d)(i) Formes nominales : « la mort » et « la situation » (1).",
+      "marks": 1
+     },
+     {
+      "text": "(d)(ii) Formes verbales : « respirerait » et « titrait » (1).",
+      "marks": 1
+     },
+     {
+      "text": "(e)(i) Faux, car le texte dit 23 villes et non 32 (1).",
+      "marks": 1
+     },
+     {
+      "text": "(e)(ii) Vrai, car moins de 12 % de la population mondiale respirerait un air sain (1).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « de plus en plus » avec « moins en moins ».",
+    "Écrire « respirait » au lieu de « respirerait ».",
+    "Citer un mot qui n’apparaît pas dans le texte au lieu du vrai synonyme/contraire demandé."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle : le système d’éducation en France / protection de l’environnement",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 2,
+    "section": "Section B – Expression écrite"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Écrivez une lettre d’environ 80 mots :\n(a) à vos grands-parents, leur décrivant le système d’éducation en France.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 juin 2026\n\nChers grands-parents,\n\nJ’espère que vous allez bien. Vous m’avez demandé de vous parler du système d’éducation en France. Ici, l’école commence à six ans. Les élèves vont à l’école primaire, puis au collège et enfin au lycée. Après le lycée, ils passent le baccalauréat. L’enseignement est très organisé et les élèves étudient plusieurs matières. Il y a aussi des vacances régulières pour se reposer. J’aime bien ce système parce qu’il donne de bonnes chances à tous.\n\nAvez-vous un système semblable chez vous ?\n\nJe vous embrasse,\nAnita",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction (2).",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature (2).",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités (4).",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence (2).",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier la date, la salutation ou la formule finale.",
+    "Faire une lettre trop courte ou hors sujet.",
+    "Employer un registre trop formel ou mélanger français et anglais."
+   ],
+   "alternative": {
+    "stem": "(b) à votre cousin/cousine pour lui dire ce qu’il/elle peut faire pour protéger l’environnement.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "New Delhi, le 12 juin 2026\n\nCher Rahul,\n\nJe t’écris pour te dire ce que tu peux faire pour protéger l’environnement. Tu dois économiser l’eau et l’électricité, utiliser les transports publics et éviter le plastique. Il faut aussi planter des arbres, trier les déchets et recycler le papier. N’oublie pas de garder ton quartier propre et de ne pas jeter les ordures dans la rue. Si nous faisons tous de petits efforts, nous pourrons protéger notre planète.\n\nAmitiés,\nRohit",
+    "markingPoints": [
+     {
+      "text": "Format : lieu, date, salutation, introduction (2).",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature (2).",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités (4).",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation, cohérence (2).",
+      "marks": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-2018-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Dialogue, message et texte à compléter",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 3,
+    "section": "Section B – Expression écrite"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Faites deux des questions suivantes :\n\n(a) Mettez en ordre le dialogue suivant et réécrivez :\nLe marchand : Regardez aussi des tomates, elles sont belles !\nLa cliente : Oui. Merci !\nLe marchand : Alors, un kilo de pommes de terre et un kilo de tomates … ça ira ?\nLa cliente : Je voudrais des pommes de terre. Un kilo s’il vous plaît.\nLe marchand : Bonjour, qu’est-ce qu’il vous faudra ?\nLa cliente : Oui… elles sont bonnes… donnez-moi un kilo.\n\n(b) Votre ami vous a demandé de l’accompagner au cinéma. Mais vous ne pouvez pas le faire. Écrivez un message de refus et donnez une raison pour expliquer votre absence. (30–35 mots)\n\n(c) Complétez le texte suivant avec les mots donnés ci-dessous :\n(y/lesquels/décorations/plus / guirlandes / visiteurs / marché / chaque / verre / place)\n\nLe ____ de Noël de Strasbourg a lieu ____ année sur la ____ de la cathédrale et est très apprécié pour son animation et ses illuminations. Lorsque la ville s’illumine … le marché est le ____ agréable. Les ____ se promènent dans les allées … On ____ trouve de petits kiosques dans ____ on vend des ____ de Noël : des ____, des boules de Noël en ____, des étoiles …",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Dialogue réécrit :\n\nLe marchand : Bonjour, qu’est-ce qu’il vous faudra ?\n\nLa cliente : Je voudrais des pommes de terre. Un kilo s’il vous plaît.\n\nLe marchand : Regardez aussi des tomates, elles sont belles !\n\nLa cliente : Oui… elles sont bonnes… donnez-moi un kilo.\n\nLe marchand : Alors, un kilo de pommes de terre et un kilo de tomates … ça ira ?\n\nLa cliente : Oui. Merci !\n\n(b) Message :\n\nDate : 12 avril 2026\nHeure : 18 h 00\nDestinataire : Mon ami\n\nMessage :\nMalheureusement, je ne peux pas t’accompagner au cinéma ce soir, car j’ai un devoir important à terminer. J’espère que tu comprendras. Nous irons ensemble une autre fois, samedi prochain, si tu veux.\n\nSignature : Ravi\n\n(c) Texte complété :\n\nLe **marché** de Noël de Strasbourg a lieu **chaque** année sur la **place** de la cathédrale et est très apprécié pour son animation et ses illuminations. Lorsque la ville s’illumine … le marché est le **plus** agréable. Les **visiteurs** se promènent dans les allées … On **y** trouve de petits kiosques dans **lesquels** on vend des **décorations** de Noël : des **guirlandes**, des boules de Noël en **verre**, des étoiles …",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Rédiger correctement deux sous-parties au choix parmi (a), (b) et (c), avec le format demandé et le contenu juste (10).",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre les répliques dans le mauvais ordre.",
+    "Oublier le format du message : date, heure, destinataire et signature.",
+    "Ne pas compléter tous les blancs avec les mots donnés ou mal placer les pronoms y / lesquels."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Mettez les verbes aux temps convenables",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 4,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "IV. Mettez les verbes aux temps convenables :\n(a) Est-ce que vous ____ en Italie l’année prochaine ? (seriez allé / irez / êtes allés)\n(b) Lorsque mes amies s’étaient habillées, elles ____ (partiront / étaient parties / sont parties)\n(c) Hier, nous ____, soudain il a commencé à pleuvoir. (se promenions / nous promenions / nous sommes promenés)\n(d) Sylvie fera ses devoirs aussitôt qu’elle ____ la leçon. (lira / aurait lu / aura lu)\n(e) ____ du courage, mes enfants ! (Ayez / Aie / Avez)\n(f) Si tu aimais la musique, tu ____ de la guitare. (fais / ferais / as fait)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Est-ce que vous **irez** en Italie l’année prochaine ? [Future simple for a future time expression.]\n\n(b) Lorsque mes amies s’étaient habillées, elles **étaient parties**. [Past action completed before another past action.]\n\n(c) Hier, nous **nous promenions**, soudain il a commencé à pleuvoir. [Imparfait for an action in progress interrupted by another past action.]\n\n(d) Sylvie fera ses devoirs aussitôt qu’elle **aura lu** la leçon. [Future anterior after « aussitôt que ».]\n\n(e) **Ayez** du courage, mes enfants ! [Imperative plural.]\n\n(f) Si tu aimais la musique, tu **ferais** de la guitare. [Si + imparfait → conditionnel présent.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) irez (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) étaient parties (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) nous promenions / nous nous promenions (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) aura lu (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) Ayez (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) ferais (0,5).",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le futur simple après « si tu aimais ».",
+    "Confondre futur antérieur et passé composé après « aussitôt que ».",
+    "Oublier l’accord du participe passé ou la place du pronom réfléchi."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Mettez les phrases au discours direct ou indirect",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 5,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "V. Mettez les phrases suivantes au discours direct ou indirect selon le cas :\n(a) Le professeur dit aux élèves de faire les exercices dans leurs cahiers.\n(b) La mère demande à la petite « Que veux-tu pour ton anniversaire ? »\n(c) L’employé demande au voyageur, « Avez-vous votre passeport ? »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Le professeur dit : « Faites les exercices dans vos cahiers. » [Direct command in imperative.]\n\n(b) La mère demande à la petite ce qu’elle veut pour son anniversaire. [Indirect question with ce que.]\n\n(c) L’employé demande au voyageur s’il a son passeport. [Yes/no question becomes « si ».]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Transformation correcte au discours direct : « Faites les exercices dans vos cahiers. » (1).",
+      "marks": 1
+     },
+     {
+      "text": "(b) Transformation correcte au discours indirect : « ce qu’elle veut… » (1).",
+      "marks": 1
+     },
+     {
+      "text": "(c) Transformation correcte au discours indirect : « s’il a son passeport » (1).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer le pronom sujet ou les possessifs.",
+    "Oublier « si » pour une question fermée au discours indirect.",
+    "Garder la ponctuation du discours direct dans la version indirecte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-negation",
+   "inSyllabus": true,
+   "topic": "Mettez au négatif",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 6,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "VI. Mettez au négatif :\n(a) Marie a mangé du riz et du poisson.\n(b) Elle travaille toujours chez IBM.\n(c) J’ai vu quelque chose dans ton sac.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Marie n’a mangé **ni** riz **ni** poisson. [Use « ni… ni » with two nouns.]\n\n(b) Elle ne travaille **plus** chez IBM. [« toujours » → « ne… plus ».]\n\n(c) Je n’ai **rien** vu dans ton sac. [Negative pronoun « rien ».]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) n’a mangé ni riz ni poisson (1).",
+      "marks": 1
+     },
+     {
+      "text": "(b) ne travaille plus chez IBM (1).",
+      "marks": 1
+     },
+     {
+      "text": "(c) n’ai rien vu dans ton sac (1).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer « pas » au lieu de « ni… ni ».",
+    "Oublier la place de « plus » après le verbe conjugué.",
+    "Utiliser « personne » au lieu de « rien » pour un objet."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 7,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "VII. Trouvez la question :\n(a) Les enfants adorent les chocolats.\n(b) Il ira à Bengaluru en train.\n(c) Je ne viens pas chez vous parce que je suis malade.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Qu’est-ce que** les enfants adorent ? [Ask about the COD.]\n\n(b) **Comment** ira-t-il à Bengaluru ? [Ask about the means of transport.]\n\n(c) **Pourquoi** ne viens-tu pas chez nous ? [Ask about the reason.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Question correcte sur « les chocolats » (1).",
+      "marks": 1
+     },
+     {
+      "text": "(b) Question correcte sur « en train » (1).",
+      "marks": 1
+     },
+     {
+      "text": "(c) Question correcte sur « parce que je suis malade » (1).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier l’inversion ou le mot interrogatif.",
+    "Confondre « comment » et « où ».",
+    "Ne pas transformer le complément demandé en vraie question."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Reliez avec les pronoms relatifs composés",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 8,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "VIII. Reliez avec les pronoms relatifs composés :\n(a) Le quartier est très beau. Nous habitons dans ce quartier.\n(b) Ce sont mes amis. J’ai téléphoné à ces amis hier soir.\n(c) J’adore cette église. Il y a un beau jardin devant cette église.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Le quartier **dans lequel** nous habitons est très beau. [« dans + lequel ».]\n\n(b) Ce sont mes amis **auxquels** j’ai téléphoné hier soir. [« à + lesquels ».]\n\n(c) J’adore cette église **devant laquelle** il y a un beau jardin. [« devant + laquelle ».]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) « dans lequel » correctement employé (1).",
+      "marks": 1
+     },
+     {
+      "text": "(b) « auxquels » correctement employé (1).",
+      "marks": 1
+     },
+     {
+      "text": "(c) « devant laquelle » correctement employé (1).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir « qui » au lieu du pronom relatif composé demandé.",
+    "Oublier la préposition qui doit rester dans la phrase.",
+    "Ne pas accorder le pronom avec le nom féminin/masculin et singulier/pluriel."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Conjuguez le verbe au subjonctif",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 9,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "IX. Conjuguez le verbe au subjonctif :\n(a) Tes parents sont contents que tu ____ (avoir) de bonnes notes aux examens.\n(b) Mon frère est fâché que j’____ (apprendre) ses secrets.\n(c) Il faut que nous ____ (se coucher) tôt ce soir.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Tes parents sont contents que tu **aies** de bonnes notes aux examens. [Subjunctive after « être content que ».]\n\n(b) Mon frère est fâché que j’**apprenne** ses secrets. [Subjunctive after emotion.]\n\n(c) Il faut que nous **nous couchions** tôt ce soir. [Subjunctive with a pronominal verb.]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) aies (1).",
+      "marks": 1
+     },
+     {
+      "text": "(b) apprenne (1).",
+      "marks": 1
+     },
+     {
+      "text": "(c) nous couchions / nous nous couchions (1).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif après « que ».",
+    "Oublier le pronom réfléchi au subjonctif.",
+    "Écrire une forme infinitive au lieu du subjonctif."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q10",
+   "subjectId": "french",
+   "chapterId": "fr-g-demonstratifs",
+   "inSyllabus": true,
+   "topic": "Complétez avec les adjectifs ou les pronoms démonstratifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 10,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "X. Complétez avec les adjectifs ou les pronoms démonstratifs :\n(a) Achète ____ robe-ci, pas ____.\n(b) Tu connais le frère de Paul ? – Non, je connais ____ de Marc.\n(c) Je préfère ____ romans-ci, ____ ne sont pas aussi intéressants.\n(d) Regarde ____ oiseau ! Il est mignon !",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Achète **cette** robe-ci, pas **celle-là**. [Adjectif et pronom démonstratifs.]\n\n(b) Tu connais le frère de Paul ? – Non, je connais **celui** de Marc. [Pronom démonstratif avec « de ».]\n\n(c) Je préfère **ces** romans-ci ; **ceux-là** ne sont pas aussi intéressants. [Adjectif démonstratif + pronom démonstratif.]\n\n(d) Regarde **cet** oiseau ! Il est mignon ! [« cet » devant une voyelle. ]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) cette / celle-là (0,75).",
+      "marks": 0.75
+     },
+     {
+      "text": "(b) celui (0,75).",
+      "marks": 0.75
+     },
+     {
+      "text": "(c) ces / ceux-là (0,75).",
+      "marks": 0.75
+     },
+     {
+      "text": "(d) cet (0,75).",
+      "marks": 0.75
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « ce/cet/cette/ces » avec « celui/celle/ceux/celles ».",
+    "Oublier « -là » ou « -ci » quand le sens le demande.",
+    "Employer « cet » devant une consonne."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q11",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Complétez avec les adjectifs ou les pronoms possessifs",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 11,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "XI. Complétez avec les adjectifs ou les pronoms possessifs :\n(notre / mon / ses / la tienne / aux vôtres / la leur)\n(a) Sophie parle à ____ parents. Parlez-vous ____ ?\n(b) ____ grand-mère nous raconte des histoires. Et ____ ?\n(c) Je vais chez ____ amie, mais ils ne vont pas chez ____.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Sophie parle à **ses** parents. Parlez-vous **aux vôtres** ? [Possessive adjective / possessive pronoun.]\n\n(b) **Notre** grand-mère nous raconte des histoires. Et **la tienne** ? [Agreement of the possessive adjective / pronoun.]\n\n(c) Je vais chez **mon** amie, mais ils ne vont pas chez **la leur**. [« mon » devant une voyelle ; possessive pronoun « la leur ».]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) ses / aux vôtres (0,5 + 0,5).",
+      "marks": 1
+     },
+     {
+      "text": "(b) notre / la tienne (0,5 + 0,5).",
+      "marks": 1
+     },
+     {
+      "text": "(c) mon / la leur (0,5 + 0,5).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre un article défini au lieu d’un possessif.",
+    "Confondre « vôtre » et « les vôtres ».",
+    "Oublier « mon amie » devant une voyelle."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q12",
+   "subjectId": "french",
+   "chapterId": "fr-g-pronoms",
+   "inSyllabus": true,
+   "topic": "Remplacez les noms soulignés par des pronoms",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 12,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "XII. Remplacez les noms soulignés par : (en / les / y / leur)\n(a) Va à l’école !\n(b) Elle a acheté les stylos à la papeterie.\n(c) Nous allons écrire des lettres aux parents.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Vas-y !** [« y » après l’impératif affirmatif.]\n\n(b) Elle **les y a achetés**. [COD before the verb; agreement with « les ».]\n\n(c) Nous allons **leur en écrire**. [Order of pronouns : « leur » + « en ».]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Vas-y ! (1).",
+      "marks": 1
+     },
+     {
+      "text": "(b) les y a achetés (1).",
+      "marks": 1
+     },
+     {
+      "text": "(c) leur en écrire (1).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Placer les pronoms dans le mauvais ordre.",
+    "Oublier l’accord du participe passé avec le COD antéposé.",
+    "Écrire « vas y » sans trait d’union."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q13",
+   "subjectId": "french",
+   "chapterId": null,
+   "inSyllabus": false,
+   "topic": "Complétez avec les prépositions",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 13,
+    "section": "Section C – Grammaire"
+   },
+   "type": "grammar",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "XIII. Complétez avec les prépositions : (avec / à / pour / au bord de / par / depuis)\n(a) Nous envoyons le paquet ____ avion.\n(b) ____ faire une omelette, il nous faut des œufs.\n(c) Hélène fait une promenade ____ la mer.\n(d) As-tu commencé ____ lire la leçon ?\n(e) Paul va au marché ____ ses amis.\n(f) Ma sœur est malade ____ hier.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Nous envoyons le paquet **par** avion. [Transport / means.]\n\n(b) **Pour** faire une omelette, il nous faut des œufs. [Purpose.]\n\n(c) Hélène fait une promenade **au bord de** la mer. [Expression fixed.]\n\n(d) As-tu commencé **à** lire la leçon ? [Verb « commencer à ».]\n\n(e) Paul va au marché **avec** ses amis. [Company.]\n\n(f) Ma sœur est malade **depuis** hier. [Duration starting in the past. ]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) par (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) pour (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) au bord de (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) à (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) avec (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) depuis (0,5).",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir « à » au lieu de « par » pour le moyen de transport.",
+    "Employer « pour » au lieu de « depuis » quand il s’agit d’une durée.",
+    "Confondre « avec » et « à » pour l’accompagnement."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q14",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Culture et civilisation variées : métier, Port Blair, courriels, sécurité sociale, Parlement, forme",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 14,
+    "section": "Section D – Culture et civilisation"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "XIV. Répondez aux questions : (5 au choix)\n(a) Quel est le travail d’une secrétaire ?\n(b) Que savez-vous de Port Blair ?\n(c) À quels problèmes peut-on faire face quand on vérifie les méls ?\n(d) Qu’est-ce que c’est la sécurité sociale ?\n(e) De quoi se compose le parlement français ? Comment s’appellent les membres des deux maisons ?\n(f) Que faites-vous pour être en pleine forme ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Une secrétaire répond au téléphone, prend des rendez-vous, classe les dossiers et tape les lettres. (L.3)\n\n(b) Port Blair est la capitale des îles Andaman et Nicobar. C’est une ville portuaire située dans l’océan Indien. (off-syllabus)\n\n(c) Quand on vérifie les courriels, on peut être confronté aux virus, au spam et à l’hameçonnage. (L.5)\n\n(d) La sécurité sociale est un système de protection qui aide les personnes en cas de maladie, d’accident, de maternité ou de chômage. (L.7)\n\n(e) Le Parlement français se compose de deux chambres : l’Assemblée nationale et le Sénat. Les membres sont les députés et les sénateurs. (L.10)\n\n(f) Pour être en pleine forme, je fais du sport, je mange équilibré et je dors assez. (L.7)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Répondre correctement à cinq sous-questions au choix, en 1-2 phrases complètes et avec les éléments attendus (10).",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre Parlement et gouvernement ou oublier les deux chambres.",
+    "Donner une définition trop vague de la sécurité sociale.",
+    "Répondre par des mots isolés au lieu de phrases complètes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q15",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Associations culturelles variées",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 15,
+    "section": "Section D – Culture et civilisation"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "XV. Choisissez la bonne réponse :\n(R.K. Narayan / Paroles / Europe 1 / L’Éditorial / Zapper / Corse)\n(a) ____ , c’est passer d’une chaîne de télévision à l’autre.\n(b) ____ est une chaîne de radio en France.\n(c) Les Aiguilles de Bavella se trouvent en ____.\n(d) ____ a écrit « Malgudi Days ».\n(e) ____ est une rubrique d’un journal.\n(f) Jacques Prévert a écrit ____.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) **Zapper**\n\n(b) **Europe 1**\n\n(c) **Corse**\n\n(d) **R.K. Narayan**\n\n(e) **L’Éditorial**\n\n(f) **Paroles**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Zapper (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) Europe 1 (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) Corse (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) R.K. Narayan (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) L’Éditorial (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) Paroles (0,5).",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre Europe 1 avec une rubrique de journal.",
+    "Écrire mal les noms propres, surtout « L’Éditorial » et « R.K. Narayan ».",
+    "Mélanger les réponses entre littérature, médias et géographie."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q16",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Correspondances de vocabulaire culturel",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 16,
+    "section": "Section D – Culture et civilisation"
+   },
+   "type": "vsa",
+   "marks": 3,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "XVI. Reliez et réécrivez :\n(a) Baccalauréat\n(b) Carte de lecteur\n(c) ARTE\n(d) Ville de la technologie de l’information\n(e) Président\n(f) UNESCO\n\n(i) Journée Mondiale de la Diversité Culturelle\n(ii) Bengaluru\n(iii) Lycée\n(iv) Chef des armées\n(v) Bibliothèque\n(vi) Reportage culturel",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Baccalauréat — Lycée\n\n(b) Carte de lecteur — Bibliothèque\n\n(c) ARTE — Reportage culturel\n\n(d) Ville de la technologie de l’information — Bengaluru\n\n(e) Président — Chef des armées\n\n(f) UNESCO — Journée Mondiale de la Diversité Culturelle",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Baccalauréat — Lycée (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(b) Carte de lecteur — Bibliothèque (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(c) ARTE — Reportage culturel (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(d) Ville de la technologie de l’information — Bengaluru (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(e) Président — Chef des armées (0,5).",
+      "marks": 0.5
+     },
+     {
+      "text": "(f) UNESCO — Journée Mondiale de la Diversité Culturelle (0,5).",
+      "marks": 0.5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Relier les paires au hasard sans lire les mots.",
+    "Confondre « Carte de lecteur » et « Bibliothèque ».",
+    "Oublier que Bengaluru est la ville de la technologie de l’information."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-2018-q17",
+   "subjectId": "french",
+   "chapterId": "fr-l8",
+   "inSyllabus": true,
+   "topic": "Vrai/Faux sur les habitudes et les valeurs",
+   "source": {
+    "kind": "pyq",
+    "year": 2018,
+    "number": 17,
+    "section": "Section D – Culture et civilisation"
+   },
+   "type": "vsa",
+   "marks": 4,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "XVII. Dites vrai ou faux :\n(a) Les jeunes doivent gaspiller leur temps en surfant des sites web.\n(b) Il faut faire des efforts pour connaître les différentes cultures du monde.\n(c) Il faut rester silencieux dans la bibliothèque.\n(d) Il ne faut pas faire des efforts pour préserver les ressources naturelles.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "(a) Faux\n\n(b) Vrai\n\n(c) Vrai\n\n(d) Faux",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "(a) Faux (1).",
+      "marks": 1
+     },
+     {
+      "text": "(b) Vrai (1).",
+      "marks": 1
+     },
+     {
+      "text": "(c) Vrai (1).",
+      "marks": 1
+     },
+     {
+      "text": "(d) Faux (1).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre l’inverse du sens du verbe ou de la négation.",
+    "Ne pas lire « il faut » / « il ne faut pas ».",
+    "Oublier que la bibliothèque doit rester silencieuse."
+   ],
+   "alternative": null
+  }
+ ]
+}

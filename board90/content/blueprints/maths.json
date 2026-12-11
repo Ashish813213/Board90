@@ -32,7 +32,8 @@
    "slots": [
     {
      "types": [
-      "vsa"
+      "vsa",
+      "sa"
      ],
      "marks": 2,
      "count": 5
@@ -82,5 +83,5 @@
    ]
   }
  ],
- "verifiedFrom": "CBSE 2024 board paper general instructions; re-check against the 2026-27 Sample Question Paper"
+ "verifiedFrom": "Verified against the CBSE Mathematics Standard (041) Sample Question Paper 2026-27 and marking scheme (38 questions, sections A-E). CBSE: no change in design for 2026-27."
 }

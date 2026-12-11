@@ -6,6 +6,7 @@ import { chapterById, questions, subjectById, subjects } from '../data/content';
 import { askDoubt, answerThread, createThread, deleteThread, seedFromChapter, seedFromQuestion, type DoubtSeed } from '../data/doubts';
 import type { DoubtMessage, DoubtMode, DoubtThread } from '../data/types';
 import { similarQuestions } from '../engine/similar';
+import { sourceLabel } from '../engine/generator';
 import { Markdown } from '../components/Markdown';
 import { QuestionCard } from '../components/QuestionView';
 import { Empty, PageHeader, Seg, fmtDate } from '../components/ui';
@@ -252,7 +253,7 @@ function SimilarBoardQuestions({ text, chapterId }: { text: string; chapterId: s
     <details className="similar">
       <summary className="small">Similar board questions ({list.length})</summary>
       <div className="stack" style={{ marginTop: 12 }}>
-        {list.map((q) => <details key={q.id} className="similar-q"><summary className="small"><Markdown inline text={`${q.source.year ? `CBSE ${q.source.year} · ` : ''}${q.marks} marks: ${q.stem.split('\n')[0].slice(0, 140)}`} /></summary><div style={{ marginTop: 8 }}><QuestionCard q={q} showSolution /></div></details>)}
+        {list.map((q) => <details key={q.id} className="similar-q"><summary className="small"><Markdown inline text={`${sourceLabel(q)} · ${q.marks} marks: ${q.stem.split('\n')[0].slice(0, 140)}`} /></summary><div style={{ marginTop: 8 }}><QuestionCard q={q} showSolution /></div></details>)}
       </div>
     </details>
   );

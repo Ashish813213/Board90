@@ -1,0 +1,714 @@
+{
+ "subjectId": "french",
+ "year": 2026,
+ "title": "CBSE Sample Paper 2025-26 (official answers)",
+ "kind": "sqp",
+ "session": "2025-26",
+ "officialScheme": "MS_sample_2025_26.pdf",
+ "questions": [
+  {
+   "id": "french-sqp2025_26-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite : « Les écosystèmes aquatiques sont en danger »",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 1,
+    "section": "Section A (Compréhension)"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "1. Lisez le texte et répondez aux questions suivantes :\n\nLes écosystèmes aquatiques sont en danger\n\nLes écosystèmes aquatiques, comme les rivières, les lacs et les mangroves, sont en train de disparaître à cause de la pollution, du changement climatique et de la mauvaise gestion de l’eau. Ces problèmes rendent difficile l’accès à l’eau potable pour des millions de personnes dans le monde.\n\nLes problèmes principaux qui se posent sont :\n- Moins d’eau dans les rivières : Le débit des rivières diminue, et cela affecte 107 millions de personnes.\n- Pollution des lacs : Les lacs deviennent troubles et remplis de plantes nuisibles à cause de la pollution. Cela détruit les habitats pour les animaux et rend l’eau mauvaise pour la santé.\n- Destruction des mangroves : Les mangroves, qui protègent l’environnement en filtrant l’eau et en stockant du carbone, disparaissent rapidement.\n\nEn 2023, plusieurs pays ont promis de protéger les écosystèmes aquatiques. Mais entre 2015 et 2021, l’argent utilisé pour cette protection a baissé de 15 %. Cela montre qu’il faut plus d’efforts pour résoudre ces problèmes. Entre 2015 et 2021, les investissements pour protéger l’eau ont diminué. Les mangroves, importantes pour l’environnement, sont détruites. Si ces problèmes continuent, des millions de personnes n’auront pas d’eau potable. Les animaux et plantes qui vivent dans l’eau risquent aussi de disparaître. Ensemble, nous devons agir pour protéger nos écosystèmes aquatiques ! (Source : Le Monde - 28 août 2024)\n\nRépondez aux questions suivantes : (2 au choix)\n(i) Selon l’image, combien d’euros dépense-t-on pour lutter contre le bruit ?\n    OR\n    [Pour les malvoyants seulement] Qu’est-ce qui rend difficile l’accès à l’eau potable ?\n(ii) Quels sont les effets de la pollution sur les lacs ?\n(iii) Pourquoi les mangroves sont-elles importantes pour l’environnement ?\n\nDites vrai ou faux : (6 × 0,5 = 3)\n(i) Les écosystèmes aquatiques disparaissent à cause de la bonne gestion de l’eau.\n(ii) Les rivières ont moins d’eau, ce qui affecte 107 millions de personnes.\n(iii) La pollution des lacs rend l’eau meilleure pour la santé.\n(iv) Les mangroves aident à filtrer l’eau et à stocker le carbone.\n(v) Les investissements pour protéger l’eau ont augmenté entre 2015 et 2021.\n(vi) Si les problèmes continuent, des millions de personnes pourraient ne pas avoir d’eau potable.\n\nTrouvez dans le texte : (3 au choix)\n(i) Une préposition\n(ii) Forme verbale de « la protection »\n(iii) Un adjectif qui veut dire l’eau qu’on peut boire\n(iv) Un mot pour dire « des places géographiques des animaux et des plantes »\n(v) Le contraire de « plus »",
+   "options": null,
+   "correctOption": null,
+   "figure": "Infographie carrée bordeaux intitulée « Dépenses de protection de l'environnement » (Données 2019). Au centre : 54,3 milliards d'euros en 2019 ; mention « +3,3 % par an sur la période 2000-2019 » et comparaison avec le PIB « +2,7 % par an ». Barres (de gauche à droite) : Déchets 20,6 ; Eaux usées 13,5 ; Autres activités 4,5 ; R&D 4,2 ; Air et climat 3,6 ; Biodiversité 2,5 ; Dépollution sols et eaux 2,5 ; Lutte contre le bruit 2,2 ; Déchets radioactifs 0,7.",
+   "modelAnswer": "(i) Réponses possibles :\n- Selon l’image, on dépense **2,2 milliards d’euros** pour lutter contre le bruit.\n- [Pour les malvoyants] **La pollution, le changement climatique et la mauvaise gestion de l’eau** rendent difficile l’accès à l’eau potable.\n\n(ii) Les lacs deviennent troubles et remplis de plantes nuisibles à cause de la pollution ; cela détruit les habitats pour les animaux et rend l’eau mauvaise pour la santé.\n\n(iii) Les mangroves sont importantes pour l’environnement parce qu’elles protègent l’environnement en filtrant l’eau et en stockant du carbone.\n\nDites vrai ou faux :\n(i) **Faux** — le texte dit : « Les écosystèmes aquatiques, comme les rivières, les lacs et les mangroves, sont en train de disparaître à cause de la pollution, du changement climatique et de la mauvaise gestion de l’eau. »\n(ii) **Vrai** — le texte dit : « Le débit des rivières diminue, et cela affecte 107 millions de personnes. »\n(iii) **Faux** — le texte dit : « Cela détruit les habitats pour les animaux et rend l’eau mauvaise pour la santé. »\n(iv) **Vrai** — le texte dit : « Les mangroves, qui protègent l’environnement en filtrant l’eau et en stockant du carbone, disparaissent rapidement. »\n(v) **Faux** — le texte dit : « l’argent utilisé pour cette protection a baissé de 15 %. »\n(vi) **Vrai** — le texte dit : « Si ces problèmes continuent, des millions de personnes n’auront pas d’eau potable. »\n\nTrouvez dans le texte :\n(i) Une préposition : **à** / **pour**\n(ii) Forme verbale de « la protection » : **protéger**\n(iii) Un adjectif qui veut dire l’eau qu’on peut boire : **potable**\n(iv) Un mot pour dire « des places géographiques des animaux et des plantes » : **l’habitat**\n(v) Le contraire de « plus » : **moins**",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Questions (i)-(iii) : toute réponse correcte à 2 des 3 questions, 2 marks chacune.",
+      "marks": 4
+     },
+     {
+      "text": "Vrai/Faux (6 items) : 0,5 mark par réponse correcte.",
+      "marks": 3
+     },
+     {
+      "text": "Trouver dans le texte (3 items) : 1 mark par réponse correcte.",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « mauvaise gestion » avec « bonne gestion » de l’eau.",
+    "Écrire « millions » au lieu de « milliards » pour la dépense de l’image.",
+    "Oublier que les mangroves filtrent l’eau et stockent le carbone."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2025_26-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Rédigez une lettre de 80 mots : système politique français / sauver notre planète / loisirs préférés",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 2,
+    "section": "Section B (Expression écrite)"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "2. Écrivez UNE lettre de 80 mots :\n\n2A. Vous écrivez à votre amie indienne en lui décrivant le système politique français.\n\nOU\n\n2B. Votre cousin vous a demandé des idées pour sauver notre planète. Écrivez-lui en décrivant ce qu’il faut faire.\n\nOU\n\n2C. Rédigez une lettre à votre sœur en lui parlant de vos loisirs préférés.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 mars 2026\n\nChère Asha,\n\nJ’espère que tu vas bien. Tu m’as demandé de te décrire le système politique français. En France, le président est le chef de l’État. Il est élu par le peuple et nomme le Premier ministre. Le Parlement se compose de l’Assemblée nationale et du Sénat. Ces deux assemblées votent les lois et contrôlent le gouvernement. La France est une république démocratique où les citoyens participent aux élections. C’est un système bien organisé et très intéressant. Écris-moi vite si tu veux plus de détails.\n\nAmitiés,\nAnanya\n\nIdées pour les autres sujets :\n- 2B : Parle des énergies renouvelables, du tri des déchets, de l’économie d’eau et d’électricité, et des transports publics.\n- 2C : Mentionne tes passe-temps préférés, quand tu les pratiques, avec qui, et pourquoi tu les aimes.\n\nMots utiles :\n- le chef de l’État\n- élire\n- le Parlement\n- voter les lois\n- une république\n- participer aux élections",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction.",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature.",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités.",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le lieu, la date ou la formule finale.",
+    "Ne pas traiter le sujet choisi jusqu’au bout.",
+    "Employer un registre trop familier ou mélanger les temps."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2025_26-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Invitation, dialogue en ordre et texte à compléter",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 3,
+    "section": "Section B (Expression écrite)"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Parmi des questions suivantes (3A/3B/3C) abordez DEUX aux choix (5 × 2 = 10)\n\n3. A. C’est l’anniversaire de mariage de vos parents et vous allez organiser une soirée pour eux. Rédigez une invitation à votre ami(e) français(e) lui invitant pour la soirée.\n\n3. B. Mettez le dialogue en ordre en remplissant les blancs par les phrases données dans la boîte ci-dessous :\n\nAthlète : Bonjour coach, je voulais parler avec vous pour savoir comment rester en pleine forme.\nCoach : Bonjour, bien sûr, c'est essentiel pour tes performances. Dis-moi, comment est ton programme actuel ?\nAthlète : _________________________________________________\nCoach : Oui, si ton corps ne récupère pas assez. Le repos et le sommeil sont aussi importants que l’entraînement.\nAthlète : _________________________________________________\nCoach : Privilégie les protéines, les glucides complexes et les légumes. Évite les aliments transformés et bois beaucoup d'eau.\nAthlète : _________________________________________________\nCoach : _________________________________________________\nAthlète : Super idée ! Et mentalement, comment rester motivé tout le temps ?\nCoach : _________________________________________________\n\n3. C. Complétez le texte à l’aide des mots donnés :\n(comment, importance, célèbre, sur, voyage, facile, avant)\nLe Petit Prince, un roman _______ écrit par Antoine de Saint-Exupéry, raconte l’histoire d’un petit garçon qui vient d’une autre planète. Il _____ et rencontre des personnages intéressants, comme un roi, un vaniteux et un renard. Ce livre parle de l’amitié, de l’amour et de l’_______ de voir avec le cœur. Les dessins simples et les phrases pleines de sagesse rendent ce livre _____ à lire pour tous. C’est une belle leçon _____ la vie.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "3. A. Invitation\n\nNew Delhi, le 18 avril 2026\n\nCher Lucas,\n\nJe t’invite cordialement à la soirée que nous organisons pour l’anniversaire de mariage de mes parents. La fête aura lieu le samedi 20 avril à 19 heures, chez nous. Il y aura un dîner délicieux, de la musique et beaucoup de joie. Ta présence nous fera très plaisir.\n\nAmitiés,\nRohan\n\n3. B. Dialogue remis en ordre\n\nAthlète : Bonjour coach, je voulais parler avec vous pour savoir comment rester en pleine forme.\nCoach : Bonjour, bien sûr, c'est essentiel pour tes performances. Dis-moi, comment est ton programme actuel ?\nAthlète : Je m’entraîne six jours par semaine, mais parfois, je me sens fatigué. Est-ce normal ?\nCoach : Oui, si ton corps ne récupère pas assez. Le repos et le sommeil sont aussi importants que l’entraînement.\nAthlète : D’accord, je vais essayer de mieux dormir. Et pour l’alimentation, que dois-je changer ?\nCoach : Privilégie les protéines, les glucides complexes et les légumes. Évite les aliments transformés et bois beaucoup d'eau.\nAthlète : Ça marche. Est-ce que je dois ajouter des exercices que je ne fais pas encore ?\nCoach : Peut-être des étirements et du yoga. Cela améliore la souplesse et réduit les risques de blessures.\nAthlète : Super idée ! Et mentalement, comment rester motivé tout le temps ?\nCoach : Fixe-toi des objectifs réalistes et prends plaisir dans ce que tu fais. C'est la clé pour rester en forme sur le long terme.\n\n3. C. Texte complété\n\nLe Petit Prince, un roman **célèbre** écrit par Antoine de Saint-Exupéry, raconte l’histoire d’un petit garçon qui vient d’une autre planète. Il **voyage** et rencontre des personnages intéressants, comme un roi, un vaniteux et un renard. Ce livre parle de l’amitié, de l’amour et de l’**importance** de voir avec le cœur. Les dessins simples et les phrases pleines de sagesse rendent ce livre **facile** à lire pour tous. C’est une belle leçon **sur** la vie.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Deux tâches correctement réalisées parmi 3.A, 3.B et 3.C ; 5 marks pour chaque tâche.",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre les phrases du dialogue dans le mauvais ordre.",
+    "Oublier les accents ou l’accord de « fatigué/fatiguée ».",
+    "Choisir un mot hors liste pour compléter le texte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2025_26-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes au temps qui convient",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 4,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "4. Conjuguez les verbes au temps qui convient : (5 au choix) (5 × 1 = 5)\nI. Demain, vous (avoir) votre nouveau téléphone portable.\nII. Hier, ils (voir) un bon film à la télé.\nIII. Quand ils sont arrivés à l’aéroport, l’avion (partir déjà).\nIV. Hier soir, je n’ai pas pu sortir car il (pleuvoir).\nV. Aussitôt qu’on (finir) la prière, on prendra le dîner.\nVI. « (Avoir) de la patience si tu veux du gâteau. » la grand-mère dit au petit garçon.\nVII. Pour (régler) le stress, les jeunes doivent pratiquer plus de sport.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "I. Demain, vous **aurez** votre nouveau téléphone portable. [Future after « demain »]\n\nII. Hier, ils **ont vu** un bon film à la télé. [Past action completed yesterday]\n\nIII. Quand ils sont arrivés à l’aéroport, l’avion **était déjà parti**. [Action completed before another past action]\n\nIV. Hier soir, je n’ai pas pu sortir car il **pleuvait**. [Imperfect for an ongoing background action]\n\nV. Aussitôt qu’on **aura fini** la prière, on prendra le dîner. [Future anterior after « aussitôt que »]\n\nVI. « **Aie** de la patience si tu veux du gâteau », dit la grand-mère au petit garçon. [Imperative of avoir]\n\nVII. Pour **régler** le stress, les jeunes doivent pratiquer plus de sport. [Infinitive after « pour »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. aura / aurez (future simple correct).",
+      "marks": 1
+     },
+     {
+      "text": "II. a vu / ont vu (passé composé correct).",
+      "marks": 1
+     },
+     {
+      "text": "III. était déjà parti (plus-que-parfait).",
+      "marks": 1
+     },
+     {
+      "text": "IV. pleuvait (imparfait).",
+      "marks": 1
+     },
+     {
+      "text": "V. aura fini (futur antérieur).",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le présent ou le futur simple au lieu du futur antérieur après « aussitôt que ».",
+    "Oublier le plus-que-parfait pour une action déjà terminée avant une autre action passée.",
+    "Écrire « avoir » au lieu de l’impératif « aie ». "
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2025_26-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question / Mettez les phrases suivantes au négatif",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 5,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "5. A. Trouvez la question (5 × 1 = 5)\nI. Ils habitaient près du cinéma.\nII. Non, je voudrais du jus d’orange.\nIII. Nous préférons voyager en avion.\nIV. Marc et sa famille arrivent à la gare à 10 heures.\nV. Il faut manger des fruits pour être en bonne forme.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "I. **Où habitaient-ils ?** / **Où est-ce qu’ils habitaient ?** [Question with inversion or « est-ce que »]\n\nII. **Voudriez-vous du thé ?** / **Est-ce que vous voudriez du thé ?** [Question correspondant à la réponse donnée]\n\nIII. **Comment préférez-vous voyager ?** / **Comment est-ce que vous préférez voyager ?** [Question on manner]\n\nIV. **À quelle heure Marc et sa famille arrivent-ils à la gare ?** [Question on time]\n\nV. **Qu’est-ce qu’il faut manger pour être en bonne forme ?** [Question with « qu’est-ce que »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. Où habitaient-ils ? / Où est-ce qu’ils habitaient ?",
+      "marks": 1
+     },
+     {
+      "text": "II. Voudriez-vous du thé ? / Est-ce que vous voudriez du thé ?",
+      "marks": 1
+     },
+     {
+      "text": "III. Comment préférez-vous voyager ? / Comment est-ce que vous préférez voyager ?",
+      "marks": 1
+     },
+     {
+      "text": "IV. À quelle heure Marc et sa famille arrivent-ils à la gare ?",
+      "marks": 1
+     },
+     {
+      "text": "V. Qu’est-ce qu’il faut manger pour être en bonne forme ?",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Former une question sans inversion ni « est-ce que ».",
+    "Oublier la négation complète dans les réponses négatives.",
+    "Confondre l’ordre des mots à l’écrit."
+   ],
+   "alternative": {
+    "stem": "5. B. Mettez les phrases suivantes au négatif (5 × 1 = 5)\nI. Il rencontrera quelqu’un devant la poste ce soir.\nII. Les femmes aiment les bijoux et les nouveaux vêtements.\nIII. Les chiens aboient toujours pendant la nuit.\nIV. Les vieux gens se sont déjà couchés.\nV. Il y a beaucoup de choses à manger sur la table.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "I. Il ne rencontrera **personne** devant la poste ce soir. [Negative with « personne »]\n\nII. Les femmes n’aiment **ni les bijoux ni les nouveaux vêtements**. [Negative with « ni... ni... »]\n\nIII. Les chiens n’aboient **jamais** pendant la nuit. / Les chiens n’aboient **plus** pendant la nuit. [Negative with adverb]\n\nIV. Les vieux gens ne se sont **pas encore** couchés. [Negative with pronominal verb]\n\nV. Il n’y a **rien** à manger sur la table. [Negative with « rien »]",
+    "markingPoints": [
+     {
+      "text": "I. ne... personne",
+      "marks": 1
+     },
+     {
+      "text": "II. ne... ni... ni...",
+      "marks": 1
+     },
+     {
+      "text": "III. ne... jamais / ne... plus",
+      "marks": 1
+     },
+     {
+      "text": "IV. ne... pas encore",
+      "marks": 1
+     },
+     {
+      "text": "V. ne... rien",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2025_26-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Style direct et indirect",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 6,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "6. Mettez les phrases au style direct ou indirect selon le cas : (5 au choix) (5 × 1 = 5)\nI. Le serveur nous demande ce que nous voudrions comme boissons.\nII. M. Grey demande à sa femme : « Avez-vous déjà envoyé le cadeau à notre fille ? »\nIII. Le père conseille à son fils : « Conduis la voiture avec soin ! »\nIV. Pauline et Marc annoncent qu’ils vont se marier.\nV. La vieille dame demande à la bonne comment elle rangera la chambre.\nVI. Le professeur demande aux élèves : « Combien de phrases sont incorrectes ? »\nVII. Ma mère me demande : « Avec qui vas-tu au pique-nique ? »",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "I. Le serveur nous demande : « Qu’est-ce que vous voudriez comme boissons ? » [Indirect → direct]\n\nII. M. Grey demande à sa femme **si elle a déjà envoyé le cadeau à leur fille**. [Direct → indirect]\n\nIII. Le père conseille à son fils **de conduire la voiture avec soin**. [Direct → indirect]\n\nIV. Pauline et Marc annoncent : « **Nous allons nous marier.** » [Indirect → direct]\n\nV. La vieille dame demande à la bonne : « **Comment rangeras-tu la chambre ?** » [Indirect → direct]\n\nVI. Le professeur demande aux élèves **combien de phrases sont incorrectes**. [Direct → indirect]\n\nVII. Ma mère me demande **avec qui je vais au pique-nique**. [Direct → indirect]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. Le serveur nous demande : « Qu’est-ce que vous voudriez comme boissons ? »",
+      "marks": 1
+     },
+     {
+      "text": "II. M. Grey demande à sa femme si elle a déjà envoyé le cadeau à leur fille.",
+      "marks": 1
+     },
+     {
+      "text": "III. Le père conseille à son fils de conduire la voiture avec soin.",
+      "marks": 1
+     },
+     {
+      "text": "IV. Pauline et Marc annoncent : « Nous allons nous marier. »",
+      "marks": 1
+     },
+     {
+      "text": "V. La vieille dame demande à la bonne : « Comment rangeras-tu la chambre ? »",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas changer les pronoms personnels lors du passage du direct à l’indirect.",
+    "Oublier de transformer les temps quand c’est nécessaire.",
+    "Ne pas remettre les guillemets et les deux-points au style direct."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2025_26-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-demonstratifs",
+   "inSyllabus": true,
+   "topic": "Adjectifs et pronoms démonstratifs / possessifs",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 7,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "7. A. Remplissez les blancs avec les adjectifs démonstratifs ou pronoms démonstratifs : (5 × 1 = 5)\nI. Le père de ____ garçon est journaliste et _____ de son amie est professeur.\nII. _____ robe est plus chère que ________.\nIII. Il y a deux sortes de chaises dans le magasin. ______ sont en bois et _______ sont en plastique.\nIV. Le bureau du directeur est dans ____ rue et _____ du ministre est dans la rue Balzac.\nV. « Prends _____ pantalons, pas _______ » la mère dit à son fils.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "I. Le père de **ce** garçon est journaliste et **celui** de son amie est professeur. [Demonstrative adjective / pronoun]\n\nII. **Cette** robe est plus chère que **celle-là**. [Gender and number agreement]\n\nIII. Il y a deux sortes de chaises dans le magasin. **Celles-ci** sont en bois et **celles-là** sont en plastique. [Plural demonstratives]\n\nIV. Le bureau du directeur est dans **cette** rue et **celui** du ministre est dans la rue Balzac. [Pronoun replacing the noun]\n\nV. « Prends **ces** pantalons, pas **ceux-là** », la mère dit à son fils. [Plural demonstratives]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. ce / celui",
+      "marks": 1
+     },
+     {
+      "text": "II. cette / celle-là",
+      "marks": 1
+     },
+     {
+      "text": "III. celles-ci / celles-là",
+      "marks": 1
+     },
+     {
+      "text": "IV. cette / celui",
+      "marks": 1
+     },
+     {
+      "text": "V. ces / ceux-là",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre « ce/cette/ces » avec « celui/celle/celles/ceux ».",
+    "Oublier l’accord du démonstratif avec le nom.",
+    "Écrire « le mienne » au lieu de « la mienne » dans les possessifs."
+   ],
+   "alternative": {
+    "stem": "7. B. Complétez avec un adjectif possessif ou pronom possessif (5 × 1 = 5)\nI. Nicole est fière de ____ pays. Et toi, aimes-tu _____ ?\nII. « Venez avec _____ parents ! Nous venons avec _______. »\nIII. Ils voyagent dans _____ voiture et vous voyagez dans _______.\nIV. Elle sort de ______ maison à 7h et je sors _____ à 8h.\nV. Les animaux gardent _____ enfants pour quelque temps mais les humains gardent _____ toute la vie.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "I. Nicole est fière de **son** pays. Et toi, aimes-tu **le tien** ? [Possessive adjective / pronoun]\n\nII. « Venez avec **vos** parents ! Nous venons avec **les nôtres**. » [Plural possessives]\n\nIII. Ils voyagent dans **leur** voiture et vous voyagez dans **la vôtre**. [Agreement]\n\nIV. Elle sort de **sa** maison à 7h et je sors **de la mienne** à 8h. [After « de », use the possessive pronoun]\n\nV. Les animaux gardent **leurs** enfants pour quelque temps mais les humains gardent **les leurs** toute la vie. [Possessive pronoun]",
+    "markingPoints": [
+     {
+      "text": "I. son / le tien",
+      "marks": 1
+     },
+     {
+      "text": "II. vos / les nôtres",
+      "marks": 1
+     },
+     {
+      "text": "III. leur / la vôtre",
+      "marks": 1
+     },
+     {
+      "text": "IV. sa / de la mienne",
+      "marks": 1
+     },
+     {
+      "text": "V. leurs / les leurs",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2025_26-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Pronoms relatifs simples et composés / pronoms personnels",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 8,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "8. A. Reliez les phrases avec un pronom relatif simple ou composé (5 × 1 = 5)\nI. J’ai gagné un nouveau boulot. Je suis fière de mon boulot.\nII. M et Mme Sanchez sont des scientifiques. On trouve des choses intéressantes chez eux.\nIII. Rohan est mon meilleur ami. J’achète un cadeau pour lui.\nIV. Il y a de l’épinard dans le panier. Il n’est pas frais maintenant.\nV. Voilà les filles. Tous les enfants aiment jouer avec elles.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "I. J’ai gagné un nouveau boulot **dont** je suis fière. [After « être fière de »]\n\nII. M. et Mme Sanchez sont des scientifiques **chez lesquels** on trouve des choses intéressantes. [After « chez »]\n\nIII. Rohan est mon meilleur ami **pour qui** j’achète un cadeau. [After « pour »]\n\nIV. **L’épinard qui est dans le panier n’est pas frais maintenant.** [Relative pronoun as subject]\n\nV. Voilà les filles **avec lesquelles** tous les enfants aiment jouer. [After « avec »]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. dont",
+      "marks": 1
+     },
+     {
+      "text": "II. chez lesquels",
+      "marks": 1
+     },
+     {
+      "text": "III. pour qui / pour lequel",
+      "marks": 1
+     },
+     {
+      "text": "IV. qui",
+      "marks": 1
+     },
+     {
+      "text": "V. avec lesquelles",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir un mauvais relatif (où au lieu de dont, par exemple).",
+    "Oublier l’accord du participe passé quand le COD est avant le verbe.",
+    "Confondre « leur », « en » et « y » dans les transformations."
+   ],
+   "alternative": {
+    "stem": "8. B. Remplacez les noms soulignés par les pronoms personnels (5 × 1 = 5)\nI. J’ai vu Marie hier soir.\nII. Isabelle va parler à Denis demain.\nIII. Nous mangeons beaucoup de fruits chez nos grands-parents.\nIV. Elle a fini par offrir des fleurs aux parents.\nV. Benoît cherche sa tante à la gare.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "I. Je **l’**ai vue hier soir. [COD before avoir]\n\nII. Elle va **lui** parler demain. [Indirect object pronoun]\n\nIII. Nous **en** mangeons beaucoup chez **eux**. [« en » for quantity + « eux »]\n\nIV. Elle a fini par **leur en** offrir. [Two pronouns]\n\nV. Benoît **l’y** cherche. [COD + place pronoun]",
+    "markingPoints": [
+     {
+      "text": "I. l’ / vue",
+      "marks": 1
+     },
+     {
+      "text": "II. lui",
+      "marks": 1
+     },
+     {
+      "text": "III. en / eux",
+      "marks": 1
+     },
+     {
+      "text": "IV. leur en",
+      "marks": 1
+     },
+     {
+      "text": "V. l’y",
+      "marks": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2025_26-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Conjuguez les verbes au subjonctif",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 9,
+    "section": "Section C (Grammaire)"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "9. Conjuguez les verbes au subjonctif : (5 au choix) (5 × 1 = 5)\nI. Nous sommes contents que tous nos invités (être) présents à la cérémonie.\nII. Il faut que vous (téléphoner) à votre ami avant de le visiter.\nIII. Il est possible que les enfants (prendre) le mauvais chemin.\nIV. Je veux qu’ils (savoir) la vérité.\nV. Il est nécessaire qu’on (manger) lentement.\nVI. Vous êtes contents que vous (avoir) de la chance aux jeux des cartes.\nVII. Il faut que tu (finir) le cours à l’heure.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "I. Nous sommes contents que tous nos invités **soient** présents à la cérémonie. [Subjunctive after emotion]\n\nII. Il faut que vous **téléphoniez** à votre ami avant de le visiter. [Subjunctive after « il faut que »]\n\nIII. Il est possible que les enfants **prennent** le mauvais chemin. [Subjunctive after possibility]\n\nIV. Je veux qu’ils **sachent** la vérité. [Subjunctive after desire]\n\nV. Il est nécessaire qu’on **mange** lentement. [Subjunctive after necessity]\n\nVI. Vous êtes contents que vous **ayez** de la chance aux jeux de cartes. [Subjunctive after emotion]\n\nVII. Il faut que tu **finisses** le cours à l’heure. [Subjunctive of finir]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. soient",
+      "marks": 1
+     },
+     {
+      "text": "II. téléphoniez",
+      "marks": 1
+     },
+     {
+      "text": "III. prennent",
+      "marks": 1
+     },
+     {
+      "text": "IV. sachent",
+      "marks": 1
+     },
+     {
+      "text": "V. mange",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Utiliser l’indicatif au lieu du subjonctif.",
+    "Oublier les formes irrégulières comme « sachent » ou « prennent ».",
+    "Confondre « ayez » et « avez »."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2025_26-q10",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Questions de culture et civilisation : études, Président, carte de lecteur, planète, médias, presse, Couverture Sociale",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 10,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "10. Répondez aux questions (20 à 30 mots) : (5 au choix) (5 × 2 = 10)\nI. Que peut-on faire si on n’a pas les moyens de payer les frais de ses études ?\nII. Quelles sont les responsabilités du Président français ?\nIII. Qu’est-ce qu’il faut faire pour obtenir une carte de lecteur ?\nIV. Que peut-on faire pour protéger notre planète ?\nV. Qu’est-ce qui constitue les médias ?\nVI. Qu’est-ce qu’un quotidien et un hebdomadaire ?\nVII. Qu’est-ce que la Couverture Sociale ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "I. Si on n’a pas les moyens de payer les frais de ses études, on peut demander une bourse du gouvernement ou chercher un emploi à mi-temps.\n\nII. Le Président français représente le pays tout entier, nomme le Premier ministre et les hauts responsables de l’État, et il est le chef des armées.\n\nIII. Pour obtenir une carte de lecteur, il faut présenter une pièce d’identité, une autorisation des parents et une quittance d’électricité ou de loyer.\n\nIV. Pour protéger notre planète, il faut réduire le gaspillage, économiser l’eau et l’électricité, et limiter le réchauffement de la Terre.\n\nV. La radio, la télévision et la presse écrite constituent les médias. Ils donnent des nouvelles, informent le public et influencent l’opinion publique.\n\nVI. Un quotidien est un journal qui paraît tous les jours, tandis qu’un hebdomadaire est un magazine qui paraît une fois par semaine.\n\nVII. La Couverture Sociale est un système qui protège les travailleurs et leur famille en cas de maladie, d’accident ou de maternité et leur assure une retraite.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. Bourses du gouvernement / emplois à mi-temps.",
+      "marks": 2
+     },
+     {
+      "text": "II. Représenter le pays, nommer les hauts responsables et être le chef des armées.",
+      "marks": 2
+     },
+     {
+      "text": "III. Pièce d’identité, autorisation des parents et quittance d’électricité ou de loyer.",
+      "marks": 2
+     },
+     {
+      "text": "IV. Réduire le gaspillage, économiser l’eau et l’électricité, limiter le réchauffement.",
+      "marks": 2
+     },
+     {
+      "text": "V. Radio, télévision et presse écrite constituent les médias.",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Répondre trop vaguement ou hors sujet.",
+    "Confondre médias et réseaux sociaux.",
+    "Oublier un élément demandé comme la pièce d’identité ou l’autorisation des parents."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2025_26-q11",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Complétez avec les mots donnés",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 11,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "11. Complétez à l’aide des mots donnés ci-dessous : (5 au choix) (5 × 1 = 5)\n(Palais Bourbon, santé, s’inquiéter, gaspillage, arrose, répondeur, fait divers)\nI. Pour protéger notre planète, on doit réduire le ________.\nII. Le ________ est une rubrique du journal.\nIII. On ne doit pas ______ pour éviter le stress.\nIV. Le ________ est le siège de l’Assemblée Nationale.\nV. Quand nous tombons sur le _______, nous laissons un message.\nVI. Celui qui a la ______ est riche sans le savoir.\nVII. Le jardinier _______ les plantes.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "I. Pour protéger notre planète, on doit réduire le **gaspillage**.\n\nII. Le **fait divers** est une rubrique du journal.\n\nIII. On ne doit pas **s’inquiéter** pour éviter le stress.\n\nIV. Le **Palais Bourbon** est le siège de l’Assemblée Nationale.\n\nV. Quand nous tombons sur le **répondeur**, nous laissons un message.\n\nVI. Celui qui a la **santé** est riche sans le savoir.\n\nVII. Le jardinier **arrose** les plantes.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. gaspillage",
+      "marks": 1
+     },
+     {
+      "text": "II. fait divers",
+      "marks": 1
+     },
+     {
+      "text": "III. s’inquiéter",
+      "marks": 1
+     },
+     {
+      "text": "IV. Palais Bourbon",
+      "marks": 1
+     },
+     {
+      "text": "V. répondeur",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Choisir un mot du groupe qui ne convient pas au sens.",
+    "Mal orthographier « gaspillage » ou « répondeur ».",
+    "Oublier l’article défini devant le mot correct."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2025_26-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Faites correspondre / vrai ou faux : école, bibliothèque, médias et emploi",
+   "source": {
+    "kind": "sqp",
+    "session": "2025-26",
+    "number": 12,
+    "section": "Section D (Culture et Civilisation)"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 1,
+   "competency": false,
+   "stem": "12. A. Faites correspondre les éléments de la colonne A avec ceux de la colonne B : (5 × 1 = 5)\n\nA\nI. Terminale\nII. Conserver\nIII. Une carte de lecteur\nIV. L’Express\nV. Être au chômage\n\nB\ni. Magazine\nii. La bibliothèque\niii. Chercher un boulot\niv. Lycée\nv. L’eau\n\nOU\n\n12. B. Écrivez vrai ou faux : (5 × 1 = 5)\nI. Un mensuel paraît une fois par mois.\nII. Les députés sont élus par le peuple souverain.\nIII. Il faut absolument éviter le gaspillage du temps.\nIV. On doit éviter de manger des fruits et des légumes.\nV. Tournesols est un tableau de Renoir.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "12. A. Correspondances\n\nI. Terminale — iv. Lycée\nII. Conserver — v. L’eau\nIII. Une carte de lecteur — ii. La bibliothèque\nIV. L’Express — i. Magazine\nV. Être au chômage — iii. Chercher un boulot\n\n12. B. Vrai ou faux\n\nI. Vrai.\nII. Faux.\nIII. Vrai.\nIV. Faux.\nV. Faux.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "I. Terminale — Lycée",
+      "marks": 1
+     },
+     {
+      "text": "II. Conserver — L’eau",
+      "marks": 1
+     },
+     {
+      "text": "III. Une carte de lecteur — La bibliothèque",
+      "marks": 1
+     },
+     {
+      "text": "IV. L’Express — Magazine",
+      "marks": 1
+     },
+     {
+      "text": "V. Être au chômage — Chercher un boulot",
+      "marks": 1
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Inverser les correspondances entre les colonnes.",
+    "Confondre « mensuel » et « hebdomadaire ».",
+    "Répondre sans lire l’énoncé vrai/faux jusqu’au bout."
+   ],
+   "alternative": {
+    "stem": "12. B. Écrivez vrai ou faux : (5 × 1 = 5)\nI. Un mensuel paraît une fois par mois.\nII. Les députés sont élus par le peuple souverain.\nIII. Il faut absolument éviter le gaspillage du temps.\nIV. On doit éviter de manger des fruits et des légumes.\nV. Tournesols est un tableau de Renoir.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "I. Vrai.\nII. Faux.\nIII. Vrai.\nIV. Faux.\nV. Faux.",
+    "markingPoints": [
+     {
+      "text": "I. Vrai",
+      "marks": 1
+     },
+     {
+      "text": "II. Faux",
+      "marks": 1
+     },
+     {
+      "text": "III. Vrai",
+      "marks": 1
+     },
+     {
+      "text": "IV. Faux",
+      "marks": 1
+     },
+     {
+      "text": "V. Faux",
+      "marks": 1
+     }
+    ]
+   }
+  }
+ ]
+}

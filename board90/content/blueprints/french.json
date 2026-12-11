@@ -1,0 +1,44 @@
+{
+ "id": "french",
+ "title": "French (018)",
+ "durationMin": 180,
+ "totalMarks": 80,
+ "sections": [
+  {
+   "label": "A",
+   "title": "Compréhension",
+   "guideMin": 25,
+   "slots": [
+    { "types": ["passage"], "marks": 10, "count": 1, "note": "Unseen text with picture/data: short answers, vrai ou faux, trouvez dans le texte" }
+   ]
+  },
+  {
+   "label": "B",
+   "title": "Expression écrite",
+   "guideMin": 45,
+   "slots": [
+    { "types": ["la"], "marks": 10, "count": 1, "note": "One informal letter (80 words) out of the choices" },
+    { "types": ["writing"], "marks": 10, "count": 1, "note": "Any two of three: message, dialogue in order, text completion (5 marks each)" }
+   ]
+  },
+  {
+   "label": "C",
+   "title": "Grammaire",
+   "guideMin": 60,
+   "slots": [
+    { "types": ["grammar"], "marks": 5, "count": 1, "chapters": ["fr-g-verbes"], "distinct": true, "note": "Verbs are compulsory (5 of 7 items)" },
+    { "types": ["grammar"], "marks": 5, "count": 5, "distinct": true, "note": "Five other grammar topics (5 of 7 items each)" }
+   ]
+  },
+  {
+   "label": "D",
+   "title": "Culture et civilisation",
+   "guideMin": 35,
+   "slots": [
+    { "types": ["sa"], "marks": 10, "count": 1, "note": "Short answers on Entre Jeunes lessons (5 x 2)" },
+    { "types": ["vsa"], "marks": 5, "count": 2, "note": "Two objective sets: vrai ou faux / associez / complétez (5 x 1)" }
+   ]
+  }
+ ],
+ "verifiedFrom": "CBSE French (018) Class X syllabus 2025-26, 2026-27 Sample Question Paper + Marking Scheme, and the 2025/2026 board papers (12 questions, 4 sections)"
+}

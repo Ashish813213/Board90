@@ -1,0 +1,510 @@
+{
+ "subjectId": "french",
+ "year": 2023,
+ "title": "CBSE Sample Paper 2022-23 (official answers)",
+ "kind": "sqp",
+ "session": "2022-23",
+ "officialScheme": "MS_sample_2022_23.pdf",
+ "questions": [
+  {
+   "id": "french-sqp2022_23-q1",
+   "subjectId": "french",
+   "chapterId": "fr-reading",
+   "inSyllabus": true,
+   "topic": "Compréhension écrite sur les voyages des jeunes et les ressources en ligne",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 1,
+    "section": "Section A"
+   },
+   "type": "passage",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": true,
+   "stem": "Lisez le texte, regardez l’image et ensuite répondez aux questions suivantes.\n\nTexte :\n« J'ai lu l'article 'Voyager c’est vivre!' et j'écris pour vous dire ce que j'en pense. Cet article parle des jeunes qui partent, après leurs études, faire des voyages. Il raconte comment les jeunes adultes voyagent avec tous leurs vêtements dans un grand sac à dos. Ces voyages durent souvent plusieurs mois car ils vont dans des pays très loin de chez eux. Selon l’article, c'est passionnant et enrichissant de vivre une vraie aventure quand on est jeune ! Là, je suis d'accord avec le journaliste : c'est bien une aventure. On ne sait pas où on va se coucher le soir, qui on va rencontrer. En plus, on doit apprendre à se sortir tout seul de situations difficiles et cela aide à devenir adulte et indépendant. Mais à la fin de l'article, ce journaliste ajoute que ces voyages donnent toujours aux jeunes l'opportunité de rencontrer les gens d'autres cultures. Et cela, je pense, est faux. Car en réalité, ces jeunes voyageurs ont très peu de contact avec les populations. Ils rencontrent d'autres jeunes voyageurs comme eux et restent la plupart du temps ensemble.\nSelon moi, le seul moyen de connaître les gens d'autres cultures, c'est de vivre avec eux et de travailler avec eux.\n\nFrançois\n(Source : https://www.tom.travel/2016/06/10/les-millennials-francais-bousculent-le-voyage-traditionnel)\n\nRépondez :\n1.a Répondez aux questions suivantes : (2 au choix)\n a. Que font beaucoup de jeunes après leurs études ?\n b. Où est-ce que les jeunes mettent leurs vêtements ?\n c. Selon l’image, nommez deux ressources en ligne utilisées par les jeunes de 18 à 34 ans pour planifier leurs vacances.\n\n1.b Écrivez vrai ou faux :\n a. Selon l’image, pour planifier leurs voyages, les jeunes de 18 à 34 ans utilisent seulement les médias sociaux.\n b. François écrit au journal pour raconter ses grands voyages.\n c. Les jeunes partent pour un mois.\n d. Aller faire une aventure quand on est jeune, c’est une expérience très riche.\n e. Selon le texte, les voyages donnent l’opportunité de voyager avec les parents.\n f. On doit passer plus de temps avec les gens d’un pays pour mieux les connaître.\n\n1.c Trouvez dans le texte :\n a. Une conjonction\n b. Un adjectif\n c. La forme verbale de « la durée »\n d. Le contraire de « jamais »\n e. Le synonyme de « parce que »\n f. La forme nominale de « finir »",
+   "options": null,
+   "correctOption": null,
+   "figure": "Graphique intitulé « La génération Y a davantage tendance à utiliser des ressources en ligne pour planifier ses voyages ». Deux groupes d’âge sont comparés : 18-34 ans (barres noires) et 35 ans et plus (barres grises). En ligne : sites de comparaison d’offres de voyage 35 % contre 26 %, sites de revues 16 % contre 10 %, publications sur les médias sociaux pour obtenir des recommandations 15 % contre 7 %. Traditionnel : catalogues de voyage 17 % contre 28 %, guides de voyage 27 % contre 35 %. Des flèches indiquent une baisse pour les ressources en ligne et une hausse pour les ressources traditionnelles.",
+   "modelAnswer": "1.a\n\na. Beaucoup de jeunes partent après leurs études faire des voyages.\n\nb. Ils mettent tous leurs vêtements dans un grand sac à dos.\n\nc. Selon l’image, deux ressources en ligne sont les sites de comparaison d’offres de voyage et les sites de revues. On peut aussi citer les publications sur les médias sociaux pour obtenir des recommandations.\n\n1.b\n\na. Faux — le texte parle de plusieurs ressources en ligne, pas seulement des médias sociaux.\n\nb. Faux — François écrit pour dire ce qu’il pense de l’article, pas pour raconter ses grands voyages.\n\nc. Faux — le texte dit « plusieurs mois ».\n\nd. Vrai — « c'est passionnant et enrichissant de vivre une vraie aventure quand on est jeune ».\n\ne. Faux — les jeunes rencontrent surtout d’autres jeunes voyageurs.\n\nf. Vrai — « le seul moyen de connaître les gens d'autres cultures, c'est de vivre avec eux et de travailler avec eux ».\n\n1.c\n\na. mais\n\nb. jeunes\n\nc. durent\n\nd. toujours\n\ne. car\n\nf. la fin",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Deux réponses exactes au choix à la question 1.a (2 × 2)",
+      "marks": 4
+     },
+     {
+      "text": "Six réponses vrai/faux exactes à la question 1.b (0,5 × 6)",
+      "marks": 3
+     },
+     {
+      "text": "Six mots exacts à la question 1.c (0,5 × 6)",
+      "marks": 3
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre les ressources en ligne de l’image avec les ressources traditionnelles.",
+    "Écrire seulement « vrai » ou « faux » sans justifier avec le texte.",
+    "Oublier qu’en 1.c il faut donner un mot exact du texte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2022_23-q2",
+   "subjectId": "french",
+   "chapterId": "fr-letter",
+   "inSyllabus": true,
+   "topic": "Lettre informelle sur l’importance de la lecture et la visite à la bibliothèque",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 2,
+    "section": "Section B"
+   },
+   "type": "la",
+   "marks": 10,
+   "difficulty": 3,
+   "competency": false,
+   "stem": "Écrivez UNE lettre de 80 mots.\n\na. Écrivez à votre cousin(e) qui habite à Dakar pour lui expliquer l’importance de la lecture et pour décrire votre visite à la bibliothèque.\nou\nb. Écrivez à votre ami(e) français(e) et expliquez-lui ce qu’il faut faire pour être en bonne forme.\nou\nc. Écrivez à votre ami(e) qui est au chômage. Vous l’encouragez et vous lui donnez des conseils.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "New Delhi, le 12 mars 2026\n\nCher Moussa,\n\nJ’espère que tu vas bien. La lecture est très importante parce qu’elle enrichit notre vocabulaire, développe notre imagination et améliore notre expression. Elle nous aide aussi à mieux comprendre le monde et à réussir à l’école.\n\nSamedi dernier, j’ai visité la bibliothèque de mon quartier. J’y ai trouvé beaucoup de romans, de magazines et de bandes dessinées. L’endroit était calme et agréable. J’ai emprunté un livre d’aventures et j’ai passé une heure à lire.\n\nEt toi, aimes-tu aller à la bibliothèque ?\n\nAmitiés,\nRohan\n\nIdées pour les autres sujets :\n- Être en bonne forme : faire du sport, manger équilibré, dormir suffisamment, boire de l’eau et éviter les fast-foods.\n- Chômage : rester motivé, chercher des offres, préparer un CV, s’inscrire à Pôle emploi et suivre une formation.\n- On peut aussi parler de la discipline quotidienne, du sommeil et de l’importance d’une vie active.\n- On peut conclure en posant une question à l’ami pour garder le dialogue.\n\nMots utiles :\n- la lecture est essentielle\n- enrichir son vocabulaire\n- une bibliothèque municipale\n- emprunter un livre\n- rester en bonne forme\n- garder espoir",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Format : lieu, date, salutation, introduction",
+      "marks": 2
+     },
+     {
+      "text": "Format : formule finale et signature",
+      "marks": 2
+     },
+     {
+      "text": "Idées et créativité : tous les points du sujet traités",
+      "marks": 4
+     },
+     {
+      "text": "Contenu, exactitude, présentation et cohérence",
+      "marks": 2
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Oublier le lieu, la date ou la formule finale.",
+    "Ne pas traiter tous les points du sujet choisi.",
+    "Rédiger une lettre trop longue ou trop courte."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2022_23-q3",
+   "subjectId": "french",
+   "chapterId": "fr-short-writing",
+   "inSyllabus": true,
+   "topic": "Refus d’une invitation, dialogue en ordre et texte à compléter",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 3,
+    "section": "Section B"
+   },
+   "type": "writing",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Faites DEUX des questions suivantes :\n\na. Sylvie invite son ami Théo à la fête de son anniversaire. Théo ne peut pas assister à la fête. Rédigez un refus à Sylvie de la part de Théo. (30-40 mots)\n\nOU\n\nb. Mettez le dialogue en ordre et récrivez :\nLa cliente : Peut-être une belle tarte tatin. Elle est à combien ?\nLa cliente : Non, je voudrais aussi du dessert.\nLa cliente : Voilà l’argent.\nLa cliente : Non, je suis désolé, je n’ai qu’un billet de 100 €.\nLa cliente : Bonjour monsieur, je voudrais une baguette, s’il vous plaît et trois croissants.\nLa cliente : Je la prends. C’est combien au total?\nLe boulanger : Voilà madame. C’est tout ?\nLe boulanger : Bonjour madame! Je peux vous aider?\nLe boulanger : 20 €\nLe boulanger : Qu’est-ce que vous préférez? Une tarte, un gâteau au chocolat ?\nLe boulanger : Vous n’avez pas la monnaie ?\nLe boulanger : 15 €\n\nOU\n\nc. Complétez l’histoire en choisissant parmi les mots donnés ci-dessous et récrivez :\n(souvent / appelés / sortira / Depuis / oublie / flammes / chantent / Attendent / chaque)\n______ quelques années, les grands incendies de forêt, également ______ « mégafeux », semblent se multiplier aux États-Unis, au Canada, en Australie, etc. En Europe aussi, ______ été, des forêts sont en partie dévastées par les ______. Pour la France, c’est ______ le sud du pays qui est concerné.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a.\n\nParis, le 12 mars 2026\n\nChère Sylvie,\n\nMerci pour ton invitation, mais je ne peux pas venir à ta fête d’anniversaire. J’ai une sortie familiale ce jour-là. Je te souhaite une très belle fête et beaucoup de bonheur.\n\nAmitiés,\nThéo\n\nb.\n\nLe boulanger : Bonjour madame ! Je peux vous aider ?\nLa cliente : Bonjour monsieur, je voudrais une baguette, s’il vous plaît, et trois croissants.\nLe boulanger : Voilà madame. C’est tout ?\nLa cliente : Non, je voudrais aussi du dessert.\nLe boulanger : Qu’est-ce que vous préférez ? Une tarte, un gâteau au chocolat ?\nLa cliente : Peut-être une belle tarte tatin. Elle est à combien ?\nLe boulanger : 15 €\nLa cliente : Je la prends. C’est combien au total ?\nLe boulanger : 20 €\nLa cliente : Voilà l’argent.\nLe boulanger : Vous n’avez pas la monnaie ?\nLa cliente : Non, je suis désolée, je n’ai qu’un billet de 100 €.\n\nc.\n\n**Depuis** quelques années, les grands incendies de forêt, également **appelés** « mégafeux », semblent se multiplier aux États-Unis, au Canada, en Australie, etc. En Europe aussi, **chaque** été, des forêts sont en partie dévastées par les **flammes**. Pour la France, c’est **souvent** le sud du pays qui est concerné.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Réponse a correcte : message de refus avec format et contenu pertinents",
+      "marks": 5
+     },
+     {
+      "text": "Réponse b ou c correcte : dialogue ordonné ou texte complété correctement",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ne pas exprimer clairement le refus dans la réponse a.",
+    "Mettre les répliques du dialogue dans le mauvais ordre.",
+    "Oublier un mot de la liste dans le texte à compléter."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2022_23-q4",
+   "subjectId": "french",
+   "chapterId": "fr-g-verbes",
+   "inSyllabus": true,
+   "topic": "Conjugaison des verbes entre parenthèses",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 4,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Conjuguez les verbes entre parenthèses. (5 au choix)\n\na. Avant-hier, elles _________ au directeur de la société. (se présenter)\nb. Quand la dame est arrivée tout le monde _________ là. (être)\nc. Quand Nathalie __________ le vocabulaire pertinent, elle pourra mieux comprendre ces textes. (apprendre)\nd. Avant de _______ , range ton lit. (se coucher)\ne. Si tu gagnais à la loterie, tu _________ une maison. (acheter)\nf. Après _______ le portable dans son sac, elle est partie. (mettre)\ng. J’écoutais de la musique quand je _________ dans le jardin ce matin. (se promener)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Avant-hier, elles **se sont présentées** au directeur de la société. [passé composé avec être; accord du participe]\n\nb. Quand la dame est arrivée, tout le monde **était** là. [imparfait pour l’état]\n\nc. Quand Nathalie **aura appris** le vocabulaire pertinent, elle pourra mieux comprendre ces textes. [future perfect after a future action completed first]\n\nd. Avant de **te coucher**, range ton lit. [infinitive after « avant de »]\n\ne. Si tu gagnais à la loterie, tu **achèterais** une maison. [si + imparfait → conditionnel présent]\n\nf. Après **avoir mis** le portable dans son sac, elle est partie. [infinitif passé after « après »]\n\ng. J’écoutais de la musique quand je **me promenais** dans le jardin ce matin. [imparfait for simultaneous past action]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq réponses exactes parmi les sept proposées (1 × 5)",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer le présent au lieu du conditionnel ou du futur antérieur.",
+    "Oublier l’auxiliaire être avec les verbes pronominaux.",
+    "Confondre l’infinitif présent et l’infinitif passé."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2022_23-q5",
+   "subjectId": "french",
+   "chapterId": "fr-g-discours",
+   "inSyllabus": true,
+   "topic": "Discours direct et indirect",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 5,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez les phrases au style direct ou indirect, selon le cas. (5 au choix)\n\na. Les élèves demandent au professeur: «Qu’est-ce que ça veut dire?»\nb. Nathalie demande si nous sommes encore au club.\nc. Maman dit à Alyssa de se réveiller à l’heure.\nd. «Où est la trousse bleue?» : demande la fille.\ne. Le touriste dit qu’il achète des cadeaux pour sa fille.\nf. Denis dit : «Paul, passe-moi le sel s’il te plaît.»\ng. Le prof. dit aux élèves de s’asseoir.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Les élèves demandent au professeur **ce que ça veut dire**. [discours indirect; question avec « ce que »]\n\nb. Nathalie demande : « **Êtes-vous encore au club ?** » [discours direct]\n\nc. Maman dit à Alyssa : « **Réveille-toi à l’heure !** » [impératif direct]\n\nd. La fille demande **où est la trousse bleue**. [interrogative indirecte]\n\ne. Le touriste dit : « **J’achète des cadeaux pour ma fille.** » [discours direct]\n\nf. Denis dit à Paul **de lui passer le sel**. [ordre indirect]\n\ng. Le professeur dit aux élèves : « **Asseyez-vous s’il vous plaît.** » [impératif direct]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq transformations correctes parmi les sept proposées (1 × 5)",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Garder l’ordre des mots du discours direct dans le discours indirect.",
+    "Oublier les deux-points et les guillemets dans le style direct.",
+    "Choisir un mauvais mot interrogatif ('que' au lieu de 'où/ce que')."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2022_23-q6",
+   "subjectId": "french",
+   "chapterId": "fr-g-question",
+   "inSyllabus": true,
+   "topic": "Trouvez la question / Réponses au négatif",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 6,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "6.a Trouvez la question.\n\na. Les sandwiches au fromage sont faciles à préparer.\nb. Je vais à l’école à pied.\nc. La table est en bois.\nd. Ce sont les bracelets des filles italiennes.\ne. Il en mange car c’est son plat favori.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. **Qu’est-ce qui est facile à préparer ?** [question about the subject]\n\nb. **Comment vas-tu à l’école ?** [question about manner]\n\nc. **En quoi est la table ?** [question about material]\n\nd. **Qu’est-ce que c’est ?** [question on identity]\n\ne. **Pourquoi mange-t-il des escargots ?** [question on reason]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq questions correctement formulées à partir des phrases données (1 × 5)",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre 'qu’est-ce qui' et 'qu’est-ce que'.",
+    "Oublier la préposition dans les questions sur le moyen ou le matériau.",
+    "Utiliser une question trop vague au lieu de la structure demandée."
+   ],
+   "alternative": {
+    "stem": "6.b Répondez aux questions suivantes au négatif :\n\na. Êtes-vous toujours à l’heure ?\nb. Y a-t-il quelque chose au premier étage ?\nc. Mets-tu encore du sucre dans le thé ?\nd. Les parents de Fabien voyagent-ils partout ?\ne. Est-ce que quelqu’un est venu lui dire « Bonjour » ?",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "a. **Non, je ne suis jamais à l’heure.** [negative with 'ne ... jamais']\n\nb. **Non, il n’y a rien au premier étage.** [negative with 'ne ... rien']\n\nc. **Non, je ne mets plus de sucre dans le thé.** [negative with 'ne ... plus']\n\nd. **Non, les parents de Fabien ne voyagent nulle part.** [negative with 'ne ... nulle part']\n\ne. **Non, personne n’est venu lui dire « Bonjour ».** [negative with 'ne ... personne']",
+    "markingPoints": [
+     {
+      "text": "Cinq réponses négatives correctes (1 × 5)",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2022_23-q7",
+   "subjectId": "french",
+   "chapterId": "fr-g-possessifs",
+   "inSyllabus": true,
+   "topic": "Adjectifs et pronoms possessifs / démonstratifs",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 7,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "7.a Remplissez les blancs par les adjectifs ou les pronoms possessifs.\n\na. Avez-vous terminé ________ travail ? M. Dupont a déjà fini ________.\nb. Vous pouvez vous servir de ______ voiture, si _______ est tombée en panne.\nc. Nous invitons _____ amis et nos voisins invitent __________.\nd. J’utilise _____ crayons et tu utilises ________.\ne. Si je compare nos robes, _________ est plus longue que _________.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Avez-vous terminé **votre** travail ? M. Dupont a déjà fini **le sien**. [possessive adjective / pronoun]\n\nb. Vous pouvez vous servir de **notre** voiture, si **la vôtre** est tombée en panne. [possessive adjective / pronoun]\n\nc. Nous invitons **nos** amis et nos voisins invitent **les leurs**. [possessive adjective / pronoun]\n\nd. J’utilise **mes** crayons et tu utilises **les tiens**. [possessive adjective / pronoun]\n\ne. Si je compare nos robes, **la mienne** est plus longue que **la tienne**. [feminine singular possessive pronouns]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq blancs correctement remplis avec les formes possessives demandées (1 × 5)",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre adjectif possessif et pronom possessif.",
+    "Oublier l’accord de 'le mien / la mienne / les miens'.",
+    "Mettre l’article au mauvais endroit dans 'les tiens / les leurs'."
+   ],
+   "alternative": {
+    "stem": "7.b Complétez avec les adjectifs ou les pronoms démonstratifs :\n\na. Tu aimes ____ livres ? Moi, je préfère ______ qui sont sur la chaise.\nb. ______ maison est plus grande que ______ de mon frère.\nc. Je n’aime pas _____ crayon. Montrez-moi _______.\nd. _____ robes ne sont pas belles. Choisissons _______.\ne. De quel garçon parlez-vous ? ______ ou ______.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "a. Tu aimes **ces** livres ? Moi, je préfère **ceux** qui sont sur la chaise. [plural demonstrative adjective / pronoun]\n\nb. **Cette** maison est plus grande que **celle** de mon frère. [feminine singular]\n\nc. Je n’aime pas **ce** crayon. Montrez-moi **celui-ci**. [singular demonstratives]\n\nd. **Ces** robes ne sont pas belles. Choisissons **celles-là**. [plural demonstratives]\n\ne. De quel garçon parlez-vous ? **Celui-ci** ou **celui-là**. [demonstratives for persons]",
+    "markingPoints": [
+     {
+      "text": "Cinq blancs correctement remplis avec les formes démonstratives demandées (1 × 5)",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2022_23-q8",
+   "subjectId": "french",
+   "chapterId": "fr-g-relatifs",
+   "inSyllabus": true,
+   "topic": "Pronoms relatifs simples ou composés / pronoms personnels (y, en, etc.)",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 8,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "8.a Reliez les phrases avec les pronoms relatifs simples ou composés :\n\na. Je vous prête la voiture. Mon père me l’avait donnée.\nb. Voilà le bâtiment. On a garé la voiture devant le bâtiment.\nc. La maison est très pratique. Tu habites dans la maison.\nd. Ce sont les sacs. Max y a mis toutes ses affaires.\ne. La photo est très belle. Ils parlent de cette photo.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Je vous prête la voiture **que** mon père m’avait donnée. [direct object relative pronoun]\n\nb. Voilà le bâtiment **devant lequel** on a garé la voiture. [composed relative after a preposition]\n\nc. La maison **dans laquelle** tu habites est très pratique. [relative after a preposition]\n\nd. Ce sont les sacs **dans lesquels** Max a mis toutes ses affaires. [plural composed relative]\n\ne. La photo **dont** il parle est très belle. [relative pronoun after 'parler de']",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq phrases correctement reliées avec les pronoms relatifs demandés (1 × 5)",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer 'qui' au lieu de 'dont' ou d’un pronom composé.",
+    "Oublier la préposition dans 'devant lequel', 'dans laquelle', etc.",
+    "Ne pas accorder le participe passé quand le COD précède le verbe."
+   ],
+   "alternative": {
+    "stem": "8.b Remplacez les noms soulignés par les pronoms personnels, y, en, etc.\n\na. Vous êtes allé au cinéma avec vos parents ce soir-là.\nb. Nicole a envoyé des lettres à son ami français.\nc. J’ai rencontré ma tante au marché le week-end dernier.\nd. C’est le directeur qui a invité l’employé au dîner.\ne. Vous êtes plus grand que vos sœurs.\nf. Ils ont bu beaucoup de limonade à la soirée.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "a. Vous **y** êtes allé avec **eux** ce soir-là. [replace 'au cinéma' by 'y' and 'vos parents' by 'eux']\n\nb. Nicole **lui** a envoyé des lettres. [replace 'à son ami' by 'lui']\n\nc. Je **l’**y ai **rencontrée** le week-end dernier. [COD + 'y'; agreement with feminine COD]\n\nd. C’est **lui** qui **l’**a invité au dîner. [tonic pronoun + COD]\n\ne. Vous êtes plus grand qu’**elles**. [tonic pronoun after 'que']\n\nf. Ils **en** ont bu beaucoup. [replace quantity with 'en']",
+    "markingPoints": [
+     {
+      "text": "Cinq phrases correctement transformées avec les pronoms demandés (1 × 5)",
+      "marks": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "french-sqp2022_23-q9",
+   "subjectId": "french",
+   "chapterId": "fr-g-subjonctif",
+   "inSyllabus": true,
+   "topic": "Le subjonctif",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 9,
+    "section": "Section C"
+   },
+   "type": "grammar",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Mettez au subjonctif : (5 au choix)\n\na. Il est nécessaire que tu ________ avec ta famille. (venir)\nb. Il faut que vous ______ calme. (être)\nc. J’aimerais bien qu’il _______ plus d’effort. (faire)\nd. Ils souhaitent qu’on ________ l’importance de la vie scolaire. (savoir)\ne. Mireille veut que ses parents ________ en France le mois prochain. (aller)\nf. Notre mère souhaite que nous _______ régulièrement nos médicaments. (prendre)\ng. Il est important que tu _____ ton travail ce soir. (finir)",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Il est nécessaire que tu **viennes** avec ta famille. [subjunctive after necessity]\n\nb. Il faut que vous **soyez calme**. [subjunctive after 'il faut que']\n\nc. J’aimerais bien qu’il **fasse** plus d’effort. [subjunctive after wish]\n\nd. Ils souhaitent qu’on **sache** l’importance de la vie scolaire. [subjunctive after wish]\n\ne. Mireille veut que ses parents **aillent** en France le mois prochain. [subjunctive after wish]\n\nf. Notre mère souhaite que nous **prenions** régulièrement nos médicaments. [subjunctive after wish]\n\ng. Il est important que tu **finisses** ton travail ce soir. [subjunctive after importance]",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq formes au subjonctif correctement conjuguées parmi les sept proposées (1 × 5)",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Employer l’indicatif au lieu du subjonctif après 'que'.",
+    "Oublier les changements de radical : vienne, fasse, aille, prennent, finisses.",
+    "Écrire l’infinitif au lieu de la forme conjuguée."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2022_23-q10",
+   "subjectId": "french",
+   "chapterId": "fr-l10",
+   "inSyllabus": true,
+   "topic": "Questions de culture générale sur les études, les médias, la bibliothèque, le Louvre, la santé et le parlement français",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 10,
+    "section": "Section D"
+   },
+   "type": "sa",
+   "marks": 10,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Répondez aux questions : (5 au choix) (20 à 30 mots)\n\na. Qu’est-ce que « le brevet » ?\nb. Quelles sont les responsabilités d’une secrétaire ?\nc. Quel est le rôle des médias ?\nd. Quels sont les documents nécessaires pour obtenir une carte de lecteur à la bibliothèque ?\ne. Pourquoi le musée du Louvre a-t-il une renommée mondiale ? (Donnez deux raisons)\nf. Nommez deux choses que l’on peut faire pour conserver l’eau.\ng. Nommez les assemblées du parlement français. Quels sont leurs sièges ?",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Le brevet, c’est un diplôme que l’on obtient quand on termine ses études au collège en France. (L.2)\n\nb. La secrétaire fait du travail intellectuel et manuel. Elle prend des notes, rédige des lettres sur l’ordinateur, tape des textes, range des dossiers et fait des photocopies. (L.3)\n\nc. Les médias nous donnent des nouvelles et influencent l’opinion publique. La radio, la télévision et la presse écrite constituent les médias. (L.5)\n\nd. Il nous faut une carte d’identité, l’autorisation des parents et une quittance d’électricité ou de loyer pour s’inscrire à la bibliothèque. (L.4)\n\ne. Le Louvre est l’un des plus grands musées du monde et le plus grand de Paris. Il conserve environ 6000 peintures européennes, y compris celles de Renoir, Van Gogh et Léonard da Vinci. (L.4)\n\nf. Pour rester en bonne santé, on peut faire du yoga ou du sport, on doit éviter les fast-foods, on doit boire beaucoup d’eau et dormir huit heures par jour. (L.7)\n\ng. Les deux assemblées du parlement français sont l’Assemblée Nationale et le Sénat. Le Palais Bourbon est le siège de l’Assemblée Nationale et le Palais du Luxembourg est le siège du Sénat. (L.10)",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq réponses exactes parmi les sept proposées (2 × 5)",
+      "marks": 10
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Confondre le brevet avec le baccalauréat.",
+    "Oublier les deux assemblées du parlement et leurs sièges.",
+    "Donner des réponses trop vagues ou incomplètes."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2022_23-q11",
+   "subjectId": "french",
+   "chapterId": "fr-l5",
+   "inSyllabus": true,
+   "topic": "Complétion de vocabulaire culturel : médias, littérature, institutions et vie culturelle",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 11,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "Complétez à l’aide des mots donnés ci-dessous : (5 au choix)\n(Jules Verne / citoyens / bourses / Arsène Lupin / L’Express / zapper / théâtre)\n\na. Si on ne peut pas payer ses frais de scolarité, on peut demander des _______ au gouvernement.\nb. ________ est un magazine hebdomadaire français.\nc. Le président français est élu par les ______.\nd. Le ________ est un lieu où on représente une pièce.\ne. ________ est un roman policier français.\nf. ________ a écrit le roman « Le tour du monde en 80 jours ».\ng. ________ c’est passer d’une chaîne de radio à l’autre quand on regarde la télé.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "a. Si on ne peut pas payer ses frais de scolarité, on peut demander des **bourses** au gouvernement.\n\nb. **L’Express** est un magazine hebdomadaire français.\n\nc. Le président français est élu par les **citoyens**.\n\nd. Le **théâtre** est un lieu où on représente une pièce.\n\ne. **Arsène Lupin** est un roman policier français.\n\nf. **Jules Verne** a écrit le roman « Le tour du monde en 80 jours ».\n\ng. **Zapper** c’est passer d’une chaîne de radio à l’autre quand on regarde la télé.",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq mots exacts parmi les sept proposés (1 × 5)",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Mettre un singulier au lieu du pluriel, par exemple 'bourse' au lieu de 'bourses'.",
+    "Oublier l’accent ou l’article dans 'L’Express' et 'théâtre'.",
+    "Confondre 'citoyens' avec un autre mot de la liste."
+   ],
+   "alternative": null
+  },
+  {
+   "id": "french-sqp2022_23-q12",
+   "subjectId": "french",
+   "chapterId": "fr-l8",
+   "inSyllabus": true,
+   "topic": "Association et vrai/faux sur l’environnement, l’école et les médias français",
+   "source": {
+    "kind": "sqp",
+    "session": "2022-23",
+    "number": 12,
+    "section": "Section D"
+   },
+   "type": "vsa",
+   "marks": 5,
+   "difficulty": 2,
+   "competency": false,
+   "stem": "12.a Faites correspondre les éléments de la colonne A avec ceux de la colonne B.\n\nA\n a. le gaspillage\n b. Les peintures impressionnistes\n c. Le lycée\n d. Le feuilleton\n e. ARTE\n\nB\n i. Une chaîne culturelle\n ii. Une émission à la télé\n iii. le réchauffement de la terre\n iv. Le baccalauréat\n v. Le musée d’Orsay\n\nOU\n\n12.b Écrivez vrai ou faux :\n a. Le premier ministre français est élu par le peuple.\n b. C’est l’architecte sino-américain Ieoh Ming Pei qui a construit le musée du Louvre.\n c. On peut travailler sur place à la bibliothèque.\n d. On passe trois ans au lycée en France.\n e. Si quelqu’un est embauché à plein temps, il doit s'inscrire au site pôle-emploi.fr.",
+   "options": null,
+   "correctOption": null,
+   "figure": null,
+   "modelAnswer": "12.a\n\na. le gaspillage — iii. le réchauffement de la terre\n\nb. Les peintures impressionnistes — v. Le musée d’Orsay\n\nc. Le lycée — iv. Le baccalauréat\n\nd. Le feuilleton — ii. Une émission à la télé\n\ne. ARTE — i. Une chaîne culturelle",
+   "markingScheme": {
+    "points": [
+     {
+      "text": "Cinq correspondances exactes entre les colonnes A et B",
+      "marks": 5
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Inverser les correspondances entre les colonnes.",
+    "Confondre le lycée avec le baccalauréat ou le musée d’Orsay avec un autre lieu.",
+    "Ne pas distinguer une chaîne culturelle d’une émission à la télé."
+   ],
+   "alternative": {
+    "stem": "12.b Écrivez vrai ou faux :\n a. Le premier ministre français est élu par le peuple.\n b. C’est l’architecte sino-américain Ieoh Ming Pei qui a construit le musée du Louvre.\n c. On peut travailler sur place à la bibliothèque.\n d. On passe trois ans au lycée en France.\n e. Si quelqu’un est embauché à plein temps, il doit s'inscrire au site pôle-emploi.fr.",
+    "options": [],
+    "correctOption": null,
+    "modelAnswer": "a. **Faux**\n\nb. **Faux**\n\nc. **Vrai**\n\nd. **Vrai**\n\ne. **Faux**",
+    "markingPoints": [
+     {
+      "text": "Cinq réponses vrai/faux correctes",
+      "marks": 5
+     }
+    ]
+   }
+  }
+ ]
+}

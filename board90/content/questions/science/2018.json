@@ -613,16 +613,40 @@
    "options": null,
    "correctOption": null,
    "figure": null,
-   "modelAnswer": "Out of syllabus.",
+   "modelAnswer": "### (a) Two measures to manage the garbage we produce\n1. **Segregate waste at source** into **biodegradable** and **non-biodegradable** waste.\n2. **Compost** the kitchen/food waste and send **recyclable** dry waste like paper, glass and metals for reuse/recycling.\n\n### (b) Two ways to generate the least garbage\n1. Use **reusable** things like cloth/jute bags, steel bottles and durable containers instead of **single-use** items.\n2. Prefer products with **minimum packaging** and reuse/repair items before throwing them away.\n\n### (c) Two values instilled by the teacher\n1. **Environmental awareness**\n2. **Responsibility** and **civic sense** towards society and the environment",
    "markingScheme": {
     "points": [
      {
-      "text": "Out of syllabus.",
-      "marks": 3
+      "text": "States **segregation of waste at source** into **biodegradable** and **non-biodegradable** waste.",
+      "marks": 0.5
+     },
+     {
+      "text": "Mentions **composting** of biodegradable waste / **recycling** of non-biodegradable recyclable waste.",
+      "marks": 0.5
+     },
+     {
+      "text": "Mentions using **reusable** items and avoiding **single-use** items.",
+      "marks": 0.5
+     },
+     {
+      "text": "Mentions reducing waste by choosing goods with **minimum packaging** / reusing / repairing items.",
+      "marks": 0.5
+     },
+     {
+      "text": "Gives **environmental awareness** as a value.",
+      "marks": 0.5
+     },
+     {
+      "text": "Gives **responsibility / civic sense / social responsibility** as a value.",
+      "marks": 0.5
      }
     ]
    },
-   "commonMistakes": [],
+   "commonMistakes": [
+    "Writing only general points like \"throw garbage in dustbin\" without mentioning **segregation**, **composting** or **recycling**.",
+    "Mixing up **biodegradable** and **non-biodegradable** waste.",
+    "Giving vague values such as \"discipline\" without linking them to **environmental awareness** or **responsibility**."
+   ],
    "alternative": null
   },
   {
